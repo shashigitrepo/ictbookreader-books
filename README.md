@@ -118,6 +118,20 @@ In a subject or book folder:
 3. **Commit changes**. After a minute, the **Actions** tab shows a green tick and the app shows
    the new book the next time it is opened.
 
+## YouTube Shorts
+
+Edit **`shorts.csv`** at the top of this repository (same way as videos.csv). The app shows them in **Shorts** (Study tab
+and Home), grouped in rows by `section`; a tap plays the Short in YouTube. Keep the first line as it is:
+
+```
+class,subject,title,title_hi,url,section,section_hi,order
+10,science,Boy or girl? Who decides?,लड़का या लड़की? तय कौन करता है?,https://www.youtube.com/shorts/fHAcyWLGHVI,Science in a minute,एक मिनट में विज्ञान,1
+```
+
+- **class** 6 … 12, or 0 for every class. **section** = the row title (e.g. "Trending", "Quick revision"); empty = "Shorts".
+- **url**: any YouTube link to the Short. Only our own channel's Shorts (or ones we may show).
+- **order**: smaller numbers come first in a row. Put a text in "double quotes" if it has a comma.
+
 ## YouTube videos
 
 Edit **`videos.csv`** at the top of this repository (on GitHub: open it → ✏️ Edit → Commit).
