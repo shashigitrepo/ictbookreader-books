@@ -2444,6 +2444,874 @@
       ]
     },
     {
+      "id": "g8-mathematics-solutions-part-i",
+      "gradeId": "g8",
+      "subjectId": "g8-mathematics",
+      "title": "Ganita Prakash Part I – NCERT Solutions",
+      "order": 51,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g8-mathematics-solutions-part-i-01",
+          "title": "A Square and a Cube",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/mathematics/part-i/01-a-square-and-a-cube.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g8-mathematics-solutions-part-i-02",
+          "title": "Power Play",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/mathematics/part-i/02-power-play.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g8-mathematics-solutions-part-i-03",
+          "title": "A Story of Numbers",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/mathematics/part-i/03-a-story-of-numbers.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g8-mathematics-solutions-part-i-04",
+          "title": "Quadrilaterals",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/mathematics/part-i/04-quadrilaterals.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g8-mathematics-solutions-part-i-05",
+          "title": "Number Play",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/mathematics/part-i/05-number-play.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g8-mathematics-solutions-part-i-06",
+          "title": "We Distribute, Yet Things Multiply",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/mathematics/part-i/06-we-distribute-yet-things-multiply.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g8-mathematics-solutions-part-i-07",
+          "title": "Proportional Reasoning-1",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/mathematics/part-i/07-proportional-reasoning-1.pdf"
+          },
+          "number": 7
+        }
+      ]
+    },
+    {
+      "id": "g8-mathematics-solutions-part-i-hindi-medium",
+      "gradeId": "g8",
+      "subjectId": "g8-mathematics",
+      "title": "गणित प्रकाश भाग 1 – NCERT समाधान",
+      "order": 51,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g8-mathematics-solutions-part-i-hindi-medium-01",
+          "title": "वर्ग और घन",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/mathematics/part-i-hindi-medium/01-a-square-and-a-cube.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g8-mathematics-solutions-part-i-hindi-medium-02",
+          "title": "घातों का खेल",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/mathematics/part-i-hindi-medium/02-power-play.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g8-mathematics-solutions-part-i-hindi-medium-03",
+          "title": "संख्याओं की कहानी",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/mathematics/part-i-hindi-medium/03-a-story-of-numbers.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g8-mathematics-solutions-part-i-hindi-medium-04",
+          "title": "चतुर्भुज",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/mathematics/part-i-hindi-medium/04-quadrilaterals.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g8-mathematics-solutions-part-i-hindi-medium-05",
+          "title": "संख्याओं का खेल",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/mathematics/part-i-hindi-medium/05-number-play.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g8-mathematics-solutions-part-i-hindi-medium-06",
+          "title": "जितना बाँटेंगे उतना बढ़ेगा",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/mathematics/part-i-hindi-medium/06-we-distribute-yet-things-multiply.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g8-mathematics-solutions-part-i-hindi-medium-07",
+          "title": "समानुपातिक तर्कण-1",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/mathematics/part-i-hindi-medium/07-proportional-reasoning-1.pdf"
+          },
+          "number": 7
+        }
+      ]
+    },
+    {
+      "id": "g8-mathematics-solutions-part-ii",
+      "gradeId": "g8",
+      "subjectId": "g8-mathematics",
+      "title": "Ganita Prakash Part II – NCERT Solutions",
+      "order": 52,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g8-mathematics-solutions-part-ii-01",
+          "title": "Fractions in Disguise",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/mathematics/part-ii/01-fractions-in-disguise.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g8-mathematics-solutions-part-ii-02",
+          "title": "The Baudhāyana-Pythagoras Theorem",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/mathematics/part-ii/02-the-baudhayana-pythagoras-theorem.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g8-mathematics-solutions-part-ii-03",
+          "title": "Proportional Reasoning-2",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/mathematics/part-ii/03-proportional-reasoning-2.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g8-mathematics-solutions-part-ii-04",
+          "title": "Exploring Some Geometric Themes",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/mathematics/part-ii/04-exploring-some-geometric-themes.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g8-mathematics-solutions-part-ii-05",
+          "title": "Tales by Dots and Lines",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/mathematics/part-ii/05-tales-by-dots-and-lines.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g8-mathematics-solutions-part-ii-06",
+          "title": "Algebra Play",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/mathematics/part-ii/06-algebra-play.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g8-mathematics-solutions-part-ii-07",
+          "title": "Area",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/mathematics/part-ii/07-area.pdf"
+          },
+          "number": 7
+        }
+      ]
+    },
+    {
+      "id": "g8-mathematics-solutions-part-ii-hindi-medium",
+      "gradeId": "g8",
+      "subjectId": "g8-mathematics",
+      "title": "गणित प्रकाश भाग 2 – NCERT समाधान",
+      "order": 52,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g8-mathematics-solutions-part-ii-hindi-medium-01",
+          "title": "भिन्न के विविध रूप",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/mathematics/part-ii-hindi-medium/01-fractions-in-disguise.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g8-mathematics-solutions-part-ii-hindi-medium-02",
+          "title": "बौधायन-पाइथागोरस प्रमेय",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/mathematics/part-ii-hindi-medium/02-the-baudhayana-pythagoras-theorem.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g8-mathematics-solutions-part-ii-hindi-medium-03",
+          "title": "समानुपातिक तर्कण-2",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/mathematics/part-ii-hindi-medium/03-proportional-reasoning-2.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g8-mathematics-solutions-part-ii-hindi-medium-04",
+          "title": "कुछ ज्यामितीय संरचनाओं की खोज",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/mathematics/part-ii-hindi-medium/04-exploring-some-geometric-themes.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g8-mathematics-solutions-part-ii-hindi-medium-05",
+          "title": "बिंदुओं तथा रेखाओं द्वारा बनी कहानियाँ",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/mathematics/part-ii-hindi-medium/05-tales-by-dots-and-lines.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g8-mathematics-solutions-part-ii-hindi-medium-06",
+          "title": "बीजगणित का खेल",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/mathematics/part-ii-hindi-medium/06-algebra-play.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g8-mathematics-solutions-part-ii-hindi-medium-07",
+          "title": "क्षेत्रफल",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/mathematics/part-ii-hindi-medium/07-area.pdf"
+          },
+          "number": 7
+        }
+      ]
+    },
+    {
+      "id": "g8-science-solutions",
+      "gradeId": "g8",
+      "subjectId": "g8-science",
+      "title": "Science – NCERT Solutions",
+      "order": 50,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g8-science-solutions-01",
+          "title": "Exploring the Investigative World of Science",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/science/01-exploring-the-investigative-world-of-science.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g8-science-solutions-02",
+          "title": "The Invisible Living World: Beyond Our Naked Eye",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/science/02-the-invisible-living-world-beyond-our-naked-eye.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g8-science-solutions-03",
+          "title": "Health: The Ultimate Treasure",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/science/03-health-the-ultimate-treasure.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g8-science-solutions-04",
+          "title": "Electricity: Magnetic and Heating Effects",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/science/04-electricity-magnetic-and-heating-effects.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g8-science-solutions-05",
+          "title": "Exploring Forces",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/science/05-exploring-forces.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g8-science-solutions-06",
+          "title": "Pressure, Winds, Storms, and Cyclones",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/science/06-pressure-winds-storms-and-cyclones.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g8-science-solutions-07",
+          "title": "Particulate Nature of Matter",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/science/07-particulate-nature-of-matter.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g8-science-solutions-08",
+          "title": "Nature of Matter: Elements, Compounds, and Mixtures",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/science/08-nature-of-matter-elements-compounds-and-mixtures.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g8-science-solutions-09",
+          "title": "The Amazing World of Solutes, Solvents, and Solutions",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/science/09-the-amazing-world-of-solutes-solvents-and-solutions.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g8-science-solutions-10",
+          "title": "Light: Mirrors and Lenses",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/science/10-light-mirrors-and-lenses.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g8-science-solutions-11",
+          "title": "Keeping Time with the Skies",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/science/11-keeping-time-with-the-skies.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g8-science-solutions-12",
+          "title": "How Nature Works in Harmony",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/science/12-how-nature-works-in-harmony.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g8-science-solutions-13",
+          "title": "Our Home: Earth, a Unique Life Sustaining Planet",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/science/13-our-home-earth-a-unique-life-sustaining-planet.pdf"
+          },
+          "number": 13
+        }
+      ]
+    },
+    {
+      "id": "g8-science-solutions-hindi-medium",
+      "gradeId": "g8",
+      "subjectId": "g8-science",
+      "title": "विज्ञान – NCERT समाधान",
+      "order": 51,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g8-science-solutions-hindi-medium-01",
+          "title": "विज्ञान के अन्वेषी संसार की खोज यात्रा",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/science/hindi-medium/01-exploring-the-investigative-world-of-science.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g8-science-solutions-hindi-medium-02",
+          "title": "अदृश्य जीव-जगत: हमारी आँखों की क्षमता से परे",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/science/hindi-medium/02-the-invisible-living-world-beyond-our-naked-eye.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g8-science-solutions-hindi-medium-03",
+          "title": "स्वास्थ्य: एक अमूल्य निधि",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/science/hindi-medium/03-health-the-ultimate-treasure.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g8-science-solutions-hindi-medium-04",
+          "title": "विद्युत: चुंबकीय एवं तापीय प्रभाव",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/science/hindi-medium/04-electricity-magnetic-and-heating-effects.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g8-science-solutions-hindi-medium-05",
+          "title": "बलों को जानें",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/science/hindi-medium/05-exploring-forces.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g8-science-solutions-hindi-medium-06",
+          "title": "दाब, पवन, झंझावात एवं चक्रवात",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/science/hindi-medium/06-pressure-winds-storms-and-cyclones.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g8-science-solutions-hindi-medium-07",
+          "title": "द्रव्य की कणीय प्रकृति",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/science/hindi-medium/07-particulate-nature-of-matter.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g8-science-solutions-hindi-medium-08",
+          "title": "द्रव्य की प्रकृति: तत्व, यौगिक और मिश्रण",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/science/hindi-medium/08-nature-of-matter-elements-compounds-and-mixtures.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g8-science-solutions-hindi-medium-09",
+          "title": "विलेयों, विलायकों और विलयनों का अद्भुत संसार",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/science/hindi-medium/09-the-amazing-world-of-solutes-solvents-and-solutions.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g8-science-solutions-hindi-medium-10",
+          "title": "प्रकाश: दर्पण एवं लेंस",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/science/hindi-medium/10-light-mirrors-and-lenses.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g8-science-solutions-hindi-medium-11",
+          "title": "आकाशीय परिघटनाएँ और काल-निर्धारण",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/science/hindi-medium/11-keeping-time-with-the-skies.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g8-science-solutions-hindi-medium-12",
+          "title": "प्रकृति कैसे सामंजस्य में कार्य करती है",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/science/hindi-medium/12-how-nature-works-in-harmony.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g8-science-solutions-hindi-medium-13",
+          "title": "हमारा आवास पृथ्वी: एक अद्वितीय जीवनदायी ग्रह",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/science/hindi-medium/13-our-home-earth-a-unique-life-sustaining-planet.pdf"
+          },
+          "number": 13
+        }
+      ]
+    },
+    {
+      "id": "g8-social-science-solutions-part-i",
+      "gradeId": "g8",
+      "subjectId": "g8-social-science",
+      "title": "Exploring Society: India and Beyond Part I – NCERT Solutions",
+      "order": 51,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g8-social-science-solutions-part-i-01",
+          "title": "Natural Resources and Their Use",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/social-science/part-i/01-natural-resources-and-their-use.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g8-social-science-solutions-part-i-02",
+          "title": "Reshaping India’s Political Map",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/social-science/part-i/02-reshaping-indias-political-map.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g8-social-science-solutions-part-i-03",
+          "title": "The Rise of the Marathas",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/social-science/part-i/03-the-rise-of-the-marathas.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g8-social-science-solutions-part-i-04",
+          "title": "The Colonial Era in India",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/social-science/part-i/04-the-colonial-era-in-india.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g8-social-science-solutions-part-i-05",
+          "title": "Universal Franchise and India’s Electoral System",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/social-science/part-i/05-universal-franchise-and-indias-electoral-system.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g8-social-science-solutions-part-i-06",
+          "title": "The Parliamentary System: Legislature and Executive",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/social-science/part-i/06-the-parliamentary-system-legislature-and-executive.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g8-social-science-solutions-part-i-07",
+          "title": "Factors of Production",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/social-science/part-i/07-factors-of-production.pdf"
+          },
+          "number": 7
+        }
+      ]
+    },
+    {
+      "id": "g8-social-science-solutions-part-i-hindi-medium",
+      "gradeId": "g8",
+      "subjectId": "g8-social-science",
+      "title": "समाज का अध्ययन: भारत और उसके आगे भाग 1 – NCERT समाधान",
+      "order": 51,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g8-social-science-solutions-part-i-hindi-medium-01",
+          "title": "प्राकृतिक संसाधन एवं उनका उपयोग",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/social-science/part-i-hindi-medium/01-natural-resources-and-their-use.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g8-social-science-solutions-part-i-hindi-medium-02",
+          "title": "भारत के राजनैतिक मानचित्र का पुनर्निर्माण",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/social-science/part-i-hindi-medium/02-reshaping-indias-political-map.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g8-social-science-solutions-part-i-hindi-medium-03",
+          "title": "मराठा साम्राज्य का उदय",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/social-science/part-i-hindi-medium/03-the-rise-of-the-marathas.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g8-social-science-solutions-part-i-hindi-medium-04",
+          "title": "भारत में औपनिवेशिक काल",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/social-science/part-i-hindi-medium/04-the-colonial-era-in-india.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g8-social-science-solutions-part-i-hindi-medium-05",
+          "title": "सार्वभौमिक मताधिकार और भारत की निर्वाचन प्रणाली",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/social-science/part-i-hindi-medium/05-universal-franchise-and-indias-electoral-system.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g8-social-science-solutions-part-i-hindi-medium-06",
+          "title": "संसदीय प्रणाली— विधायिका और कार्यपालिका",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/social-science/part-i-hindi-medium/06-the-parliamentary-system-legislature-and-executive.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g8-social-science-solutions-part-i-hindi-medium-07",
+          "title": "उत्पादन के कारक",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/social-science/part-i-hindi-medium/07-factors-of-production.pdf"
+          },
+          "number": 7
+        }
+      ]
+    },
+    {
+      "id": "g8-social-science-solutions-part-ii",
+      "gradeId": "g8",
+      "subjectId": "g8-social-science",
+      "title": "Exploring Society: India and Beyond Part II – NCERT Solutions",
+      "order": 52,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g8-social-science-solutions-part-ii-01",
+          "title": "World Geography: Some Glimpses",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/social-science/part-ii/01-world-geography-some-glimpses.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g8-social-science-solutions-part-ii-02",
+          "title": "India’s Long Road to Independence",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/social-science/part-ii/02-indias-long-road-to-independence.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g8-social-science-solutions-part-ii-03",
+          "title": "A Journey Through Indian Architecture",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/social-science/part-ii/03-a-journey-through-indian-architecture.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g8-social-science-solutions-part-ii-04",
+          "title": "The Role of the Judiciary in Our Society",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/social-science/part-ii/04-the-role-of-the-judiciary-in-our-society.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g8-social-science-solutions-part-ii-05",
+          "title": "Citizenship: Rights and Duties",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/social-science/part-ii/05-citizenship-rights-and-duties.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g8-social-science-solutions-part-ii-06",
+          "title": "Dynamics of Population",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/social-science/part-ii/06-dynamics-of-population.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g8-social-science-solutions-part-ii-07",
+          "title": "India’s Urban Landscape",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/social-science/part-ii/07-indias-urban-landscape.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g8-social-science-solutions-part-ii-08",
+          "title": "Cultural Currents: 13th to 17th Centuries",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/social-science/part-ii/08-cultural-currents-13th-to-17th-centuries.pdf"
+          },
+          "number": 8
+        }
+      ]
+    },
+    {
       "id": "g9-english-solutions",
       "gradeId": "g9",
       "subjectId": "g9-english",
