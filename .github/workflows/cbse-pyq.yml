@@ -1,0 +1,30 @@
+# CBSE previous year papers for the Padhaku app (Practice → Previous Year Papers).
+# On the 3rd of every month, and whenever "Run workflow" is pressed: copy every paper listed in cbse-papers.json
+# (ZIP/PDF on cbse.gov.in) that is not copied yet into the Release "cbse-pyq-<year>" (the app opens our copy first).
+name: CBSE previous year papers
+
+on:
+  schedule:
+    - cron: '41 4 3 * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - cbse-papers.json
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cbse-pyq
+  cancel-in-progress: false
+
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copy the papers
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/cbse-pyq/mirror.py --limit 1600
