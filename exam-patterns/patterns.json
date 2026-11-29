@@ -1,0 +1,247 @@
+{
+ "version": 1,
+ "patterns": [
+  {
+   "subject": "g10-science",
+   "title": "Science",
+   "title_hi": "विज्ञान",
+   "marks": 80,
+   "minutes": 180,
+   "session": "2026-27",
+   "instructions": [
+    "This question paper has 39 questions in three sections: A Biology, B Chemistry, C Physics. All questions are compulsory.",
+    "Answers must be written section-wise.",
+    "There is an internal choice in some questions; attempt only one of the alternatives.",
+    "Multiple choice and assertion–reason questions carry 1 mark each."
+   ],
+   "instructions_hi": [
+    "इस प्रश्न पत्र में तीन खंडों में 39 प्रश्न हैं: क जीव विज्ञान, ख रसायन विज्ञान, ग भौतिकी। सभी प्रश्न अनिवार्य हैं।",
+    "उत्तर खंड-वार लिखें।",
+    "कुछ प्रश्नों में आंतरिक विकल्प है; केवल एक विकल्प का उत्तर दें।",
+    "बहुविकल्पीय और अभिकथन–कारण प्रश्न 1-1 अंक के हैं।"
+   ],
+   "sections": [
+    {
+     "name": "Section A – Biology",
+     "name_hi": "खंड क – जीव विज्ञान",
+     "chapters": [
+      5,
+      6,
+      7,
+      8,
+      13
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 7
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 2
+      },
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 3,
+       "choice": 1
+      },
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 2,
+       "choice": 1
+      },
+      {
+       "type": "case_based",
+       "marks": 4,
+       "count": 1
+      },
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section B – Chemistry",
+     "name_hi": "खंड ख – रसायन विज्ञान",
+     "chapters": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 7
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 1
+      },
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 1
+      },
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 2,
+       "choice": 1
+      },
+      {
+       "type": "case_based",
+       "marks": 4,
+       "count": 1
+      },
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section C – Physics",
+     "name_hi": "खंड ग – भौतिकी",
+     "chapters": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 2
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 1
+      },
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 2,
+       "choice": 1
+      },
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 3,
+       "choice": 1
+      },
+      {
+       "type": "case_based",
+       "marks": 4,
+       "count": 1
+      },
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "g10-mathematics",
+   "title": "Mathematics",
+   "title_hi": "गणित",
+   "marks": 80,
+   "minutes": 180,
+   "session": "2026-27",
+   "instructions": [
+    "This question paper has 38 questions in five sections A–E. All questions are compulsory.",
+    "Section A: 18 MCQs and 2 assertion–reason questions of 1 mark each. Section B: 5 questions of 2 marks. Section C: 6 questions of 3 marks. Section D: 4 questions of 5 marks. Section E: 3 case studies of 4 marks.",
+    "There is an internal choice in 2 questions each of Sections B, C and D.",
+    "Draw neat figures wherever needed. Take π = 22/7 unless stated. Use of calculators is not allowed."
+   ],
+   "instructions_hi": [
+    "इस प्रश्न पत्र में पाँच खंडों (क–ङ) में 38 प्रश्न हैं। सभी प्रश्न अनिवार्य हैं।",
+    "खंड क: 18 बहुविकल्पीय तथा 2 अभिकथन–कारण प्रश्न, प्रत्येक 1 अंक। खंड ख: 2 अंक के 5 प्रश्न। खंड ग: 3 अंक के 6 प्रश्न। खंड घ: 5 अंक के 4 प्रश्न। खंड ङ: 4 अंक के 3 केस अध्ययन।",
+    "खंड ख, ग और घ के 2-2 प्रश्नों में आंतरिक विकल्प है।",
+    "जहाँ आवश्यक हो, स्वच्छ आकृतियाँ बनाइए। अन्यथा न कहा गया हो तो π = 22/7 लीजिए। कैलकुलेटर का प्रयोग वर्जित है।"
+   ],
+   "sections": [
+    {
+     "name": "Section A",
+     "name_hi": "खंड क",
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 18
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 2
+      }
+     ]
+    },
+    {
+     "name": "Section B",
+     "name_hi": "खंड ख",
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 5,
+       "choice": 2
+      }
+     ]
+    },
+    {
+     "name": "Section C",
+     "name_hi": "खंड ग",
+     "items": [
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 6,
+       "choice": 2
+      }
+     ]
+    },
+    {
+     "name": "Section D",
+     "name_hi": "खंड घ",
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 4,
+       "choice": 2
+      }
+     ]
+    },
+    {
+     "name": "Section E",
+     "name_hi": "खंड ङ",
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 4,
+       "count": 3
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

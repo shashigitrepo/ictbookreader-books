@@ -131,6 +131,8 @@ class,subject,title,title_hi,url,section,section_hi,order
 - **class** 6 … 12, or 0 for every class. **section** = the row title (e.g. "Trending", "Quick revision"); empty = "Shorts".
 - **url**: any YouTube link to the Short. Only our own channel's Shorts (or ones we may show).
 - **order**: smaller numbers come first in a row. Put a text in "double quotes" if it has a comma.
+- **chapter** (optional extra column, add it to the first line): the NCERT chapter number. The Short then also appears under
+  that chapter's **Video** button in the book, after the full lessons. The **Videos** screen shows a row of the class's Shorts on top.
 
 ## YouTube videos
 
