@@ -1,9 +1,9 @@
 {
-  "version": 2,
+  "version": 3,
   "base": "",
   "files": {
-    "player.js": 2,
-    "player.css": 2,
+    "player.js": 3,
+    "player.css": 3,
     "digestive-system.html": 1,
     "respiratory-system.html": 1,
     "heart-circulation.html": 1,
