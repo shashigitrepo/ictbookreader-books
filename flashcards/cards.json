@@ -1,0 +1,103 @@
+{
+ "version": 1,
+ "decks": [
+  {
+   "id": "g10-science-ch1",
+   "class": 10,
+   "subject": "g10-science",
+   "chapter": 1,
+   "title": "Science · Ch 1 Chemical Reactions and Equations",
+   "title_hi": "विज्ञान · अध्याय 1 रासायनिक अभिक्रियाएँ एवं समीकरण",
+   "cards": [
+    {
+     "front": "Chemical reaction",
+     "front_hi": "रासायनिक अभिक्रिया",
+     "back": "A change in which one or more new substances with new properties are formed.",
+     "back_hi": "वह परिवर्तन जिसमें नए गुणों वाले एक या अधिक नए पदार्थ बनते हैं।",
+     "example": "Burning magnesium ribbon gives white magnesium oxide.",
+     "example_hi": "मैग्नीशियम रिबन जलने पर सफ़ेद मैग्नीशियम ऑक्साइड बनता है।"
+    },
+    {
+     "front": "Balanced chemical equation",
+     "front_hi": "संतुलित रासायनिक समीकरण",
+     "back": "An equation with the same number of atoms of each element on both sides (law of conservation of mass).",
+     "back_hi": "ऐसा समीकरण जिसमें दोनों ओर हर तत्व के परमाणुओं की संख्या बराबर हो (द्रव्यमान संरक्षण का नियम)।",
+     "example": "Zn + H₂SO₄ → ZnSO₄ + H₂",
+     "example_hi": "Zn + H₂SO₄ → ZnSO₄ + H₂"
+    },
+    {
+     "front": "Combination reaction",
+     "front_hi": "संयोजन अभिक्रिया",
+     "back": "Two or more reactants combine to form a single product.",
+     "back_hi": "दो या अधिक अभिकारक मिलकर एक ही उत्पाद बनाते हैं।",
+     "example": "CaO + H₂O → Ca(OH)₂ (slaked lime)",
+     "example_hi": "CaO + H₂O → Ca(OH)₂ (बुझा हुआ चूना)"
+    },
+    {
+     "front": "Decomposition reaction",
+     "front_hi": "वियोजन अभिक्रिया",
+     "back": "A single reactant breaks down into simpler products, using heat, light or electricity.",
+     "back_hi": "एक अभिकारक ऊष्मा, प्रकाश या विद्युत से टूटकर सरल उत्पाद बनाता है।",
+     "example": "2AgCl → 2Ag + Cl₂ in sunlight",
+     "example_hi": "सूर्य के प्रकाश में 2AgCl → 2Ag + Cl₂"
+    },
+    {
+     "front": "Displacement reaction",
+     "front_hi": "विस्थापन अभिक्रिया",
+     "back": "A more reactive element displaces a less reactive element from its compound.",
+     "back_hi": "अधिक क्रियाशील तत्व कम क्रियाशील तत्व को उसके यौगिक से हटा देता है।",
+     "example": "Fe + CuSO₄ → FeSO₄ + Cu",
+     "example_hi": "Fe + CuSO₄ → FeSO₄ + Cu"
+    },
+    {
+     "front": "Double displacement reaction",
+     "front_hi": "द्विविस्थापन अभिक्रिया",
+     "back": "Two compounds exchange their ions to form two new compounds.",
+     "back_hi": "दो यौगिक आपस में आयनों का आदान-प्रदान करके दो नए यौगिक बनाते हैं।",
+     "example": "Na₂SO₄ + BaCl₂ → BaSO₄ (white precipitate) + 2NaCl",
+     "example_hi": "Na₂SO₄ + BaCl₂ → BaSO₄ (सफ़ेद अवक्षेप) + 2NaCl"
+    },
+    {
+     "front": "Precipitate",
+     "front_hi": "अवक्षेप",
+     "back": "An insoluble solid formed in a reaction between solutions.",
+     "back_hi": "विलयनों की अभिक्रिया में बनने वाला अविलेय ठोस।",
+     "example": "White BaSO₄ in the reaction above.",
+     "example_hi": "ऊपर की अभिक्रिया में सफ़ेद BaSO₄।"
+    },
+    {
+     "front": "Oxidation and reduction",
+     "front_hi": "उपचयन और अपचयन",
+     "back": "Oxidation = gain of oxygen (or loss of hydrogen); reduction = loss of oxygen (or gain of hydrogen). Together they make a redox reaction.",
+     "back_hi": "उपचयन = ऑक्सीजन का जुड़ना (या हाइड्रोजन का निकलना); अपचयन = ऑक्सीजन का निकलना (या हाइड्रोजन का जुड़ना)। दोनों मिलकर रेडॉक्स अभिक्रिया बनाते हैं।",
+     "example": "CuO + H₂ → Cu + H₂O: CuO is reduced, H₂ is oxidised.",
+     "example_hi": "CuO + H₂ → Cu + H₂O: CuO का अपचयन, H₂ का उपचयन।"
+    },
+    {
+     "front": "Exothermic and endothermic",
+     "front_hi": "ऊष्माक्षेपी और ऊष्माशोषी",
+     "back": "Exothermic reactions give out heat; endothermic reactions take in heat.",
+     "back_hi": "ऊष्माक्षेपी अभिक्रियाएँ ऊष्मा छोड़ती हैं; ऊष्माशोषी अभिक्रियाएँ ऊष्मा लेती हैं।",
+     "example": "Respiration is exothermic; decomposing CaCO₃ by heating is endothermic.",
+     "example_hi": "श्वसन ऊष्माक्षेपी है; गर्म करके CaCO₃ का वियोजन ऊष्माशोषी है।"
+    },
+    {
+     "front": "Corrosion",
+     "front_hi": "संक्षारण",
+     "back": "A metal is slowly eaten away by air, moisture or chemicals around it.",
+     "back_hi": "धातु पर हवा, नमी या रसायनों का धीरे-धीरे असर होकर उसका क्षय होना।",
+     "example": "Rusting of iron; black coating on silver.",
+     "example_hi": "लोहे पर जंग लगना; चाँदी पर काली परत।"
+    },
+    {
+     "front": "Rancidity",
+     "front_hi": "विकृतगंधिता",
+     "back": "Fats and oils get oxidised, so food smells and tastes bad.",
+     "back_hi": "वसा और तेल का उपचयन होने से भोजन की गंध और स्वाद बिगड़ जाना।",
+     "example": "Chips packets are filled with nitrogen to prevent it.",
+     "example_hi": "इसे रोकने के लिए चिप्स के पैकेट में नाइट्रोजन भरी जाती है।"
+    }
+   ]
+  }
+ ]
+}
