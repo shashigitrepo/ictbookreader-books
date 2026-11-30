@@ -44,10 +44,25 @@ const SUBJECTS = JSON.parse(readFileSync(join(ROOT, 'scripts', 'subjects.json'),
 
 const errors = [];
 const folders = new Map();
+// Our solutions of CBSE papers: solutions/papers/class-N/<paper>/NN-….pdf with an info.json that names the paper
+// (see paperBook below). Listed as hidden books that only the app's Previous Year Papers / Sample Papers screens open.
+const paperFolders = new Map();
 for (const path of walk(ROOT)) {
   if (!path.endsWith('.pdf')) continue;
   const parts = path.split('/');
   const file = parts.pop();
+  if (parts[0] === 'solutions' && parts[1] === 'papers') {
+    if (parts.length !== 4 || !/^class-(10|12)$/.test(parts[2])) {
+      errors.push(`${path}: put paper solutions in solutions/papers/class-10/<paper>/ or solutions/papers/class-12/<paper>/`);
+      continue;
+    }
+    if (!FOLDER_PATTERN.test(parts[3])) errors.push(`${path}: folder name "${parts[3]}" may only use lowercase letters, digits and hyphens`);
+    if (!FILE_PATTERN.test(file)) errors.push(`${path}: file name must look like 01-set-1.pdf`);
+    const folder = parts.join('/');
+    if (!paperFolders.has(folder)) paperFolders.set(folder, []);
+    paperFolders.get(folder).push(file);
+    continue;
+  }
   if (NOTES_SECTIONS[parts[0]]) {
     const [section, classFolder, subjectFolder] = parts;
     if (parts.length < 3 || parts.length > 4) {
@@ -132,6 +147,63 @@ for (const [folder, names] of [...folders].sort(byPath)) {
     ...(info.section ? { section: info.section } : {}),
     chapters,
   });
+}
+
+for (const [folder, names] of [...paperFolders].sort(byPath)) {
+  const book = paperBook(folder, names);
+  if (book) books.push(book);
+}
+
+/**
+ * Our solution of one CBSE paper (owner, 28 Nov 2026: protected + share-as-link). The folder's info.json says which paper:
+ *   { "kind": "pyq", "year": 2025, "exam": "main", "subject": "Science", "title": "Science 2025 – Solution", "medium": "en",
+ *     "chapters": { "01-set-1.pdf": "Set 1 (31/1/1)" } }
+ * kind "pyq" = Previous Year Paper (year required, exam main | second | compartment), "sqp" = Sample Paper (session
+ * optional, e.g. "2026-27"). subject must be written exactly as the papers list (cbse-papers.json /
+ * cbse-sample-papers.json) shows it. The book has no class subject (gradeId "papers"), so it appears in no subject list.
+ */
+function paperBook(folder, names) {
+  const [, , classFolder, paperFolder] = folder.split('/');
+  const grade = Number(classFolder.slice('class-'.length));
+  const info = readInfo(folder);
+  const bad = (why) => { errors.push(`${folder}/info.json: ${why}`); return null; };
+  if (!['pyq', 'sqp'].includes(info.kind)) return bad('"kind" must be "pyq" (previous year paper) or "sqp" (sample paper)');
+  if (typeof info.subject !== 'string' || !info.subject.trim()) return bad('"subject" is missing (write it as the papers list shows it)');
+  const exam = info.exam ?? 'main';
+  if (info.kind === 'pyq') {
+    if (!Number.isInteger(info.year) || info.year < 2000 || info.year > 2100) return bad('"year" (e.g. 2025) is needed for a previous year paper');
+    if (!['main', 'second', 'compartment'].includes(exam)) return bad('"exam" must be main, second or compartment');
+  }
+  if (info.session !== undefined && !/^\d{4}-\d{2}$/.test(info.session)) return bad('"session" must look like 2026-27');
+  if (info.medium !== undefined && !['en', 'hi'].includes(info.medium)) return bad('"medium" must be en or hi');
+  const bookId = `papers-g${grade}-${paperFolder}`;
+  const defaultTitle = info.kind === 'pyq' ? `${info.subject} ${info.year} – Solution` : `${info.subject} Sample Paper – Solution`;
+  return {
+    id: bookId,
+    gradeId: 'papers',
+    subjectId: `papers-g${grade}`,
+    title: info.title ?? defaultTitle,
+    order: info.bookOrder ?? 1,
+    publisher: info.publisher ?? 'Padhaku',
+    medium: info.medium ?? 'en',
+    type: 'solutions',
+    paper: {
+      kind: info.kind,
+      grade,
+      ...(info.kind === 'pyq' ? { year: info.year, exam } : {}),
+      ...(info.session ? { session: info.session } : {}),
+      subject: info.subject.trim(),
+    },
+    chapters: names.filter((n) => FILE_PATTERN.test(n)).sort().map((name, i) => {
+      const [, digits, letter, rest] = FILE_PATTERN.exec(name);
+      return {
+        id: `${bookId}-${digits}${letter}`,
+        title: info.chapters?.[name] ?? titleCase(rest),
+        order: i + 1,
+        source: { type: 'remote', url: `${BASE_URL}${folder}/${name}` },
+      };
+    }),
+  };
 }
 
 /** Notes of one subject (or one book of it): listed in the class subject, not as a section of its own. */

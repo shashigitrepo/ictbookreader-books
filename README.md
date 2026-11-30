@@ -223,6 +223,34 @@ with marking scheme and viva). Edit it by hand (it has no outputs):
   - `record` (report file, project): marks and the note only. `viva`: `questions` viva questions per set.
 - `viva`: the viva bank, `{group, q, a, q_hi, a_hi}`; questions come from the groups the teacher ticks (and SQL).
 
+## Solutions of CBSE papers (`solutions/papers/`)
+
+Our own step-by-step solutions of Previous Year Papers and Sample Papers. The app shows a green **Solution** button
+next to the paper (Previous Year Papers and Sample Papers screens) and opens the PDF in its reader. They are protected
+like all solutions (read only inside the app); **Share** sends a link `https://gbsssictbookreader.web.app/s/<id>` that
+opens the solution in the app. Nothing appears in the NCERT Solutions lists.
+
+```
+solutions/papers/class-10/pyq-2025-main-science/info.json
+solutions/papers/class-10/pyq-2025-main-science/01-set-1.pdf      ← one PDF per set (or just 01-solution.pdf)
+solutions/papers/class-10/pyq-2025-main-science-hindi-medium/…    ← Hindi medium in its own folder (medium "hi")
+solutions/papers/class-12/sqp-2026-27-physics/01-sample-paper.pdf
+```
+
+`info.json` names the paper (required):
+
+| Field | Previous Year Paper | Sample Paper |
+|---|---|---|
+| `kind` | `"pyq"` | `"sqp"` |
+| `year` | e.g. `2025` (required) | – |
+| `exam` | `"main"` (default), `"second"` or `"compartment"` | – |
+| `session` | – | e.g. `"2026-27"` (optional; empty = any session) |
+| `subject` | exactly as `cbse-papers.json` writes it, e.g. `"Science"` | exactly as `cbse-sample-papers.json` writes it |
+| `medium` | `"en"` (default) or `"hi"` | same |
+| `title`, `chapters` | optional: book title and a name per file, e.g. `{"01-set-1.pdf": "Set 1 (31/1/1)"}` | same |
+
+Only class-10 and class-12 folders are allowed. The Action stops with a clear message if a field is missing.
+
 ## CBSE sample papers (`cbse-sample-papers.json`)
 
 The list behind the app's **Practice → Sample Papers**: CBSE's Sample Question Papers and Marking Schemes
