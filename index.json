@@ -790,6 +790,158 @@
       ]
     },
     {
+      "id": "g10-mathematics-notes-hindi-medium",
+      "gradeId": "g10",
+      "subjectId": "g10-mathematics",
+      "title": "गणित – अध्याय नोट्स",
+      "order": 101,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g10-mathematics-notes-hindi-medium-01",
+          "title": "वास्तविक संख्याएँ",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/mathematics/hindi-medium/01-real-numbers.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g10-mathematics-notes-hindi-medium-02",
+          "title": "बहुपद",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/mathematics/hindi-medium/02-polynomials.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g10-mathematics-notes-hindi-medium-03",
+          "title": "दो चर वाले रैखिक समीकरण युग्म",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/mathematics/hindi-medium/03-pair-of-linear-equations-in-two-variables.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g10-mathematics-notes-hindi-medium-04",
+          "title": "द्विघात समीकरण",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/mathematics/hindi-medium/04-quadratic-equations.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g10-mathematics-notes-hindi-medium-05",
+          "title": "समांतर श्रेढ़ियाँ",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/mathematics/hindi-medium/05-arithmetic-progressions.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g10-mathematics-notes-hindi-medium-06",
+          "title": "त्रिभुज",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/mathematics/hindi-medium/06-triangles.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g10-mathematics-notes-hindi-medium-07",
+          "title": "निर्देशांक ज्यामिति",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/mathematics/hindi-medium/07-coordinate-geometry.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g10-mathematics-notes-hindi-medium-08",
+          "title": "त्रिकोणमिति का परिचय",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/mathematics/hindi-medium/08-introduction-to-trigonometry.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g10-mathematics-notes-hindi-medium-09",
+          "title": "त्रिकोणमिति के कुछ अनुप्रयोग",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/mathematics/hindi-medium/09-some-applications-of-trigonometry.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g10-mathematics-notes-hindi-medium-10",
+          "title": "वृत्त",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/mathematics/hindi-medium/10-circles.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g10-mathematics-notes-hindi-medium-11",
+          "title": "वृत्तों से संबंधित क्षेत्रफल",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/mathematics/hindi-medium/11-areas-related-to-circles.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g10-mathematics-notes-hindi-medium-12",
+          "title": "पृष्ठीय क्षेत्रफल और आयतन",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/mathematics/hindi-medium/12-surface-areas-and-volumes.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g10-mathematics-notes-hindi-medium-13",
+          "title": "सांख्यिकी",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/mathematics/hindi-medium/13-statistics.pdf"
+          },
+          "number": 13
+        },
+        {
+          "id": "g10-mathematics-notes-hindi-medium-14",
+          "title": "प्रायिकता",
+          "order": 14,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/mathematics/hindi-medium/14-probability.pdf"
+          },
+          "number": 14
+        }
+      ]
+    },
+    {
       "id": "teacher-resources-cbse-circulars",
       "gradeId": "teacher-resources",
       "subjectId": "teacher-resources-cbse-circulars",
@@ -5150,7 +5302,7 @@
       "gradeId": "g10",
       "subjectId": "g10-mathematics",
       "title": "Mathematics – NCERT Solutions",
-      "order": 51,
+      "order": 52,
       "publisher": "Padhaku",
       "medium": "en",
       "type": "solutions",
@@ -5302,7 +5454,7 @@
       "gradeId": "g10",
       "subjectId": "g10-mathematics",
       "title": "गणित – NCERT समाधान",
-      "order": 52,
+      "order": 53,
       "publisher": "Padhaku",
       "medium": "hi",
       "type": "solutions",
