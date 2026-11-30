@@ -134,6 +134,20 @@ class,subject,title,title_hi,url,section,section_hi,order
 - **chapter** (optional extra column, add it to the first line): the NCERT chapter number. The Short then also appears under
   that chapter's **Video** button in the book, after the full lessons. The **Videos** screen shows a row of the class's Shorts on top.
 
+## YouTube playlists (`playlists.csv`)
+
+A row of playlist cards on the app's Videos screen (left–right scroll), filtered by the chosen class; a tap opens the
+playlist in YouTube. One row per playlist; new rows appear without an app update.
+
+```
+class,subject,title,title_hi,url,cover,videos,order
+0,science,Biology & Science Shorts | NCERT & CBSE,जीवविज्ञान और विज्ञान शॉर्ट्स | NCERT और CBSE,https://www.youtube.com/playlist?list=PLEtk1MVakAqs,https://www.youtube.com/shorts/fHAcyWLGHVI,1,1
+```
+
+- `class`: 6–12, or 0 / empty = shown for every class. `url`: the playlist link (must contain `list=`).
+- `cover`: a link to one video of the playlist; its picture is the card's picture (optional).
+- `videos`: how many videos it has, shown on the card (optional; update it when you add videos). `order`: smaller first.
+
 ## YouTube videos
 
 Edit **`videos.csv`** at the top of this repository (on GitHub: open it → ✏️ Edit → Commit).
