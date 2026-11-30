@@ -1,0 +1,11 @@
+{
+  "title": "गणित – अध्याय नोट्स",
+  "medium": "hi",
+  "chapters": {
+    "01-real-numbers.pdf": "वास्तविक संख्याएँ",
+    "02-polynomials.pdf": "बहुपद",
+    "03-pair-of-linear-equations-in-two-variables.pdf": "दो चर वाले रैखिक समीकरण युग्म",
+    "04-quadratic-equations.pdf": "द्विघात समीकरण",
+    "05-arithmetic-progressions.pdf": "समांतर श्रेढ़ियाँ"
+  }
+}
