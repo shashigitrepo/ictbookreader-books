@@ -67,10 +67,12 @@ def sessions():
     return [f"{y}-{str(y + 1)[2:]}" for y in (start + 1, start, start - 1)]
 
 
-IMPORTANT = ["English", "Hindi", "Science", "Mathematics", "Social Science", "Computer", "Informatics Practices",
-             "Information Technology", "Artificial Intelligence", "Physics", "Chemistry", "Biology",
-             "Applied Mathematics", "Accountancy", "Business Studies", "Economics", "History", "Political Science",
-             "Geography", "Sanskrit", "Physical Education"]
+# The app shows these subjects first (name starts with the entry), then the rest A–Z. IMPORTANT_BY_GRADE wins for its
+# classes (owner, 1 Dec 2026: English, Hindi, Maths, Science, SST, Computer, AI, Financial, Sanskrit); IMPORTANT is for old apps.
+SECONDARY = ["English", "Hindi", "Mathematics", "Science", "Social Science", "Computer", "Information Technology", "Artificial Intelligence", "Introduction Financial", "Introduction to Financial", "Sanskrit"]
+SENIOR = ["English", "Hindi", "Mathematics", "Applied Math", "Physics", "Chemistry", "Biology", "Computer Science", "Informatics Practice", "Information Technology", "Artificial Intelligence", "Financial Market", "Accountancy", "Business Studies", "Economics", "History", "Political Science", "Poltical Science", "Geography", "Psychology", "Sociology", "Physical Education", "Sanskrit"]
+IMPORTANT_BY_GRADE = {"9": SECONDARY, "10": SECONDARY, "11": SENIOR, "12": SENIOR}
+IMPORTANT = ["English", "Hindi", "Mathematics", "Science", "Social Science", "Computer", "Informatics Practices", "Information Technology", "Artificial Intelligence", "Physics", "Chemistry", "Biology", "Applied Math", "Accountancy", "Business Studies", "Economics", "History", "Political Science", "Geography", "Sanskrit", "Physical Education"]
 
 
 def placeholder(link):
@@ -189,6 +191,7 @@ def main():
         "source": "CBSE Sample Question Papers and Marking Schemes, cbseacademic.nic.in",
         # The app shows these subjects first (name starts with the entry), then the rest A–Z.
         "important": IMPORTANT,
+        "importantByGrade": IMPORTANT_BY_GRADE,
         "papers": items,
     }
     with open(OUT, "w", encoding="utf-8") as f:
