@@ -638,6 +638,158 @@
       ]
     },
     {
+      "id": "g10-mathematics-notes",
+      "gradeId": "g10",
+      "subjectId": "g10-mathematics",
+      "title": "Mathematics – Chapter Notes",
+      "order": 100,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g10-mathematics-notes-01",
+          "title": "Real Numbers",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/mathematics/01-real-numbers.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g10-mathematics-notes-02",
+          "title": "Polynomials",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/mathematics/02-polynomials.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g10-mathematics-notes-03",
+          "title": "Pair of Linear Equations in Two Variables",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/mathematics/03-pair-of-linear-equations-in-two-variables.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g10-mathematics-notes-04",
+          "title": "Quadratic Equations",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/mathematics/04-quadratic-equations.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g10-mathematics-notes-05",
+          "title": "Arithmetic Progressions",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/mathematics/05-arithmetic-progressions.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g10-mathematics-notes-06",
+          "title": "Triangles",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/mathematics/06-triangles.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g10-mathematics-notes-07",
+          "title": "Coordinate Geometry",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/mathematics/07-coordinate-geometry.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g10-mathematics-notes-08",
+          "title": "Introduction to Trigonometry",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/mathematics/08-introduction-to-trigonometry.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g10-mathematics-notes-09",
+          "title": "Some Applications of Trigonometry",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/mathematics/09-some-applications-of-trigonometry.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g10-mathematics-notes-10",
+          "title": "Circles",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/mathematics/10-circles.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g10-mathematics-notes-11",
+          "title": "Areas Related to Circles",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/mathematics/11-areas-related-to-circles.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g10-mathematics-notes-12",
+          "title": "Surface Areas and Volumes",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/mathematics/12-surface-areas-and-volumes.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g10-mathematics-notes-13",
+          "title": "Statistics",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/mathematics/13-statistics.pdf"
+          },
+          "number": 13
+        },
+        {
+          "id": "g10-mathematics-notes-14",
+          "title": "Probability",
+          "order": 14,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/mathematics/14-probability.pdf"
+          },
+          "number": 14
+        }
+      ]
+    },
+    {
       "id": "teacher-resources-cbse-circulars",
       "gradeId": "teacher-resources",
       "subjectId": "teacher-resources-cbse-circulars",
@@ -4464,6 +4616,374 @@
       ]
     },
     {
+      "id": "g10-hindi-solutions-kritika",
+      "gradeId": "g10",
+      "subjectId": "g10-hindi",
+      "title": "कृतिका भाग 2 – NCERT समाधान",
+      "order": 53,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g10-hindi-solutions-kritika-01",
+          "title": "माता का अँचल",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/hindi/kritika/01-mata-ka-anchal.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g10-hindi-solutions-kritika-02",
+          "title": "साना-साना हाथ जोड़ि...",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/hindi/kritika/02-sana-sana-hath-jodi.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g10-hindi-solutions-kritika-03",
+          "title": "मैं क्यों लिखता हूँ?",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/hindi/kritika/03-main-kyon-likhta-hoon.pdf"
+          },
+          "number": 3
+        }
+      ]
+    },
+    {
+      "id": "g10-hindi-solutions-kshitij",
+      "gradeId": "g10",
+      "subjectId": "g10-hindi",
+      "title": "क्षितिज भाग 2 – NCERT समाधान",
+      "order": 51,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g10-hindi-solutions-kshitij-01",
+          "title": "पद",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/hindi/kshitij/01-pad.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g10-hindi-solutions-kshitij-02",
+          "title": "राम-लक्ष्मण-परशुराम संवाद",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/hindi/kshitij/02-ram-lakshman-parshuram-samvad.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g10-hindi-solutions-kshitij-03",
+          "title": "आत्मकथ्य",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/hindi/kshitij/03-aatmakathya.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g10-hindi-solutions-kshitij-04",
+          "title": "उत्साह और अट नहीं रही है",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/hindi/kshitij/04-utsah-aur-at-nahin-rahi-hai.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g10-hindi-solutions-kshitij-05",
+          "title": "यह दंतुरित मुसकान और फसल",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/hindi/kshitij/05-yah-danturit-muskan-aur-fasal.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g10-hindi-solutions-kshitij-06",
+          "title": "संगतकार",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/hindi/kshitij/06-sangatkar.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g10-hindi-solutions-kshitij-07",
+          "title": "नेताजी का चश्मा",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/hindi/kshitij/07-netaji-ka-chashma.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g10-hindi-solutions-kshitij-08",
+          "title": "बालगोबिन भगत",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/hindi/kshitij/08-balgobin-bhagat.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g10-hindi-solutions-kshitij-09",
+          "title": "लखनवी अंदाज़",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/hindi/kshitij/09-lakhnavi-andaz.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g10-hindi-solutions-kshitij-10",
+          "title": "एक कहानी यह भी",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/hindi/kshitij/10-ek-kahani-yah-bhi.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g10-hindi-solutions-kshitij-11",
+          "title": "नौबतखाने में इबादत",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/hindi/kshitij/11-naubatkhane-mein-ibadat.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g10-hindi-solutions-kshitij-12",
+          "title": "संस्कृति",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/hindi/kshitij/12-sanskriti.pdf"
+          },
+          "number": 12
+        }
+      ]
+    },
+    {
+      "id": "g10-hindi-solutions-sanchayan",
+      "gradeId": "g10",
+      "subjectId": "g10-hindi",
+      "title": "संचयन भाग 2 – NCERT समाधान",
+      "order": 54,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g10-hindi-solutions-sanchayan-01",
+          "title": "हरिहर काका",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/hindi/sanchayan/01-harihar-kaka.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g10-hindi-solutions-sanchayan-02",
+          "title": "सपनों के-से दिन",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/hindi/sanchayan/02-sapnon-ke-se-din.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g10-hindi-solutions-sanchayan-03",
+          "title": "टोपी शुक्ला",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/hindi/sanchayan/03-topi-shukla.pdf"
+          },
+          "number": 3
+        }
+      ]
+    },
+    {
+      "id": "g10-hindi-solutions-sparsh",
+      "gradeId": "g10",
+      "subjectId": "g10-hindi",
+      "title": "स्पर्श भाग 2 – NCERT समाधान",
+      "order": 52,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g10-hindi-solutions-sparsh-01",
+          "title": "साखी",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/hindi/sparsh/01-sakhi.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g10-hindi-solutions-sparsh-02",
+          "title": "पद",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/hindi/sparsh/02-pad.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g10-hindi-solutions-sparsh-03",
+          "title": "मनुष्यता",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/hindi/sparsh/03-manushyata.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g10-hindi-solutions-sparsh-04",
+          "title": "पर्वत प्रदेश में पावस",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/hindi/sparsh/04-parvat-pradesh-mein-pavas.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g10-hindi-solutions-sparsh-05",
+          "title": "तोप",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/hindi/sparsh/05-top.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g10-hindi-solutions-sparsh-06",
+          "title": "कर चले हम फ़िदा",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/hindi/sparsh/06-kar-chale-hum-fida.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g10-hindi-solutions-sparsh-07",
+          "title": "आत्मत्राण",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/hindi/sparsh/07-aatmatran.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g10-hindi-solutions-sparsh-08",
+          "title": "बड़े भाई साहब",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/hindi/sparsh/08-bade-bhai-sahab.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g10-hindi-solutions-sparsh-09",
+          "title": "डायरी का एक पन्ना",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/hindi/sparsh/09-diary-ka-ek-panna.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g10-hindi-solutions-sparsh-10",
+          "title": "तताँरा-वामीरो कथा",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/hindi/sparsh/10-tatanra-vamiro-katha.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g10-hindi-solutions-sparsh-11",
+          "title": "तीसरी कसम के शिल्पकार शैलेंद्र",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/hindi/sparsh/11-teesri-kasam-ke-shilpkar-shailendra.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g10-hindi-solutions-sparsh-12",
+          "title": "अब कहाँ दूसरे के दुख से दुखी होने वाले",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/hindi/sparsh/12-ab-kahan-doosre-ke-dukh-se-dukhi-hone-wale.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g10-hindi-solutions-sparsh-13",
+          "title": "पतझर में टूटी पत्तियाँ",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/hindi/sparsh/13-patjhar-mein-tooti-pattiyan.pdf"
+          },
+          "number": 13
+        },
+        {
+          "id": "g10-hindi-solutions-sparsh-14",
+          "title": "कारतूस",
+          "order": 14,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/hindi/sparsh/14-kartoos.pdf"
+          },
+          "number": 14
+        }
+      ]
+    },
+    {
       "id": "g10-information-technology-solutions",
       "gradeId": "g10",
       "subjectId": "g10-information-technology",
@@ -4630,7 +5150,7 @@
       "gradeId": "g10",
       "subjectId": "g10-mathematics",
       "title": "Mathematics – NCERT Solutions",
-      "order": 50,
+      "order": 51,
       "publisher": "Padhaku",
       "medium": "en",
       "type": "solutions",
@@ -4782,7 +5302,7 @@
       "gradeId": "g10",
       "subjectId": "g10-mathematics",
       "title": "गणित – NCERT समाधान",
-      "order": 51,
+      "order": 52,
       "publisher": "Padhaku",
       "medium": "hi",
       "type": "solutions",
