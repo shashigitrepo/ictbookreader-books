@@ -70,6 +70,13 @@
       "medium": "en"
     },
     {
+      "id": "teacher-resources-chapter-worksheets",
+      "gradeId": "teacher-resources",
+      "name": "Chapter Worksheets",
+      "order": 3,
+      "medium": "en"
+    },
+    {
       "id": "teacher-resources-ict-curriculum",
       "gradeId": "teacher-resources",
       "name": "ICT Curriculum (Classes 6–8)",
@@ -1089,6 +1096,132 @@
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/cbse-circulars/01-date-sheet-class-x-xii-2027.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "teacher-resources-chapter-worksheets-class-9-science",
+      "gradeId": "teacher-resources",
+      "subjectId": "teacher-resources-chapter-worksheets",
+      "title": "Class 9 Science – Worksheets",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "chapters": [
+        {
+          "id": "teacher-resources-chapter-worksheets-class-9-science-01",
+          "title": "Ch 1 Exploration: Entering the World of Secondary Science",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-9-science/01-exploration-entering-the-world-of-secondary-science.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "teacher-resources-chapter-worksheets-class-9-science-hindi",
+      "gradeId": "teacher-resources",
+      "subjectId": "teacher-resources-chapter-worksheets",
+      "title": "कक्षा 9 विज्ञान – कार्यपत्रक",
+      "order": 2,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "chapters": [
+        {
+          "id": "teacher-resources-chapter-worksheets-class-9-science-hindi-01",
+          "title": "अध्याय 1 अन्वेषण — माध्यमिक विज्ञान के संसार में प्रवेश",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-9-science-hindi/01-exploration-entering-the-world-of-secondary-science.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "teacher-resources-chapter-worksheets-class-11-biology",
+      "gradeId": "teacher-resources",
+      "subjectId": "teacher-resources-chapter-worksheets",
+      "title": "Class 11 Biology – Worksheets",
+      "order": 3,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "chapters": [
+        {
+          "id": "teacher-resources-chapter-worksheets-class-11-biology-01",
+          "title": "Ch 1 The Living World",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-11-biology/01-the-living-world.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "teacher-resources-chapter-worksheets-class-11-biology-hindi",
+      "gradeId": "teacher-resources",
+      "subjectId": "teacher-resources-chapter-worksheets",
+      "title": "कक्षा 11 जीव विज्ञान – कार्यपत्रक",
+      "order": 4,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "chapters": [
+        {
+          "id": "teacher-resources-chapter-worksheets-class-11-biology-hindi-01",
+          "title": "अध्याय 1 जीव जगत",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-11-biology-hindi/01-the-living-world.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "teacher-resources-chapter-worksheets-class-11-chemistry",
+      "gradeId": "teacher-resources",
+      "subjectId": "teacher-resources-chapter-worksheets",
+      "title": "Class 11 Chemistry – Worksheets",
+      "order": 5,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "chapters": [
+        {
+          "id": "teacher-resources-chapter-worksheets-class-11-chemistry-01",
+          "title": "Unit 1 Some Basic Concepts of Chemistry",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-11-chemistry/01-some-basic-concepts-of-chemistry.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "teacher-resources-chapter-worksheets-class-11-chemistry-hindi",
+      "gradeId": "teacher-resources",
+      "subjectId": "teacher-resources-chapter-worksheets",
+      "title": "कक्षा 11 रसायन विज्ञान – कार्यपत्रक",
+      "order": 6,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "chapters": [
+        {
+          "id": "teacher-resources-chapter-worksheets-class-11-chemistry-hindi-01",
+          "title": "इकाई 1 रसायन विज्ञान की कुछ मूल अवधारणाएँ",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-11-chemistry-hindi/01-some-basic-concepts-of-chemistry.pdf"
           },
           "number": 1
         }
