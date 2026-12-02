@@ -1,6 +1,128 @@
 {
- "version": 2,
+ "version": 3,
  "decks": [
+  {
+   "id": "g11-biology-ch1",
+   "class": 11,
+   "subject": "g11-biology",
+   "chapter": 1,
+   "title": "Biology · Ch 1 The Living World",
+   "title_hi": "जीव विज्ञान · अध्याय 1 जीव जगत",
+   "cards": [
+    {
+     "front": "Biodiversity",
+     "front_hi": "जैविक विविधता",
+     "back": "The number and types of organisms present on earth. About 1.7–1.8 million species are known and described.",
+     "back_hi": "पृथ्वी पर स्थित जीवों की संख्या तथा प्रकार। लगभग 1.7–1.8 मिलियन जातियाँ ज्ञात और वर्णित हैं।",
+     "example": "New species are still being found every year.",
+     "example_hi": "हर वर्ष नई जातियाँ मिलती रहती हैं।"
+    },
+    {
+     "front": "Identification",
+     "front_hi": "पहचान (अभिज्ञान)",
+     "back": "Describing an organism correctly so that we know which organism a name belongs to. It comes before naming.",
+     "back_hi": "जीव का सही वर्णन, जिससे पता चले कि कोई नाम किस जीव का है। यह नामकरण से पहले आती है।",
+     "example": "A new frog is first described in detail, then named.",
+     "example_hi": "नए मेंढक का पहले विस्तार से वर्णन, फिर नामकरण।"
+    },
+    {
+     "front": "Nomenclature",
+     "front_hi": "नाम-पद्धति",
+     "back": "Standardising names so that an organism is known by the same name all over the world.",
+     "back_hi": "नामों को मानक बनाना, ताकि कोई जीव सारे विश्व में एक ही नाम से जाना जाए।",
+     "example": "\"Aam\", \"mamidi\" and \"mango\" all = Mangifera indica.",
+     "example_hi": "\"आम\", \"मामिडी\" और \"मैंगो\" – सब Mangifera indica।"
+    },
+    {
+     "front": "ICBN and ICZN",
+     "front_hi": "ICBN और ICZN",
+     "back": "Codes of naming rules: ICBN (International Code for Botanical Nomenclature) for plants; ICZN (International Code of Zoological Nomenclature) for animals.",
+     "back_hi": "नामकरण के नियमों के कोड: ICBN पौधों के लिए; ICZN जंतुओं के लिए।",
+     "example": "B = Botanical (plants), Z = Zoological (animals).",
+     "example_hi": "B = बोटैनिकल (पौधे), Z = ज़ूलॉजिकल (जंतु)।"
+    },
+    {
+     "front": "Binomial nomenclature",
+     "front_hi": "द्विपदनाम पद्धति",
+     "back": "Two-part scientific name: generic name + specific epithet. Given by Carolus Linnaeus.",
+     "back_hi": "दो घटकों वाला वैज्ञानिक नाम: वंशनाम + जाति संकेत पद। कैरोलस लीनियस ने दिया।",
+     "example": "Mangifera (genus) indica (specific epithet).",
+     "example_hi": "Mangifera (वंशनाम) indica (जाति संकेत पद)।"
+    },
+    {
+     "front": "Writing a scientific name",
+     "front_hi": "वैज्ञानिक नाम लिखना",
+     "back": "Latin, in italics; genus with a capital letter, epithet with a small letter; handwritten = each word underlined separately; author's name short at the end.",
+     "back_hi": "लैटिन, तिरछे अक्षरों में; वंशनाम बड़े अक्षर से, जाति संकेत पद छोटे से; हाथ से लिखने पर हर शब्द अलग रेखांकित; अंत में लेखक का संक्षिप्त नाम।",
+     "example": "Mangifera indica Linn. – first described by Linnaeus.",
+     "example_hi": "Mangifera indica Linn. – पहला वर्णन लीनियस ने किया।"
+    },
+    {
+     "front": "Classification",
+     "front_hi": "वर्गीकरण",
+     "back": "Grouping anything into convenient categories based on easily observable characters.",
+     "back_hi": "सरलता से दिखने वाले गुणों के आधार पर सुविधाजनक वर्गों में रखना।",
+     "example": "\"Mammals\" = animals with body hair and external ears.",
+     "example_hi": "\"स्तनधारी\" = शरीर पर बाल और बाह्य कान वाले जंतु।"
+    },
+    {
+     "front": "Taxon / taxa",
+     "front_hi": "टैक्सॉन / टैक्सा",
+     "back": "A category (group of organisms) at any level of classification; plural taxa.",
+     "back_hi": "वर्गीकरण के किसी भी स्तर पर एक वर्ग; बहुवचन टैक्सा।",
+     "example": "Dogs, mammals and animals are taxa at different levels.",
+     "example_hi": "कुत्ता, स्तनधारी और जंतु अलग-अलग स्तरों के टैक्सा हैं।"
+    },
+    {
+     "front": "Taxonomy",
+     "front_hi": "वर्गिकी",
+     "back": "Classifying organisms into taxa. Basic processes: characterisation, identification, classification, nomenclature.",
+     "back_hi": "जीवों को टैक्सा में वर्गीकृत करना। मूल प्रक्रम: विशेषीकरण, पहचान, वर्गीकरण, नाम-पद्धति।",
+     "example": "Earliest classifications were based on the \"uses\" of organisms.",
+     "example_hi": "प्रारंभिक वर्गीकरण जीवों के \"उपयोग\" पर आधारित थे।"
+    },
+    {
+     "front": "Systematics",
+     "front_hi": "वर्गीकरण पद्धति (सिस्टेमेटिक्स)",
+     "back": "Study of kinds of organisms, their diversity and relationships, including evolutionary relationships. Latin \"systema\" = systematic arrangement.",
+     "back_hi": "जीवों के प्रकार, उनकी विविधता और आपसी (विकासीय) संबंधों का अध्ययन। लैटिन \"सिस्टेमा\" = नियमित व्यवस्था।",
+     "example": "Linnaeus' book: Systema Naturae.",
+     "example_hi": "लीनियस की पुस्तक: Systema Naturae।"
+    },
+    {
+     "front": "Taxonomic hierarchy",
+     "front_hi": "वर्गिकी पदानुक्रम",
+     "back": "Species → Genus → Family → Order → Class → Phylum (Division in plants) → Kingdom.",
+     "back_hi": "जाति → वंश → कुल → गण → वर्ग → संघ (पौधों में भाग) → जगत।",
+     "example": "Going up, common characters decrease.",
+     "example_hi": "ऊपर जाने पर समान लक्षण घटते हैं।"
+    },
+    {
+     "front": "Species and genus",
+     "front_hi": "जाति और वंश",
+     "back": "Species: individuals with fundamental similarities (lowest category). Genus: a group of closely related species.",
+     "back_hi": "जाति: मौलिक समानता वाले जीव (सबसे निचला संवर्ग)। वंश: निकट संबंधित जातियों का समूह।",
+     "example": "Lion, tiger, leopard = species of genus Panthera.",
+     "example_hi": "शेर, बाघ, तेंदुआ = Panthera वंश की जातियाँ।"
+    },
+    {
+     "front": "Family and order",
+     "front_hi": "कुल और गण",
+     "back": "Family: related genera (plants: vegetative + reproductive features). Order: families with a few similar characters.",
+     "back_hi": "कुल: संबंधित वंश (पौधे: कायिक + जनन लक्षण)। गण: कुछ समान लक्षणों वाले कुल।",
+     "example": "Felidae (cats) + Canidae (dogs) → order Carnivora.",
+     "example_hi": "फेलिडी (बिल्ली) + कैनीडी (कुत्ता) → गण कारनीवोरा।"
+    },
+    {
+     "front": "Class, phylum and kingdom",
+     "front_hi": "वर्ग, संघ और जगत",
+     "back": "Class: related orders. Phylum (plants: Division): related classes. Kingdom: highest – Animalia, Plantae.",
+     "back_hi": "वर्ग: संबंधित गण। संघ (पौधों में भाग): संबंधित वर्ग। जगत: उच्चतम – एनिमेलिया, प्लांटी।",
+     "example": "Chordata: notochord + dorsal hollow neural system.",
+     "example_hi": "कॉर्डेटा: पृष्ठरज्जु + पृष्ठीय खोखला तंत्रिका तंत्र।"
+    }
+   ]
+  },
   {
    "id": "g9-science-ch1",
    "class": 9,
