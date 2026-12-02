@@ -638,6 +638,50 @@
       ]
     },
     {
+      "id": "g9-science-notes",
+      "gradeId": "g9",
+      "subjectId": "g9-science",
+      "title": "Science – Chapter Notes",
+      "order": 100,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g9-science-notes-01",
+          "title": "Exploration: Entering the World of Secondary Science",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/01-exploration-entering-the-world-of-secondary-science.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "g9-science-notes-hindi-medium",
+      "gradeId": "g9",
+      "subjectId": "g9-science",
+      "title": "विज्ञान – अध्याय नोट्स",
+      "order": 101,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g9-science-notes-hindi-medium-01",
+          "title": "अन्वेषण — माध्यमिक विज्ञान के संसार में प्रवेश",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/hindi-medium/01-exploration-entering-the-world-of-secondary-science.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
       "id": "g10-mathematics-notes",
       "gradeId": "g10",
       "subjectId": "g10-mathematics",
@@ -3956,7 +4000,7 @@
       "gradeId": "g9",
       "subjectId": "g9-science",
       "title": "Science – NCERT Solutions",
-      "order": 50,
+      "order": 52,
       "publisher": "Padhaku",
       "medium": "en",
       "type": "solutions",
@@ -4098,7 +4142,7 @@
       "gradeId": "g9",
       "subjectId": "g9-science",
       "title": "विज्ञान – NCERT समाधान",
-      "order": 51,
+      "order": 53,
       "publisher": "Padhaku",
       "medium": "hi",
       "type": "solutions",
@@ -6664,7 +6708,7 @@
       "chapters": [
         {
           "id": "papers-g10-pyq-2026-science-01",
-          "title": "Set 31/1/1 – full solution with CBSE step marks",
+          "title": "Class 10 Science Board Paper 2026 (Set 31/1/1) – full solution with CBSE step marks",
           "order": 1,
           "source": {
             "type": "remote",
@@ -6691,7 +6735,7 @@
       "chapters": [
         {
           "id": "papers-g10-sqp-2026-27-science-01",
-          "title": "Full solution with CBSE step marks (all 39 questions)",
+          "title": "Class 10 Science Sample Paper 2026-27 – full solution with CBSE step marks",
           "order": 1,
           "source": {
             "type": "remote",
