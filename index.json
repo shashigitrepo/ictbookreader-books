@@ -1030,6 +1030,50 @@
       ]
     },
     {
+      "id": "g11-chemistry-notes",
+      "gradeId": "g11",
+      "subjectId": "g11-chemistry",
+      "title": "Chemistry – Chapter Notes",
+      "order": 100,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g11-chemistry-notes-01",
+          "title": "Some Basic Concepts of Chemistry",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-11/chemistry/01-some-basic-concepts-of-chemistry.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "g11-chemistry-notes-hindi-medium",
+      "gradeId": "g11",
+      "subjectId": "g11-chemistry",
+      "title": "रसायन विज्ञान – अध्याय नोट्स",
+      "order": 101,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g11-chemistry-notes-hindi-medium-01",
+          "title": "रसायन विज्ञान की कुछ मूल अवधारणाएँ",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-11/chemistry/hindi-medium/01-some-basic-concepts-of-chemistry.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
       "id": "teacher-resources-cbse-circulars",
       "gradeId": "teacher-resources",
       "subjectId": "teacher-resources-cbse-circulars",
@@ -6548,6 +6592,50 @@
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-11/biology/hindi-medium/01-the-living-world.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "g11-chemistry-solutions",
+      "gradeId": "g11",
+      "subjectId": "g11-chemistry",
+      "title": "Chemistry – NCERT Solutions",
+      "order": 52,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g11-chemistry-solutions-01",
+          "title": "Some Basic Concepts of Chemistry",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-11/chemistry/01-some-basic-concepts-of-chemistry.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "g11-chemistry-solutions-hindi-medium",
+      "gradeId": "g11",
+      "subjectId": "g11-chemistry",
+      "title": "रसायन विज्ञान – NCERT समाधान",
+      "order": 53,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g11-chemistry-solutions-hindi-medium-01",
+          "title": "रसायन विज्ञान की कुछ मूल अवधारणाएँ",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-11/chemistry/hindi-medium/01-some-basic-concepts-of-chemistry.pdf"
           },
           "number": 1
         }
