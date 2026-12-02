@@ -1,6 +1,128 @@
 {
- "version": 1,
+ "version": 2,
  "decks": [
+  {
+   "id": "g9-science-ch1",
+   "class": 9,
+   "subject": "g9-science",
+   "chapter": 1,
+   "title": "Science · Ch 1 Exploration: Entering the World of Secondary Science",
+   "title_hi": "विज्ञान · अध्याय 1 अन्वेषण — माध्यमिक विज्ञान के संसार में प्रवेश",
+   "cards": [
+    {
+     "front": "Model",
+     "front_hi": "मॉडल",
+     "back": "A simplified way of looking at a real system that keeps only what matters for a given question.",
+     "back_hi": "किसी वास्तविक प्रणाली को सरल रूप में देखने का तरीका, जिसमें दिए गए प्रश्न के लिए केवल ज़रूरी बातें रहती हैं।",
+     "example": "In physics a moving car is shown as a single point.",
+     "example_hi": "भौतिकी में गतिशील कार को एक बिंदु से दर्शाया जाता है।"
+    },
+    {
+     "front": "Assumption",
+     "front_hi": "धारणा",
+     "back": "Something accepted as true for now, to keep a model simple.",
+     "back_hi": "मॉडल को सरल रखने के लिए अभी सत्य मान ली गई बात।",
+     "example": "Air resistance is neglected for a falling stone to see the effect of gravity.",
+     "example_hi": "गिरते पत्थर में गुरुत्व का प्रभाव देखने के लिए वायु प्रतिरोध की उपेक्षा की जाती है।"
+    },
+    {
+     "front": "Ignoring details on purpose",
+     "front_hi": "विवरणों की जानबूझकर उपेक्षा",
+     "back": "Leaving out details that hardly change the answer. It is a deliberate choice, not a mistake.",
+     "back_hi": "उन विवरणों को छोड़ना जो उत्तर को लगभग नहीं बदलते। यह जानबूझकर किया गया चयन है, त्रुटि नहीं।",
+     "example": "For a cricket six, the brand of the bat and colour of the ball are ignored.",
+     "example_hi": "क्रिकेट के छक्के में बल्ले का ब्रांड और गेंद का रंग अनदेखा किए जाते हैं।"
+    },
+    {
+     "front": "Meghnad Saha",
+     "front_hi": "मेघनाद साहा",
+     "back": "Indian physicist who treated star matter as a hot gas and linked a star's colour to its temperature.",
+     "back_hi": "भारतीय भौतिकविद जिन्होंने तारे के पदार्थ को उष्ण गैस माना और तारे के रंग को उसके ताप से जोड़ा।",
+     "example": "He focused only on temperature, pressure and how atoms form ions.",
+     "example_hi": "उन्होंने केवल ताप, दाब और परमाणुओं के आयन बनने पर ध्यान दिया।"
+    },
+    {
+     "front": "Quantity, symbol and unit",
+     "front_hi": "राशि, प्रतीक और मात्रक",
+     "back": "A measurable thing (quantity) is written with a letter (symbol) and measured in an agreed standard (unit).",
+     "back_hi": "मापी जा सकने वाली चीज़ (राशि) को एक अक्षर (प्रतीक) से लिखा जाता है और सहमत मानक (मात्रक) में मापा जाता है।",
+     "example": "Mass – m – kilogram (kg); electric current – I – ampere (A).",
+     "example_hi": "द्रव्यमान – m – किलोग्राम (kg); विद्युत धारा – I – ऐम्पियर (A)।"
+    },
+    {
+     "front": "Speed of light, c",
+     "front_hi": "प्रकाश की गति, c",
+     "back": "A physical constant, defined to be exactly 299792458 m/s. The symbol c comes from the Latin celeritas, meaning speed.",
+     "back_hi": "एक भौतिक स्थिरांक, जिसका मान ठीक 299792458 m/s परिभाषित है। प्रतीक c लैटिन शब्द सेलेरिटास (गति) से आया है।",
+     "example": "Light covers about 3 lakh km in one second.",
+     "example_hi": "प्रकाश एक सेकंड में लगभग 3 लाख km चलता है।"
+    },
+    {
+     "front": "Standard (SI) units",
+     "front_hi": "मानक (SI) मात्रक",
+     "back": "Units agreed internationally, so that a measurement means the same everywhere.",
+     "back_hi": "अंतर्राष्ट्रीय रूप से सहमत मात्रक, ताकि हर जगह मापन का अर्थ समान हो।",
+     "example": "A pound–kilogram mix-up left an aircraft about 15,000 litres short of fuel.",
+     "example_hi": "पाउंड–किलोग्राम की गड़बड़ी से एक विमान में लगभग 15,000 लीटर ईंधन कम पड़ा।"
+    },
+    {
+     "front": "Equation",
+     "front_hi": "समीकरण",
+     "back": "A compact statement of how certain quantities are related – not just a calculation tool.",
+     "back_hi": "इस बात का संक्षिप्त विवरण कि कुछ राशियाँ आपस में कैसे संबंधित हैं – केवल परिकलन का साधन नहीं।",
+     "example": "Distance, time and velocity tell where an object will be later.",
+     "example_hi": "दूरी, समय और वेग से पता चलता है कि पिंड बाद में कहाँ होगा।"
+    },
+    {
+     "front": "Law",
+     "front_hi": "नियम",
+     "back": "Describes a regular pattern observed in nature, in words or mathematics.",
+     "back_hi": "प्रकृति के एक नियमित पैटर्न का वर्णन, शब्दों या गणित में।",
+     "example": "Newton's laws of motion explain the jerk when a bus stops suddenly.",
+     "example_hi": "न्यूटन के गति नियम बस के अचानक रुकने पर लगे झटके को स्पष्ट करते हैं।"
+    },
+    {
+     "front": "Theory",
+     "front_hi": "सिद्धांत",
+     "back": "Explains why a pattern occurs, based on tested evidence. Not a guess, but open to change with new evidence.",
+     "back_hi": "प्रमाणों के आधार पर बताता है कि पैटर्न क्यों होता है। अनुमान नहीं, पर नए प्रमाण से बदलने के लिए खुला।",
+     "example": "The atomic theory explains how molecules are formed.",
+     "example_hi": "परमाणु सिद्धांत बताता है कि अणु कैसे बनते हैं।"
+    },
+    {
+     "front": "Principle",
+     "front_hi": "आधारभूत सिद्धांत",
+     "back": "A broad idea that helps us make sense of a given situation.",
+     "back_hi": "एक व्यापक विचार जो दी गई परिस्थिति को समझने में सहायता करता है।",
+     "example": "Conservation of energy applied while climbing the stairs.",
+     "example_hi": "सीढ़ियाँ चढ़ते समय लागू ऊर्जा संरक्षण।"
+    },
+    {
+     "front": "Scientific prediction",
+     "front_hi": "वैज्ञानिक पूर्वानुमान",
+     "back": "A reasoned expectation, from laws, theories and models, of what will happen in new conditions.",
+     "back_hi": "नियमों, सिद्धांतों और मॉडलों से बनी तर्कयुक्त अपेक्षा कि नई परिस्थितियों में क्या होगा।",
+     "example": "If it does not match observations, scientists re-examine assumptions, models and measurements.",
+     "example_hi": "मेल न खाने पर वैज्ञानिक धारणाओं, मॉडल और मापन का पुनः परीक्षण करते हैं।"
+    },
+    {
+     "front": "Estimate",
+     "front_hi": "आकलन",
+     "back": "A quick rough value built by reasoning step by step, then checked for sense.",
+     "back_hi": "चरण-दर-चरण तर्क से बना जल्दी, मोटा मान, जिसकी फिर उचितता जाँची जाती है।",
+     "example": "Air breathed in a day ≈ 20,000 breaths × 0.5 L ≈ 10,000 L.",
+     "example_hi": "एक दिन में श्वास में ली गई वायु ≈ 20,000 × 0.5 L ≈ 10,000 L।"
+    },
+    {
+     "front": "Branches without boundaries",
+     "front_hi": "सीमा-रहित शाखाएँ",
+     "back": "Physics, chemistry, biology and earth science are divisions made only to organise knowledge; real problems need them together.",
+     "back_hi": "भौतिकी, रसायन, जीव विज्ञान और पृथ्वी विज्ञान केवल ज्ञान व्यवस्थित करने के विभाजन हैं; वास्तविक समस्याओं में ये साथ चाहिए।",
+     "example": "A mask needs physics, chemistry, biology and mathematics.",
+     "example_hi": "मास्क को समझने के लिए भौतिकी, रसायन, जीव विज्ञान और गणित चाहिए।"
+    }
+   ]
+  },
   {
    "id": "g10-science-ch1",
    "class": 10,
