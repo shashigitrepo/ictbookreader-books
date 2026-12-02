@@ -1,6 +1,128 @@
 {
- "version": 3,
+ "version": 4,
  "decks": [
+  {
+   "id": "g11-chemistry-ch1",
+   "class": 11,
+   "subject": "g11-chemistry",
+   "chapter": 1,
+   "title": "Chemistry · Unit 1 Some Basic Concepts of Chemistry",
+   "title_hi": "रसायन विज्ञान · इकाई 1 रसायन विज्ञान की कुछ मूल अवधारणाएँ",
+   "cards": [
+    {
+     "front": "Matter",
+     "front_hi": "द्रव्य",
+     "back": "Anything that has mass and occupies space; exists as solid, liquid or gas.",
+     "back_hi": "जिसमें द्रव्यमान हो और जो स्थान घेरे; ठोस, द्रव या गैस अवस्था में।",
+     "example": "Book, water, air.",
+     "example_hi": "पुस्तक, जल, वायु।"
+    },
+    {
+     "front": "Mixture vs compound",
+     "front_hi": "मिश्रण बनाम यौगिक",
+     "back": "Mixture: any ratio, separated physically. Compound: fixed ratio, separated only chemically.",
+     "back_hi": "मिश्रण: कोई भी अनुपात, भौतिक पृथक्करण। यौगिक: निश्चित अनुपात, केवल रासायनिक पृथक्करण।",
+     "example": "Air is a mixture; water is a compound.",
+     "example_hi": "वायु मिश्रण है; जल यौगिक है।"
+    },
+    {
+     "front": "SI base units",
+     "front_hi": "SI मूल मात्रक",
+     "back": "Seven: metre, kilogram, second, ampere, kelvin, mole, candela.",
+     "back_hi": "सात: मीटर, किलोग्राम, सेकंड, ऐम्पियर, केल्विन, मोल, कैंडेला।",
+     "example": "The litre is not an SI unit.",
+     "example_hi": "लिटर SI मात्रक नहीं है।"
+    },
+    {
+     "front": "Mass vs weight",
+     "front_hi": "द्रव्यमान बनाम भार",
+     "back": "Mass = amount of matter (constant). Weight = force of gravity (varies with place).",
+     "back_hi": "द्रव्यमान = द्रव्य की मात्रा (स्थिर)। भार = गुरुत्व बल (स्थान से बदलता है)।",
+     "example": "Measured with an analytical balance.",
+     "example_hi": "विश्लेषिक तुला से मापा जाता है।"
+    },
+    {
+     "front": "Temperature scales",
+     "front_hi": "ताप पैमाने",
+     "back": "K = °C + 273.15; °F = (9/5)°C + 32. No negative values on the Kelvin scale.",
+     "back_hi": "K = °C + 273.15; °F = (9/5)°C + 32। केल्विन पैमाने पर ऋणात्मक मान नहीं।",
+     "example": "25 °C = 77 °F = 298.15 K.",
+     "example_hi": "25 °C = 77 °F = 298.15 K।"
+    },
+    {
+     "front": "Significant figures",
+     "front_hi": "सार्थक अंक",
+     "back": "Digits known with certainty plus one estimated digit.",
+     "back_hi": "निश्चित रूप से ज्ञात अंक तथा एक अनुमानित अंक।",
+     "example": "0.00340 has 3; 100.0 has 4.",
+     "example_hi": "0.00340 में 3; 100.0 में 4।"
+    },
+    {
+     "front": "Precision and accuracy",
+     "front_hi": "परिशुद्धता और यथार्थता",
+     "back": "Precision: readings close to each other. Accuracy: close to the true value.",
+     "back_hi": "परिशुद्धता: पाठ्यांक आपस में पास। यथार्थता: वास्तविक मान के पास।",
+     "example": "1.95 g and 1.93 g for 2.00 g: precise, not accurate.",
+     "example_hi": "2.00 g के लिए 1.95 g, 1.93 g: परिशुद्ध, यथार्थ नहीं।"
+    },
+    {
+     "front": "Law of multiple proportions",
+     "front_hi": "गुणित अनुपात का नियम",
+     "back": "Masses of one element combining with a fixed mass of another are in small whole-number ratios (Dalton, 1803).",
+     "back_hi": "एक तत्व के स्थिर द्रव्यमान से जुड़ने वाले दूसरे तत्व के द्रव्यमान छोटी पूर्ण संख्याओं के अनुपात में (डाल्टन, 1803)।",
+     "example": "H₂O and H₂O₂: oxygen 16 : 32 = 1 : 2.",
+     "example_hi": "H₂O और H₂O₂: ऑक्सीजन 16 : 32 = 1 : 2।"
+    },
+    {
+     "front": "Avogadro's law",
+     "front_hi": "आवोगाद्रो नियम",
+     "back": "Equal volumes of all gases at the same temperature and pressure contain equal numbers of molecules (1811).",
+     "back_hi": "समान ताप और दाब पर सभी गैसों के समान आयतनों में अणु समान संख्या में (1811)।",
+     "example": "Explains 2 vol H₂ + 1 vol O₂ → 2 vol H₂O.",
+     "example_hi": "2 आयतन H₂ + 1 आयतन O₂ → 2 आयतन H₂O को समझाता है।"
+    },
+    {
+     "front": "Atomic mass unit (u)",
+     "front_hi": "परमाणु द्रव्यमान इकाई (u)",
+     "back": "1/12 of the mass of one carbon-12 atom = 1.66056 × 10⁻²⁴ g.",
+     "back_hi": "एक कार्बन-12 परमाणु के द्रव्यमान का 1/12 = 1.66056 × 10⁻²⁴ g।",
+     "example": "Average atomic mass of C = 12.011 u.",
+     "example_hi": "C का औसत परमाणु द्रव्यमान = 12.011 u।"
+    },
+    {
+     "front": "Mole",
+     "front_hi": "मोल",
+     "back": "Exactly 6.02214076 × 10²³ entities (Avogadro number). Molar mass in g = molecular mass in u.",
+     "back_hi": "ठीक 6.02214076 × 10²³ कण (आवोगाद्रो संख्या)। g में मोलर द्रव्यमान = u में आण्विक द्रव्यमान।",
+     "example": "18 g water = 1 mol = 6.022 × 10²³ molecules.",
+     "example_hi": "18 g जल = 1 मोल = 6.022 × 10²³ अणु।"
+    },
+    {
+     "front": "Empirical vs molecular formula",
+     "front_hi": "मूलानुपाती बनाम आण्विक सूत्र",
+     "back": "Empirical = simplest whole-number ratio; molecular = empirical × n, n = molar mass ÷ empirical mass.",
+     "back_hi": "मूलानुपाती = सरलतम पूर्ण संख्या अनुपात; आण्विक = मूलानुपाती × n, n = मोलर द्रव्यमान ÷ मूलानुपाती द्रव्यमान।",
+     "example": "CH₂Cl → C₂H₄Cl₂ (n = 2).",
+     "example_hi": "CH₂Cl → C₂H₄Cl₂ (n = 2)।"
+    },
+    {
+     "front": "Limiting reagent",
+     "front_hi": "सीमांत अभिकर्मक",
+     "back": "The reactant consumed first; it limits the amount of product.",
+     "back_hi": "जो अभिकारक पहले समाप्त होता है; यह उत्पाद की मात्रा सीमित करता है।",
+     "example": "50 kg N₂ + 10 kg H₂ → H₂ limiting, 56.1 kg NH₃.",
+     "example_hi": "50 kg N₂ + 10 kg H₂ → H₂ सीमांत, 56.1 kg NH₃।"
+    },
+    {
+     "front": "Molarity vs molality",
+     "front_hi": "मोलरता बनाम मोललता",
+     "back": "Molarity = mol per litre of solution (changes with temperature). Molality = mol per kg of solvent (does not).",
+     "back_hi": "मोलरता = प्रति लिटर विलयन मोल (ताप से बदलती है)। मोललता = प्रति kg विलायक मोल (नहीं बदलती)।",
+     "example": "4 g NaOH in 250 mL = 0.4 M; dilution: M₁V₁ = M₂V₂.",
+     "example_hi": "250 mL में 4 g NaOH = 0.4 M; तनुकरण: M₁V₁ = M₂V₂।"
+    }
+   ]
+  },
   {
    "id": "g11-biology-ch1",
    "class": 11,
