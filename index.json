@@ -986,6 +986,50 @@
       ]
     },
     {
+      "id": "g11-biology-notes",
+      "gradeId": "g11",
+      "subjectId": "g11-biology",
+      "title": "Biology – Chapter Notes",
+      "order": 100,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g11-biology-notes-01",
+          "title": "The Living World",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-11/biology/01-the-living-world.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "g11-biology-notes-hindi-medium",
+      "gradeId": "g11",
+      "subjectId": "g11-biology",
+      "title": "जीव विज्ञान – अध्याय नोट्स",
+      "order": 101,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g11-biology-notes-hindi-medium-01",
+          "title": "जीव जगत",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-11/biology/hindi-medium/01-the-living-world.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
       "id": "teacher-resources-cbse-circulars",
       "gradeId": "teacher-resources",
       "subjectId": "teacher-resources-cbse-circulars",
@@ -6462,6 +6506,50 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/social-science/history-hindi-medium/05-print-culture-and-the-modern-world.pdf"
           },
           "number": 5
+        }
+      ]
+    },
+    {
+      "id": "g11-biology-solutions",
+      "gradeId": "g11",
+      "subjectId": "g11-biology",
+      "title": "Biology – NCERT Solutions",
+      "order": 52,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g11-biology-solutions-01",
+          "title": "The Living World",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-11/biology/01-the-living-world.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "g11-biology-solutions-hindi-medium",
+      "gradeId": "g11",
+      "subjectId": "g11-biology",
+      "title": "जीव विज्ञान – NCERT समाधान",
+      "order": 53,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g11-biology-solutions-hindi-medium-01",
+          "title": "जीव जगत",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-11/biology/hindi-medium/01-the-living-world.pdf"
+          },
+          "number": 1
         }
       ]
     },
