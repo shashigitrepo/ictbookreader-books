@@ -70,6 +70,13 @@
       "medium": "en"
     },
     {
+      "id": "teacher-resources-chapter-worksheets",
+      "gradeId": "teacher-resources",
+      "name": "Chapter Worksheets",
+      "order": 3,
+      "medium": "en"
+    },
+    {
       "id": "teacher-resources-ict-curriculum",
       "gradeId": "teacher-resources",
       "name": "ICT Curriculum (Classes 6–8)",
@@ -638,6 +645,50 @@
       ]
     },
     {
+      "id": "g9-science-notes",
+      "gradeId": "g9",
+      "subjectId": "g9-science",
+      "title": "Science – Chapter Notes",
+      "order": 100,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g9-science-notes-01",
+          "title": "Exploration: Entering the World of Secondary Science",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/01-exploration-entering-the-world-of-secondary-science.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "g9-science-notes-hindi-medium",
+      "gradeId": "g9",
+      "subjectId": "g9-science",
+      "title": "विज्ञान – अध्याय नोट्स",
+      "order": 101,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g9-science-notes-hindi-medium-01",
+          "title": "अन्वेषण — माध्यमिक विज्ञान के संसार में प्रवेश",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/hindi-medium/01-exploration-entering-the-world-of-secondary-science.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
       "id": "g10-mathematics-notes",
       "gradeId": "g10",
       "subjectId": "g10-mathematics",
@@ -942,6 +993,138 @@
       ]
     },
     {
+      "id": "g10-science-notes",
+      "gradeId": "g10",
+      "subjectId": "g10-science",
+      "title": "Science – Chapter Notes",
+      "order": 100,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g10-science-notes-01",
+          "title": "Chemical Reactions and Equations",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/01-chemical-reactions-and-equations.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "g10-science-notes-hindi-medium",
+      "gradeId": "g10",
+      "subjectId": "g10-science",
+      "title": "विज्ञान – अध्याय नोट्स",
+      "order": 101,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g10-science-notes-hindi-medium-01",
+          "title": "रासायनिक अभिक्रियाएँ एवं समीकरण",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/hindi-medium/01-chemical-reactions-and-equations.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "g11-biology-notes",
+      "gradeId": "g11",
+      "subjectId": "g11-biology",
+      "title": "Biology – Chapter Notes",
+      "order": 100,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g11-biology-notes-01",
+          "title": "The Living World",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-11/biology/01-the-living-world.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "g11-biology-notes-hindi-medium",
+      "gradeId": "g11",
+      "subjectId": "g11-biology",
+      "title": "जीव विज्ञान – अध्याय नोट्स",
+      "order": 101,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g11-biology-notes-hindi-medium-01",
+          "title": "जीव जगत",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-11/biology/hindi-medium/01-the-living-world.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "g11-chemistry-notes",
+      "gradeId": "g11",
+      "subjectId": "g11-chemistry",
+      "title": "Chemistry – Chapter Notes",
+      "order": 100,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g11-chemistry-notes-01",
+          "title": "Some Basic Concepts of Chemistry",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-11/chemistry/01-some-basic-concepts-of-chemistry.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "g11-chemistry-notes-hindi-medium",
+      "gradeId": "g11",
+      "subjectId": "g11-chemistry",
+      "title": "रसायन विज्ञान – अध्याय नोट्स",
+      "order": 101,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g11-chemistry-notes-hindi-medium-01",
+          "title": "रसायन विज्ञान की कुछ मूल अवधारणाएँ",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-11/chemistry/hindi-medium/01-some-basic-concepts-of-chemistry.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
       "id": "teacher-resources-cbse-circulars",
       "gradeId": "teacher-resources",
       "subjectId": "teacher-resources-cbse-circulars",
@@ -957,6 +1140,174 @@
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/cbse-circulars/01-date-sheet-class-x-xii-2027.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "teacher-resources-chapter-worksheets-class-9-science",
+      "gradeId": "teacher-resources",
+      "subjectId": "teacher-resources-chapter-worksheets",
+      "title": "Class 9 Science – Worksheets",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "chapters": [
+        {
+          "id": "teacher-resources-chapter-worksheets-class-9-science-01",
+          "title": "Ch 1 Exploration: Entering the World of Secondary Science",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-9-science/01-exploration-entering-the-world-of-secondary-science.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "teacher-resources-chapter-worksheets-class-9-science-hindi",
+      "gradeId": "teacher-resources",
+      "subjectId": "teacher-resources-chapter-worksheets",
+      "title": "कक्षा 9 विज्ञान – कार्यपत्रक",
+      "order": 2,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "chapters": [
+        {
+          "id": "teacher-resources-chapter-worksheets-class-9-science-hindi-01",
+          "title": "अध्याय 1 अन्वेषण — माध्यमिक विज्ञान के संसार में प्रवेश",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-9-science-hindi/01-exploration-entering-the-world-of-secondary-science.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "teacher-resources-chapter-worksheets-class-10-science",
+      "gradeId": "teacher-resources",
+      "subjectId": "teacher-resources-chapter-worksheets",
+      "title": "Class 10 Science – Worksheets",
+      "order": 7,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "chapters": [
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-science-01",
+          "title": "Ch 1 Chemical Reactions and Equations",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-science/01-chemical-reactions-and-equations.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "teacher-resources-chapter-worksheets-class-10-science-hindi",
+      "gradeId": "teacher-resources",
+      "subjectId": "teacher-resources-chapter-worksheets",
+      "title": "कक्षा 10 विज्ञान – कार्यपत्रक",
+      "order": 8,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "chapters": [
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-science-hindi-01",
+          "title": "अध्याय 1 रासायनिक अभिक्रियाएँ एवं समीकरण",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-science-hindi/01-chemical-reactions-and-equations.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "teacher-resources-chapter-worksheets-class-11-biology",
+      "gradeId": "teacher-resources",
+      "subjectId": "teacher-resources-chapter-worksheets",
+      "title": "Class 11 Biology – Worksheets",
+      "order": 3,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "chapters": [
+        {
+          "id": "teacher-resources-chapter-worksheets-class-11-biology-01",
+          "title": "Ch 1 The Living World",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-11-biology/01-the-living-world.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "teacher-resources-chapter-worksheets-class-11-biology-hindi",
+      "gradeId": "teacher-resources",
+      "subjectId": "teacher-resources-chapter-worksheets",
+      "title": "कक्षा 11 जीव विज्ञान – कार्यपत्रक",
+      "order": 4,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "chapters": [
+        {
+          "id": "teacher-resources-chapter-worksheets-class-11-biology-hindi-01",
+          "title": "अध्याय 1 जीव जगत",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-11-biology-hindi/01-the-living-world.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "teacher-resources-chapter-worksheets-class-11-chemistry",
+      "gradeId": "teacher-resources",
+      "subjectId": "teacher-resources-chapter-worksheets",
+      "title": "Class 11 Chemistry – Worksheets",
+      "order": 5,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "chapters": [
+        {
+          "id": "teacher-resources-chapter-worksheets-class-11-chemistry-01",
+          "title": "Unit 1 Some Basic Concepts of Chemistry",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-11-chemistry/01-some-basic-concepts-of-chemistry.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "teacher-resources-chapter-worksheets-class-11-chemistry-hindi",
+      "gradeId": "teacher-resources",
+      "subjectId": "teacher-resources-chapter-worksheets",
+      "title": "कक्षा 11 रसायन विज्ञान – कार्यपत्रक",
+      "order": 6,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "chapters": [
+        {
+          "id": "teacher-resources-chapter-worksheets-class-11-chemistry-hindi-01",
+          "title": "इकाई 1 रसायन विज्ञान की कुछ मूल अवधारणाएँ",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-11-chemistry-hindi/01-some-basic-concepts-of-chemistry.pdf"
           },
           "number": 1
         }
@@ -3956,7 +4307,7 @@
       "gradeId": "g9",
       "subjectId": "g9-science",
       "title": "Science – NCERT Solutions",
-      "order": 50,
+      "order": 52,
       "publisher": "Padhaku",
       "medium": "en",
       "type": "solutions",
@@ -4098,7 +4449,7 @@
       "gradeId": "g9",
       "subjectId": "g9-science",
       "title": "विज्ञान – NCERT समाधान",
-      "order": 51,
+      "order": 53,
       "publisher": "Padhaku",
       "medium": "hi",
       "type": "solutions",
@@ -5602,11 +5953,407 @@
       ]
     },
     {
+      "id": "g10-sanskrit-solutions-abhyasvan-bhav",
+      "gradeId": "g10",
+      "subjectId": "g10-sanskrit",
+      "title": "अभ्यासवान् भव भाग 2 – NCERT समाधान",
+      "order": 53,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g10-sanskrit-solutions-abhyasvan-bhav-01",
+          "title": "अपठितावबोधनम्",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/sanskrit/abhyasvan-bhav/01-apathitavabodhanam.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g10-sanskrit-solutions-abhyasvan-bhav-02",
+          "title": "पत्रलेखनम्",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/sanskrit/abhyasvan-bhav/02-patralekhanam.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g10-sanskrit-solutions-abhyasvan-bhav-03",
+          "title": "अनुच्छेदलेखनम्",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/sanskrit/abhyasvan-bhav/03-anuchchhedalekhanam.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g10-sanskrit-solutions-abhyasvan-bhav-04",
+          "title": "चित्रवर्णनम्",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/sanskrit/abhyasvan-bhav/04-chitravarnanam.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g10-sanskrit-solutions-abhyasvan-bhav-05",
+          "title": "रचनानुवादः",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/sanskrit/abhyasvan-bhav/05-rachananuvadah.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g10-sanskrit-solutions-abhyasvan-bhav-06",
+          "title": "सन्धिः",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/sanskrit/abhyasvan-bhav/06-sandhih.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g10-sanskrit-solutions-abhyasvan-bhav-07",
+          "title": "समासाः",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/sanskrit/abhyasvan-bhav/07-samasah.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g10-sanskrit-solutions-abhyasvan-bhav-08",
+          "title": "प्रत्ययाः",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/sanskrit/abhyasvan-bhav/08-pratyayah.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g10-sanskrit-solutions-abhyasvan-bhav-09",
+          "title": "अव्ययानि",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/sanskrit/abhyasvan-bhav/09-avyayani.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g10-sanskrit-solutions-abhyasvan-bhav-10",
+          "title": "समयः",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/sanskrit/abhyasvan-bhav/10-samayah.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g10-sanskrit-solutions-abhyasvan-bhav-11",
+          "title": "वाच्यम्",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/sanskrit/abhyasvan-bhav/11-vachyam.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g10-sanskrit-solutions-abhyasvan-bhav-12",
+          "title": "अशुद्धिसंशोधनम्",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/sanskrit/abhyasvan-bhav/12-ashuddhisanshodhanam.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g10-sanskrit-solutions-abhyasvan-bhav-13",
+          "title": "मिश्रिताभ्यासः",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/sanskrit/abhyasvan-bhav/13-mishritabhyasah.pdf"
+          },
+          "number": 13
+        },
+        {
+          "id": "g10-sanskrit-solutions-abhyasvan-bhav-14",
+          "title": "आदर्शप्रश्नपत्रम्",
+          "order": 14,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/sanskrit/abhyasvan-bhav/14-adarshaprashnapatram.pdf"
+          },
+          "number": 14
+        }
+      ]
+    },
+    {
+      "id": "g10-sanskrit-solutions-shemushi",
+      "gradeId": "g10",
+      "subjectId": "g10-sanskrit",
+      "title": "शेमुषी भाग 2 – NCERT समाधान",
+      "order": 51,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g10-sanskrit-solutions-shemushi-01",
+          "title": "शुचिपर्यावरणम्",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/sanskrit/shemushi/01-shuchiparyavaranam.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g10-sanskrit-solutions-shemushi-02",
+          "title": "बुद्धिर्बलवती सदा",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/sanskrit/shemushi/02-buddhirbalavati-sada.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g10-sanskrit-solutions-shemushi-03",
+          "title": "शिशुलालनम्",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/sanskrit/shemushi/03-shishulalanam.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g10-sanskrit-solutions-shemushi-04",
+          "title": "जननी तुल्यवत्सला",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/sanskrit/shemushi/04-janani-tulyavatsala.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g10-sanskrit-solutions-shemushi-05",
+          "title": "सुभाषितानि",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/sanskrit/shemushi/05-subhashitani.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g10-sanskrit-solutions-shemushi-06",
+          "title": "सौहार्दं प्रकृतेः शोभा",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/sanskrit/shemushi/06-sauhardam-prakriteh-shobha.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g10-sanskrit-solutions-shemushi-07",
+          "title": "विचित्रः साक्षी",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/sanskrit/shemushi/07-vichitrah-sakshi.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g10-sanskrit-solutions-shemushi-08",
+          "title": "सूक्तयः",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/sanskrit/shemushi/08-suktayah.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g10-sanskrit-solutions-shemushi-09",
+          "title": "भूकम्पविभीषिका",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/sanskrit/shemushi/09-bhukampavibhishika.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g10-sanskrit-solutions-shemushi-10",
+          "title": "अन्योक्तयः",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/sanskrit/shemushi/10-anyoktayah.pdf"
+          },
+          "number": 10
+        }
+      ]
+    },
+    {
+      "id": "g10-sanskrit-solutions-vyakaranavithi",
+      "gradeId": "g10",
+      "subjectId": "g10-sanskrit",
+      "title": "व्याकरणवीथिः – NCERT समाधान",
+      "order": 52,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g10-sanskrit-solutions-vyakaranavithi-01",
+          "title": "वर्ण विचार",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/sanskrit/vyakaranavithi/01-varna-vichar.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g10-sanskrit-solutions-vyakaranavithi-02",
+          "title": "संज्ञा एवं परिभाषा प्रकरण",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/sanskrit/vyakaranavithi/02-sanjna-evam-paribhasha.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g10-sanskrit-solutions-vyakaranavithi-03",
+          "title": "सन्धि",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/sanskrit/vyakaranavithi/03-sandhi.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g10-sanskrit-solutions-vyakaranavithi-04",
+          "title": "शब्दरूप सामान्य परिचय",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/sanskrit/vyakaranavithi/04-shabdarup.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g10-sanskrit-solutions-vyakaranavithi-05",
+          "title": "धातुरूप सामान्य परिचय",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/sanskrit/vyakaranavithi/05-dhaturup.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g10-sanskrit-solutions-vyakaranavithi-06",
+          "title": "उपसर्ग",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/sanskrit/vyakaranavithi/06-upasarg.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g10-sanskrit-solutions-vyakaranavithi-07",
+          "title": "अव्यय",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/sanskrit/vyakaranavithi/07-avyay.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g10-sanskrit-solutions-vyakaranavithi-08",
+          "title": "प्रत्यय",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/sanskrit/vyakaranavithi/08-pratyay.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g10-sanskrit-solutions-vyakaranavithi-09",
+          "title": "समास परिचय",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/sanskrit/vyakaranavithi/09-samas.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g10-sanskrit-solutions-vyakaranavithi-10",
+          "title": "कारक और विभक्ति",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/sanskrit/vyakaranavithi/10-karak-aur-vibhakti.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g10-sanskrit-solutions-vyakaranavithi-11",
+          "title": "वाच्य परिवर्तन",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/sanskrit/vyakaranavithi/11-vachya-parivartan.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g10-sanskrit-solutions-vyakaranavithi-12",
+          "title": "रचना प्रयोग",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-10/sanskrit/vyakaranavithi/12-rachana-prayog.pdf"
+          },
+          "number": 12
+        }
+      ]
+    },
+    {
       "id": "g10-science-solutions",
       "gradeId": "g10",
       "subjectId": "g10-science",
       "title": "Science – NCERT Solutions",
-      "order": 50,
+      "order": 52,
       "publisher": "Padhaku",
       "medium": "en",
       "type": "solutions",
@@ -5748,7 +6495,7 @@
       "gradeId": "g10",
       "subjectId": "g10-science",
       "title": "विज्ञान – NCERT समाधान",
-      "order": 51,
+      "order": 53,
       "publisher": "Padhaku",
       "medium": "hi",
       "type": "solutions",
@@ -6422,6 +7169,94 @@
       ]
     },
     {
+      "id": "g11-biology-solutions",
+      "gradeId": "g11",
+      "subjectId": "g11-biology",
+      "title": "Biology – NCERT Solutions",
+      "order": 52,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g11-biology-solutions-01",
+          "title": "The Living World",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-11/biology/01-the-living-world.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "g11-biology-solutions-hindi-medium",
+      "gradeId": "g11",
+      "subjectId": "g11-biology",
+      "title": "जीव विज्ञान – NCERT समाधान",
+      "order": 53,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g11-biology-solutions-hindi-medium-01",
+          "title": "जीव जगत",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-11/biology/hindi-medium/01-the-living-world.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "g11-chemistry-solutions",
+      "gradeId": "g11",
+      "subjectId": "g11-chemistry",
+      "title": "Chemistry – NCERT Solutions",
+      "order": 52,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g11-chemistry-solutions-01",
+          "title": "Some Basic Concepts of Chemistry",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-11/chemistry/01-some-basic-concepts-of-chemistry.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "g11-chemistry-solutions-hindi-medium",
+      "gradeId": "g11",
+      "subjectId": "g11-chemistry",
+      "title": "रसायन विज्ञान – NCERT समाधान",
+      "order": 53,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g11-chemistry-solutions-hindi-medium-01",
+          "title": "रसायन विज्ञान की कुछ मूल अवधारणाएँ",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-11/chemistry/hindi-medium/01-some-basic-concepts-of-chemistry.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
       "id": "g12-computer-science-solutions",
       "gradeId": "g12",
       "subjectId": "g12-computer-science",
@@ -6646,6 +7481,144 @@
       ]
     },
     {
+      "id": "papers-g10-pyq-2025-maths-basic",
+      "gradeId": "papers",
+      "subjectId": "papers-g10",
+      "title": "Mathematics Basic Board Exam 2025 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "pyq",
+        "grade": 10,
+        "year": 2025,
+        "exam": "main",
+        "subject": "Mathematics Basic"
+      },
+      "chapters": [
+        {
+          "id": "papers-g10-pyq-2025-maths-basic-01",
+          "title": "Maths Basic (241) Board Paper 2025 (Set 430/1/1) – full solution with CBSE step marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-10/pyq-2025-maths-basic/01-set-430-1-1.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "papers-g10-pyq-2026-maths",
+      "gradeId": "papers",
+      "subjectId": "papers-g10",
+      "title": "Mathematics Board Exam 2026 – Solutions",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "pyq",
+        "grade": 10,
+        "year": 2026,
+        "exam": "main",
+        "subject": "Mathematics Basic and Mathematics Standard"
+      },
+      "chapters": [
+        {
+          "id": "papers-g10-pyq-2026-maths-01",
+          "title": "Maths Standard (041) Board Paper 2026 (Set 30/1/1) – full solution with CBSE step marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-10/pyq-2026-maths/01-standard-set-30-1-1.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "papers-g10-pyq-2026-science",
+      "gradeId": "papers",
+      "subjectId": "papers-g10",
+      "title": "Science Board Exam 2026 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "pyq",
+        "grade": 10,
+        "year": 2026,
+        "exam": "main",
+        "subject": "Science"
+      },
+      "chapters": [
+        {
+          "id": "papers-g10-pyq-2026-science-01",
+          "title": "Class 10 Science Board Paper 2026 (Set 31/1/1) – full solution with CBSE step marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-10/pyq-2026-science/01-set-31-1-1.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "papers-g10-sqp-2026-27-maths-basic",
+      "gradeId": "papers",
+      "subjectId": "papers-g10",
+      "title": "Mathematics Basic Sample Paper 2026-27 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "sqp",
+        "grade": 10,
+        "session": "2026-27",
+        "subject": "Mathematics (Basic)"
+      },
+      "chapters": [
+        {
+          "id": "papers-g10-sqp-2026-27-maths-basic-01",
+          "title": "Class 10 Maths Basic (241) Sample Paper 2026-27 – full solution with CBSE step marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-10/sqp-2026-27-maths-basic/01-sample-paper.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "papers-g10-sqp-2026-27-maths-standard",
+      "gradeId": "papers",
+      "subjectId": "papers-g10",
+      "title": "Mathematics Standard Sample Paper 2026-27 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "sqp",
+        "grade": 10,
+        "session": "2026-27",
+        "subject": "Mathematics (Standard)"
+      },
+      "chapters": [
+        {
+          "id": "papers-g10-sqp-2026-27-maths-standard-01",
+          "title": "Class 10 Maths Standard (041) Sample Paper 2026-27 – full solution with CBSE step marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-10/sqp-2026-27-maths-standard/01-sample-paper.pdf"
+          }
+        }
+      ]
+    },
+    {
       "id": "papers-g10-sqp-2026-27-science",
       "gradeId": "papers",
       "subjectId": "papers-g10",
@@ -6663,7 +7636,7 @@
       "chapters": [
         {
           "id": "papers-g10-sqp-2026-27-science-01",
-          "title": "Full solution with CBSE step marks (all 39 questions)",
+          "title": "Class 10 Science Sample Paper 2026-27 – full solution with CBSE step marks",
           "order": 1,
           "source": {
             "type": "remote",
