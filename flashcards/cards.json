@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 5,
  "decks": [
   {
    "id": "g11-chemistry-ch1",
@@ -384,12 +384,28 @@
      "example_hi": "मैग्नीशियम रिबन जलने पर सफ़ेद मैग्नीशियम ऑक्साइड बनता है।"
     },
     {
+     "front": "Skeletal chemical equation",
+     "front_hi": "ढाँचा (कंकाली) रासायनिक समीकरण",
+     "back": "An equation written with formulae but not yet balanced – the atoms on the two sides are not equal.",
+     "back_hi": "सूत्रों में लिखा ऐसा समीकरण जो अभी संतुलित नहीं है – दोनों ओर परमाणुओं की संख्या बराबर नहीं होती।",
+     "example": "Mg + O₂ → MgO (balanced: 2Mg + O₂ → 2MgO)",
+     "example_hi": "Mg + O₂ → MgO (संतुलित: 2Mg + O₂ → 2MgO)"
+    },
+    {
      "front": "Balanced chemical equation",
      "front_hi": "संतुलित रासायनिक समीकरण",
      "back": "An equation with the same number of atoms of each element on both sides (law of conservation of mass).",
      "back_hi": "ऐसा समीकरण जिसमें दोनों ओर हर तत्व के परमाणुओं की संख्या बराबर हो (द्रव्यमान संरक्षण का नियम)।",
      "example": "Zn + H₂SO₄ → ZnSO₄ + H₂",
      "example_hi": "Zn + H₂SO₄ → ZnSO₄ + H₂"
+    },
+    {
+     "front": "State symbols",
+     "front_hi": "भौतिक अवस्था के संकेत",
+     "back": "(s) solid, (l) liquid, (g) gas, (aq) aqueous – dissolved in water.",
+     "back_hi": "(s) ठोस, (l) द्रव, (g) गैस, (aq) जलीय – जल में घुला हुआ।",
+     "example": "3Fe(s) + 4H₂O(g) → Fe₃O₄(s) + 4H₂(g) – (g) with H₂O means steam.",
+     "example_hi": "3Fe(s) + 4H₂O(g) → Fe₃O₄(s) + 4H₂(g) – H₂O के साथ (g) का अर्थ भाप है।"
     },
     {
      "front": "Combination reaction",
@@ -406,6 +422,14 @@
      "back_hi": "एक अभिकारक ऊष्मा, प्रकाश या विद्युत से टूटकर सरल उत्पाद बनाता है।",
      "example": "2AgCl → 2Ag + Cl₂ in sunlight",
      "example_hi": "सूर्य के प्रकाश में 2AgCl → 2Ag + Cl₂"
+    },
+    {
+     "front": "Electrolysis of water",
+     "front_hi": "जल का वैद्युत अपघटन",
+     "back": "Decomposition of water by electricity; hydrogen and oxygen form in the volume ratio 2 : 1.",
+     "back_hi": "विद्युत द्वारा जल का वियोजन; हाइड्रोजन और ऑक्सीजन 2 : 1 के आयतन अनुपात में बनती हैं।",
+     "example": "2H₂O(l) → 2H₂(g) + O₂(g)",
+     "example_hi": "2H₂O(l) → 2H₂(g) + O₂(g)"
     },
     {
      "front": "Displacement reaction",
