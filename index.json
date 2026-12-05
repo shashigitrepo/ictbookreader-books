@@ -993,6 +993,50 @@
       ]
     },
     {
+      "id": "g10-science-notes",
+      "gradeId": "g10",
+      "subjectId": "g10-science",
+      "title": "Science – Chapter Notes",
+      "order": 100,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g10-science-notes-01",
+          "title": "Chemical Reactions and Equations",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/01-chemical-reactions-and-equations.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "g10-science-notes-hindi-medium",
+      "gradeId": "g10",
+      "subjectId": "g10-science",
+      "title": "विज्ञान – अध्याय नोट्स",
+      "order": 101,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g10-science-notes-hindi-medium-01",
+          "title": "रासायनिक अभिक्रियाएँ एवं समीकरण",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/hindi-medium/01-chemical-reactions-and-equations.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
       "id": "g11-biology-notes",
       "gradeId": "g11",
       "subjectId": "g11-biology",
@@ -1138,6 +1182,48 @@
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-9-science-hindi/01-exploration-entering-the-world-of-secondary-science.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "teacher-resources-chapter-worksheets-class-10-science",
+      "gradeId": "teacher-resources",
+      "subjectId": "teacher-resources-chapter-worksheets",
+      "title": "Class 10 Science – Worksheets",
+      "order": 7,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "chapters": [
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-science-01",
+          "title": "Ch 1 Chemical Reactions and Equations",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-science/01-chemical-reactions-and-equations.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "teacher-resources-chapter-worksheets-class-10-science-hindi",
+      "gradeId": "teacher-resources",
+      "subjectId": "teacher-resources-chapter-worksheets",
+      "title": "कक्षा 10 विज्ञान – कार्यपत्रक",
+      "order": 8,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "chapters": [
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-science-hindi-01",
+          "title": "अध्याय 1 रासायनिक अभिक्रियाएँ एवं समीकरण",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-science-hindi/01-chemical-reactions-and-equations.pdf"
           },
           "number": 1
         }
@@ -5871,7 +5957,7 @@
       "gradeId": "g10",
       "subjectId": "g10-science",
       "title": "Science – NCERT Solutions",
-      "order": 50,
+      "order": 52,
       "publisher": "Padhaku",
       "medium": "en",
       "type": "solutions",
@@ -6013,7 +6099,7 @@
       "gradeId": "g10",
       "subjectId": "g10-science",
       "title": "विज्ञान – NCERT समाधान",
-      "order": 51,
+      "order": 53,
       "publisher": "Padhaku",
       "medium": "hi",
       "type": "solutions",
