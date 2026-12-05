@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "base": "",
   "files": {
     "player.js": 3,
@@ -8,7 +8,8 @@
     "respiratory-system.html": 1,
     "heart-circulation.html": 1,
     "excretory-system.html": 1,
-    "reflex-arc.html": 1
+    "reflex-arc.html": 1,
+    "chemical-reactions.html": 1
   },
   "items": [
     {
@@ -110,6 +111,26 @@
         "#FFB300"
       ],
       "icon": "nerve"
+    },
+    {
+      "id": "chemical-reactions",
+      "grade": 10,
+      "subject": "science",
+      "chapter": 1,
+      "chapter_title": "Ch 1 Chemical Reactions and Equations",
+      "chapter_title_hi": "अध्याय 1 रासायनिक अभिक्रियाएँ एवं समीकरण",
+      "title": "Types of chemical reactions",
+      "title_hi": "रासायनिक अभिक्रियाओं के प्रकार",
+      "summary": "Combination, decomposition, displacement, double displacement and redox – particle by particle.",
+      "summary_hi": "संयोजन, वियोजन, विस्थापन, द्विविस्थापन और रेडॉक्स – कण-कण करके।",
+      "file": "chemical-reactions.html",
+      "order": 6,
+      "new": true,
+      "colors": [
+        "#E65100",
+        "#1B4FC4"
+      ],
+      "icon": "atom"
     }
   ]
 }
