@@ -7653,6 +7653,33 @@
           }
         }
       ]
+    },
+    {
+      "id": "papers-g10-sqp-2026-27-social-science",
+      "gradeId": "papers",
+      "subjectId": "papers-g10",
+      "title": "Social Science Sample Paper 2026-27 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "sqp",
+        "grade": 10,
+        "session": "2026-27",
+        "subject": "Social Science"
+      },
+      "chapters": [
+        {
+          "id": "papers-g10-sqp-2026-27-social-science-01",
+          "title": "Class 10 Social Science (087) Sample Paper 2026-27 – full solution with CBSE value points",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-10/sqp-2026-27-social-science/01-sample-paper.pdf"
+          }
+        }
+      ]
     }
   ],
   "videos": [
