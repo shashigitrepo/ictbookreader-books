@@ -7574,6 +7574,34 @@
       ]
     },
     {
+      "id": "papers-g10-pyq-2026-social-science",
+      "gradeId": "papers",
+      "subjectId": "papers-g10",
+      "title": "Social Science Board Exam 2026 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "pyq",
+        "grade": 10,
+        "year": 2026,
+        "exam": "main",
+        "subject": "Social Science"
+      },
+      "chapters": [
+        {
+          "id": "papers-g10-pyq-2026-social-science-01",
+          "title": "Class 10 Social Science Board Paper 2026 (Set 32/1/1) – full solution with CBSE value points",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-10/pyq-2026-social-science/01-set-32-1-1.pdf"
+          }
+        }
+      ]
+    },
+    {
       "id": "papers-g10-sqp-2026-27-maths-basic",
       "gradeId": "papers",
       "subjectId": "papers-g10",
