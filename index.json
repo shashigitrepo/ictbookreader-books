@@ -1125,6 +1125,50 @@
       ]
     },
     {
+      "id": "g11-physics-notes",
+      "gradeId": "g11",
+      "subjectId": "g11-physics",
+      "title": "Physics – Chapter Notes",
+      "order": 100,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g11-physics-notes-01",
+          "title": "Units and Measurement",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-11/physics/01-units-and-measurement.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "g11-physics-notes-hindi-medium",
+      "gradeId": "g11",
+      "subjectId": "g11-physics",
+      "title": "भौतिकी – अध्याय नोट्स",
+      "order": 101,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g11-physics-notes-hindi-medium-01",
+          "title": "मात्रक एवं मापन",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-11/physics/hindi-medium/01-units-and-measurement.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
       "id": "teacher-resources-cbse-circulars",
       "gradeId": "teacher-resources",
       "subjectId": "teacher-resources-cbse-circulars",
@@ -1308,6 +1352,48 @@
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-11-chemistry-hindi/01-some-basic-concepts-of-chemistry.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "teacher-resources-chapter-worksheets-class-11-physics",
+      "gradeId": "teacher-resources",
+      "subjectId": "teacher-resources-chapter-worksheets",
+      "title": "Class 11 Physics – Worksheets",
+      "order": 9,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "chapters": [
+        {
+          "id": "teacher-resources-chapter-worksheets-class-11-physics-01",
+          "title": "Ch 1 Units and Measurement",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-11-physics/01-units-and-measurement.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "teacher-resources-chapter-worksheets-class-11-physics-hindi",
+      "gradeId": "teacher-resources",
+      "subjectId": "teacher-resources-chapter-worksheets",
+      "title": "कक्षा 11 भौतिकी – कार्यपत्रक",
+      "order": 10,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "chapters": [
+        {
+          "id": "teacher-resources-chapter-worksheets-class-11-physics-hindi-01",
+          "title": "अध्याय 1 मात्रक एवं मापन",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-11-physics-hindi/01-units-and-measurement.pdf"
           },
           "number": 1
         }
@@ -7251,6 +7337,50 @@
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-11/chemistry/hindi-medium/01-some-basic-concepts-of-chemistry.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "g11-physics-solutions",
+      "gradeId": "g11",
+      "subjectId": "g11-physics",
+      "title": "Physics – NCERT Solutions",
+      "order": 52,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g11-physics-solutions-01",
+          "title": "Units and Measurement",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-11/physics/01-units-and-measurement.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "g11-physics-solutions-hindi-medium",
+      "gradeId": "g11",
+      "subjectId": "g11-physics",
+      "title": "भौतिकी – NCERT समाधान",
+      "order": 53,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g11-physics-solutions-hindi-medium-01",
+          "title": "मात्रक एवं मापन",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-11/physics/hindi-medium/01-units-and-measurement.pdf"
           },
           "number": 1
         }
