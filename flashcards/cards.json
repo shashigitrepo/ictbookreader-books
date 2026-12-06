@@ -1,6 +1,128 @@
 {
- "version": 6,
+ "version": 7,
  "decks": [
+  {
+   "id": "g11-mathematics-ch1",
+   "class": 11,
+   "subject": "g11-mathematics",
+   "chapter": 1,
+   "title": "Mathematics · Chapter 1 Sets",
+   "title_hi": "गणित · अध्याय 1 समुच्चय",
+   "cards": [
+    {
+     "front": "Set",
+     "front_hi": "समुच्चय",
+     "back": "A well-defined collection of objects: for any object we can say for sure whether it belongs or not.",
+     "back_hi": "वस्तुओं का सुपरिभाषित संग्रह: किसी भी वस्तु के बारे में निश्चित रूप से कहा जा सके कि वह इसमें है या नहीं।",
+     "example": "Vowels {a, e, i, o, u} – a set; \"best singers\" – not a set.",
+     "example_hi": "स्वर {a, e, i, o, u} – समुच्चय; \"सर्वश्रेष्ठ गायक\" – समुच्चय नहीं।"
+    },
+    {
+     "front": "∈ and ∉",
+     "front_hi": "∈ और ∉",
+     "back": "a ∈ A: \"a belongs to A\" (a is an element of A); b ∉ A: \"b does not belong to A\".",
+     "back_hi": "a ∈ A: \"a, A का सदस्य है\"; b ∉ A: \"b, A का सदस्य नहीं है\"।",
+     "example": "P = prime factors of 30: 3 ∈ P, 15 ∉ P.",
+     "example_hi": "P = 30 के अभाज्य गुणनखंड: 3 ∈ P, 15 ∉ P।"
+    },
+    {
+     "front": "Roster form",
+     "front_hi": "रोस्टर रूप",
+     "back": "All elements listed inside braces, separated by commas; order does not matter and no element is repeated.",
+     "back_hi": "सभी अवयव धनु कोष्ठक में अल्पविराम से अलग करके; क्रम का महत्त्व नहीं, कोई अवयव दोहराया नहीं जाता।",
+     "example": "Letters of SCHOOL = {S, C, H, O, L}.",
+     "example_hi": "SCHOOL के अक्षर = {S, C, H, O, L}।"
+    },
+    {
+     "front": "Set-builder form",
+     "front_hi": "समुच्चय निर्माण रूप",
+     "back": "The set is described by the common property of its elements: {x : property of x}. \":\" means \"such that\".",
+     "back_hi": "अवयवों के सर्वनिष्ठ गुणधर्म से वर्णन: {x : x का गुणधर्म}। \":\" का अर्थ \"ऐसे कि\"।",
+     "example": "{x : x is a natural number and 3 < x < 10} = {4, 5, …, 9}.",
+     "example_hi": "{x : x एक प्राकृत संख्या है और 3 < x < 10} = {4, 5, …, 9}।"
+    },
+    {
+     "front": "Empty set φ",
+     "front_hi": "रिक्त समुच्चय φ",
+     "back": "A set with no element; also called null or void set; written φ or { }. Note φ ≠ {φ} and φ ≠ {0}.",
+     "back_hi": "जिस समुच्चय में कोई अवयव नहीं; शून्य समुच्चय भी कहते हैं; φ या { }। ध्यान दें φ ≠ {φ}, φ ≠ {0}।",
+     "example": "{x : x is a natural number and 1 < x < 2} = φ.",
+     "example_hi": "{x : x एक प्राकृत संख्या है और 1 < x < 2} = φ।"
+    },
+    {
+     "front": "Finite and infinite set",
+     "front_hi": "परिमित और अपरिमित समुच्चय",
+     "back": "Finite: empty or a definite number of elements, n(S). Infinite: not finite.",
+     "back_hi": "परिमित: रिक्त या अवयवों की निश्चित संख्या, n(S)। अपरिमित: जो परिमित न हो।",
+     "example": "Days of the week – finite; N = {1, 2, 3, …} – infinite.",
+     "example_hi": "सप्ताह के दिन – परिमित; N = {1, 2, 3, …} – अपरिमित।"
+    },
+    {
+     "front": "Equal sets",
+     "front_hi": "समान समुच्चय",
+     "back": "A = B when both have exactly the same elements.",
+     "back_hi": "A = B जब दोनों में तथ्यतः वही अवयव हों।",
+     "example": "Letters of ALLOY = letters of LOYAL = {A, L, O, Y}.",
+     "example_hi": "ALLOY के अक्षर = LOYAL के अक्षर = {A, L, O, Y}।"
+    },
+    {
+     "front": "Subset ⊂",
+     "front_hi": "उपसमुच्चय ⊂",
+     "back": "A ⊂ B if every element of A is in B. φ ⊂ every set; A ⊂ A; a set with n elements has 2ⁿ subsets.",
+     "back_hi": "A ⊂ B यदि A का हर अवयव B में है। φ हर समुच्चय का उपसमुच्चय; A ⊂ A; n अवयवों वाले समुच्चय के 2ⁿ उपसमुच्चय।",
+     "example": "{1, 2, 3} has 2³ = 8 subsets.",
+     "example_hi": "{1, 2, 3} के 2³ = 8 उपसमुच्चय।"
+    },
+    {
+     "front": "Proper subset and superset",
+     "front_hi": "उचित उपसमुच्चय और अधिसमुच्चय",
+     "back": "If A ⊂ B and A ≠ B, A is a proper subset of B and B is a superset of A.",
+     "back_hi": "यदि A ⊂ B और A ≠ B, तो A, B का उचित उपसमुच्चय और B, A का अधिसमुच्चय है।",
+     "example": "{1, 2, 3} is a proper subset of {1, 2, 3, 4}.",
+     "example_hi": "{1, 2, 3}, {1, 2, 3, 4} का उचित उपसमुच्चय है।"
+    },
+    {
+     "front": "Intervals",
+     "front_hi": "अंतराल",
+     "back": "(a, b) open: a < x < b; [a, b] closed: a ≤ x ≤ b; [a, b) and (a, b] half-open. Length = b – a.",
+     "back_hi": "(a, b) विवृत: a < x < b; [a, b] संवृत: a ≤ x ≤ b; [a, b) और (a, b] अर्ध-खुले। लंबाई = b – a।",
+     "example": "{x : –4 < x ≤ 6} = (–4, 6].",
+     "example_hi": "{x : –4 < x ≤ 6} = (–4, 6]।"
+    },
+    {
+     "front": "Universal set U",
+     "front_hi": "सार्वत्रिक समुच्चय U",
+     "back": "The basic set of a context; all sets under discussion are its subsets. Drawn as a rectangle in a Venn diagram.",
+     "back_hi": "किसी संदर्भ का आधारभूत समुच्चय; चर्चा के सभी समुच्चय इसके उपसमुच्चय। वेन आरेख में आयत।",
+     "example": "For triangles of different kinds, U = all triangles in the plane.",
+     "example_hi": "भिन्न प्रकार के त्रिभुजों के लिए U = समतल के सभी त्रिभुज।"
+    },
+    {
+     "front": "Union and intersection",
+     "front_hi": "सम्मिलन और सर्वनिष्ठ",
+     "back": "A ∪ B = elements in A or B (or both); A ∩ B = elements in both. A ∩ B = φ ⇒ disjoint sets.",
+     "back_hi": "A ∪ B = A में या B में (या दोनों में); A ∩ B = दोनों में उभयनिष्ठ। A ∩ B = φ ⇒ असंयुक्त समुच्चय।",
+     "example": "{2, 4, 6, 8} ∪ {6, 8, 10} = {2, 4, 6, 8, 10}; ∩ = {6, 8}.",
+     "example_hi": "{2, 4, 6, 8} ∪ {6, 8, 10} = {2, 4, 6, 8, 10}; ∩ = {6, 8}।"
+    },
+    {
+     "front": "Difference A – B",
+     "front_hi": "अंतर A – B",
+     "back": "Elements of A that are not in B: {x : x ∈ A and x ∉ B}. In general A – B ≠ B – A.",
+     "back_hi": "A के वे अवयव जो B में नहीं: {x : x ∈ A और x ∉ B}। सामान्यतः A – B ≠ B – A।",
+     "example": "{1, 2, 3, 4, 5, 6} – {2, 4, 6, 8} = {1, 3, 5}.",
+     "example_hi": "{1, 2, 3, 4, 5, 6} – {2, 4, 6, 8} = {1, 3, 5}।"
+    },
+    {
+     "front": "Complement and De Morgan",
+     "front_hi": "पूरक और डी मॉर्गन",
+     "back": "A′ = U – A. De Morgan: (A ∪ B)′ = A′ ∩ B′ and (A ∩ B)′ = A′ ∪ B′. Also (A′)′ = A, A ∪ A′ = U, A ∩ A′ = φ.",
+     "back_hi": "A′ = U – A। डी मॉर्गन: (A ∪ B)′ = A′ ∩ B′ और (A ∩ B)′ = A′ ∪ B′। साथ ही (A′)′ = A, A ∪ A′ = U, A ∩ A′ = φ।",
+     "example": "U = {1, …, 10}, A = odd numbers ⇒ A′ = {2, 4, 6, 8, 10}.",
+     "example_hi": "U = {1, …, 10}, A = विषम संख्याएँ ⇒ A′ = {2, 4, 6, 8, 10}।"
+    }
+   ]
+  },
   {
    "id": "g11-physics-ch1",
    "class": 11,
