@@ -7509,6 +7509,34 @@
       ]
     },
     {
+      "id": "papers-g10-pyq-2026-english",
+      "gradeId": "papers",
+      "subjectId": "papers-g10",
+      "title": "English Board Exam 2026 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "pyq",
+        "grade": 10,
+        "year": 2026,
+        "exam": "main",
+        "subject": "English Literature"
+      },
+      "chapters": [
+        {
+          "id": "papers-g10-pyq-2026-english-01",
+          "title": "Class 10 English Language & Literature Board Paper 2026 (Set 2/1/1) – full solution with model answers",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-10/pyq-2026-english/01-set-2-1-1.pdf"
+          }
+        }
+      ]
+    },
+    {
       "id": "papers-g10-pyq-2026-maths",
       "gradeId": "papers",
       "subjectId": "papers-g10",
