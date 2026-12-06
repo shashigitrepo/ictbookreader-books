@@ -7713,6 +7713,33 @@
       ]
     },
     {
+      "id": "papers-g10-sqp-2026-27-hindi-a",
+      "gradeId": "papers",
+      "subjectId": "papers-g10",
+      "title": "हिंदी 'अ' प्रतिदर्श प्रश्न पत्र 2026-27 – हल",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "solutions",
+      "paper": {
+        "kind": "sqp",
+        "grade": 10,
+        "session": "2026-27",
+        "subject": "Hindi A"
+      },
+      "chapters": [
+        {
+          "id": "papers-g10-sqp-2026-27-hindi-a-01",
+          "title": "कक्षा 10 हिंदी 'अ' (002) प्रतिदर्श प्रश्न पत्र 2026-27 – पूरा हल, सी.बी.एस.ई. अंकों के साथ",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-10/sqp-2026-27-hindi-a/01-sample-paper.pdf"
+          }
+        }
+      ]
+    },
+    {
       "id": "papers-g10-sqp-2026-27-hindi-b",
       "gradeId": "papers",
       "subjectId": "papers-g10",
