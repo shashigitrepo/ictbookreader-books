@@ -1,6 +1,250 @@
 {
- "version": 5,
+ "version": 7,
  "decks": [
+  {
+   "id": "g11-mathematics-ch1",
+   "class": 11,
+   "subject": "g11-mathematics",
+   "chapter": 1,
+   "title": "Mathematics · Chapter 1 Sets",
+   "title_hi": "गणित · अध्याय 1 समुच्चय",
+   "cards": [
+    {
+     "front": "Set",
+     "front_hi": "समुच्चय",
+     "back": "A well-defined collection of objects: for any object we can say for sure whether it belongs or not.",
+     "back_hi": "वस्तुओं का सुपरिभाषित संग्रह: किसी भी वस्तु के बारे में निश्चित रूप से कहा जा सके कि वह इसमें है या नहीं।",
+     "example": "Vowels {a, e, i, o, u} – a set; \"best singers\" – not a set.",
+     "example_hi": "स्वर {a, e, i, o, u} – समुच्चय; \"सर्वश्रेष्ठ गायक\" – समुच्चय नहीं।"
+    },
+    {
+     "front": "∈ and ∉",
+     "front_hi": "∈ और ∉",
+     "back": "a ∈ A: \"a belongs to A\" (a is an element of A); b ∉ A: \"b does not belong to A\".",
+     "back_hi": "a ∈ A: \"a, A का सदस्य है\"; b ∉ A: \"b, A का सदस्य नहीं है\"।",
+     "example": "P = prime factors of 30: 3 ∈ P, 15 ∉ P.",
+     "example_hi": "P = 30 के अभाज्य गुणनखंड: 3 ∈ P, 15 ∉ P।"
+    },
+    {
+     "front": "Roster form",
+     "front_hi": "रोस्टर रूप",
+     "back": "All elements listed inside braces, separated by commas; order does not matter and no element is repeated.",
+     "back_hi": "सभी अवयव धनु कोष्ठक में अल्पविराम से अलग करके; क्रम का महत्त्व नहीं, कोई अवयव दोहराया नहीं जाता।",
+     "example": "Letters of SCHOOL = {S, C, H, O, L}.",
+     "example_hi": "SCHOOL के अक्षर = {S, C, H, O, L}।"
+    },
+    {
+     "front": "Set-builder form",
+     "front_hi": "समुच्चय निर्माण रूप",
+     "back": "The set is described by the common property of its elements: {x : property of x}. \":\" means \"such that\".",
+     "back_hi": "अवयवों के सर्वनिष्ठ गुणधर्म से वर्णन: {x : x का गुणधर्म}। \":\" का अर्थ \"ऐसे कि\"।",
+     "example": "{x : x is a natural number and 3 < x < 10} = {4, 5, …, 9}.",
+     "example_hi": "{x : x एक प्राकृत संख्या है और 3 < x < 10} = {4, 5, …, 9}।"
+    },
+    {
+     "front": "Empty set φ",
+     "front_hi": "रिक्त समुच्चय φ",
+     "back": "A set with no element; also called null or void set; written φ or { }. Note φ ≠ {φ} and φ ≠ {0}.",
+     "back_hi": "जिस समुच्चय में कोई अवयव नहीं; शून्य समुच्चय भी कहते हैं; φ या { }। ध्यान दें φ ≠ {φ}, φ ≠ {0}।",
+     "example": "{x : x is a natural number and 1 < x < 2} = φ.",
+     "example_hi": "{x : x एक प्राकृत संख्या है और 1 < x < 2} = φ।"
+    },
+    {
+     "front": "Finite and infinite set",
+     "front_hi": "परिमित और अपरिमित समुच्चय",
+     "back": "Finite: empty or a definite number of elements, n(S). Infinite: not finite.",
+     "back_hi": "परिमित: रिक्त या अवयवों की निश्चित संख्या, n(S)। अपरिमित: जो परिमित न हो।",
+     "example": "Days of the week – finite; N = {1, 2, 3, …} – infinite.",
+     "example_hi": "सप्ताह के दिन – परिमित; N = {1, 2, 3, …} – अपरिमित।"
+    },
+    {
+     "front": "Equal sets",
+     "front_hi": "समान समुच्चय",
+     "back": "A = B when both have exactly the same elements.",
+     "back_hi": "A = B जब दोनों में तथ्यतः वही अवयव हों।",
+     "example": "Letters of ALLOY = letters of LOYAL = {A, L, O, Y}.",
+     "example_hi": "ALLOY के अक्षर = LOYAL के अक्षर = {A, L, O, Y}।"
+    },
+    {
+     "front": "Subset ⊂",
+     "front_hi": "उपसमुच्चय ⊂",
+     "back": "A ⊂ B if every element of A is in B. φ ⊂ every set; A ⊂ A; a set with n elements has 2ⁿ subsets.",
+     "back_hi": "A ⊂ B यदि A का हर अवयव B में है। φ हर समुच्चय का उपसमुच्चय; A ⊂ A; n अवयवों वाले समुच्चय के 2ⁿ उपसमुच्चय।",
+     "example": "{1, 2, 3} has 2³ = 8 subsets.",
+     "example_hi": "{1, 2, 3} के 2³ = 8 उपसमुच्चय।"
+    },
+    {
+     "front": "Proper subset and superset",
+     "front_hi": "उचित उपसमुच्चय और अधिसमुच्चय",
+     "back": "If A ⊂ B and A ≠ B, A is a proper subset of B and B is a superset of A.",
+     "back_hi": "यदि A ⊂ B और A ≠ B, तो A, B का उचित उपसमुच्चय और B, A का अधिसमुच्चय है।",
+     "example": "{1, 2, 3} is a proper subset of {1, 2, 3, 4}.",
+     "example_hi": "{1, 2, 3}, {1, 2, 3, 4} का उचित उपसमुच्चय है।"
+    },
+    {
+     "front": "Intervals",
+     "front_hi": "अंतराल",
+     "back": "(a, b) open: a < x < b; [a, b] closed: a ≤ x ≤ b; [a, b) and (a, b] half-open. Length = b – a.",
+     "back_hi": "(a, b) विवृत: a < x < b; [a, b] संवृत: a ≤ x ≤ b; [a, b) और (a, b] अर्ध-खुले। लंबाई = b – a।",
+     "example": "{x : –4 < x ≤ 6} = (–4, 6].",
+     "example_hi": "{x : –4 < x ≤ 6} = (–4, 6]।"
+    },
+    {
+     "front": "Universal set U",
+     "front_hi": "सार्वत्रिक समुच्चय U",
+     "back": "The basic set of a context; all sets under discussion are its subsets. Drawn as a rectangle in a Venn diagram.",
+     "back_hi": "किसी संदर्भ का आधारभूत समुच्चय; चर्चा के सभी समुच्चय इसके उपसमुच्चय। वेन आरेख में आयत।",
+     "example": "For triangles of different kinds, U = all triangles in the plane.",
+     "example_hi": "भिन्न प्रकार के त्रिभुजों के लिए U = समतल के सभी त्रिभुज।"
+    },
+    {
+     "front": "Union and intersection",
+     "front_hi": "सम्मिलन और सर्वनिष्ठ",
+     "back": "A ∪ B = elements in A or B (or both); A ∩ B = elements in both. A ∩ B = φ ⇒ disjoint sets.",
+     "back_hi": "A ∪ B = A में या B में (या दोनों में); A ∩ B = दोनों में उभयनिष्ठ। A ∩ B = φ ⇒ असंयुक्त समुच्चय।",
+     "example": "{2, 4, 6, 8} ∪ {6, 8, 10} = {2, 4, 6, 8, 10}; ∩ = {6, 8}.",
+     "example_hi": "{2, 4, 6, 8} ∪ {6, 8, 10} = {2, 4, 6, 8, 10}; ∩ = {6, 8}।"
+    },
+    {
+     "front": "Difference A – B",
+     "front_hi": "अंतर A – B",
+     "back": "Elements of A that are not in B: {x : x ∈ A and x ∉ B}. In general A – B ≠ B – A.",
+     "back_hi": "A के वे अवयव जो B में नहीं: {x : x ∈ A और x ∉ B}। सामान्यतः A – B ≠ B – A।",
+     "example": "{1, 2, 3, 4, 5, 6} – {2, 4, 6, 8} = {1, 3, 5}.",
+     "example_hi": "{1, 2, 3, 4, 5, 6} – {2, 4, 6, 8} = {1, 3, 5}।"
+    },
+    {
+     "front": "Complement and De Morgan",
+     "front_hi": "पूरक और डी मॉर्गन",
+     "back": "A′ = U – A. De Morgan: (A ∪ B)′ = A′ ∩ B′ and (A ∩ B)′ = A′ ∪ B′. Also (A′)′ = A, A ∪ A′ = U, A ∩ A′ = φ.",
+     "back_hi": "A′ = U – A। डी मॉर्गन: (A ∪ B)′ = A′ ∩ B′ और (A ∩ B)′ = A′ ∪ B′। साथ ही (A′)′ = A, A ∪ A′ = U, A ∩ A′ = φ।",
+     "example": "U = {1, …, 10}, A = odd numbers ⇒ A′ = {2, 4, 6, 8, 10}.",
+     "example_hi": "U = {1, …, 10}, A = विषम संख्याएँ ⇒ A′ = {2, 4, 6, 8, 10}।"
+    }
+   ]
+  },
+  {
+   "id": "g11-physics-ch1",
+   "class": 11,
+   "subject": "g11-physics",
+   "chapter": 1,
+   "title": "Physics · Chapter 1 Units and Measurement",
+   "title_hi": "भौतिकी · अध्याय 1 मात्रक एवं मापन",
+   "cards": [
+    {
+     "front": "Measurement",
+     "front_hi": "मापन",
+     "back": "Comparing a physical quantity with an internationally accepted reference standard called a unit; result = number × unit.",
+     "back_hi": "किसी भौतिक राशि की तुलना एक अंतर्राष्ट्रीय मान्य संदर्भ-मानक (मात्रक) से करना; परिणाम = संख्या × मात्रक।",
+     "example": "Room length = 5.2 m.",
+     "example_hi": "कमरे की लंबाई = 5.2 m।"
+    },
+    {
+     "front": "Base and derived units",
+     "front_hi": "मूल और व्युत्पन्न मात्रक",
+     "back": "Base units belong to the 7 chosen base quantities; all other units (derived units) are combinations of them.",
+     "back_hi": "मूल मात्रक 7 चुनी हुई मूल राशियों के हैं; बाकी सभी मात्रक (व्युत्पन्न) इन्हीं के संयोजन हैं।",
+     "example": "newton = kg m s⁻²",
+     "example_hi": "न्यूटन = kg m s⁻²"
+    },
+    {
+     "front": "SI base units",
+     "front_hi": "SI मूल मात्रक",
+     "back": "metre (m), kilogram (kg), second (s), ampere (A), kelvin (K), mole (mol), candela (cd); revised in November 2018.",
+     "back_hi": "मीटर (m), किलोग्राम (kg), सेकंड (s), ऐम्पियर (A), केल्विन (K), मोल (mol), कैंडेला (cd); नवंबर 2018 में संशोधित।",
+     "example": "The kilogram is now fixed by the Planck constant.",
+     "example_hi": "किलोग्राम अब प्लांक स्थिरांक से परिभाषित है।"
+    },
+    {
+     "front": "Radian and steradian",
+     "front_hi": "रेडियन और स्टेरेडियन",
+     "back": "Units of plane angle (dθ = ds/r) and solid angle (dΩ = dA/r²); both are dimensionless.",
+     "back_hi": "समतलीय कोण (dθ = ds/r) और घन कोण (dΩ = dA/r²) के मात्रक; दोनों विमाहीन।",
+     "example": "A full sphere = 4π sr.",
+     "example_hi": "पूरा गोला = 4π sr।"
+    },
+    {
+     "front": "Significant figures",
+     "front_hi": "सार्थक अंक",
+     "back": "All reliably known digits plus the first uncertain digit of a measurement.",
+     "back_hi": "किसी मापन के सभी विश्वसनीय अंक + पहला अनिश्चित अंक।",
+     "example": "1.62 s → 3 significant figures.",
+     "example_hi": "1.62 s → 3 सार्थक अंक।"
+    },
+    {
+     "front": "Zeros as significant figures",
+     "front_hi": "शून्य कब सार्थक",
+     "back": "Zeros between digits: yes. Leading zeros: no. Trailing zeros: yes only with a decimal point.",
+     "back_hi": "अंकों के बीच के शून्य: हाँ। आरंभ के शून्य: नहीं। अंत के शून्य: केवल दशमलव होने पर।",
+     "example": "0.06900 → 4; 123000 → 3.",
+     "example_hi": "0.06900 → 4; 123000 → 3।"
+    },
+    {
+     "front": "Scientific notation",
+     "front_hi": "वैज्ञानिक संकेत",
+     "back": "Writing a number as a × 10ᵇ with 1 ≤ a < 10; all digits of a are significant, the power is not counted.",
+     "back_hi": "संख्या को a × 10ᵇ (1 ≤ a < 10) लिखना; a के सभी अंक सार्थक, घात नहीं गिनी जाती।",
+     "example": "4.700 m = 4.700 × 10³ mm",
+     "example_hi": "4.700 m = 4.700 × 10³ mm"
+    },
+    {
+     "front": "Order of magnitude",
+     "front_hi": "परिमाण की कोटि",
+     "back": "The power of 10 after rounding a (in a × 10ᵇ) to 1 if a ≤ 5, or to 10 if 5 < a ≤ 10.",
+     "back_hi": "a × 10ᵇ में a ≤ 5 हो तो 1, 5 < a ≤ 10 हो तो 10 तक पूर्णांकित करने के बाद 10 की घात।",
+     "example": "Earth 1.28 × 10⁷ m → 10⁷ m.",
+     "example_hi": "पृथ्वी 1.28 × 10⁷ m → 10⁷ m।"
+    },
+    {
+     "front": "Rules for calculations",
+     "front_hi": "परिकलन के नियम",
+     "back": "× and ÷: keep the fewest significant figures. + and −: keep the fewest decimal places.",
+     "back_hi": "× और ÷: सबसे कम सार्थक अंक। + और −: सबसे कम दशमलव स्थान।",
+     "example": "436.32 + 227.2 + 0.301 = 663.8 g",
+     "example_hi": "436.32 + 227.2 + 0.301 = 663.8 g"
+    },
+    {
+     "front": "Rounding off a 5",
+     "front_hi": "5 का पूर्णांकन",
+     "back": "If the digit dropped is 5: leave an even preceding digit unchanged; raise an odd one by 1.",
+     "back_hi": "हटाया जाने वाला अंक 5 हो: पिछला अंक सम हो तो न बदलें; विषम हो तो 1 जोड़ें।",
+     "example": "2.745 → 2.74; 2.735 → 2.74",
+     "example_hi": "2.745 → 2.74; 2.735 → 2.74"
+    },
+    {
+     "front": "Dimensions",
+     "front_hi": "विमाएँ",
+     "back": "The powers to which the base quantities [M], [L], [T]… are raised to represent a physical quantity.",
+     "back_hi": "वे घातें जिन पर मूल राशियों [M], [L], [T]… को चढ़ाकर कोई भौतिक राशि व्यक्त होती है।",
+     "example": "Force: [M L T⁻²]",
+     "example_hi": "बल: [M L T⁻²]"
+    },
+    {
+     "front": "Dimensional formula",
+     "front_hi": "विमीय सूत्र",
+     "back": "The expression showing which base quantities, with which powers, make up a quantity.",
+     "back_hi": "वह व्यंजक जो बताता है कि किसी राशि में कौन-सी मूल राशियाँ किन घातों के साथ हैं।",
+     "example": "Pressure: [M L⁻¹ T⁻²]",
+     "example_hi": "दाब: [M L⁻¹ T⁻²]"
+    },
+    {
+     "front": "Principle of homogeneity",
+     "front_hi": "समांगता का सिद्धांत",
+     "back": "Every term of a correct physical equation has the same dimensions; only like quantities can be added or compared.",
+     "back_hi": "सही भौतिक समीकरण के हर पद की विमाएँ समान होती हैं; केवल समान राशियाँ जोड़ी या तुलना की जा सकती हैं।",
+     "example": "x = x₀ + v₀t + ½at² – every term is [L].",
+     "example_hi": "x = x₀ + v₀t + ½at² – हर पद [L]।"
+    },
+    {
+     "front": "Uses and limits of dimensional analysis",
+     "front_hi": "विमीय विश्लेषण: उपयोग और सीमाएँ",
+     "back": "Uses: check equations, convert units, deduce relations. Limits: cannot find constants like 2π or tell work from torque.",
+     "back_hi": "उपयोग: समीकरण जाँचना, मात्रक बदलना, संबंध निकालना। सीमाएँ: 2π जैसे स्थिरांक नहीं निकाल सकता, कार्य और बल-आघूर्ण में अंतर नहीं कर सकता।",
+     "example": "T = k√(l/g); 1 J = 10⁷ erg.",
+     "example_hi": "T = k√(l/g); 1 J = 10⁷ अर्ग।"
+    }
+   ]
+  },
   {
    "id": "g11-chemistry-ch1",
    "class": 11,
