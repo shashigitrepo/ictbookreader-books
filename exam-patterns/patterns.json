@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "patterns": [
   {
    "subject": "g10-science",
@@ -238,6 +238,91 @@
        "type": "case_based",
        "marks": 4,
        "count": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "g12-physics",
+   "title": "Physics",
+   "title_hi": "भौतिकी",
+   "marks": 70,
+   "minutes": 180,
+   "session": "2026-27",
+   "instructions": [
+    "This question paper has 33 questions in five sections A–E. All questions are compulsory.",
+    "Section A: 12 MCQs and 4 assertion–reason questions of 1 mark each. Section B: 5 questions of 2 marks. Section C: 7 questions of 3 marks. Section D: 2 case studies of 4 marks. Section E: 3 questions of 5 marks.",
+    "There is an internal choice in 2 questions of Section B, 1 question of Section C and all 3 questions of Section E.",
+    "Use of calculators is not allowed. Use c = 3 × 10⁸ m/s, e = 1.6 × 10⁻¹⁹ C, h = 6.63 × 10⁻³⁴ J s, µ₀ = 4π × 10⁻⁷ T m A⁻¹, ε₀ = 8.854 × 10⁻¹² C² N⁻¹ m⁻², mₑ = 9.1 × 10⁻³¹ kg where needed."
+   ],
+   "instructions_hi": [
+    "इस प्रश्न पत्र में पाँच खंडों क–ङ में 33 प्रश्न हैं। सभी प्रश्न अनिवार्य हैं।",
+    "खंड क: 1-1 अंक के 12 बहुविकल्पीय और 4 अभिकथन–कारण प्रश्न। खंड ख: 2-2 अंक के 5 प्रश्न। खंड ग: 3-3 अंक के 7 प्रश्न। खंड घ: 4-4 अंक के 2 प्रकरण अध्ययन। खंड ङ: 5-5 अंक के 3 प्रश्न।",
+    "खंड ख के 2 प्रश्नों, खंड ग के 1 प्रश्न और खंड ङ के तीनों प्रश्नों में आंतरिक विकल्प है।",
+    "कैलकुलेटर का प्रयोग वर्जित है। आवश्यकता होने पर c = 3 × 10⁸ m/s, e = 1.6 × 10⁻¹⁹ C, h = 6.63 × 10⁻³⁴ J s, µ₀ = 4π × 10⁻⁷ T m A⁻¹, ε₀ = 8.854 × 10⁻¹² C² N⁻¹ m⁻², mₑ = 9.1 × 10⁻³¹ kg लें।"
+   ],
+   "sections": [
+    {
+     "name": "Section A",
+     "name_hi": "खंड क",
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 12
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 4
+      }
+     ]
+    },
+    {
+     "name": "Section B",
+     "name_hi": "खंड ख",
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 5,
+       "choice": 2
+      }
+     ]
+    },
+    {
+     "name": "Section C",
+     "name_hi": "खंड ग",
+     "items": [
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 7,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section D",
+     "name_hi": "खंड घ",
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 4,
+       "count": 2
+      }
+     ]
+    },
+    {
+     "name": "Section E",
+     "name_hi": "खंड ङ",
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 3,
+       "choice": 3
       }
      ]
     }
