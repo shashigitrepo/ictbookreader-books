@@ -1125,6 +1125,50 @@
       ]
     },
     {
+      "id": "g11-mathematics-notes",
+      "gradeId": "g11",
+      "subjectId": "g11-mathematics",
+      "title": "Mathematics – Chapter Notes",
+      "order": 100,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g11-mathematics-notes-01",
+          "title": "Sets",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-11/mathematics/01-sets.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "g11-mathematics-notes-hindi-medium",
+      "gradeId": "g11",
+      "subjectId": "g11-mathematics",
+      "title": "गणित – अध्याय नोट्स",
+      "order": 101,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g11-mathematics-notes-hindi-medium-01",
+          "title": "समुच्चय",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-11/mathematics/hindi-medium/01-sets.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
       "id": "g11-physics-notes",
       "gradeId": "g11",
       "subjectId": "g11-physics",
@@ -1352,6 +1396,48 @@
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-11-chemistry-hindi/01-some-basic-concepts-of-chemistry.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "teacher-resources-chapter-worksheets-class-11-mathematics",
+      "gradeId": "teacher-resources",
+      "subjectId": "teacher-resources-chapter-worksheets",
+      "title": "Class 11 Mathematics – Worksheets",
+      "order": 11,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "chapters": [
+        {
+          "id": "teacher-resources-chapter-worksheets-class-11-mathematics-01",
+          "title": "Ch 1 Sets",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-11-mathematics/01-sets.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "teacher-resources-chapter-worksheets-class-11-mathematics-hindi",
+      "gradeId": "teacher-resources",
+      "subjectId": "teacher-resources-chapter-worksheets",
+      "title": "कक्षा 11 गणित – कार्यपत्रक",
+      "order": 12,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "chapters": [
+        {
+          "id": "teacher-resources-chapter-worksheets-class-11-mathematics-hindi-01",
+          "title": "अध्याय 1 समुच्चय",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-11-mathematics-hindi/01-sets.pdf"
           },
           "number": 1
         }
@@ -7337,6 +7423,50 @@
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-11/chemistry/hindi-medium/01-some-basic-concepts-of-chemistry.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "g11-mathematics-solutions",
+      "gradeId": "g11",
+      "subjectId": "g11-mathematics",
+      "title": "Mathematics – NCERT Solutions",
+      "order": 52,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g11-mathematics-solutions-01",
+          "title": "Sets",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-11/mathematics/01-sets.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "g11-mathematics-solutions-hindi-medium",
+      "gradeId": "g11",
+      "subjectId": "g11-mathematics",
+      "title": "गणित – NCERT समाधान",
+      "order": 53,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g11-mathematics-solutions-hindi-medium-01",
+          "title": "समुच्चय",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-11/mathematics/hindi-medium/01-sets.pdf"
           },
           "number": 1
         }
