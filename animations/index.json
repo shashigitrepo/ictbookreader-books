@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "base": "",
   "files": {
     "player.js": 3,
@@ -9,7 +9,21 @@
     "heart-circulation.html": 1,
     "excretory-system.html": 1,
     "reflex-arc.html": 1,
-    "chemical-reactions.html": 1
+    "chemical-reactions.html": 1,
+    "neutralisation-ph.html": 1,
+    "ionic-bond.html": 1,
+    "photosynthesis.html": 1,
+    "brain-hormones.html": 1,
+    "neuron-synapse.html": 1,
+    "reproduction.html": 1,
+    "mendel-cross.html": 1,
+    "lens-images.html": 1,
+    "mirror-images.html": 1,
+    "human-eye.html": 1,
+    "prism-sky.html": 1,
+    "series-parallel.html": 1,
+    "magnetic-effects.html": 1,
+    "food-chain-ozone.html": 1
   },
   "items": [
     {
@@ -131,6 +145,286 @@
         "#1B4FC4"
       ],
       "icon": "atom"
+    },
+    {
+      "id": "neutralisation-ph",
+      "grade": 10,
+      "subject": "science",
+      "chapter": 2,
+      "chapter_title": "Ch 2 Acids, Bases and Salts",
+      "chapter_title_hi": "अध्याय 2 अम्ल, क्षारक एवं लवण",
+      "title": "Neutralisation and the pH scale",
+      "title_hi": "उदासीनीकरण और pH स्केल",
+      "summary": "H⁺ meets OH⁻ to make water; pH 0–14 with everyday examples.",
+      "summary_hi": "H⁺ और OH⁻ मिलकर जल बनाते हैं; pH 0–14 और दैनिक जीवन के उदाहरण।",
+      "file": "neutralisation-ph.html",
+      "colors": [
+        "#6A1B9A",
+        "#BA68C8"
+      ],
+      "icon": "chemistry",
+      "order": 7,
+      "new": true
+    },
+    {
+      "id": "ionic-bond",
+      "grade": 10,
+      "subject": "science",
+      "chapter": 3,
+      "chapter_title": "Ch 3 Metals and Non-metals",
+      "chapter_title_hi": "अध्याय 3 धातु एवं अधातु",
+      "title": "How ionic bonds form",
+      "title_hi": "आयनिक यौगिकों का निर्माण",
+      "summary": "Electrons jump from metal to non-metal: NaCl and MgCl₂.",
+      "summary_hi": "धातु से अधातु में इलेक्ट्रॉन का स्थानांतरण: NaCl और MgCl₂।",
+      "file": "ionic-bond.html",
+      "colors": [
+        "#1565C0",
+        "#64B5F6"
+      ],
+      "icon": "atom",
+      "order": 8,
+      "new": true
+    },
+    {
+      "id": "photosynthesis",
+      "grade": 10,
+      "subject": "science",
+      "chapter": 5,
+      "chapter_title": "Ch 5 Life Processes",
+      "chapter_title_hi": "अध्याय 5 जैव प्रक्रम",
+      "title": "Photosynthesis and stomata",
+      "title_hi": "प्रकाश संश्लेषण और रंध्र",
+      "summary": "Light, chlorophyll, CO₂ and water make glucose; stomata open and close.",
+      "summary_hi": "प्रकाश, क्लोरोफिल, CO₂ और जल से ग्लूकोज़; रंध्र का खुलना-बंद होना।",
+      "file": "photosynthesis.html",
+      "colors": [
+        "#2E7D32",
+        "#81C784"
+      ],
+      "icon": "leaf",
+      "order": 9,
+      "new": true
+    },
+    {
+      "id": "brain-hormones",
+      "grade": 10,
+      "subject": "science",
+      "chapter": 6,
+      "chapter_title": "Ch 6 Control and Coordination",
+      "chapter_title_hi": "अध्याय 6 नियंत्रण एवं समन्वय",
+      "title": "Brain and hormones",
+      "title_hi": "मस्तिष्क और हॉर्मोन",
+      "summary": "Parts of the brain, endocrine glands and how hormones work.",
+      "summary_hi": "मस्तिष्क के भाग, अंतःस्रावी ग्रंथियाँ और हॉर्मोन का कार्य।",
+      "file": "brain-hormones.html",
+      "colors": [
+        "#6A1B9A",
+        "#CE93D8"
+      ],
+      "icon": "brain",
+      "order": 10,
+      "new": true
+    },
+    {
+      "id": "neuron-synapse",
+      "grade": 10,
+      "subject": "science",
+      "chapter": 6,
+      "chapter_title": "Ch 6 Control and Coordination",
+      "chapter_title_hi": "अध्याय 6 नियंत्रण एवं समन्वय",
+      "title": "Neuron and synapse",
+      "title_hi": "तंत्रिका कोशिका और सिनेप्स",
+      "summary": "An impulse runs along a neuron and crosses the synapse as chemicals.",
+      "summary_hi": "आवेग न्यूरॉन में चलता है और रसायन बनकर सिनेप्स पार करता है।",
+      "file": "neuron-synapse.html",
+      "colors": [
+        "#E65100",
+        "#FFB74D"
+      ],
+      "icon": "nerve",
+      "order": 11,
+      "new": true
+    },
+    {
+      "id": "reproduction",
+      "grade": 10,
+      "subject": "science",
+      "chapter": 7,
+      "chapter_title": "Ch 7 How do Organisms Reproduce?",
+      "chapter_title_hi": "अध्याय 7 जीव जनन कैसे करते हैं",
+      "title": "Fission, budding and reproduction in flowers",
+      "title_hi": "विखंडन, मुकुलन और पुष्पों में जनन",
+      "summary": "Cells split, buds grow, pollen tubes reach the ovule.",
+      "summary_hi": "कोशिका विभाजन, मुकुल वृद्धि, पराग नली बीजांड तक।",
+      "file": "reproduction.html",
+      "colors": [
+        "#AD1457",
+        "#F48FB1"
+      ],
+      "icon": "plant",
+      "order": 12,
+      "new": true
+    },
+    {
+      "id": "mendel-cross",
+      "grade": 10,
+      "subject": "science",
+      "chapter": 8,
+      "chapter_title": "Ch 8 Heredity",
+      "chapter_title_hi": "अध्याय 8 आनुवंशिकता",
+      "title": "Mendel's tall × short cross and sex determination",
+      "title_hi": "मेंडल का लंबा × बौना संकरण और लिंग निर्धारण",
+      "summary": "Gametes meet in the checkerboard: 3 tall : 1 short; XX and XY.",
+      "summary_hi": "युग्मकों का संयोजन: 3 लंबे : 1 बौना; XX और XY।",
+      "file": "mendel-cross.html",
+      "colors": [
+        "#2E7D32",
+        "#81C784"
+      ],
+      "icon": "leaf",
+      "order": 13,
+      "new": true
+    },
+    {
+      "id": "lens-images",
+      "grade": 10,
+      "subject": "science",
+      "chapter": 9,
+      "chapter_title": "Ch 9 Light – Reflection and Refraction",
+      "chapter_title_hi": "अध्याय 9 प्रकाश – परावर्तन तथा अपवर्तन",
+      "title": "Images formed by lenses",
+      "title_hi": "लेंसों द्वारा प्रतिबिंब बनना",
+      "summary": "Ray rules and images for six object positions; concave lens.",
+      "summary_hi": "किरणों के नियम, बिंब की छह स्थितियों में प्रतिबिंब; अवतल लेंस।",
+      "file": "lens-images.html",
+      "colors": [
+        "#1565C0",
+        "#64B5F6"
+      ],
+      "icon": "light",
+      "order": 14,
+      "new": true
+    },
+    {
+      "id": "mirror-images",
+      "grade": 10,
+      "subject": "science",
+      "chapter": 9,
+      "chapter_title": "Ch 9 Light – Reflection and Refraction",
+      "chapter_title_hi": "अध्याय 9 प्रकाश – परावर्तन तथा अपवर्तन",
+      "title": "Images formed by spherical mirrors",
+      "title_hi": "गोलीय दर्पणों द्वारा प्रतिबिंब बनना",
+      "summary": "Ray rules and images for six object positions; convex mirror.",
+      "summary_hi": "किरणों के नियम, बिंब की छह स्थितियों में प्रतिबिंब; उत्तल दर्पण।",
+      "file": "mirror-images.html",
+      "colors": [
+        "#E65100",
+        "#FFB74D"
+      ],
+      "icon": "light",
+      "order": 15,
+      "new": true
+    },
+    {
+      "id": "human-eye",
+      "grade": 10,
+      "subject": "science",
+      "chapter": 10,
+      "chapter_title": "Ch 10 The Human Eye and the Colourful World",
+      "chapter_title_hi": "अध्याय 10 मानव नेत्र तथा रंग-बिरंगा संसार",
+      "title": "The human eye and its defects",
+      "title_hi": "मानव नेत्र और दृष्टि दोष",
+      "summary": "Parts of the eye, accommodation, myopia and hypermetropia",
+      "summary_hi": "नेत्र के भाग, समंजन, निकट-दृष्टि और दीर्घ-दृष्टि दोष",
+      "file": "human-eye.html",
+      "colors": [
+        "#0277BD",
+        "#4FC3F7"
+      ],
+      "icon": "eye",
+      "order": 16,
+      "new": true
+    },
+    {
+      "id": "prism-sky",
+      "grade": 10,
+      "subject": "science",
+      "chapter": 10,
+      "chapter_title": "Ch 10 The Human Eye and the Colourful World",
+      "chapter_title_hi": "अध्याय 10 मानव नेत्र तथा रंग-बिरंगा संसार",
+      "title": "Prism, rainbow and the blue sky",
+      "title_hi": "प्रिज़्म, इंद्रधनुष और नीला आकाश",
+      "summary": "Prism, VIBGYOR, rainbow, twinkling stars and the blue sky",
+      "summary_hi": "प्रिज़्म, VIBGYOR, इंद्रधनुष, टिमटिमाते तारे और नीला आकाश",
+      "file": "prism-sky.html",
+      "colors": [
+        "#6A1B9A",
+        "#F9A825"
+      ],
+      "icon": "light",
+      "order": 17,
+      "new": true
+    },
+    {
+      "id": "series-parallel",
+      "grade": 10,
+      "subject": "science",
+      "chapter": 11,
+      "chapter_title": "Ch 11 Electricity",
+      "chapter_title_hi": "अध्याय 11 विद्युत",
+      "title": "Current, Ohm's law, series and parallel",
+      "title_hi": "विद्युत धारा, ओम का नियम, श्रेणीक्रम और पार्श्वक्रम",
+      "summary": "Charges flowing, V = IR, resistors in series and parallel.",
+      "summary_hi": "आवेश का प्रवाह, V = IR, श्रेणीक्रम और पार्श्वक्रम में प्रतिरोधक।",
+      "file": "series-parallel.html",
+      "colors": [
+        "#E65100",
+        "#FFB74D"
+      ],
+      "icon": "electricity",
+      "order": 18,
+      "new": true
+    },
+    {
+      "id": "magnetic-effects",
+      "grade": 10,
+      "subject": "science",
+      "chapter": 12,
+      "chapter_title": "Ch 12 Magnetic Effects of Electric Current",
+      "chapter_title_hi": "अध्याय 12 विद्युत धारा के चुंबकीय प्रभाव",
+      "title": "Magnetic field lines and Fleming's rule",
+      "title_hi": "चुंबकीय क्षेत्र रेखाएँ और फ्लेमिंग का नियम",
+      "summary": "Field of magnets, wires, loops and solenoids; force on a rod.",
+      "summary_hi": "चुंबक, तार, पाश व परिनालिका का क्षेत्र; छड़ पर बल।",
+      "file": "magnetic-effects.html",
+      "colors": [
+        "#283593",
+        "#7986CB"
+      ],
+      "icon": "magnet",
+      "order": 19,
+      "new": true
+    },
+    {
+      "id": "food-chain-ozone",
+      "grade": 10,
+      "subject": "science",
+      "chapter": 13,
+      "chapter_title": "Ch 13 Our Environment",
+      "chapter_title_hi": "अध्याय 13 हमारा पर्यावरण",
+      "title": "Food chains, energy flow and ozone",
+      "title_hi": "आहार श्रृंखला, ऊर्जा प्रवाह और ओज़ोन",
+      "summary": "Trophic levels, the 10 % law, magnification and the ozone layer.",
+      "summary_hi": "पोषी स्तर, 10 % का नियम, जैव-आवर्धन और ओज़ोन परत।",
+      "file": "food-chain-ozone.html",
+      "colors": [
+        "#2E7D32",
+        "#81C784"
+      ],
+      "icon": "leaf",
+      "order": 20,
+      "new": true
     }
   ]
 }
