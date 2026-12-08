@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "base": "",
   "files": {
     "player.js": 3,
@@ -23,7 +23,9 @@
     "prism-sky.html": 1,
     "series-parallel.html": 1,
     "magnetic-effects.html": 1,
-    "food-chain-ozone.html": 1
+    "food-chain-ozone.html": 1,
+    "daniell-electrolysis.html": 1,
+    "sn1-sn2.html": 1
   },
   "items": [
     {
@@ -424,6 +426,46 @@
       ],
       "icon": "leaf",
       "order": 20,
+      "new": true
+    },
+    {
+      "id": "daniell-electrolysis",
+      "grade": 12,
+      "subject": "chemistry",
+      "chapter": 2,
+      "chapter_title": "Ch 2 Electrochemistry",
+      "chapter_title_hi": "अध्याय 2 वैद्युत रसायन",
+      "title": "Daniell cell and electrolysis",
+      "title_hi": "डेन्यल सेल और वैद्युतअपघटन",
+      "summary": "Electrons, salt bridge, 1.1 V – then current driving electrolysis.",
+      "summary_hi": "इलेक्ट्रॉन, लवण सेतु, 1.1 V – फिर धारा से वैद्युतअपघटन।",
+      "file": "daniell-electrolysis.html",
+      "colors": [
+        "#1565C0",
+        "#64B5F6"
+      ],
+      "icon": "electricity",
+      "order": 21,
+      "new": true
+    },
+    {
+      "id": "sn1-sn2",
+      "grade": 12,
+      "subject": "chemistry",
+      "chapter": 6,
+      "chapter_title": "Ch 6 Haloalkanes and Haloarenes",
+      "chapter_title_hi": "अध्याय 6 हैलोऐल्केन तथा हैलोऐरीन",
+      "title": "SN1 and SN2 reactions",
+      "title_hi": "SN1 और SN2 अभिक्रियाएँ",
+      "summary": "Back-side attack in one step vs carbocation in two steps.",
+      "summary_hi": "एक पद में पीछे से आक्रमण बनाम दो पदों में कार्बोकैटायन।",
+      "file": "sn1-sn2.html",
+      "colors": [
+        "#6A1B9A",
+        "#BA68C8"
+      ],
+      "icon": "chemistry",
+      "order": 22,
       "new": true
     }
   ]
