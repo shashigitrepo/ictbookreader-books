@@ -24,6 +24,10 @@ OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "cbse
 UA = {"User-Agent": "Mozilla/5.0 (Padhaku toppers list)"}
 
 
+# CBSE's own spelling slips, so subjects sort and search properly in the app.
+TYPOS = {r"^Poltical": "Political", r"^Chemistery": "Chemistry"}
+
+
 def clean(t):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t))).strip()
 
@@ -61,6 +65,8 @@ def main():
             continue
         cells = [clean(c) for c in re.findall(r"<td[^>]*>(.*?)</td>", row, re.S)]
         subject = cells[0] if cells else ""
+        for wrong, right in TYPOS.items():
+            subject = re.sub(wrong, right, subject, flags=re.I)
         if not subject:
             continue
         url = BASE + urllib.parse.quote(rel, safe="/:_-.&")
