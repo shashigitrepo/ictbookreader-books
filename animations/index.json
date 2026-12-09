@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 10,
   "base": "",
   "files": {
     "player.js": 3,
@@ -57,7 +57,14 @@
     "particles-states.html": 1,
     "dissolving-solutions.html": 1,
     "mirrors-lenses-8.html": 1,
-    "food-chain-energy.html": 1
+    "food-chain-energy.html": 1,
+    "electric-circuit-7.html": 1,
+    "heat-transfer.html": 1,
+    "digestion-7.html": 1,
+    "breathing-animals.html": 1,
+    "photosynthesis-transport-7.html": 1,
+    "reflection-shadows.html": 1,
+    "eclipses.html": 1
   },
   "items": [
     {
@@ -1138,6 +1145,146 @@
       ],
       "icon": "leaf",
       "order": 54,
+      "new": true
+    },
+    {
+      "id": "electric-circuit-7",
+      "grade": 7,
+      "subject": "science",
+      "chapter": 3,
+      "chapter_title": "Ch 3 Electricity: Circuits and their Components",
+      "chapter_title_hi": "अध्याय 3 विद्युत: परिपथ एवं उनके घटक",
+      "title": "Electric circuit, switch and battery",
+      "title_hi": "विद्युत परिपथ, स्विच और बैटरी",
+      "summary": "Cell terminals, a battery of cells, a closed path lighting a lamp, a switch, an LED, circuit symbols, a conductor tester and two lamps in one path.",
+      "summary_hi": "सेल के टर्मिनल, सेलों की बैटरी, बंद पथ में जलता लैंप, स्विच, एल.ई.डी., परिपथ के प्रतीक, चालक परीक्षण-यंत्र और एक पथ में दो लैंप।",
+      "file": "electric-circuit-7.html",
+      "colors": [
+        "#F9A825",
+        "#B87333"
+      ],
+      "icon": "electricity",
+      "order": 55,
+      "new": true
+    },
+    {
+      "id": "heat-transfer",
+      "grade": 7,
+      "subject": "science",
+      "chapter": 7,
+      "chapter_title": "Ch 7 Heat Transfer in Nature",
+      "chapter_title_hi": "अध्याय 7 प्रकृति में ऊष्मा का स्थानांतरण",
+      "title": "Conduction, convection, radiation and breezes",
+      "title_hi": "चालन, संवहन, विकिरण और समीर",
+      "summary": "Pins falling from a heated metal strip, good and poor conductors, rising hot air and water, sea and land breeze, the Sun's radiation and a pan of water heating.",
+      "summary_hi": "गरम धातु-पट्टी से गिरती पिनें, सुचालक और कुचालक, ऊपर उठती गरम वायु और जल, समुद्र समीर और स्थल समीर, सूर्य का विकिरण और गरम होता जल।",
+      "file": "heat-transfer.html",
+      "colors": [
+        "#FF7043",
+        "#29B6F6"
+      ],
+      "icon": "sun",
+      "order": 56,
+      "new": true
+    },
+    {
+      "id": "digestion-7",
+      "grade": 7,
+      "subject": "science",
+      "chapter": 9,
+      "chapter_title": "Ch 9 Life Processes in Animals",
+      "chapter_title_hi": "अध्याय 9 जंतुओं में जैव प्रक्रम",
+      "title": "Journey of food: digestion in humans",
+      "title_hi": "भोजन की यात्रा: मानव में पाचन",
+      "summary": "Chewing and saliva, the iodine test on chewed rice, the food pipe's wave, the stomach, the stretched-out canal, bile and pancreatic juice, absorption and the large intestine.",
+      "summary_hi": "चबाना और लार, चबाए चावल पर आयोडीन परीक्षण, भोजन नली की लहर, आमाशय, फैली हुई आहार नाल, पित्तरस और अग्न्याशयी रस, अवशोषण और बृहदांत्र।",
+      "file": "digestion-7.html",
+      "colors": [
+        "#EC407A",
+        "#FFB74D"
+      ],
+      "icon": "digestion",
+      "order": 57,
+      "new": true
+    },
+    {
+      "id": "breathing-animals",
+      "grade": 7,
+      "subject": "science",
+      "chapter": 9,
+      "chapter_title": "Ch 9 Life Processes in Animals",
+      "chapter_title_hi": "अध्याय 9 जंतुओं में जैव प्रक्रम",
+      "title": "Breathing in humans and animals",
+      "title_hi": "मानव और जंतुओं में श्वसन",
+      "summary": "The respiratory system, nose hair and mucus, the bottle-and-balloon model, inhaling and exhaling, the lime-water test, gas exchange in the alveoli, inhaled vs exhaled air, respiration, and breathing in fish, frogs and earthworms.",
+      "summary_hi": "श्वसन तंत्र, नाक के बाल और श्लेष्मा, बोतल-गुब्बारा मॉडल, अंतःश्वसन और उच्छ्वसन, चूने के पानी का परीक्षण, कूपिकाओं में गैसों का आदान-प्रदान, अंदर ली गई और बाहर छोड़ी गई वायु, श्वसन, तथा मछली, मेंढक और केंचुए में श्वसन।",
+      "file": "breathing-animals.html",
+      "colors": [
+        "#F48FB1",
+        "#42A5F5"
+      ],
+      "icon": "lungs",
+      "order": 58,
+      "new": true
+    },
+    {
+      "id": "photosynthesis-transport-7",
+      "grade": 7,
+      "subject": "science",
+      "chapter": 10,
+      "chapter_title": "Ch 10 Life Processes in Plants",
+      "chapter_title_hi": "अध्याय 10 पादपों में जैव प्रक्रम",
+      "title": "How plants make and move food",
+      "title_hi": "पादप भोजन कैसे बनाते और पहुँचाते हैं",
+      "summary": "Photosynthesis, starch test, xylem, phloem and respiration",
+      "summary_hi": "प्रकाश संश्लेषण, मंड परीक्षण, दारु, पोषवाह और श्वसन",
+      "file": "photosynthesis-transport-7.html",
+      "colors": [
+        "#2E7D32",
+        "#81C784"
+      ],
+      "icon": "leaf",
+      "order": 59,
+      "new": true
+    },
+    {
+      "id": "reflection-shadows",
+      "grade": 7,
+      "subject": "science",
+      "chapter": 11,
+      "chapter_title": "Ch 11 Light: Shadows and Reflections",
+      "chapter_title_hi": "अध्याय 11 प्रकाश: छाया एवं परावर्तन",
+      "title": "Shadows and reflection",
+      "title_hi": "छाया एवं परावर्तन",
+      "summary": "Straight-line light, shadows, mirrors, pinhole camera, periscope",
+      "summary_hi": "सीधी रेखा में प्रकाश, छाया, दर्पण, सूचीछिद्र कैमरा, परिदर्शी",
+      "file": "reflection-shadows.html",
+      "colors": [
+        "#F9A825",
+        "#FFE082"
+      ],
+      "icon": "light",
+      "order": 60,
+      "new": true
+    },
+    {
+      "id": "eclipses",
+      "grade": 7,
+      "subject": "science",
+      "chapter": 12,
+      "chapter_title": "Ch 12 Earth, Moon, and the Sun",
+      "chapter_title_hi": "अध्याय 12 पृथ्वी, चंद्रमा एवं सूर्य",
+      "title": "Solar and lunar eclipse",
+      "title_hi": "सूर्य-ग्रहण और चंद्र-ग्रहण",
+      "summary": "Apparent size, total and partial eclipses, safe viewing",
+      "summary_hi": "आभासी आमाप, पूर्ण और आंशिक ग्रहण, सुरक्षित रूप से देखना",
+      "file": "eclipses.html",
+      "colors": [
+        "#283593",
+        "#FFB300"
+      ],
+      "icon": "sun",
+      "order": 61,
       "new": true
     }
   ]
