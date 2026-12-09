@@ -1,0 +1,16 @@
+{
+  "title": "रसायन विज्ञान – NCERT समाधान",
+  "medium": "hi",
+  "chapters": {
+    "01-solutions.pdf": "विलयन",
+    "02-electrochemistry.pdf": "वैद्युत रसायन",
+    "03-chemical-kinetics.pdf": "रासायनिक बलगतिकी",
+    "04-the-d-and-f-block-elements.pdf": "d- एवं f-ब्लॉक के तत्व",
+    "05-coordination-compounds.pdf": "उपसहसंयोजन यौगिक",
+    "06-haloalkanes-and-haloarenes.pdf": "हैलोऐल्केन तथा हैलोऐरीन",
+    "07-alcohols-phenols-and-ethers.pdf": "ऐल्कोहॉल, फ़ीनॉल एवं ईथर",
+    "08-aldehydes-ketones-and-carboxylic-acids.pdf": "ऐल्डिहाइड, कीटोन एवं कार्बोक्सिलिक अम्ल",
+    "09-amines.pdf": "ऐमीन",
+    "10-biomolecules.pdf": "जैव-अणु"
+  }
+}
