@@ -7659,6 +7659,230 @@
       ]
     },
     {
+      "id": "g12-chemistry-solutions",
+      "gradeId": "g12",
+      "subjectId": "g12-chemistry",
+      "title": "Chemistry – NCERT Solutions",
+      "order": 50,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g12-chemistry-solutions-01",
+          "title": "Solutions",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/01-solutions.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g12-chemistry-solutions-02",
+          "title": "Electrochemistry",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/02-electrochemistry.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g12-chemistry-solutions-03",
+          "title": "Chemical Kinetics",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/03-chemical-kinetics.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g12-chemistry-solutions-04",
+          "title": "The d- and f-Block Elements",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/04-the-d-and-f-block-elements.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g12-chemistry-solutions-05",
+          "title": "Coordination Compounds",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/05-coordination-compounds.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g12-chemistry-solutions-06",
+          "title": "Haloalkanes and Haloarenes",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/06-haloalkanes-and-haloarenes.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g12-chemistry-solutions-07",
+          "title": "Alcohols, Phenols and Ethers",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/07-alcohols-phenols-and-ethers.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g12-chemistry-solutions-08",
+          "title": "Aldehydes, Ketones and Carboxylic Acids",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/08-aldehydes-ketones-and-carboxylic-acids.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g12-chemistry-solutions-09",
+          "title": "Amines",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/09-amines.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g12-chemistry-solutions-10",
+          "title": "Biomolecules",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/10-biomolecules.pdf"
+          },
+          "number": 10
+        }
+      ]
+    },
+    {
+      "id": "g12-chemistry-solutions-hindi-medium",
+      "gradeId": "g12",
+      "subjectId": "g12-chemistry",
+      "title": "रसायन विज्ञान – NCERT समाधान",
+      "order": 51,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g12-chemistry-solutions-hindi-medium-01",
+          "title": "विलयन",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/hindi-medium/01-solutions.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g12-chemistry-solutions-hindi-medium-02",
+          "title": "वैद्युत रसायन",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/hindi-medium/02-electrochemistry.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g12-chemistry-solutions-hindi-medium-03",
+          "title": "रासायनिक बलगतिकी",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/hindi-medium/03-chemical-kinetics.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g12-chemistry-solutions-hindi-medium-04",
+          "title": "d- एवं f-ब्लॉक के तत्व",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/hindi-medium/04-the-d-and-f-block-elements.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g12-chemistry-solutions-hindi-medium-05",
+          "title": "उपसहसंयोजन यौगिक",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/hindi-medium/05-coordination-compounds.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g12-chemistry-solutions-hindi-medium-06",
+          "title": "हैलोऐल्केन तथा हैलोऐरीन",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/hindi-medium/06-haloalkanes-and-haloarenes.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g12-chemistry-solutions-hindi-medium-07",
+          "title": "ऐल्कोहॉल, फ़ीनॉल एवं ईथर",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/hindi-medium/07-alcohols-phenols-and-ethers.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g12-chemistry-solutions-hindi-medium-08",
+          "title": "ऐल्डिहाइड, कीटोन एवं कार्बोक्सिलिक अम्ल",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/hindi-medium/08-aldehydes-ketones-and-carboxylic-acids.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g12-chemistry-solutions-hindi-medium-09",
+          "title": "ऐमीन",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/hindi-medium/09-amines.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g12-chemistry-solutions-hindi-medium-10",
+          "title": "जैव-अणु",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/hindi-medium/10-biomolecules.pdf"
+          },
+          "number": 10
+        }
+      ]
+    },
+    {
       "id": "g12-computer-science-solutions",
       "gradeId": "g12",
       "subjectId": "g12-computer-science",
@@ -7971,6 +8195,66 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/08-electromagnetic-waves.pdf"
           },
           "number": 8
+        },
+        {
+          "id": "g12-physics-solutions-09",
+          "title": "Ray Optics and Optical Instruments",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/09-ray-optics-and-optical-instruments.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g12-physics-solutions-10",
+          "title": "Wave Optics",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/10-wave-optics.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g12-physics-solutions-11",
+          "title": "Dual Nature of Radiation and Matter",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/11-dual-nature-of-radiation-and-matter.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g12-physics-solutions-12",
+          "title": "Atoms",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/12-atoms.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g12-physics-solutions-13",
+          "title": "Nuclei",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/13-nuclei.pdf"
+          },
+          "number": 13
+        },
+        {
+          "id": "g12-physics-solutions-14",
+          "title": "Semiconductor Electronics: Materials, Devices and Simple Circuits",
+          "order": 14,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/14-semiconductor-electronics-materials-devices-and-simple-circu.pdf"
+          },
+          "number": 14
         }
       ]
     },
@@ -8063,6 +8347,66 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/hindi-medium/08-electromagnetic-waves.pdf"
           },
           "number": 8
+        },
+        {
+          "id": "g12-physics-solutions-hindi-medium-09",
+          "title": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/hindi-medium/09-ray-optics-and-optical-instruments.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g12-physics-solutions-hindi-medium-10",
+          "title": "तरंग-प्रकाशिकी",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/hindi-medium/10-wave-optics.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g12-physics-solutions-hindi-medium-11",
+          "title": "विकिरण तथा द्रव्य की द्वैत प्रकृति",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/hindi-medium/11-dual-nature-of-radiation-and-matter.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g12-physics-solutions-hindi-medium-12",
+          "title": "परमाणु",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/hindi-medium/12-atoms.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g12-physics-solutions-hindi-medium-13",
+          "title": "नाभिक",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/hindi-medium/13-nuclei.pdf"
+          },
+          "number": 13
+        },
+        {
+          "id": "g12-physics-solutions-hindi-medium-14",
+          "title": "अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ",
+          "order": 14,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/hindi-medium/14-semiconductor-electronics-materials-devices-and-simple-circu.pdf"
+          },
+          "number": 14
         }
       ]
     },
