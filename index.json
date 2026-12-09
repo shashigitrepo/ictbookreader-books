@@ -3599,6 +3599,148 @@
       ]
     },
     {
+      "id": "g8-sanskrit-solutions-deepakam",
+      "gradeId": "g8",
+      "subjectId": "g8-sanskrit",
+      "title": "दीपकम् (संस्कृत) – NCERT समाधान",
+      "order": 51,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g8-sanskrit-solutions-deepakam-01",
+          "title": "संगच्छध्वं संवदध्वम्",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/sanskrit/deepakam/01-sangachchhadhvam-samvadadhvam.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g8-sanskrit-solutions-deepakam-02",
+          "title": "अल्पानामपि वस्तूनां संहतिः कार्यसाधिका",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/sanskrit/deepakam/02-alpanamapi-vastunam-samhatih.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g8-sanskrit-solutions-deepakam-03",
+          "title": "सुभाषितरसं पीत्वा जीवनं सफलं कुरु",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/sanskrit/deepakam/03-subhashitarasam-pitva.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g8-sanskrit-solutions-deepakam-04",
+          "title": "प्रणम्यो देशभक्तोऽयं गोपबन्धुर्महामनाः",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/sanskrit/deepakam/04-pranamyo-deshabhaktoyam-gopabandhuh.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g8-sanskrit-solutions-deepakam-05",
+          "title": "गीता सुगीता कर्तव्या",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/sanskrit/deepakam/05-gita-sugita-kartavya.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g8-sanskrit-solutions-deepakam-06",
+          "title": "डिजिभारतम् – युगपरिवर्तनम्",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/sanskrit/deepakam/06-digibharatam-yugaparivartanam.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g8-sanskrit-solutions-deepakam-07",
+          "title": "मञ्जुलमञ्जूषा सुन्दरसुरभाषा",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/sanskrit/deepakam/07-manjulamanjusha-sundarasurabhasha.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g8-sanskrit-solutions-deepakam-08",
+          "title": "पश्यत कोणमैशान्यं भारतस्य मनोहरम्",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/sanskrit/deepakam/08-pashyata-konamaishanyam.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g8-sanskrit-solutions-deepakam-09",
+          "title": "कोऽरुक् ? कोऽरुक् ? कोऽरुक् ?",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/sanskrit/deepakam/09-korukkorukkoruk.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g8-sanskrit-solutions-deepakam-10",
+          "title": "सन्निमित्ते वरं त्यागः (क-भागः)",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/sanskrit/deepakam/10-sannimitte-varam-tyagah-ka.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g8-sanskrit-solutions-deepakam-11",
+          "title": "सन्निमित्ते वरं त्यागः (ख-भागः)",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/sanskrit/deepakam/11-sannimitte-varam-tyagah-kha.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g8-sanskrit-solutions-deepakam-12",
+          "title": "सम्यग्वर्णप्रयोगेण ब्रह्मलोके महीयते",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/sanskrit/deepakam/12-samyagvarnaprayogena.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g8-sanskrit-solutions-deepakam-13",
+          "title": "वर्णोच्चारण-शिक्षा १",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/sanskrit/deepakam/13-varnochcharana-shiksha-1.pdf"
+          },
+          "number": 13
+        }
+      ]
+    },
+    {
       "id": "g8-science-solutions",
       "gradeId": "g8",
       "subjectId": "g8-science",
