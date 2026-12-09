@@ -1,5 +1,5 @@
 {
- "version": 6,
+ "version": 7,
  "patterns": [
   {
    "subject": "g10-science",
@@ -238,6 +238,1162 @@
        "type": "case_based",
        "marks": 4,
        "count": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "g10-sanskrit",
+   "title": "संस्कृतम्",
+   "title_hi": "संस्कृतम्",
+   "marks": 80,
+   "minutes": 180,
+   "session": "2026-27",
+   "instructions": [
+    "अस्मिन् प्रश्नपत्रे चत्वारः खण्डाः (क, ख, ग, घ) अष्टादश प्रश्नाः च सन्ति। सर्वे प्रश्नाः अनिवार्याः।",
+    "खण्डः क – अपठितावबोधनम् (10 अङ्काः); खण्डः ख – रचनात्मककार्यम् (15 अङ्काः); खण्डः ग – अनुप्रयुक्तव्याकरणम् (25 अङ्काः); खण्डः घ – पठितावबोधनम् (30 अङ्काः)।",
+    "उत्तराणि संस्कृतेन एव लेखनीयानि। प्रश्नसङ्ख्या उत्तरपुस्तिकायां अवश्यं लेखनीया।",
+    "केषुचित् प्रश्नेषु आन्तरिकः विकल्पः अस्ति; तत्र एकस्य एव उत्तरं लिखत।"
+   ],
+   "instructions_hi": [
+    "अस्मिन् प्रश्नपत्रे चत्वारः खण्डाः (क, ख, ग, घ) अष्टादश प्रश्नाः च सन्ति। सर्वे प्रश्नाः अनिवार्याः।",
+    "खण्डः क – अपठितावबोधनम् (10 अङ्काः); खण्डः ख – रचनात्मककार्यम् (15 अङ्काः); खण्डः ग – अनुप्रयुक्तव्याकरणम् (25 अङ्काः); खण्डः घ – पठितावबोधनम् (30 अङ्काः)।",
+    "उत्तराणि संस्कृतेन एव लेखनीयानि। प्रश्नसङ्ख्या उत्तरपुस्तिकायां अवश्यं लेखनीया।",
+    "केषुचित् प्रश्नेषु आन्तरिकः विकल्पः अस्ति; तत्र एकस्य एव उत्तरं लिखत।"
+   ],
+   "sections": [
+    {
+     "name": "खण्डः क – अपठितावबोधनम्",
+     "name_hi": "खण्डः क – अपठितावबोधनम्",
+     "chapters": [
+      19
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 10,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "खण्डः ख – पत्रलेखनम्",
+     "name_hi": "खण्डः ख – पत्रलेखनम्",
+     "chapters": [
+      18
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "खण्डः ख – चित्रवर्णनम् / अनुच्छेदलेखनम्",
+     "name_hi": "खण्डः ख – चित्रवर्णनम् / अनुच्छेदलेखनम्",
+     "chapters": [
+      20
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "खण्डः ख – अनुवादः",
+     "name_hi": "खण्डः ख – अनुवादः",
+     "chapters": [
+      21
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 5,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "खण्डः ग – सन्धिः",
+     "name_hi": "खण्डः ग – सन्धिः",
+     "chapters": [
+      11
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 4
+      }
+     ]
+    },
+    {
+     "name": "खण्डः ग – समासः",
+     "name_hi": "खण्डः ग – समासः",
+     "chapters": [
+      12
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 4
+      }
+     ]
+    },
+    {
+     "name": "खण्डः ग – प्रत्ययाः",
+     "name_hi": "खण्डः ग – प्रत्ययाः",
+     "chapters": [
+      13
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 4
+      }
+     ]
+    },
+    {
+     "name": "खण्डः ग – वाच्यपरिवर्तनम्",
+     "name_hi": "खण्डः ग – वाच्यपरिवर्तनम्",
+     "chapters": [
+      14
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 3
+      }
+     ]
+    },
+    {
+     "name": "खण्डः ग – समयलेखनम्",
+     "name_hi": "खण्डः ग – समयलेखनम्",
+     "chapters": [
+      15
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 4
+      }
+     ]
+    },
+    {
+     "name": "खण्डः ग – अव्ययपदानि",
+     "name_hi": "खण्डः ग – अव्ययपदानि",
+     "chapters": [
+      16
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 3
+      }
+     ]
+    },
+    {
+     "name": "खण्डः ग – अशुद्धि-संशोधनम्",
+     "name_hi": "खण्डः ग – अशुद्धि-संशोधनम्",
+     "chapters": [
+      17
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 3
+      }
+     ]
+    },
+    {
+     "name": "खण्डः घ – गद्यांशः",
+     "name_hi": "खण्डः घ – गद्यांशः",
+     "chapters": [
+      2,
+      4,
+      7
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 5,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "खण्डः घ – पद्यांशः",
+     "name_hi": "खण्डः घ – पद्यांशः",
+     "chapters": [
+      1,
+      5,
+      8,
+      10
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 5,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "खण्डः घ – नाट्यांशः",
+     "name_hi": "खण्डः घ – नाट्यांशः",
+     "chapters": [
+      3,
+      6
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 5,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "खण्डः घ – प्रश्ननिर्माणम्",
+     "name_hi": "खण्डः घ – प्रश्ननिर्माणम्",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 4,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "खण्डः घ – अन्वयः / भावार्थः",
+     "name_hi": "खण्डः घ – अन्वयः / भावार्थः",
+     "chapters": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 4,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "खण्डः घ – घटनाक्रमानुसारं कथालेखनम्",
+     "name_hi": "खण्डः घ – घटनाक्रमानुसारं कथालेखनम्",
+     "chapters": [
+      2,
+      3,
+      4,
+      6,
+      7
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 4,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "खण्डः घ – प्रसङ्गानुकूलम् अर्थचयनम्",
+     "name_hi": "खण्डः घ – प्रसङ्गानुकूलम् अर्थचयनम्",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "g10-english",
+   "title": "English (Language and Literature)",
+   "title_hi": "English (Language and Literature)",
+   "marks": 80,
+   "minutes": 180,
+   "session": "2026-27",
+   "instructions": [
+    "This question paper has three sections: A Reading, B Grammar and Writing, C Literature. All questions are compulsory.",
+    "Section A: two unseen passages of 10 marks each. Section B: 10 grammar items of 1 mark, a formal letter and an analytical paragraph of 5 marks each.",
+    "Section C: two extract-based questions of 5 marks, short answers of 3 marks (40–50 words) and two long answers of 6 marks (100–120 words).",
+    "There is an internal choice in the writing tasks, the extracts and the long answers; attempt only one of the alternatives."
+   ],
+   "instructions_hi": [
+    "This question paper has three sections: A Reading, B Grammar and Writing, C Literature. All questions are compulsory.",
+    "Section A: two unseen passages of 10 marks each. Section B: 10 grammar items of 1 mark, a formal letter and an analytical paragraph of 5 marks each.",
+    "Section C: two extract-based questions of 5 marks, short answers of 3 marks (40–50 words) and two long answers of 6 marks (100–120 words).",
+    "There is an internal choice in the writing tasks, the extracts and the long answers; attempt only one of the alternatives."
+   ],
+   "sections": [
+    {
+     "name": "Section A – Reading",
+     "name_hi": "Section A – Reading",
+     "chapters": [
+      21
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 10,
+       "count": 2
+      }
+     ]
+    },
+    {
+     "name": "Section B – Grammar",
+     "name_hi": "Section B – Grammar",
+     "chapters": [
+      19
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 5
+      },
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 3
+      },
+      {
+       "type": "fill_blank",
+       "marks": 1,
+       "count": 2
+      }
+     ]
+    },
+    {
+     "name": "Section B – Writing",
+     "name_hi": "Section B – Writing",
+     "chapters": [
+      20
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 2,
+       "choice": 2
+      }
+     ]
+    },
+    {
+     "name": "Section C – Extracts",
+     "name_hi": "Section C – Extracts",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 5,
+       "count": 2,
+       "choice": 2
+      }
+     ]
+    },
+    {
+     "name": "Section C – First Flight",
+     "name_hi": "Section C – First Flight",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 4
+      },
+      {
+       "type": "long",
+       "marks": 6,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section C – Footprints without Feet",
+     "name_hi": "Section C – Footprints without Feet",
+     "chapters": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 2
+      },
+      {
+       "type": "long",
+       "marks": 6,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "g10-hindi",
+   "title": "हिंदी पाठ्यक्रम ‘अ’",
+   "title_hi": "हिंदी पाठ्यक्रम ‘अ’",
+   "marks": 80,
+   "minutes": 180,
+   "session": "2026-27",
+   "instructions": [
+    "इस प्रश्न पत्र में चार खंड हैं – क (अपठित बोध), ख (व्याकरण), ग (पाठ्यपुस्तक: क्षितिज भाग 2, कृतिका भाग 2) और घ (रचनात्मक लेखन)। सभी प्रश्न अनिवार्य हैं।",
+    "यह प्रश्न पत्र हिंदी पाठ्यक्रम ‘अ’ (002) के अनुसार है।",
+    "प्रश्नों के उत्तर दिए गए निर्देशों का पालन करते हुए लिखिए। कुछ प्रश्नों में आंतरिक विकल्प है; केवल एक विकल्प का उत्तर दीजिए।"
+   ],
+   "instructions_hi": [
+    "इस प्रश्न पत्र में चार खंड हैं – क (अपठित बोध), ख (व्याकरण), ग (पाठ्यपुस्तक: क्षितिज भाग 2, कृतिका भाग 2) और घ (रचनात्मक लेखन)। सभी प्रश्न अनिवार्य हैं।",
+    "यह प्रश्न पत्र हिंदी पाठ्यक्रम ‘अ’ (002) के अनुसार है।",
+    "प्रश्नों के उत्तर दिए गए निर्देशों का पालन करते हुए लिखिए। कुछ प्रश्नों में आंतरिक विकल्प है; केवल एक विकल्प का उत्तर दीजिए।"
+   ],
+   "sections": [
+    {
+     "name": "खंड क – अपठित बोध",
+     "name_hi": "खंड क – अपठित बोध",
+     "chapters": [
+      40
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 7,
+       "count": 2
+      }
+     ]
+    },
+    {
+     "name": "खंड ख – रचना के आधार पर वाक्य भेद",
+     "name_hi": "खंड ख – रचना के आधार पर वाक्य भेद",
+     "chapters": [
+      33
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 4
+      }
+     ]
+    },
+    {
+     "name": "खंड ख – वाच्य",
+     "name_hi": "खंड ख – वाच्य",
+     "chapters": [
+      34
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 4
+      }
+     ]
+    },
+    {
+     "name": "खंड ख – पद परिचय",
+     "name_hi": "खंड ख – पद परिचय",
+     "chapters": [
+      35
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 4
+      }
+     ]
+    },
+    {
+     "name": "खंड ख – अलंकार",
+     "name_hi": "खंड ख – अलंकार",
+     "chapters": [
+      36
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 4
+      }
+     ]
+    },
+    {
+     "name": "खंड ग – क्षितिज (गद्य खंड)",
+     "name_hi": "खंड ग – क्षितिज (गद्य खंड)",
+     "chapters": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 5,
+       "count": 1
+      },
+      {
+       "type": "short",
+       "marks": 2,
+       "count": 3
+      }
+     ]
+    },
+    {
+     "name": "खंड ग – क्षितिज (काव्य खंड)",
+     "name_hi": "खंड ग – क्षितिज (काव्य खंड)",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 5,
+       "count": 1
+      },
+      {
+       "type": "short",
+       "marks": 2,
+       "count": 3
+      }
+     ]
+    },
+    {
+     "name": "खंड ग – कृतिका",
+     "name_hi": "खंड ग – कृतिका",
+     "chapters": [
+      13,
+      14,
+      15
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 4,
+       "count": 2,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "खंड घ – रचनात्मक लेखन",
+     "name_hi": "खंड घ – रचनात्मक लेखन",
+     "chapters": [
+      40
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 6,
+       "count": 1
+      },
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 2,
+       "choice": 2
+      },
+      {
+       "type": "long",
+       "marks": 4,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "g10-social-science",
+   "title": "Social Science",
+   "title_hi": "सामाजिक विज्ञान",
+   "marks": 80,
+   "minutes": 180,
+   "session": "2026-27",
+   "instructions": [
+    "This question paper has 38 questions in four sections: A History, B Geography, C Political Science, D Economics. All questions are compulsory.",
+    "MCQs and assertion–reason questions carry 1 mark; very short answers 2 marks (≤ 40 words); short answers 3 marks (≤ 60 words); long answers 5 marks (≤ 120 words); case/source-based questions 4 marks.",
+    "Map questions are given in the word-only form (as for visually impaired candidates).",
+    "There is an internal choice in some questions; attempt only one of the alternatives. Answers must be written section-wise."
+   ],
+   "instructions_hi": [
+    "इस प्रश्न पत्र में चार खंडों में 38 प्रश्न हैं: क इतिहास, ख भूगोल, ग राजनीति विज्ञान, घ अर्थशास्त्र। सभी प्रश्न अनिवार्य हैं।",
+    "बहुविकल्पीय और अभिकथन–कारण प्रश्न 1 अंक; अति लघु उत्तर 2 अंक (≤ 40 शब्द); लघु उत्तर 3 अंक (≤ 60 शब्द); दीर्घ उत्तर 5 अंक (≤ 120 शब्द); स्रोत/प्रकरण आधारित प्रश्न 4 अंक के हैं।",
+    "मानचित्र प्रश्न केवल शब्दों वाले रूप में दिए गए हैं (दृष्टिबाधित परीक्षार्थियों वाला रूप)।",
+    "कुछ प्रश्नों में आंतरिक विकल्प है; केवल एक विकल्प का उत्तर दें। उत्तर खंड-वार लिखें।"
+   ],
+   "sections": [
+    {
+     "name": "Section A – History",
+     "name_hi": "खंड क – इतिहास",
+     "chapters": [
+      1,
+      2,
+      3,
+      5
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 4
+      },
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 1
+      },
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 1,
+       "choice": 1
+      },
+      {
+       "type": "case_based",
+       "marks": 4,
+       "count": 1
+      },
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1
+      },
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 2
+      }
+     ]
+    },
+    {
+     "name": "Section B – Geography",
+     "name_hi": "खंड ख – भूगोल",
+     "chapters": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 5
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 1
+      },
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 1
+      },
+      {
+       "type": "case_based",
+       "marks": 4,
+       "count": 1
+      },
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1
+      },
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 3
+      }
+     ]
+    },
+    {
+     "name": "Section C – Political Science",
+     "name_hi": "खंड ग – राजनीति विज्ञान",
+     "chapters": [
+      13,
+      14,
+      15,
+      16,
+      17
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 3
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 1
+      },
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 2,
+       "choice": 1
+      },
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 1,
+       "choice": 1
+      },
+      {
+       "type": "case_based",
+       "marks": 4,
+       "count": 1
+      },
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section D – Economics",
+     "name_hi": "खंड घ – अर्थशास्त्र",
+     "chapters": [
+      18,
+      19,
+      20,
+      21
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 5
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 1
+      },
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 3,
+       "choice": 1
+      },
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "g10-information-technology",
+   "title": "Information Technology (402) – Part B",
+   "title_hi": "सूचना प्रौद्योगिकी (402) – भाग ख",
+   "marks": 40,
+   "minutes": 96,
+   "session": "2026-27",
+   "instructions": [
+    "This paper follows Part B (Subject Specific Skills, 40 marks) of the CBSE theory paper; Part A (Employability Skills, 10 marks) is not included.",
+    "Section A: one-mark objective questions (MCQ and assertion–reason). Section B: 2-mark answers in 20–30 words and 4-mark answers / case studies in 50–80 words.",
+    "The time shown (96 minutes) is the share of the 2-hour paper for Part B.",
+    "There is an internal choice in the 2-mark and 4-mark questions; attempt only one of the alternatives."
+   ],
+   "instructions_hi": [
+    "यह प्रश्न पत्र CBSE सैद्धांतिक प्रश्न पत्र के भाग ख (विषय-विशिष्ट कौशल, 40 अंक) के अनुसार है; भाग क (रोज़गार कौशल, 10 अंक) शामिल नहीं है।",
+    "खंड क: 1 अंक के वस्तुनिष्ठ प्रश्न (बहुविकल्पीय और अभिकथन–कारण)। खंड ख: 2 अंक के उत्तर 20–30 शब्दों में और 4 अंक के उत्तर / प्रकरण अध्ययन 50–80 शब्दों में।",
+    "दिखाया गया समय (96 मिनट) 2 घंटे के प्रश्न पत्र में भाग ख का हिस्सा है।",
+    "2 और 4 अंक वाले प्रश्नों में आंतरिक विकल्प है; केवल एक विकल्प का उत्तर दें।"
+   ],
+   "sections": [
+    {
+     "name": "Unit 1 – Digital Documentation (Advanced)",
+     "name_hi": "इकाई 1 – डिजिटल प्रलेखन (उन्नत)",
+     "chapters": [
+      1,
+      2,
+      3
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 4
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 1
+      },
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 1,
+       "choice": 1
+      },
+      {
+       "type": "long",
+       "marks": 4,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Unit 2 – Electronic Spreadsheet (Advanced)",
+     "name_hi": "इकाई 2 – इलेक्ट्रॉनिक स्प्रेडशीट (उन्नत)",
+     "chapters": [
+      4,
+      5,
+      6,
+      7
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 4
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 1
+      },
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 1,
+       "choice": 1
+      },
+      {
+       "type": "case_based",
+       "marks": 4,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Unit 3 – Database Management System",
+     "name_hi": "इकाई 3 – डेटाबेस प्रबंधन प्रणाली",
+     "chapters": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 4
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 1
+      },
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 1,
+       "choice": 1
+      },
+      {
+       "type": "case_based",
+       "marks": 4,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Unit 4 – Maintain a Healthy, Safe and Secure Working Environment",
+     "name_hi": "इकाई 4 – स्वस्थ, सुरक्षित कार्य वातावरण",
+     "chapters": [
+      13,
+      14,
+      15
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 4
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 1
+      },
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "g10-artificial-intelligence",
+   "title": "Artificial Intelligence (417) – Part B",
+   "title_hi": "कृत्रिम बुद्धिमत्ता (417) – भाग ख",
+   "marks": 40,
+   "minutes": 96,
+   "session": "2026-27",
+   "instructions": [
+    "This paper follows Part B (Subject Specific Skills, 40 marks) of the CBSE theory paper; Part A (Employability Skills, 10 marks) is not included.",
+    "Section A: one-mark objective questions (MCQ and assertion–reason). Section B: 2-mark answers in 20–30 words and 4-mark answers / case studies in 50–80 words.",
+    "Unit 4 (Statistical Data / No-code AI) is assessed in the practicals only, as in the CBSE paper. The time shown (96 minutes) is the share of the 2-hour paper for Part B.",
+    "There is an internal choice in the 2-mark and 4-mark questions; attempt only one of the alternatives."
+   ],
+   "instructions_hi": [
+    "यह प्रश्न पत्र CBSE सैद्धांतिक प्रश्न पत्र के भाग ख (विषय-विशिष्ट कौशल, 40 अंक) के अनुसार है; भाग क (रोज़गार कौशल, 10 अंक) शामिल नहीं है।",
+    "खंड क: 1 अंक के वस्तुनिष्ठ प्रश्न (बहुविकल्पीय और अभिकथन–कारण)। खंड ख: 2 अंक के उत्तर 20–30 शब्दों में और 4 अंक के उत्तर / प्रकरण अध्ययन 50–80 शब्दों में।",
+    "इकाई 4 (सांख्यिकीय डेटा / नो-कोड एआई) का मूल्यांकन केवल प्रायोगिक परीक्षा में होता है, जैसा CBSE प्रश्न पत्र में है। दिखाया गया समय (96 मिनट) भाग ख का हिस्सा है।",
+    "2 और 4 अंक वाले प्रश्नों में आंतरिक विकल्प है; केवल एक विकल्प का उत्तर दें।"
+   ],
+   "sections": [
+    {
+     "name": "Unit 1 – Revisiting AI Project Cycle & Ethical Frameworks",
+     "name_hi": "इकाई 1 – एआई परियोजना चक्र और नैतिक ढाँचे",
+     "chapters": [
+      1
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 3
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 1
+      },
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Unit 2 – Advanced Concepts of Modeling in AI",
+     "name_hi": "इकाई 2 – एआई में मॉडलिंग की उन्नत अवधारणाएँ",
+     "chapters": [
+      2
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 3
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 1
+      },
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 1,
+       "choice": 1
+      },
+      {
+       "type": "case_based",
+       "marks": 4,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Unit 3 – Evaluating Models",
+     "name_hi": "इकाई 3 – मॉडल का मूल्यांकन",
+     "chapters": [
+      3
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 4
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 1
+      },
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 1,
+       "choice": 1
+      },
+      {
+       "type": "case_based",
+       "marks": 4,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Unit 5 – Computer Vision",
+     "name_hi": "इकाई 5 – कंप्यूटर विज़न",
+     "chapters": [
+      5
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 3
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 0
+      }
+     ]
+    },
+    {
+     "name": "Unit 6 – Natural Language Processing",
+     "name_hi": "इकाई 6 – प्राकृतिक भाषा प्रसंस्करण",
+     "chapters": [
+      6
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 3
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 1
+      },
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 1,
+       "choice": 1
+      },
+      {
+       "type": "case_based",
+       "marks": 4,
+       "count": 1,
+       "choice": 1
       }
      ]
     }
@@ -577,316 +1733,6 @@
        "marks": 5,
        "count": 3,
        "choice": 3
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "subject": "g10-sanskrit",
-   "title": "संस्कृतम्",
-   "title_hi": "संस्कृतम्",
-   "marks": 80,
-   "minutes": 180,
-   "session": "2026-27",
-   "instructions": [
-    "अस्मिन् प्रश्नपत्रे चत्वारः खण्डाः (क, ख, ग, घ) अष्टादश प्रश्नाः च सन्ति। सर्वे प्रश्नाः अनिवार्याः।",
-    "खण्डः क – अपठितावबोधनम् (10 अङ्काः); खण्डः ख – रचनात्मककार्यम् (15 अङ्काः); खण्डः ग – अनुप्रयुक्तव्याकरणम् (25 अङ्काः); खण्डः घ – पठितावबोधनम् (30 अङ्काः)।",
-    "उत्तराणि संस्कृतेन एव लेखनीयानि। प्रश्नसङ्ख्या उत्तरपुस्तिकायां अवश्यं लेखनीया।",
-    "केषुचित् प्रश्नेषु आन्तरिकः विकल्पः अस्ति; तत्र एकस्य एव उत्तरं लिखत।"
-   ],
-   "instructions_hi": [
-    "अस्मिन् प्रश्नपत्रे चत्वारः खण्डाः (क, ख, ग, घ) अष्टादश प्रश्नाः च सन्ति। सर्वे प्रश्नाः अनिवार्याः।",
-    "खण्डः क – अपठितावबोधनम् (10 अङ्काः); खण्डः ख – रचनात्मककार्यम् (15 अङ्काः); खण्डः ग – अनुप्रयुक्तव्याकरणम् (25 अङ्काः); खण्डः घ – पठितावबोधनम् (30 अङ्काः)।",
-    "उत्तराणि संस्कृतेन एव लेखनीयानि। प्रश्नसङ्ख्या उत्तरपुस्तिकायां अवश्यं लेखनीया।",
-    "केषुचित् प्रश्नेषु आन्तरिकः विकल्पः अस्ति; तत्र एकस्य एव उत्तरं लिखत।"
-   ],
-   "sections": [
-    {
-     "name": "खण्डः क – अपठितावबोधनम्",
-     "name_hi": "खण्डः क – अपठितावबोधनम्",
-     "chapters": [
-      19
-     ],
-     "items": [
-      {
-       "type": "case_based",
-       "marks": 10,
-       "count": 1
-      }
-     ]
-    },
-    {
-     "name": "खण्डः ख – पत्रलेखनम्",
-     "name_hi": "खण्डः ख – पत्रलेखनम्",
-     "chapters": [
-      18
-     ],
-     "items": [
-      {
-       "type": "long",
-       "marks": 5,
-       "count": 1,
-       "choice": 1
-      }
-     ]
-    },
-    {
-     "name": "खण्डः ख – चित्रवर्णनम् / अनुच्छेदलेखनम्",
-     "name_hi": "खण्डः ख – चित्रवर्णनम् / अनुच्छेदलेखनम्",
-     "chapters": [
-      20
-     ],
-     "items": [
-      {
-       "type": "long",
-       "marks": 5,
-       "count": 1,
-       "choice": 1
-      }
-     ]
-    },
-    {
-     "name": "खण्डः ख – अनुवादः",
-     "name_hi": "खण्डः ख – अनुवादः",
-     "chapters": [
-      21
-     ],
-     "items": [
-      {
-       "type": "case_based",
-       "marks": 5,
-       "count": 1
-      }
-     ]
-    },
-    {
-     "name": "खण्डः ग – सन्धिः",
-     "name_hi": "खण्डः ग – सन्धिः",
-     "chapters": [
-      11
-     ],
-     "items": [
-      {
-       "type": "very_short",
-       "marks": 1,
-       "count": 4
-      }
-     ]
-    },
-    {
-     "name": "खण्डः ग – समासः",
-     "name_hi": "खण्डः ग – समासः",
-     "chapters": [
-      12
-     ],
-     "items": [
-      {
-       "type": "mcq",
-       "marks": 1,
-       "count": 4
-      }
-     ]
-    },
-    {
-     "name": "खण्डः ग – प्रत्ययाः",
-     "name_hi": "खण्डः ग – प्रत्ययाः",
-     "chapters": [
-      13
-     ],
-     "items": [
-      {
-       "type": "mcq",
-       "marks": 1,
-       "count": 4
-      }
-     ]
-    },
-    {
-     "name": "खण्डः ग – वाच्यपरिवर्तनम्",
-     "name_hi": "खण्डः ग – वाच्यपरिवर्तनम्",
-     "chapters": [
-      14
-     ],
-     "items": [
-      {
-       "type": "mcq",
-       "marks": 1,
-       "count": 3
-      }
-     ]
-    },
-    {
-     "name": "खण्डः ग – समयलेखनम्",
-     "name_hi": "खण्डः ग – समयलेखनम्",
-     "chapters": [
-      15
-     ],
-     "items": [
-      {
-       "type": "very_short",
-       "marks": 1,
-       "count": 4
-      }
-     ]
-    },
-    {
-     "name": "खण्डः ग – अव्ययपदानि",
-     "name_hi": "खण्डः ग – अव्ययपदानि",
-     "chapters": [
-      16
-     ],
-     "items": [
-      {
-       "type": "mcq",
-       "marks": 1,
-       "count": 3
-      }
-     ]
-    },
-    {
-     "name": "खण्डः ग – अशुद्धि-संशोधनम्",
-     "name_hi": "खण्डः ग – अशुद्धि-संशोधनम्",
-     "chapters": [
-      17
-     ],
-     "items": [
-      {
-       "type": "mcq",
-       "marks": 1,
-       "count": 3
-      }
-     ]
-    },
-    {
-     "name": "खण्डः घ – गद्यांशः",
-     "name_hi": "खण्डः घ – गद्यांशः",
-     "chapters": [
-      2,
-      4,
-      7
-     ],
-     "items": [
-      {
-       "type": "case_based",
-       "marks": 5,
-       "count": 1
-      }
-     ]
-    },
-    {
-     "name": "खण्डः घ – पद्यांशः",
-     "name_hi": "खण्डः घ – पद्यांशः",
-     "chapters": [
-      1,
-      5,
-      8,
-      10
-     ],
-     "items": [
-      {
-       "type": "case_based",
-       "marks": 5,
-       "count": 1
-      }
-     ]
-    },
-    {
-     "name": "खण्डः घ – नाट्यांशः",
-     "name_hi": "खण्डः घ – नाट्यांशः",
-     "chapters": [
-      3,
-      6
-     ],
-     "items": [
-      {
-       "type": "case_based",
-       "marks": 5,
-       "count": 1
-      }
-     ]
-    },
-    {
-     "name": "खण्डः घ – प्रश्ननिर्माणम्",
-     "name_hi": "खण्डः घ – प्रश्ननिर्माणम्",
-     "chapters": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      10
-     ],
-     "items": [
-      {
-       "type": "short",
-       "marks": 4,
-       "count": 1
-      }
-     ]
-    },
-    {
-     "name": "खण्डः घ – अन्वयः / भावार्थः",
-     "name_hi": "खण्डः घ – अन्वयः / भावार्थः",
-     "chapters": [
-      1,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      10
-     ],
-     "items": [
-      {
-       "type": "long",
-       "marks": 4,
-       "count": 1,
-       "choice": 1
-      }
-     ]
-    },
-    {
-     "name": "खण्डः घ – घटनाक्रमानुसारं कथालेखनम्",
-     "name_hi": "खण्डः घ – घटनाक्रमानुसारं कथालेखनम्",
-     "chapters": [
-      2,
-      3,
-      4,
-      6,
-      7
-     ],
-     "items": [
-      {
-       "type": "case_based",
-       "marks": 4,
-       "count": 1
-      }
-     ]
-    },
-    {
-     "name": "खण्डः घ – प्रसङ्गानुकूलम् अर्थचयनम्",
-     "name_hi": "खण्डः घ – प्रसङ्गानुकूलम् अर्थचयनम्",
-     "chapters": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      10
-     ],
-     "items": [
-      {
-       "type": "mcq",
-       "marks": 1,
-       "count": 3
       }
      ]
     }
