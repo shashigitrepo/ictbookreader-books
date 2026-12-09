@@ -1,0 +1,30 @@
+# CBSE toppers' answer sheets for the Padhaku app (Practice → Toppers' Answer Sheets).
+# On the 4th of every month, and whenever "Run workflow" is pressed: copy every file listed in cbse-model-answers.json
+# (ZIP/PDF on cbse.gov.in) that is not copied yet into the Release "cbse-model-answers-<year>" (the app opens our copy first).
+name: CBSE toppers answer sheets
+
+on:
+  schedule:
+    - cron: '17 5 4 * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - cbse-model-answers.json
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cbse-model-answers
+  cancel-in-progress: false
+
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copy the papers
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/cbse-model-answers/mirror.py --limit 300
