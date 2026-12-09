@@ -25,7 +25,7 @@ UA = {"User-Agent": "Mozilla/5.0 (Padhaku toppers list)"}
 
 
 # CBSE's own spelling slips, so subjects sort and search properly in the app.
-TYPOS = {r"^Poltical": "Political", r"^Chemistery": "Chemistry"}
+TYPOS = {r"^Poltical": "Political", r"^Chemistery": "Chemistry", r"^Hindi ([AB])$": r"Hindi Course \1"}
 
 
 def clean(t):
