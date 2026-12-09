@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 5,
  "patterns": [
   {
    "subject": "g10-science",
@@ -493,6 +493,90 @@
        "type": "case_based",
        "marks": 4,
        "count": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "g12-biology",
+   "title": "Biology",
+   "title_hi": "जीव विज्ञान",
+   "marks": 70,
+   "minutes": 180,
+   "session": "2026-27",
+   "instructions": [
+    "This question paper has 33 questions in five sections A–E. All questions are compulsory.",
+    "Section A: 16 multiple-choice questions (12 MCQs and 4 assertion–reason) of 1 mark each. Section B: 5 very short answer questions of 2 marks. Section C: 7 short answer questions of 3 marks. Section D: 2 case-based questions of 4 marks. Section E: 3 long answer questions of 5 marks.",
+    "There is an internal choice in 3 questions of Section B, in one part of each case-based question of Section D and in all 3 questions of Section E.",
+    "Draw neat, labelled diagrams wherever necessary."
+   ],
+   "instructions_hi": [
+    "इस प्रश्न पत्र में पाँच खंडों क–ङ में 33 प्रश्न हैं। सभी प्रश्न अनिवार्य हैं।",
+    "खंड क: 1-1 अंक के 16 बहुविकल्पीय प्रश्न (12 बहुविकल्पीय और 4 अभिकथन–कारण)। खंड ख: 2-2 अंक के 5 अति लघु उत्तरीय प्रश्न। खंड ग: 3-3 अंक के 7 लघु उत्तरीय प्रश्न। खंड घ: 4-4 अंक के 2 प्रकरण-आधारित प्रश्न। खंड ङ: 5-5 अंक के 3 दीर्घ उत्तरीय प्रश्न।",
+    "खंड ख के 3 प्रश्नों, खंड घ के प्रत्येक प्रकरण-आधारित प्रश्न के एक भाग और खंड ङ के तीनों प्रश्नों में आंतरिक विकल्प है।",
+    "जहाँ आवश्यक हो, स्वच्छ और नामांकित चित्र बनाइए।"
+   ],
+   "sections": [
+    {
+     "name": "Section A",
+     "name_hi": "खंड क",
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 12
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 4
+      }
+     ]
+    },
+    {
+     "name": "Section B",
+     "name_hi": "खंड ख",
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 5,
+       "choice": 3
+      }
+     ]
+    },
+    {
+     "name": "Section C",
+     "name_hi": "खंड ग",
+     "items": [
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 7
+      }
+     ]
+    },
+    {
+     "name": "Section D",
+     "name_hi": "खंड घ",
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 4,
+       "count": 2
+      }
+     ]
+    },
+    {
+     "name": "Section E",
+     "name_hi": "खंड ङ",
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 3,
+       "choice": 3
       }
      ]
     }
