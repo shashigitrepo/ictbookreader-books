@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "base": "",
   "files": {
     "player.js": 3,
@@ -41,7 +41,16 @@
     "young-double-slit.html": 1,
     "photoelectric-effect.html": 1,
     "bohr-spectrum.html": 1,
-    "pn-junction-rectifier.html": 1
+    "pn-junction-rectifier.html": 1,
+    "cell-tour.html": 1,
+    "diffusion-osmosis.html": 1,
+    "tissues-action.html": 1,
+    "motion-graphs.html": 1,
+    "newtons-laws.html": 1,
+    "energy-machines.html": 1,
+    "atomic-models.html": 1,
+    "sound-waves.html": 1,
+    "nature-cycles.html": 1
   },
   "items": [
     {
@@ -802,6 +811,186 @@
       ],
       "icon": "electricity",
       "order": 38,
+      "new": true
+    },
+    {
+      "id": "cell-tour",
+      "grade": 9,
+      "subject": "science",
+      "chapter": 2,
+      "chapter_title": "Ch 2 Cell: The Building Block of Life",
+      "chapter_title_hi": "अध्याय 2 कोशिका — जीवन की निर्माण इकाई",
+      "title": "A tour of the cell",
+      "title_hi": "कोशिका की सैर",
+      "summary": "Cell parts and their jobs, then what only plant cells have",
+      "summary_hi": "कोशिका के भाग और उनके कार्य, फिर केवल पादप कोशिका के भाग",
+      "file": "cell-tour.html",
+      "colors": [
+        "#43A047",
+        "#9575CD"
+      ],
+      "icon": "leaf",
+      "order": 39,
+      "new": true
+    },
+    {
+      "id": "diffusion-osmosis",
+      "grade": 9,
+      "subject": "science",
+      "chapter": 2,
+      "chapter_title": "Ch 2 Cell: The Building Block of Life",
+      "chapter_title_hi": "अध्याय 2 कोशिका — जीवन की निर्माण इकाई",
+      "title": "Diffusion and osmosis",
+      "title_hi": "विसरण और परासरण",
+      "summary": "Particles spread, water crosses membranes, cells swell or shrink",
+      "summary_hi": "कण फैलते हैं, जल झिल्ली पार करता है, कोशिका फूलती या सिकुड़ती है",
+      "file": "diffusion-osmosis.html",
+      "colors": [
+        "#1E88E5",
+        "#FF9800"
+      ],
+      "icon": "water",
+      "order": 40,
+      "new": true
+    },
+    {
+      "id": "tissues-action",
+      "grade": 9,
+      "subject": "science",
+      "chapter": 3,
+      "chapter_title": "Ch 3 Tissues in Action",
+      "chapter_title_hi": "अध्याय 3 क्रियाशील ऊतक",
+      "title": "Tissues in action",
+      "title_hi": "क्रियाशील ऊतक",
+      "summary": "Meristems grow plants; xylem, phloem, neurons and muscles at work",
+      "summary_hi": "विभज्योतक से वृद्धि; जाइलम, फ्लोएम, न्यूरॉन और पेशी का कार्य",
+      "file": "tissues-action.html",
+      "colors": [
+        "#558B2F",
+        "#E57373"
+      ],
+      "icon": "plant",
+      "order": 41,
+      "new": true
+    },
+    {
+      "id": "motion-graphs",
+      "grade": 9,
+      "subject": "science",
+      "chapter": 4,
+      "chapter_title": "Ch 4 Describing Motion Around Us",
+      "chapter_title_hi": "अध्याय 4 अपने परिवेश में गति का वर्णन",
+      "title": "Motion graphs drawn live",
+      "title_hi": "गति के ग्राफ – चलते-चलते",
+      "summary": "A car moves while its position–time and velocity–time graphs grow.",
+      "summary_hi": "कार चलती है और उसके स्थिति-समय व वेग-समय ग्राफ बनते जाते हैं।",
+      "file": "motion-graphs.html",
+      "colors": [
+        "#1B4FC4",
+        "#FFB74D"
+      ],
+      "icon": "atom",
+      "order": 42,
+      "new": true
+    },
+    {
+      "id": "newtons-laws",
+      "grade": 9,
+      "subject": "science",
+      "chapter": 6,
+      "chapter_title": "Ch 6 How Forces Affect Motion",
+      "chapter_title_hi": "अध्याय 6 गति पर बलों का प्रभाव",
+      "title": "Forces and Newton's three laws",
+      "title_hi": "बल और न्यूटन के गति के तीन नियम",
+      "summary": "Balanced forces, F = ma with carts, rocket and gun recoil.",
+      "summary_hi": "संतुलित बल, गाड़ियों से F = ma, रॉकेट और बंदूक का प्रतिक्षेप।",
+      "file": "newtons-laws.html",
+      "colors": [
+        "#C62828",
+        "#64B5F6"
+      ],
+      "icon": "atom",
+      "order": 43,
+      "new": true
+    },
+    {
+      "id": "energy-machines",
+      "grade": 9,
+      "subject": "science",
+      "chapter": 7,
+      "chapter_title": "Ch 7 Work, Energy, and Simple Machines",
+      "chapter_title_hi": "अध्याय 7 कार्य, ऊर्जा एवं सरल मशीनें",
+      "title": "Energy changes and simple machines",
+      "title_hi": "ऊर्जा का रूपांतरण और सरल मशीनें",
+      "summary": "Forms of energy, PE ↔ KE, pulley, ramp, lever and seesaw.",
+      "summary_hi": "ऊर्जा के रूप, स्थितिज ↔ गतिज, घिरनी, आनत तल, उत्तोलक, सी-सॉ।",
+      "file": "energy-machines.html",
+      "colors": [
+        "#F57F17",
+        "#64B5F6"
+      ],
+      "icon": "sun",
+      "order": 44,
+      "new": true
+    },
+    {
+      "id": "atomic-models",
+      "grade": 9,
+      "subject": "science",
+      "chapter": 8,
+      "chapter_title": "Ch 8 Journey Inside the Atom",
+      "chapter_title_hi": "अध्याय 8 एक यात्रा — परमाणु के भीतर",
+      "title": "Atomic models: Thomson, Rutherford, Bohr",
+      "title_hi": "परमाणु मॉडल: टॉमसन, रदरफोर्ड, बोर",
+      "summary": "Electrons found, gold foil experiment, nucleus, shells, 2n²",
+      "summary_hi": "इलेक्ट्रॉन की खोज, स्वर्ण पर्णिका प्रयोग, नाभिक, कोश, 2n²",
+      "file": "atomic-models.html",
+      "colors": [
+        "#E53935",
+        "#1E88E5"
+      ],
+      "icon": "atom",
+      "order": 45,
+      "new": true
+    },
+    {
+      "id": "sound-waves",
+      "grade": 9,
+      "subject": "science",
+      "chapter": 10,
+      "chapter_title": "Ch 10 Sound Waves: Characteristics and Applications",
+      "chapter_title_hi": "अध्याय 10 ध्वनि तरंगें — अभिलक्षण एवं अनुप्रयोग",
+      "title": "Sound waves and echo",
+      "title_hi": "ध्वनि तरंगें और प्रतिध्वनि",
+      "summary": "Vibration, compressions and rarefactions, λ, echo and sonar",
+      "summary_hi": "कंपन, संपीडन और विरलन, λ, प्रतिध्वनि और सोनार",
+      "file": "sound-waves.html",
+      "colors": [
+        "#F7941D",
+        "#3F7BE0"
+      ],
+      "icon": "atom",
+      "order": 46,
+      "new": true
+    },
+    {
+      "id": "nature-cycles",
+      "grade": 9,
+      "subject": "science",
+      "chapter": 13,
+      "chapter_title": "Ch 13 Earth as a System: Energy, Matter, and Life",
+      "chapter_title_hi": "अध्याय 13 पृथ्वी एक तंत्र — ऊर्जा, द्रव्य और जीवन",
+      "title": "Cycles in nature",
+      "title_hi": "प्रकृति के चक्र",
+      "summary": "Water, carbon, nitrogen and oxygen cycles step by step",
+      "summary_hi": "जल, कार्बन, नाइट्रोजन और ऑक्सीजन चक्र चरण-दर-चरण",
+      "file": "nature-cycles.html",
+      "colors": [
+        "#3C9D46",
+        "#3F7BE0"
+      ],
+      "icon": "earth",
+      "order": 47,
       "new": true
     }
   ]
