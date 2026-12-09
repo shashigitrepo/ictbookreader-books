@@ -7883,6 +7883,190 @@
       ]
     },
     {
+      "id": "g12-physics-solutions",
+      "gradeId": "g12",
+      "subjectId": "g12-physics",
+      "title": "Physics – NCERT Solutions",
+      "order": 50,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g12-physics-solutions-01",
+          "title": "Electric Charges and Fields",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/01-electric-charges-and-fields.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g12-physics-solutions-02",
+          "title": "Electrostatic Potential and Capacitance",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/02-electrostatic-potential-and-capacitance.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g12-physics-solutions-03",
+          "title": "Current Electricity",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/03-current-electricity.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g12-physics-solutions-04",
+          "title": "Moving Charges and Magnetism",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/04-moving-charges-and-magnetism.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g12-physics-solutions-05",
+          "title": "Magnetism and Matter",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/05-magnetism-and-matter.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g12-physics-solutions-06",
+          "title": "Electromagnetic Induction",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/06-electromagnetic-induction.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g12-physics-solutions-07",
+          "title": "Alternating Current",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/07-alternating-current.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g12-physics-solutions-08",
+          "title": "Electromagnetic Waves",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/08-electromagnetic-waves.pdf"
+          },
+          "number": 8
+        }
+      ]
+    },
+    {
+      "id": "g12-physics-solutions-hindi-medium",
+      "gradeId": "g12",
+      "subjectId": "g12-physics",
+      "title": "भौतिकी – NCERT समाधान",
+      "order": 51,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g12-physics-solutions-hindi-medium-01",
+          "title": "वैद्युत आवेश तथा क्षेत्र",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/hindi-medium/01-electric-charges-and-fields.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g12-physics-solutions-hindi-medium-02",
+          "title": "स्थिरवैद्युत विभव तथा धारिता",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/hindi-medium/02-electrostatic-potential-and-capacitance.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g12-physics-solutions-hindi-medium-03",
+          "title": "विद्युत धारा",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/hindi-medium/03-current-electricity.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g12-physics-solutions-hindi-medium-04",
+          "title": "गतिमान आवेश और चुंबकत्व",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/hindi-medium/04-moving-charges-and-magnetism.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g12-physics-solutions-hindi-medium-05",
+          "title": "चुंबकत्व एवं द्रव्य",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/hindi-medium/05-magnetism-and-matter.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g12-physics-solutions-hindi-medium-06",
+          "title": "वैद्युतचुंबकीय प्रेरण",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/hindi-medium/06-electromagnetic-induction.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g12-physics-solutions-hindi-medium-07",
+          "title": "प्रत्यावर्ती धारा",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/hindi-medium/07-alternating-current.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g12-physics-solutions-hindi-medium-08",
+          "title": "वैद्युतचुंबकीय तरंगें",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/hindi-medium/08-electromagnetic-waves.pdf"
+          },
+          "number": 8
+        }
+      ]
+    },
+    {
       "id": "papers-g10-pyq-2025-maths-basic",
       "gradeId": "papers",
       "subjectId": "papers-g10",
