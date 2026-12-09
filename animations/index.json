@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "base": "",
   "files": {
     "player.js": 3,
@@ -25,7 +25,23 @@
     "magnetic-effects.html": 1,
     "food-chain-ozone.html": 1,
     "daniell-electrolysis.html": 1,
-    "sn1-sn2.html": 1
+    "sn1-sn2.html": 1,
+    "pollination-fertilisation.html": 1,
+    "human-reproduction.html": 1,
+    "monohybrid-dihybrid.html": 1,
+    "dna-replication-expression.html": 1,
+    "vaccine-immunity.html": 1,
+    "rdna-pcr.html": 1,
+    "field-lines-capacitor.html": 1,
+    "kirchhoff-wheatstone.html": 1,
+    "moving-charge-galvanometer.html": 1,
+    "emi-ac-transformer.html": 1,
+    "em-wave.html": 1,
+    "tir-instruments.html": 1,
+    "young-double-slit.html": 1,
+    "photoelectric-effect.html": 1,
+    "bohr-spectrum.html": 1,
+    "pn-junction-rectifier.html": 1
   },
   "items": [
     {
@@ -466,6 +482,326 @@
       ],
       "icon": "chemistry",
       "order": 22,
+      "new": true
+    },
+    {
+      "id": "pollination-fertilisation",
+      "grade": 12,
+      "subject": "biology",
+      "chapter": 1,
+      "chapter_title": "Ch 1 Sexual Reproduction in Flowering Plants",
+      "chapter_title_hi": "अध्याय 1 पुष्पी पादपों में लैंगिक प्रजनन",
+      "title": "Pollination and double fertilisation",
+      "title_hi": "परागण और दोहरा निषेचन",
+      "summary": "Pollen, embryo sac, pollen tube – then seed and fruit.",
+      "summary_hi": "परागकण, भ्रूणकोष, पराग नलिका – फिर बीज और फल।",
+      "file": "pollination-fertilisation.html",
+      "colors": [
+        "#2E7D32",
+        "#81C784"
+      ],
+      "icon": "plant",
+      "order": 23,
+      "new": true
+    },
+    {
+      "id": "human-reproduction",
+      "grade": 12,
+      "subject": "biology",
+      "chapter": 2,
+      "chapter_title": "Ch 2 Human Reproduction",
+      "chapter_title_hi": "अध्याय 2 मानव जनन",
+      "title": "Human reproduction",
+      "title_hi": "मानव जनन",
+      "summary": "Gametes, menstrual cycle, fertilisation and implantation.",
+      "summary_hi": "युग्मक, आर्तव चक्र, निषेचन और अंतर्रोपण।",
+      "file": "human-reproduction.html",
+      "colors": [
+        "#AD1457",
+        "#F48FB1"
+      ],
+      "icon": "heart",
+      "order": 24,
+      "new": true
+    },
+    {
+      "id": "monohybrid-dihybrid",
+      "grade": 12,
+      "subject": "biology",
+      "chapter": 4,
+      "chapter_title": "Ch 4 Principles of Inheritance and Variation",
+      "chapter_title_hi": "अध्याय 4 वंशागति तथा विविधता के सिद्धांत",
+      "title": "Monohybrid and dihybrid crosses",
+      "title_hi": "एकसंकर और द्विसंकर क्रॉस",
+      "summary": "Punnett squares, 3 : 1 and 9 : 3 : 3 : 1, sex determination.",
+      "summary_hi": "पनेट वर्ग, 3 : 1 और 9 : 3 : 3 : 1, लिंग निर्धारण।",
+      "file": "monohybrid-dihybrid.html",
+      "colors": [
+        "#2E7D32",
+        "#81C784"
+      ],
+      "icon": "leaf",
+      "order": 25,
+      "new": true
+    },
+    {
+      "id": "dna-replication-expression",
+      "grade": 12,
+      "subject": "biology",
+      "chapter": 5,
+      "chapter_title": "Ch 5 Molecular Basis of Inheritance",
+      "chapter_title_hi": "अध्याय 5 वंशागति के आणविक आधार",
+      "title": "DNA replication, transcription and translation",
+      "title_hi": "DNA प्रतिकृति, अनुलेखन और स्थानांतरण",
+      "summary": "DNA copies itself, makes RNA, and RNA makes protein.",
+      "summary_hi": "DNA अपनी प्रतिलिपि बनाता है, RNA बनाता है, और RNA से प्रोटीन।",
+      "file": "dna-replication-expression.html",
+      "colors": [
+        "#6A1B9A",
+        "#CE93D8"
+      ],
+      "icon": "atom",
+      "order": 26,
+      "new": true
+    },
+    {
+      "id": "vaccine-immunity",
+      "grade": 12,
+      "subject": "biology",
+      "chapter": 7,
+      "chapter_title": "Ch 7 Human Health and Disease",
+      "chapter_title_hi": "अध्याय 7 मानव स्वास्थ्य तथा रोग",
+      "title": "Immunity and vaccination",
+      "title_hi": "प्रतिरक्षा और टीकाकरण",
+      "summary": "Barriers, antibodies, B and T cells, memory after a vaccine.",
+      "summary_hi": "रोधक, प्रतिरक्षी, B और T कोशिकाएँ, टीके के बाद स्मृति।",
+      "file": "vaccine-immunity.html",
+      "colors": [
+        "#B71C1C",
+        "#EF5350"
+      ],
+      "icon": "blood",
+      "order": 27,
+      "new": true
+    },
+    {
+      "id": "rdna-pcr",
+      "grade": 12,
+      "subject": "biology",
+      "chapter": 9,
+      "chapter_title": "Ch 9 Biotechnology: Principles and Processes",
+      "chapter_title_hi": "अध्याय 9 जैव प्रौद्योगिकी: सिद्धांत व प्रक्रम",
+      "title": "Recombinant DNA and PCR",
+      "title_hi": "पुनर्योगज DNA और PCR",
+      "summary": "Cut with EcoRI, join with ligase, copy with PCR.",
+      "summary_hi": "EcoRI से काटना, लाइगेज़ से जोड़ना, PCR से प्रतिलिपि।",
+      "file": "rdna-pcr.html",
+      "colors": [
+        "#1565C0",
+        "#64B5F6"
+      ],
+      "icon": "atom",
+      "order": 28,
+      "new": true
+    },
+    {
+      "id": "field-lines-capacitor",
+      "grade": 12,
+      "subject": "physics",
+      "chapter": 1,
+      "chapter_title": "Ch 1 Electric Charges and Fields",
+      "chapter_title_hi": "अध्याय 1 वैद्युत आवेश तथा क्षेत्र",
+      "title": "Field lines and the capacitor",
+      "title_hi": "क्षेत्र रेखाएँ और संधारित्र",
+      "summary": "Field lines of charges and a dipole; charging a capacitor.",
+      "summary_hi": "आवेशों और द्विध्रुव की क्षेत्र रेखाएँ; संधारित्र का आवेशन।",
+      "file": "field-lines-capacitor.html",
+      "colors": [
+        "#283593",
+        "#7986CB"
+      ],
+      "icon": "electricity",
+      "order": 29,
+      "new": true
+    },
+    {
+      "id": "kirchhoff-wheatstone",
+      "grade": 12,
+      "subject": "physics",
+      "chapter": 3,
+      "chapter_title": "Ch 3 Current Electricity",
+      "chapter_title_hi": "अध्याय 3 विद्युत धारा",
+      "title": "Kirchhoff's rules and the Wheatstone bridge",
+      "title_hi": "किरचॉफ़ के नियम और व्हीटस्टोन सेतु",
+      "summary": "Junction and loop rules; balance the bridge to find R.",
+      "summary_hi": "संधि और पाश नियम; सेतु संतुलित कर R ज्ञात करें।",
+      "file": "kirchhoff-wheatstone.html",
+      "colors": [
+        "#E65100",
+        "#FFB74D"
+      ],
+      "icon": "electricity",
+      "order": 30,
+      "new": true
+    },
+    {
+      "id": "moving-charge-galvanometer",
+      "grade": 12,
+      "subject": "physics",
+      "chapter": 4,
+      "chapter_title": "Ch 4 Moving Charges and Magnetism",
+      "chapter_title_hi": "अध्याय 4 गतिमान आवेश और चुंबकत्व",
+      "title": "Moving charges and the galvanometer",
+      "title_hi": "गतिमान आवेश और गैल्वेनोमीटर",
+      "summary": "Circular and helical paths, torque on a loop, galvanometer.",
+      "summary_hi": "वृत्तीय और कुंडलिनी पथ, पाश पर बल-आघूर्ण, गैल्वेनोमीटर।",
+      "file": "moving-charge-galvanometer.html",
+      "colors": [
+        "#283593",
+        "#7986CB"
+      ],
+      "icon": "magnet",
+      "order": 31,
+      "new": true
+    },
+    {
+      "id": "emi-ac-transformer",
+      "grade": 12,
+      "subject": "physics",
+      "chapter": 6,
+      "chapter_title": "Ch 6 Electromagnetic Induction",
+      "chapter_title_hi": "अध्याय 6 वैद्युतचुंबकीय प्रेरण",
+      "title": "Induction, AC generator and transformer",
+      "title_hi": "प्रेरण, AC जनित्र और ट्रांसफ़ॉर्मर",
+      "summary": "Faraday's and Lenz's laws, generator, step-up and step-down.",
+      "summary_hi": "फ़ैराडे और लेंज़ के नियम, जनित्र, उच्चायी और अपचायी।",
+      "file": "emi-ac-transformer.html",
+      "colors": [
+        "#E65100",
+        "#FFB74D"
+      ],
+      "icon": "magnet",
+      "order": 32,
+      "new": true
+    },
+    {
+      "id": "em-wave",
+      "grade": 12,
+      "subject": "physics",
+      "chapter": 8,
+      "chapter_title": "Ch 8 Electromagnetic Waves",
+      "chapter_title_hi": "अध्याय 8 वैद्युतचुंबकीय तरंगें",
+      "title": "Electromagnetic waves and the spectrum",
+      "title_hi": "वैद्युतचुंबकीय तरंगें और स्पेक्ट्रम",
+      "summary": "E and B at right angles, from radio waves to gamma rays.",
+      "summary_hi": "E और B परस्पर लंबवत, रेडियो तरंगों से गामा किरणों तक।",
+      "file": "em-wave.html",
+      "colors": [
+        "#6A1B9A",
+        "#F9A825"
+      ],
+      "icon": "light",
+      "order": 33,
+      "new": true
+    },
+    {
+      "id": "tir-instruments",
+      "grade": 12,
+      "subject": "physics",
+      "chapter": 9,
+      "chapter_title": "Ch 9 Ray Optics and Optical Instruments",
+      "chapter_title_hi": "अध्याय 9 किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+      "title": "Total internal reflection and optical instruments",
+      "title_hi": "पूर्ण आंतरिक परावर्तन और प्रकाशिक यंत्र",
+      "summary": "Critical angle, optical fibre, microscope and telescope.",
+      "summary_hi": "क्रांतिक कोण, प्रकाशिक तंतु, सूक्ष्मदर्शी और दूरदर्शक।",
+      "file": "tir-instruments.html",
+      "colors": [
+        "#0277BD",
+        "#4FC3F7"
+      ],
+      "icon": "light",
+      "order": 34,
+      "new": true
+    },
+    {
+      "id": "young-double-slit",
+      "grade": 12,
+      "subject": "physics",
+      "chapter": 10,
+      "chapter_title": "Ch 10 Wave Optics",
+      "chapter_title_hi": "अध्याय 10 तरंग-प्रकाशिकी",
+      "title": "Huygens wavefronts and Young's experiment",
+      "title_hi": "हाइगेंस तरंगाग्र और यंग का प्रयोग",
+      "summary": "Wavefronts, path difference and fringe width β = λD/d.",
+      "summary_hi": "तरंगाग्र, पथांतर और फ्रिंज चौड़ाई β = λD/d।",
+      "file": "young-double-slit.html",
+      "colors": [
+        "#1565C0",
+        "#64B5F6"
+      ],
+      "icon": "light",
+      "order": 35,
+      "new": true
+    },
+    {
+      "id": "photoelectric-effect",
+      "grade": 12,
+      "subject": "physics",
+      "chapter": 11,
+      "chapter_title": "Ch 11 Dual Nature of Radiation and Matter",
+      "chapter_title_hi": "अध्याय 11 विकिरण तथा द्रव्य की द्वैत प्रकृति",
+      "title": "Photoelectric effect",
+      "title_hi": "प्रकाश-विद्युत प्रभाव",
+      "summary": "Threshold frequency, stopping potential, Einstein's equation.",
+      "summary_hi": "देहली आवृत्ति, निरोधी विभव, आइंस्टाइन का समीकरण।",
+      "file": "photoelectric-effect.html",
+      "colors": [
+        "#E65100",
+        "#F9A825"
+      ],
+      "icon": "light",
+      "order": 36,
+      "new": true
+    },
+    {
+      "id": "bohr-spectrum",
+      "grade": 12,
+      "subject": "physics",
+      "chapter": 12,
+      "chapter_title": "Ch 12 Atoms",
+      "chapter_title_hi": "अध्याय 12 परमाणु",
+      "title": "Bohr model and hydrogen spectrum",
+      "title_hi": "बोर मॉडल और हाइड्रोजन स्पेक्ट्रम",
+      "summary": "Rutherford's nucleus, Bohr's levels, Lyman and Balmer lines.",
+      "summary_hi": "रदरफ़ोर्ड का नाभिक, बोर के स्तर, लाइमैन और बामर रेखाएँ।",
+      "file": "bohr-spectrum.html",
+      "colors": [
+        "#6A1B9A",
+        "#BA68C8"
+      ],
+      "icon": "atom",
+      "order": 37,
+      "new": true
+    },
+    {
+      "id": "pn-junction-rectifier",
+      "grade": 12,
+      "subject": "physics",
+      "chapter": 14,
+      "chapter_title": "Ch 14 Semiconductor Electronics",
+      "chapter_title_hi": "अध्याय 14 अर्धचालक इलेक्ट्रॉनिकी",
+      "title": "p-n junction and rectifier",
+      "title_hi": "p-n संधि और दिष्टकारी",
+      "summary": "Depletion layer, forward and reverse bias, half- and full-wave.",
+      "summary_hi": "ह्रासी परत, अग्र और पश्च बायस, अर्ध- और पूर्ण-तरंग।",
+      "file": "pn-junction-rectifier.html",
+      "colors": [
+        "#283593",
+        "#7986CB"
+      ],
+      "icon": "electricity",
+      "order": 38,
       "new": true
     }
   ]
