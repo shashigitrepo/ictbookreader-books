@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "base": "",
   "files": {
     "player.js": 3,
@@ -50,7 +50,14 @@
     "energy-machines.html": 1,
     "atomic-models.html": 1,
     "sound-waves.html": 1,
-    "nature-cycles.html": 1
+    "nature-cycles.html": 1,
+    "electromagnet-heating.html": 1,
+    "forces-friction.html": 1,
+    "cyclone-forms.html": 1,
+    "particles-states.html": 1,
+    "dissolving-solutions.html": 1,
+    "mirrors-lenses-8.html": 1,
+    "food-chain-energy.html": 1
   },
   "items": [
     {
@@ -991,6 +998,146 @@
       ],
       "icon": "earth",
       "order": 47,
+      "new": true
+    },
+    {
+      "id": "electromagnet-heating",
+      "grade": 8,
+      "subject": "science",
+      "chapter": 4,
+      "chapter_title": "Ch 4 Electricity: Magnetic and Heating Effects",
+      "chapter_title_hi": "अध्याय 4 विद्युत: चुंबकीय एवं तापीय प्रभाव",
+      "title": "Electromagnet and heating effect of current",
+      "title_hi": "विद्युत-चुंबक और विद्युत धारा का तापीय प्रभाव",
+      "summary": "Compass deflects, coil + iron nail, poles, crane, glowing nichrome",
+      "summary_hi": "दिक्सूचक विक्षेप, कुंडली + कील, ध्रुव, क्रेन, गरम निक्रोम",
+      "file": "electromagnet-heating.html",
+      "colors": [
+        "#E53935",
+        "#1E88E5"
+      ],
+      "icon": "magnet",
+      "order": 48,
+      "new": true
+    },
+    {
+      "id": "forces-friction",
+      "grade": 8,
+      "subject": "science",
+      "chapter": 5,
+      "chapter_title": "Ch 5 Exploring Forces",
+      "chapter_title_hi": "अध्याय 5 बलों को जानें",
+      "title": "Forces: push, pull, friction, balanced forces",
+      "title_hi": "बल: अपकर्षण, अभिकर्षण, घर्षण, संतुलित बल",
+      "summary": "Push/pull, speed, direction, shape; friction; balanced forces",
+      "summary_hi": "धक्का/खिंचाव, चाल, दिशा, आकार; घर्षण; संतुलित बल",
+      "file": "forces-friction.html",
+      "colors": [
+        "#FB8C00",
+        "#3949AB"
+      ],
+      "icon": "atom",
+      "order": 49,
+      "new": true
+    },
+    {
+      "id": "cyclone-forms",
+      "grade": 8,
+      "subject": "science",
+      "chapter": 6,
+      "chapter_title": "Ch 6 Pressure, Winds, Storms, and Cyclones",
+      "chapter_title_hi": "अध्याय 6 दाब, पवन, झंझावात एवं चक्रवात",
+      "title": "How a cyclone forms",
+      "title_hi": "चक्रवात कैसे बनता है",
+      "summary": "High to low pressure, rising moist air, spin, eye, surge, safety",
+      "summary_hi": "उच्च से निम्न दाब, उठती आर्द्र वायु, चक्रण, अक्षि, सुरक्षा",
+      "file": "cyclone-forms.html",
+      "colors": [
+        "#1E88E5",
+        "#26A69A"
+      ],
+      "icon": "earth",
+      "order": 50,
+      "new": true
+    },
+    {
+      "id": "particles-states",
+      "grade": 8,
+      "subject": "science",
+      "chapter": 7,
+      "chapter_title": "Ch 7 Particulate Nature of Matter",
+      "chapter_title_hi": "अध्याय 7 द्रव्य की कणीय प्रकृति",
+      "title": "Particles in solids, liquids and gases",
+      "title_hi": "ठोस, द्रव और गैस में कण",
+      "summary": "Particles, melting, boiling, gas spreads, syringe, hot vs cold",
+      "summary_hi": "कण, गलनांक, क्वथनांक, गैस का फैलना, सिरिंज, गरम-ठंडा",
+      "file": "particles-states.html",
+      "colors": [
+        "#1E88E5",
+        "#D81B60"
+      ],
+      "icon": "atom",
+      "order": 51,
+      "new": true
+    },
+    {
+      "id": "dissolving-solutions",
+      "grade": 8,
+      "subject": "science",
+      "chapter": 9,
+      "chapter_title": "Ch 9 The Amazing World of Solutes, Solvents, and Solutions",
+      "chapter_title_hi": "अध्याय 9 विलेयों, विलायकों और विलयनों का अद्भुत संसार",
+      "title": "Solutes, solvents and saturated solutions",
+      "title_hi": "विलेय, विलायक और संतृप्त विलयन",
+      "summary": "Dissolving, saturation, concentration and the effect of heat",
+      "summary_hi": "घुलना, संतृप्त विलयन, सांद्रता और ताप का प्रभाव",
+      "file": "dissolving-solutions.html",
+      "colors": [
+        "#1E88E5",
+        "#26A69A"
+      ],
+      "icon": "water",
+      "order": 52,
+      "new": true
+    },
+    {
+      "id": "mirrors-lenses-8",
+      "grade": 8,
+      "subject": "science",
+      "chapter": 10,
+      "chapter_title": "Ch 10 Light: Mirrors and Lenses",
+      "chapter_title_hi": "अध्याय 10 प्रकाश: दर्पण एवं लेंस",
+      "title": "Spherical mirrors and lenses",
+      "title_hi": "गोलीय दर्पण और लेंस",
+      "summary": "Laws of reflection and images in curved mirrors and lenses",
+      "summary_hi": "परावर्तन के नियम तथा वक्र दर्पणों व लेंसों में प्रतिबिंब",
+      "file": "mirrors-lenses-8.html",
+      "colors": [
+        "#5C6BC0",
+        "#FFA000"
+      ],
+      "icon": "light",
+      "order": 53,
+      "new": true
+    },
+    {
+      "id": "food-chain-energy",
+      "grade": 8,
+      "subject": "science",
+      "chapter": 12,
+      "chapter_title": "Ch 12 How Nature Works in Harmony",
+      "chapter_title_hi": "अध्याय 12 प्रकृति कैसे सामंजस्य में कार्य करती है",
+      "title": "Food chains, food webs and decomposers",
+      "title_hi": "आहार शृंखला, आहार जाल और अपघटक",
+      "summary": "Producers, consumers, food webs and how nature recycles",
+      "summary_hi": "उत्पादक, उपभोक्ता, आहार जाल और प्रकृति में पुनर्चक्रण",
+      "file": "food-chain-energy.html",
+      "colors": [
+        "#43A047",
+        "#FB8C00"
+      ],
+      "icon": "leaf",
+      "order": 54,
       "new": true
     }
   ]
