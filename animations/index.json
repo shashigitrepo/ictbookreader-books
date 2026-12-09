@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "base": "",
   "files": {
     "player.js": 3,
@@ -64,7 +64,10 @@
     "breathing-animals.html": 1,
     "photosynthesis-transport-7.html": 1,
     "reflection-shadows.html": 1,
-    "eclipses.html": 1
+    "eclipses.html": 1,
+    "magnets-compass.html": 1,
+    "water-states.html": 1,
+    "separation-methods.html": 1
   },
   "items": [
     {
@@ -1285,6 +1288,66 @@
       ],
       "icon": "sun",
       "order": 61,
+      "new": true
+    },
+    {
+      "id": "magnets-compass",
+      "grade": 6,
+      "subject": "science",
+      "chapter": 4,
+      "chapter_title": "Ch 4 Exploring Magnets",
+      "chapter_title_hi": "अध्याय 4 चुंबकों को जानें",
+      "title": "Magnets: poles, attraction and the compass",
+      "title_hi": "चुंबक: ध्रुव, आकर्षण और दिक्सूचक",
+      "summary": "Magnetic materials, poles, north–south, compass, like poles repel",
+      "summary_hi": "चुंबकीय पदार्थ, ध्रुव, उत्तर-दक्षिण, दिक्सूचक, समान ध्रुव प्रतिकर्षण",
+      "file": "magnets-compass.html",
+      "colors": [
+        "#E53935",
+        "#1E88E5"
+      ],
+      "icon": "magnet",
+      "order": 62,
+      "new": true
+    },
+    {
+      "id": "water-states",
+      "grade": 6,
+      "subject": "science",
+      "chapter": 8,
+      "chapter_title": "Ch 8 A Journey through States of Water",
+      "chapter_title_hi": "अध्याय 8 जल की विविध अवस्थाओं की यात्रा",
+      "title": "Water: melting, evaporation, condensation, freezing",
+      "title_hi": "जल: पिघलना, वाष्पीकरण, संघनन, हिमीकरण",
+      "summary": "Ice, water and vapour; melting, evaporation, condensation, freezing",
+      "summary_hi": "बर्फ, जल और वाष्प; पिघलना, वाष्पीकरण, संघनन, हिमीकरण",
+      "file": "water-states.html",
+      "colors": [
+        "#1E88E5",
+        "#90CAF9"
+      ],
+      "icon": "water",
+      "order": 63,
+      "new": true
+    },
+    {
+      "id": "separation-methods",
+      "grade": 6,
+      "subject": "science",
+      "chapter": 9,
+      "chapter_title": "Ch 9 Methods of Separation in Everyday Life",
+      "chapter_title_hi": "अध्याय 9 दैनिक जीवन में पृथक्करण विधियाँ",
+      "title": "Methods of separation",
+      "title_hi": "पृथक्करण की विधियाँ",
+      "summary": "Handpicking, winnowing, sieving, decanting, filtering, evaporating",
+      "summary_hi": "हस्त चयन, ओसाई, चालन, निस्तारण, निस्यंदन, वाष्पीकरण",
+      "file": "separation-methods.html",
+      "colors": [
+        "#8D6E63",
+        "#26A69A"
+      ],
+      "icon": "chemistry",
+      "order": 64,
       "new": true
     }
   ]
