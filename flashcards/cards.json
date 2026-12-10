@@ -1,5 +1,5 @@
 {
- "version": 7,
+ "version": 8,
  "decks": [
   {
    "id": "g11-mathematics-ch1",
@@ -730,6 +730,738 @@
      "back_hi": "वसा और तेल का उपचयन होने से भोजन की गंध और स्वाद बिगड़ जाना।",
      "example": "Chips packets are filled with nitrogen to prevent it.",
      "example_hi": "इसे रोकने के लिए चिप्स के पैकेट में नाइट्रोजन भरी जाती है।"
+    }
+   ]
+  },
+  {
+   "id": "g10-artificial-intelligence-ch1",
+   "class": 10,
+   "subject": "g10-artificial-intelligence",
+   "chapter": 1,
+   "title": "AI · Unit 1 Revisiting AI Project Cycle & Ethical Frameworks for AI",
+   "title_hi": "AI · इकाई 1 AI प्रोजेक्ट चक्र और AI के नैतिक ढाँचे",
+   "cards": [
+    {
+     "front": "AI Project Cycle",
+     "front_hi": "AI प्रोजेक्ट चक्र",
+     "back": "The step-by-step method to solve a problem with AI. The book lists six stages: Problem Scoping, Data Acquisition, Data Exploration, Modelling, Evaluation and Deployment.",
+     "back_hi": "AI से समस्या हल करने की चरण-दर-चरण विधि। पुस्तक में छह चरण हैं: Problem Scoping, Data Acquisition, Data Exploration, Modelling, Evaluation और Deployment।",
+     "example": "Building a model to predict exam rank follows all six stages.",
+     "example_hi": "परीक्षा-रैंक का अनुमान लगाने वाला मॉडल बनाने में सभी छह चरण आते हैं।"
+    },
+    {
+     "front": "Problem Scoping",
+     "front_hi": "Problem Scoping",
+     "back": "The first stage: deciding clearly which problem to solve, for whom and why.",
+     "back_hi": "पहला चरण: साफ़ तय करना कि कौन-सी समस्या, किसके लिए और क्यों हल करनी है।",
+     "example": "Reducing waste of mid-day-meal food in a school.",
+     "example_hi": "स्कूल में मिड-डे मील के भोजन की बर्बादी घटाना।"
+    },
+    {
+     "front": "Data Acquisition",
+     "front_hi": "Data Acquisition",
+     "back": "Collecting the right and reliable data needed to train the AI model.",
+     "back_hi": "मॉडल को train करने के लिए सही और भरोसेमंद डेटा इकट्ठा करना।",
+     "example": "Surveys, sensors, web and records are data sources.",
+     "example_hi": "सर्वे, sensors, वेब और रिकॉर्ड डेटा के स्रोत हैं।"
+    },
+    {
+     "front": "Data Exploration",
+     "front_hi": "Data Exploration",
+     "back": "Studying and visualising the collected data to find patterns before building the model.",
+     "back_hi": "मॉडल बनाने से पहले इकट्ठे डेटा को देखकर और चार्ट बनाकर पैटर्न खोजना।",
+     "example": "Drawing a bar chart of daily sales to see busy days.",
+     "example_hi": "व्यस्त दिन जानने के लिए रोज़ की बिक्री का bar chart बनाना।"
+    },
+    {
+     "front": "Modelling",
+     "front_hi": "Modelling",
+     "back": "Choosing and training an algorithm on the data so that it can learn to make predictions.",
+     "back_hi": "डेटा पर कोई algorithm चुनकर train करना ताकि वह भविष्यवाणी करना सीखे।",
+     "example": "Training a model on past marks to predict future marks.",
+     "example_hi": "पुराने अंकों पर मॉडल train करके आगे के अंकों का अनुमान लगाना।"
+    },
+    {
+     "front": "Evaluation",
+     "front_hi": "Evaluation",
+     "back": "Testing the model on new data to measure how well it works.",
+     "back_hi": "नए डेटा पर मॉडल को परखकर देखना कि वह कितना अच्छा काम करता है।",
+     "example": "Checking what percentage of test cases the model gets right.",
+     "example_hi": "जाँचना कि मॉडल कितने प्रतिशत test मामले सही करता है।"
+    },
+    {
+     "front": "Deployment",
+     "front_hi": "Deployment",
+     "back": "Putting the tested model to real use so that people can use it.",
+     "back_hi": "परखे हुए मॉडल को असली उपयोग में लाना ताकि लोग उसे इस्तेमाल कर सकें।",
+     "example": "Releasing a plant-disease detector as a mobile app.",
+     "example_hi": "पौधों की बीमारी पहचानने वाले मॉडल को मोबाइल app के रूप में जारी करना।"
+    },
+    {
+     "front": "Domains of AI",
+     "front_hi": "AI के Domains",
+     "back": "The three domains of AI in the syllabus: Statistical Data, Computer Vision and Natural Language Processing.",
+     "back_hi": "पाठ्यक्रम में AI के तीन domain: Statistical Data, Computer Vision और Natural Language Processing।",
+     "example": "Price prediction = data; face unlock = vision; voice assistant = language.",
+     "example_hi": "कीमत का अनुमान = डेटा; फ़ेस अनलॉक = vision; voice assistant = भाषा।"
+    },
+    {
+     "front": "Ethics",
+     "front_hi": "नैतिकता (Ethics)",
+     "back": "Moral principles that tell us what is right and wrong when we design and use technology.",
+     "back_hi": "नैतिक सिद्धांत जो बताते हैं कि तकनीक बनाते और उपयोग करते समय क्या सही और क्या ग़लत है।",
+     "example": "Not misusing people's photos to train a model.",
+     "example_hi": "लोगों की तस्वीरों का ग़लत उपयोग करके मॉडल train न करना।"
+    },
+    {
+     "front": "Ethical framework",
+     "front_hi": "नैतिक ढाँचा (Ethical framework)",
+     "back": "A set of guiding principles that helps us judge and make ethical decisions about AI.",
+     "back_hi": "मार्गदर्शक सिद्धांतों का समूह जो AI के बारे में नैतिक निर्णय लेने में मदद करता है।",
+     "example": "The book discusses sector-based and value-based frameworks.",
+     "example_hi": "पुस्तक sector-based और value-based ढाँचों की चर्चा करती है।"
+    },
+    {
+     "front": "Bioethics",
+     "front_hi": "Bioethics",
+     "back": "The ethics of healthcare and life sciences; the book uses it as a sector-based framework for AI in health.",
+     "back_hi": "स्वास्थ्य और जीव-विज्ञान की नैतिकता; पुस्तक इसे स्वास्थ्य में AI के लिए sector-based ढाँचे के रूप में लेती है।",
+     "example": "Keeping a patient's scan data private.",
+     "example_hi": "मरीज़ के स्कैन डेटा को निजी रखना।"
+    },
+    {
+     "front": "Bias",
+     "front_hi": "पक्षपात (Bias)",
+     "back": "Unfair preference in an AI system, usually coming from unbalanced or one-sided training data.",
+     "back_hi": "AI सिस्टम में अनुचित झुकाव, जो आम तौर पर असंतुलित या एकतरफ़ा training डेटा से आता है।",
+     "example": "A hiring model trained mostly on one group's data favours that group.",
+     "example_hi": "एक ही समूह के डेटा पर train हुआ hiring मॉडल उसी समूह को तरजीह देता है।"
+    },
+    {
+     "front": "Data privacy",
+     "front_hi": "डेटा गोपनीयता (Data privacy)",
+     "back": "Protecting people's personal information so that it is collected and used only with permission.",
+     "back_hi": "लोगों की निजी जानकारी की रक्षा, ताकि वह अनुमति से ही इकट्ठी और उपयोग हो।",
+     "example": "Asking consent before using someone's face photo.",
+     "example_hi": "किसी की फ़ोटो उपयोग करने से पहले सहमति लेना।"
+    },
+    {
+     "front": "Access",
+     "front_hi": "पहुँच (Access)",
+     "back": "Making sure AI benefits are available to everyone, not only to a few people.",
+     "back_hi": "यह सुनिश्चित करना कि AI के लाभ सब तक पहुँचें, केवल कुछ लोगों तक नहीं।",
+     "example": "A health app that also works in Hindi and on low-cost phones.",
+     "example_hi": "स्वास्थ्य app जो हिंदी में और सस्ते फ़ोन पर भी चले।"
+    }
+   ]
+  },
+  {
+   "id": "g10-artificial-intelligence-ch2",
+   "class": 10,
+   "subject": "g10-artificial-intelligence",
+   "chapter": 2,
+   "title": "AI · Unit 2 Advanced Concepts of Modeling in AI",
+   "title_hi": "AI · इकाई 2 AI में Modelling की उन्नत अवधारणाएँ",
+   "cards": [
+    {
+     "front": "Artificial Intelligence",
+     "front_hi": "Artificial Intelligence",
+     "back": "The ability of a machine to mimic human intelligence: learning, reasoning and decision-making.",
+     "back_hi": "मशीन की वह क्षमता जिससे वह मानव बुद्धि की नक़ल करे: सीखना, तर्क करना और निर्णय लेना।",
+     "example": "A chess program that improves with practice.",
+     "example_hi": "अभ्यास से सुधरने वाला शतरंज प्रोग्राम।"
+    },
+    {
+     "front": "Machine Learning (ML)",
+     "front_hi": "Machine Learning (ML)",
+     "back": "A subset of AI in which machines learn from data and improve without being explicitly programmed.",
+     "back_hi": "AI का उपसमूह जिसमें मशीन डेटा से सीखकर बिना सीधे प्रोग्राम किए सुधरती है।",
+     "example": "A spam filter learning from marked emails.",
+     "example_hi": "चिह्नित ईमेल से सीखता spam filter।"
+    },
+    {
+     "front": "Deep Learning (DL)",
+     "front_hi": "Deep Learning (DL)",
+     "back": "A subset of ML that uses multi-layer neural networks to learn from large amounts of data.",
+     "back_hi": "ML का उपसमूह जो बहुत सारे डेटा से सीखने के लिए बहु-परत neural networks का उपयोग करता है।",
+     "example": "Face recognition in a phone gallery.",
+     "example_hi": "फ़ोन गैलरी में चेहरा पहचानना।"
+    },
+    {
+     "front": "AI, ML, DL relation",
+     "front_hi": "AI, ML, DL का संबंध",
+     "back": "DL is inside ML, and ML is inside AI (nested circles).",
+     "back_hi": "DL, ML के अंदर है और ML, AI के अंदर (एक के भीतर एक घेरे)।",
+     "example": "AI ⊃ ML ⊃ DL.",
+     "example_hi": "AI ⊃ ML ⊃ DL।"
+    },
+    {
+     "front": "Supervised learning",
+     "front_hi": "Supervised learning",
+     "back": "Learning from labelled data, where the correct answer is given for each example.",
+     "back_hi": "लेबल वाले डेटा से सीखना, जहाँ हर उदाहरण का सही उत्तर दिया होता है।",
+     "example": "Photos labelled 'cat' or 'dog' used to train a classifier.",
+     "example_hi": "'बिल्ली' या 'कुत्ता' लेबल वाली तस्वीरों से classifier train करना।"
+    },
+    {
+     "front": "Unsupervised learning",
+     "front_hi": "Unsupervised learning",
+     "back": "Learning from unlabelled data; the machine finds patterns or groups by itself.",
+     "back_hi": "बिना लेबल के डेटा से सीखना; मशीन अपने-आप पैटर्न या समूह खोजती है।",
+     "example": "Grouping customers by buying habits.",
+     "example_hi": "ख़रीदारी की आदतों से ग्राहकों के समूह बनाना।"
+    },
+    {
+     "front": "Reinforcement learning",
+     "front_hi": "Reinforcement learning",
+     "back": "Learning by trial and error: an agent gets rewards for good actions and penalties for bad ones.",
+     "back_hi": "ग़लती-सुधार से सीखना: agent को अच्छे काम पर इनाम और बुरे पर दंड मिलता है।",
+     "example": "A game-playing program learning to win.",
+     "example_hi": "जीतना सीखता गेम खेलने वाला प्रोग्राम।"
+    },
+    {
+     "front": "Classification",
+     "front_hi": "Classification",
+     "back": "A supervised task that puts data into predefined categories (discrete labels).",
+     "back_hi": "Supervised कार्य जो डेटा को पहले से तय श्रेणियों (अलग-अलग लेबल) में रखता है।",
+     "example": "Email: spam or not spam.",
+     "example_hi": "ईमेल: spam या not spam।"
+    },
+    {
+     "front": "Regression",
+     "front_hi": "Regression",
+     "back": "A supervised task that predicts a continuous number.",
+     "back_hi": "Supervised कार्य जो लगातार बदलने वाली संख्या का अनुमान लगाता है।",
+     "example": "Predicting a house price.",
+     "example_hi": "मकान की कीमत का अनुमान।"
+    },
+    {
+     "front": "Clustering",
+     "front_hi": "Clustering",
+     "back": "An unsupervised task that groups similar items together without labels.",
+     "back_hi": "Unsupervised कार्य जो बिना लेबल के मिलते-जुलते items को एक समूह में रखता है।",
+     "example": "Grouping songs by style.",
+     "example_hi": "गानों को शैली के अनुसार समूहों में बाँटना।"
+    },
+    {
+     "front": "Decision tree",
+     "front_hi": "Decision tree",
+     "back": "A tree-shaped model that asks yes/no questions at nodes and reaches a decision at the leaves.",
+     "back_hi": "पेड़ जैसा मॉडल जो nodes पर हाँ/ना प्रश्न पूछकर leaves पर निर्णय देता है।",
+     "example": "'Is it raining? Yes → take an umbrella.'",
+     "example_hi": "'क्या बारिश है? हाँ → छाता लो।'"
+    },
+    {
+     "front": "Neural network",
+     "front_hi": "Neural network",
+     "back": "A model made of connected layers of artificial neurons inspired by the human brain.",
+     "back_hi": "मानव मस्तिष्क से प्रेरित, जुड़े हुए कृत्रिम neurons की परतों से बना मॉडल।",
+     "example": "Layers: input → hidden → output.",
+     "example_hi": "परतें: input → hidden → output।"
+    },
+    {
+     "front": "Perceptron",
+     "front_hi": "Perceptron",
+     "back": "The simplest neural unit: it multiplies inputs by weights, adds a bias and fires if the total is above zero.",
+     "back_hi": "सबसे सरल neural इकाई: inputs को weights से गुणा करती है, bias जोड़ती है और योग शून्य से अधिक हो तो सक्रिय होती है।",
+     "example": "Book example: total 0.5 → go; total –0.5 → stay.",
+     "example_hi": "पुस्तक का उदाहरण: योग 0.5 → जाओ; योग –0.5 → रुको।"
+    },
+    {
+     "front": "Weight and bias",
+     "front_hi": "Weight और bias",
+     "back": "Weight shows how important an input is; bias shifts the result so the decision is easier or harder.",
+     "back_hi": "Weight बताता है कि input कितना महत्वपूर्ण है; bias नतीजे को खिसकाकर निर्णय आसान या कठिन बनाता है।",
+     "example": "Perceptron bias weight in the book: –4.0.",
+     "example_hi": "पुस्तक के perceptron में bias का weight: –4.0।"
+    }
+   ]
+  },
+  {
+   "id": "g10-artificial-intelligence-ch3",
+   "class": 10,
+   "subject": "g10-artificial-intelligence",
+   "chapter": 3,
+   "title": "AI · Unit 3 Evaluating Models",
+   "title_hi": "AI · इकाई 3 मॉडलों का मूल्यांकन",
+   "cards": [
+    {
+     "front": "Model evaluation",
+     "front_hi": "Model evaluation",
+     "back": "Testing how well a trained model performs, using data it has not seen before.",
+     "back_hi": "Train हो चुके मॉडल का प्रदर्शन ऐसे डेटा पर जाँचना जो उसने पहले नहीं देखा।",
+     "example": "Marking a student's answers on a fresh test paper.",
+     "example_hi": "छात्र की नई प्रश्न-पत्र पर उत्तरों की जाँच।"
+    },
+    {
+     "front": "Train-test split",
+     "front_hi": "Train-test split",
+     "back": "Dividing data into a training set to teach the model and a testing set to evaluate it.",
+     "back_hi": "डेटा को training set (सिखाने) और testing set (जाँचने) में बाँटना।",
+     "example": "Using 80% to train and 20% to test.",
+     "example_hi": "80% से train और 20% से test करना।"
+    },
+    {
+     "front": "Overfitting",
+     "front_hi": "Overfitting",
+     "back": "When a model memorises the training data and fails on new data.",
+     "back_hi": "जब मॉडल training डेटा रट लेता है और नए डेटा पर विफल रहता है।",
+     "example": "A student who memorises answers but cannot solve new questions.",
+     "example_hi": "वह छात्र जो उत्तर रट ले पर नए प्रश्न हल न कर पाए।"
+    },
+    {
+     "front": "Error",
+     "front_hi": "त्रुटि (Error)",
+     "back": "The difference between the actual value and the predicted value.",
+     "back_hi": "वास्तविक मान और अनुमानित मान का अंतर।",
+     "example": "Actual 50, predicted 45 → error 5.",
+     "example_hi": "वास्तविक 50, अनुमानित 45 → त्रुटि 5।"
+    },
+    {
+     "front": "Accuracy",
+     "front_hi": "Accuracy",
+     "back": "The share of all predictions that are correct: (TP + TN) ÷ total.",
+     "back_hi": "सभी भविष्यवाणियों में सही का अनुपात: (TP + TN) ÷ कुल।",
+     "example": "Book matrix: (12 + 21) ÷ 43 = 0.767.",
+     "example_hi": "पुस्तक का matrix: (12 + 21) ÷ 43 = 0.767।"
+    },
+    {
+     "front": "Confusion matrix",
+     "front_hi": "Confusion matrix",
+     "back": "A table comparing actual and predicted results, showing TP, TN, FP and FN.",
+     "back_hi": "वास्तविक और अनुमानित नतीजों की तुलना की तालिका, जिसमें TP, TN, FP और FN होते हैं।",
+     "example": "Book matrix: TP 12, FN 6, FP 4, TN 21.",
+     "example_hi": "पुस्तक का matrix: TP 12, FN 6, FP 4, TN 21।"
+    },
+    {
+     "front": "True Positive (TP)",
+     "front_hi": "True Positive (TP)",
+     "back": "The model predicted Yes and the truth is Yes.",
+     "back_hi": "मॉडल ने Yes बताया और सच में Yes है।",
+     "example": "Predicts 'fraud' and it is fraud.",
+     "example_hi": "'fraud' बताया और वह fraud ही है।"
+    },
+    {
+     "front": "False Positive (FP)",
+     "front_hi": "False Positive (FP)",
+     "back": "The model predicted Yes but the truth is No (a false alarm).",
+     "back_hi": "मॉडल ने Yes बताया पर सच में No है (झूठा अलार्म)।",
+     "example": "A good email marked as spam.",
+     "example_hi": "अच्छा ईमेल spam चिह्नित हो गया।"
+    },
+    {
+     "front": "False Negative (FN)",
+     "front_hi": "False Negative (FN)",
+     "back": "The model predicted No but the truth is Yes (a missed case).",
+     "back_hi": "मॉडल ने No बताया पर सच में Yes है (छूटा मामला)।",
+     "example": "A sick patient declared healthy.",
+     "example_hi": "बीमार मरीज़ को स्वस्थ बता देना।"
+    },
+    {
+     "front": "True Negative (TN)",
+     "front_hi": "True Negative (TN)",
+     "back": "The model predicted No and the truth is No.",
+     "back_hi": "मॉडल ने No बताया और सच में No है।",
+     "example": "Predicts 'not fraud' and it is not fraud.",
+     "example_hi": "'fraud नहीं' बताया और वह सही है।"
+    },
+    {
+     "front": "Precision",
+     "front_hi": "Precision",
+     "back": "Of all predicted Yes, how many were really Yes: TP ÷ (TP + FP).",
+     "back_hi": "जितनों को Yes बताया उनमें से सच में कितने Yes थे: TP ÷ (TP + FP)।",
+     "example": "12 ÷ (12 + 4) = 0.75.",
+     "example_hi": "12 ÷ (12 + 4) = 0.75।"
+    },
+    {
+     "front": "Recall",
+     "front_hi": "Recall",
+     "back": "Of all real Yes cases, how many the model found: TP ÷ (TP + FN).",
+     "back_hi": "सभी असली Yes मामलों में से मॉडल ने कितने पकड़े: TP ÷ (TP + FN)।",
+     "example": "12 ÷ (12 + 6) = 0.667.",
+     "example_hi": "12 ÷ (12 + 6) = 0.667।"
+    },
+    {
+     "front": "F1 score",
+     "front_hi": "F1 score",
+     "back": "The balance of precision and recall: 2 × (P × R) ÷ (P + R).",
+     "back_hi": "Precision और recall का संतुलन: 2 × (P × R) ÷ (P + R)।",
+     "example": "2 × (0.75 × 0.667) ÷ (0.75 + 0.667) = 0.706.",
+     "example_hi": "2 × (0.75 × 0.667) ÷ (0.75 + 0.667) = 0.706।"
+    },
+    {
+     "front": "Choosing the metric",
+     "front_hi": "सही metric चुनना",
+     "back": "When false negatives are costly (disease, fraud) prefer recall; when false alarms are costly prefer precision; use F1 to balance both.",
+     "back_hi": "जब false negative महँगे हों (बीमारी, fraud) तो recall; जब झूठे अलार्म महँगे हों तो precision; दोनों संतुलित करने को F1।",
+     "example": "Medical screening → recall.",
+     "example_hi": "मेडिकल स्क्रीनिंग → recall।"
+    }
+   ]
+  },
+  {
+   "id": "g10-artificial-intelligence-ch4",
+   "class": 10,
+   "subject": "g10-artificial-intelligence",
+   "chapter": 4,
+   "title": "AI · Unit 4 Statistical Data",
+   "title_hi": "AI · इकाई 4 सांख्यिकीय डेटा",
+   "cards": [
+    {
+     "front": "Data Science",
+     "front_hi": "Data Science",
+     "back": "Combines statistics, data analysis and machine learning to understand real events using data.",
+     "back_hi": "Statistics, डेटा विश्लेषण और machine learning को मिलाकर डेटा से वास्तविक घटनाएँ समझना।",
+     "example": "Search engines, recommendations, genomics.",
+     "example_hi": "Search engine, recommendations, genomics।"
+    },
+    {
+     "front": "High code",
+     "front_hi": "High code",
+     "back": "Traditional development where programmers write all the code themselves.",
+     "back_hi": "पारंपरिक विकास जिसमें programmer सारा कोड ख़ुद लिखते हैं।",
+     "example": "Writing an app in Java or Python.",
+     "example_hi": "Java या Python में app लिखना।"
+    },
+    {
+     "front": "Low code",
+     "front_hi": "Low code",
+     "back": "Visual platforms with ready components; only some code is written by hand.",
+     "back_hi": "तैयार components वाले visual platform; थोड़ा कोड हाथ से लिखना पड़ता है।",
+     "example": "Customising a drag-and-drop app builder.",
+     "example_hi": "drag-and-drop app builder को अपने ढंग से बदलना।"
+    },
+    {
+     "front": "No code",
+     "front_hi": "No code",
+     "back": "Building applications with no coding at all, using drag and drop.",
+     "back_hi": "बिना कोडिंग, drag and drop से एप्लिकेशन बनाना।",
+     "example": "Orange Data Mining, Teachable Machine.",
+     "example_hi": "Orange Data Mining, Teachable Machine।"
+    },
+    {
+     "front": "No-Code AI",
+     "front_hi": "No-Code AI",
+     "back": "Creating AI models without coding knowledge; cheaper, easy, but less flexible.",
+     "back_hi": "बिना कोडिंग ज्ञान के AI मॉडल बनाना; सस्ता और आसान, पर कम लचीला।",
+     "example": "Kayla predicts zoo food prices without coding.",
+     "example_hi": "केयला बिना कोड चिड़ियाघर के भोजन के दाम का अनुमान लगाती है।"
+    },
+    {
+     "front": "Automation bias",
+     "front_hi": "Automation bias",
+     "back": "The human tendency to trust automated suggestions and ignore contradicting information.",
+     "back_hi": "स्वचालित सिस्टम के सुझाव पर भरोसा करने और विरोधी जानकारी अनदेखी करने की मानवीय प्रवृत्ति।",
+     "example": "Following a wrong GPS turn without looking.",
+     "example_hi": "बिना देखे ग़लत GPS मोड़ पर चल देना।"
+    },
+    {
+     "front": "Orange Data Mining",
+     "front_hi": "Orange Data Mining",
+     "back": "An open-source tool for data mining, ML and visualisation with drag-and-drop widgets.",
+     "back_hi": "Open-source टूल जो widgets के drag-and-drop से data mining, ML और visualisation कराता है।",
+     "example": "Workflow: File → Data Table → Linear Regression → Test and Score → Predictions.",
+     "example_hi": "Workflow: File → Data Table → Linear Regression → Test and Score → Predictions।"
+    },
+    {
+     "front": "Population and sample",
+     "front_hi": "Population और sample",
+     "back": "Population is the whole data set; a sample is a portion of it used for calculation.",
+     "back_hi": "Population पूरा डेटा है; sample उसका एक हिस्सा है जिस पर गणना होती है।",
+     "example": "All students of a school vs. one class.",
+     "example_hi": "स्कूल के सभी छात्र बनाम एक कक्षा।"
+    },
+    {
+     "front": "Mean",
+     "front_hi": "Mean",
+     "back": "The average: sum of values ÷ number of values.",
+     "back_hi": "औसत: मानों का जोड़ ÷ मानों की संख्या।",
+     "example": "12, 15, 15, 18, 20 → 80 ÷ 5 = 16.",
+     "example_hi": "12, 15, 15, 18, 20 → 80 ÷ 5 = 16।"
+    },
+    {
+     "front": "Median",
+     "front_hi": "Median",
+     "back": "The middle value when data is arranged in order.",
+     "back_hi": "डेटा को क्रम में रखने पर बीच का मान।",
+     "example": "12, 15, 15, 18, 20 → 15.",
+     "example_hi": "12, 15, 15, 18, 20 → 15।"
+    },
+    {
+     "front": "Mode",
+     "front_hi": "Mode",
+     "back": "The value that occurs most often.",
+     "back_hi": "वह मान जो सबसे अधिक बार आए।",
+     "example": "12, 15, 15, 18, 20 → 15.",
+     "example_hi": "12, 15, 15, 18, 20 → 15।"
+    },
+    {
+     "front": "Normal distribution",
+     "front_hi": "Normal distribution",
+     "back": "A symmetrical bell-shaped distribution with most values near the central peak.",
+     "back_hi": "सममित घंटी जैसा वितरण जिसमें अधिकांश मान बीच के शिखर के पास होते हैं।",
+     "example": "Heights of students in a class.",
+     "example_hi": "कक्षा के छात्रों की ऊँचाई।"
+    },
+    {
+     "front": "Variance and standard deviation",
+     "front_hi": "Variance और standard deviation",
+     "back": "They measure how spread out values are from the mean; SD is the square root of variance.",
+     "back_hi": "ये बताते हैं कि मान mean से कितने फैले हैं; SD, variance का वर्गमूल है।",
+     "example": "2, 4, 4, 4, 5, 5, 7, 9 → variance 4, SD 2.",
+     "example_hi": "2, 4, 4, 4, 5, 5, 7, 9 → variance 4, SD 2।"
+    },
+    {
+     "front": "Outlier",
+     "front_hi": "Outlier",
+     "back": "A data point at an abnormal distance from the other values.",
+     "back_hi": "दूसरे मानों से असामान्य दूरी पर पड़ा डेटा बिंदु।",
+     "example": "A score of 60 among marks around 15.",
+     "example_hi": "15 के आसपास अंकों के बीच 60 का अंक।"
+    }
+   ]
+  },
+  {
+   "id": "g10-artificial-intelligence-ch5",
+   "class": 10,
+   "subject": "g10-artificial-intelligence",
+   "chapter": 5,
+   "title": "AI · Unit 5 Computer Vision",
+   "title_hi": "AI · इकाई 5 कंप्यूटर विज़न",
+   "cards": [
+    {
+     "front": "Computer Vision",
+     "front_hi": "Computer Vision",
+     "back": "The field of AI that lets machines see, process and understand images and videos.",
+     "back_hi": "AI का क्षेत्र जो मशीनों को तस्वीरें और वीडियो देखने, प्रोसेस करने और समझने योग्य बनाता है।",
+     "example": "Face unlock on a phone.",
+     "example_hi": "फ़ोन का face unlock।"
+    },
+    {
+     "front": "Computer Vision vs Image Processing",
+     "front_hi": "Computer Vision बनाम Image Processing",
+     "back": "CV extracts meaning from images (superset); image processing only enhances or prepares them (subset).",
+     "back_hi": "CV तस्वीर से अर्थ निकालता है (superset); image processing उसे केवल निखारता या तैयार करता है (subset)।",
+     "example": "Object detection = CV; changing brightness = image processing.",
+     "example_hi": "Object detection = CV; चमक बदलना = image processing।"
+    },
+    {
+     "front": "Classification",
+     "front_hi": "Classification (CV)",
+     "back": "Giving the whole image one label from a fixed set of categories.",
+     "back_hi": "पूरी तस्वीर को निश्चित श्रेणियों में से एक लेबल देना।",
+     "example": "Photo → 'cat'.",
+     "example_hi": "तस्वीर → 'बिल्ली'।"
+    },
+    {
+     "front": "Classification + Localisation",
+     "front_hi": "Classification + Localisation",
+     "back": "Finding what the object is and where it is; for a single object only.",
+     "back_hi": "वस्तु क्या है और कहाँ है, दोनों बताना; केवल एक वस्तु के लिए।",
+     "example": "'Cat' with a box around it.",
+     "example_hi": "चारों ओर बॉक्स के साथ 'बिल्ली'।"
+    },
+    {
+     "front": "Object Detection",
+     "front_hi": "Object Detection",
+     "back": "Finding every object of known types in an image or video, with labels and boxes.",
+     "back_hi": "तस्वीर या वीडियो में जानी-पहचानी हर वस्तु को लेबल और बॉक्स के साथ ढूँढ़ना।",
+     "example": "Cars, buses and people on a road.",
+     "example_hi": "सड़क पर कारें, बसें और लोग।"
+    },
+    {
+     "front": "Instance Segmentation",
+     "front_hi": "Instance Segmentation",
+     "back": "Detecting each object and giving every pixel a label to get its exact outline.",
+     "back_hi": "हर वस्तु पहचानकर हर pixel को लेबल देना, ताकि उसकी सटीक रूपरेखा मिले।",
+     "example": "Colouring the exact shape of each person.",
+     "example_hi": "हर व्यक्ति की सटीक आकृति रंगना।"
+    },
+    {
+     "front": "Pixel",
+     "front_hi": "Pixel",
+     "back": "The smallest unit (picture element) of a digital image, arranged in a 2-D grid.",
+     "back_hi": "डिजिटल तस्वीर की सबसे छोटी इकाई (picture element), 2-D जाल में सजी।",
+     "example": "A 4 × 4 image has 16 pixels.",
+     "example_hi": "4 × 4 तस्वीर में 16 pixels।"
+    },
+    {
+     "front": "Resolution",
+     "front_hi": "Resolution",
+     "back": "The number of pixels in an image, written as width × height or in megapixels.",
+     "back_hi": "तस्वीर में pixels की संख्या; चौड़ाई × ऊँचाई या megapixel में।",
+     "example": "1280 × 1024 = 1,310,720 ≈ 1.31 MP.",
+     "example_hi": "1280 × 1024 = 1,310,720 ≈ 1.31 MP।"
+    },
+    {
+     "front": "Pixel value",
+     "front_hi": "Pixel value",
+     "back": "A number from 0 to 255 (8 bits) giving the brightness or colour of a pixel; 0 is black, 255 is white.",
+     "back_hi": "0 से 255 (8 bit) की संख्या जो pixel की चमक या रंग बताती है; 0 काला, 255 सफ़ेद।",
+     "example": "2⁸ = 256 values: 0 to 255.",
+     "example_hi": "2⁸ = 256 मान: 0 से 255।"
+    },
+    {
+     "front": "Grayscale image",
+     "front_hi": "Grayscale image",
+     "back": "An image with one value per pixel, in shades of gray from black to white.",
+     "back_hi": "हर pixel पर एक मान वाली, काले से सफ़ेद तक स्लेटी रंगतों की तस्वीर।",
+     "example": "Size = height × width.",
+     "example_hi": "आकार = ऊँचाई × चौड़ाई।"
+    },
+    {
+     "front": "RGB image",
+     "front_hi": "RGB image",
+     "back": "A colour image stored as three channels (Red, Green, Blue); each pixel has three values.",
+     "back_hi": "रंगीन तस्वीर जो तीन channels (Red, Green, Blue) में रखी जाती है; हर pixel के तीन मान।",
+     "example": "(255, 0, 0) is red; (0, 0, 0) is black.",
+     "example_hi": "(255, 0, 0) लाल है; (0, 0, 0) काला।"
+    },
+    {
+     "front": "Kernel and convolution",
+     "front_hi": "Kernel और convolution",
+     "back": "A kernel is a small matrix slid over the image; convolution multiplies it element-wise with the image and sums.",
+     "back_hi": "Kernel छोटा matrix है जो तस्वीर पर खिसकाया जाता है; convolution उसे तस्वीर से तत्व-दर-तत्व गुणा कर जोड़ता है।",
+     "example": "Used for blur, sharpen and edge effects.",
+     "example_hi": "blur, sharpen और edge प्रभावों में।"
+    },
+    {
+     "front": "Good image features",
+     "front_hi": "अच्छे image features",
+     "back": "Corners are the best features, then edges; flat areas are the poorest.",
+     "back_hi": "Corners सबसे अच्छे features हैं, फिर edges; सपाट क्षेत्र सबसे कमज़ोर।",
+     "example": "A corner looks different wherever you move the patch.",
+     "example_hi": "Corner पर patch कहीं भी खिसकाएँ, अलग दिखता है।"
+    },
+    {
+     "front": "CNN layers",
+     "front_hi": "CNN की परतें",
+     "back": "Convolution (feature map) → ReLU (negatives become 0) → Pooling (smaller map) → Fully connected (label).",
+     "back_hi": "Convolution (feature map) → ReLU (ऋणात्मक → 0) → Pooling (छोटा map) → Fully connected (लेबल)।",
+     "example": "Max pooling of a 2×2 block keeps its largest value.",
+     "example_hi": "2×2 खंड का max pooling उसका सबसे बड़ा मान रखता है।"
+    }
+   ]
+  },
+  {
+   "id": "g10-artificial-intelligence-ch6",
+   "class": 10,
+   "subject": "g10-artificial-intelligence",
+   "chapter": 6,
+   "title": "AI · Unit 6 Natural Language Processing",
+   "title_hi": "AI · इकाई 6 नेचुरल लैंग्वेज प्रोसेसिंग",
+   "cards": [
+    {
+     "front": "Natural language",
+     "front_hi": "Natural language",
+     "back": "A human language such as Hindi or English; it has rules, is redundant and changes over time.",
+     "back_hi": "मानव भाषा जैसे हिंदी या अंग्रेज़ी; इसमें नियम होते हैं, यह redundant है और समय के साथ बदलती है।",
+     "example": "The word 'red' means different things in different sentences.",
+     "example_hi": "'red' शब्द अलग वाक्यों में अलग अर्थ देता है।"
+    },
+    {
+     "front": "NLP",
+     "front_hi": "NLP",
+     "back": "The sub-field of AI that lets computers analyse, understand and process human language.",
+     "back_hi": "AI की उप-शाखा जो कंप्यूटर को मानव भाषा का विश्लेषण, समझ और प्रोसेस करने योग्य बनाती है।",
+     "example": "Voice assistants, translation, captions.",
+     "example_hi": "Voice assistants, अनुवाद, captions।"
+    },
+    {
+     "front": "Sentiment analysis",
+     "front_hi": "Sentiment analysis",
+     "back": "Finding whether a text is positive, negative or neutral.",
+     "back_hi": "पता लगाना कि पाठ सकारात्मक, नकारात्मक या तटस्थ है।",
+     "example": "Reading customer reviews automatically.",
+     "example_hi": "ग्राहक समीक्षाएँ अपने-आप पढ़ना।"
+    },
+    {
+     "front": "Five stages of NLP",
+     "front_hi": "NLP के पाँच चरण",
+     "back": "Lexical → Syntactic → Semantic → Discourse integration → Pragmatic analysis.",
+     "back_hi": "Lexical → Syntactic → Semantic → Discourse integration → Pragmatic analysis।",
+     "example": "Memory line: Lazy Students Sleep During Practice.",
+     "example_hi": "याद रखने की पंक्ति: Lazy Students Sleep During Practice।"
+    },
+    {
+     "front": "Semantic analysis",
+     "front_hi": "Semantic analysis",
+     "back": "Checks that words and phrases are meaningful.",
+     "back_hi": "जाँचता है कि शब्द और वाक्यांश अर्थपूर्ण हैं।",
+     "example": "It rejects 'hot ice cream'.",
+     "example_hi": "यह 'hot ice cream' को अस्वीकार करता है।"
+    },
+    {
+     "front": "Pragmatic analysis",
+     "front_hi": "Pragmatic analysis",
+     "back": "Checks real-world relevance and takes the intended meaning, not the literal one.",
+     "back_hi": "वास्तविक दुनिया में प्रासंगिकता जाँचकर आशय वाला अर्थ लेता है, शाब्दिक नहीं।",
+     "example": "'Can you pass the salt?' is a request.",
+     "example_hi": "'क्या आप नमक पकड़ा सकते हैं?' अनुरोध है।"
+    },
+    {
+     "front": "Chatbot",
+     "front_hi": "Chatbot",
+     "back": "A program that simulates human conversation by text or voice.",
+     "back_hi": "प्रोग्राम जो टेक्स्ट या आवाज़ में मानव बातचीत की नक़ल करता है।",
+     "example": "Customer-support chat on a website.",
+     "example_hi": "वेबसाइट पर ग्राहक-सहायता चैट।"
+    },
+    {
+     "front": "Script-bot and Smart-bot",
+     "front_hi": "Script-bot और Smart-bot",
+     "back": "Script-bots follow a fixed script and have limited functions; smart-bots are AI-powered and learn from data.",
+     "back_hi": "Script-bot तय स्क्रिप्ट पर चलते हैं और सीमित हैं; smart-bot AI-आधारित हैं और डेटा से सीखते हैं।",
+     "example": "A 'press 1 for balance' bot vs. one that understands free text.",
+     "example_hi": "'बैलेंस के लिए 1 दबाएँ' वाला bot बनाम खुला वाक्य समझने वाला।"
+    },
+    {
+     "front": "Corpus and token",
+     "front_hi": "Corpus और token",
+     "back": "A corpus is all the text from all documents; a token is a word, number or special character.",
+     "back_hi": "Corpus सभी दस्तावेज़ों का पूरा पाठ है; token कोई शब्द, संख्या या विशेष चिह्न।",
+     "example": "'Hello world!' has 3 tokens.",
+     "example_hi": "'Hello world!' में 3 tokens हैं।"
+    },
+    {
+     "front": "Stop words",
+     "front_hi": "Stop words",
+     "back": "Very frequent words that add no useful meaning, removed during text normalisation.",
+     "back_hi": "बहुत बार आने वाले शब्द जो उपयोगी अर्थ नहीं जोड़ते, text normalisation में हटाए जाते हैं।",
+     "example": "and, the, is, are, to, a.",
+     "example_hi": "and, the, is, are, to, a।"
+    },
+    {
+     "front": "Stemming and lemmatization",
+     "front_hi": "Stemming और lemmatization",
+     "back": "Both remove affixes to get the base word; stemming is fast but may be meaningless, lemmatization gives a meaningful lemma.",
+     "back_hi": "दोनों affixes हटाकर मूल शब्द पाते हैं; stemming तेज़ पर अर्थहीन हो सकता है, lemmatization अर्थपूर्ण lemma देता है।",
+     "example": "studies → studi (stem), study (lemma).",
+     "example_hi": "studies → studi (stem), study (lemma)।"
+    },
+    {
+     "front": "Bag of Words",
+     "front_hi": "Bag of Words",
+     "back": "A model that gives a vocabulary of unique words and their frequency; word order is ignored.",
+     "back_hi": "मॉडल जो अद्वितीय शब्दों की vocabulary और उनकी frequency देता है; शब्दों का क्रम नहीं देखता।",
+     "example": "Dictionary of 12 words from 3 short documents.",
+     "example_hi": "3 छोटे दस्तावेज़ों से 12 शब्दों की dictionary।"
+    },
+    {
+     "front": "Term and document frequency",
+     "front_hi": "Term और document frequency",
+     "back": "TF counts a word in one document; DF counts how many documents contain it.",
+     "back_hi": "TF एक दस्तावेज़ में शब्द की गिनती है; DF बताता है कितने दस्तावेज़ों में वह आया।",
+     "example": "'aman' is in 2 of 3 documents → DF = 2.",
+     "example_hi": "'aman' 3 में से 2 दस्तावेज़ों में → DF = 2।"
+    },
+    {
+     "front": "TFIDF",
+     "front_hi": "TFIDF",
+     "back": "Gives the value of a word: TF × log10(N ÷ DF); a word in every document gets 0.",
+     "back_hi": "शब्द का मूल्य देता है: TF × log10(N ÷ DF); हर दस्तावेज़ में आने वाले शब्द का मूल्य 0।",
+     "example": "log(3 ÷ 2) = 0.176 and log 3 = 0.477.",
+     "example_hi": "log(3 ÷ 2) = 0.176 और log 3 = 0.477।"
     }
    ]
   }
