@@ -1,0 +1,1181 @@
+{
+ "version": 1,
+ "checked": "2026-12-11",
+ "intro": "Counted from the real CBSE board papers: how many marks and questions each chapter got, year by year. A guide for revision, not a prediction.",
+ "intro_hi": "असली CBSE बोर्ड प्रश्न-पत्रों से गिना गया: हर अध्याय से हर वर्ष कितने अंक और प्रश्न आए। यह पढ़ाई का मार्गदर्शन है, भविष्यवाणी नहीं।",
+ "papers": [
+  {
+   "id": "g10-science",
+   "grade": 10,
+   "subject": "Science",
+   "subject_hi": "विज्ञान",
+   "total_marks": 80,
+   "sections": [
+    {
+     "name": "1-mark questions (MCQ, assertion–reason)",
+     "name_hi": "1 अंक के प्रश्न (बहुविकल्पी, अभिकथन–कारण)",
+     "questions": 20,
+     "marks": 20
+    },
+    {
+     "name": "2-mark very short answers",
+     "name_hi": "2 अंक के अति लघु उत्तरीय प्रश्न",
+     "questions": 6,
+     "marks": 12
+    },
+    {
+     "name": "3-mark short answers",
+     "name_hi": "3 अंक के लघु उत्तरीय प्रश्न",
+     "questions": 7,
+     "marks": 21
+    },
+    {
+     "name": "4-mark case-based questions",
+     "name_hi": "4 अंक के केस आधारित प्रश्न",
+     "questions": 3,
+     "marks": 12
+    },
+    {
+     "name": "5-mark long answers",
+     "name_hi": "5 अंक के दीर्घ उत्तरीय प्रश्न",
+     "questions": 3,
+     "marks": 15
+    }
+   ],
+   "years": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "note": "Main-exam papers 2023, 2024, 2025 and 2026 (one set each; every set of a year has the same blueprint). 2022 was a two-term year with no main Science paper, so it is not counted. A question on two chapters is counted in the chapter that gets most of its marks. Questions are placed in the chapters of the current 2026-27 NCERT book.",
+   "note_hi": "2023, 2024, 2025 और 2026 की मुख्य बोर्ड परीक्षा के प्रश्न-पत्र (हर वर्ष का एक सेट; एक वर्ष के सभी सेट का ब्लूप्रिंट समान होता है)। 2022 में दो-टर्म परीक्षा थी और मुख्य विज्ञान प्रश्न-पत्र नहीं था, इसलिए उसे नहीं गिना गया। दो अध्यायों वाला प्रश्न उसी अध्याय में गिना गया है जिसे अधिक अंक मिले। प्रश्न वर्तमान 2026-27 NCERT पुस्तक के अध्यायों में रखे गए हैं।",
+   "chapters": [
+    {
+     "number": 1,
+     "name": "Chemical Reactions and Equations",
+     "name_hi": "रासायनिक अभिक्रियाएँ एवं समीकरण",
+     "marks": {
+      "2023": 5,
+      "2024": 7,
+      "2025": 7,
+      "2026": 5
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 4,
+      "2025": 4,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Redox reactions",
+       "years": [
+        2023,
+        2024
+       ]
+      },
+      {
+       "name": "Thermal decomposition",
+       "years": [
+        2023,
+        2026
+       ]
+      },
+      {
+       "name": "Balancing equations",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Chemical change observations",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Combination reaction",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Corrosion and rusting",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Decomposition reactions",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Endothermic and exothermic reactions",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Observations in chemical reactions",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Photochemical decomposition",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Redox, balancing and types of decomposition",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Types of chemical reactions",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "name": "Acids, Bases and Salts",
+     "name_hi": "अम्ल, क्षारक एवं लवण",
+     "marks": {
+      "2023": 8,
+      "2024": 6,
+      "2025": 6,
+      "2026": 5
+     },
+     "questions": {
+      "2023": 5,
+      "2024": 4,
+      "2025": 3,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "pH scale",
+       "years": [
+        2023,
+        2025
+       ]
+      },
+      {
+       "name": "Acid-base indicators",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Acids with metal carbonates",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Chlor-alkali process and preparation of salts",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Common salt and its products",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Metals reacting with bases",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Natural sources of acids",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Neutralisation",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Plaster of Paris and baking soda",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Reaction of metals with nitric acid",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Washing soda",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Water of crystallisation",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "pH and strength of acids",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "pH in everyday life",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "name": "Metals and Non-metals",
+     "name_hi": "धातु एवं अधातु",
+     "marks": {
+      "2023": 6,
+      "2024": 6,
+      "2025": 7,
+      "2026": 8
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 3,
+      "2025": 5,
+      "2026": 4
+     },
+     "topics": [
+      {
+       "name": "Amphoteric oxides",
+       "years": [
+        2024,
+        2026
+       ]
+      },
+      {
+       "name": "Burning of metals in air",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Displacement reactions",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Displacement reactions and extraction of metals",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Electrolytic refining of metals",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Extraction of metals and alloys",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Extraction of reactive metals by electrolysis",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Formation of ionic compounds",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Metal oxides and amphoteric oxides",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Physical properties of metals and non-metals",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Properties of ionic compounds",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Properties of metals",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Reaction of metals with water",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Thermite reaction and amphoteric oxides",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "name": "Carbon and its Compounds",
+     "name_hi": "कार्बन एवं उसके यौगिक",
+     "marks": {
+      "2023": 6,
+      "2024": 6,
+      "2025": 5,
+      "2026": 7
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 2,
+      "2025": 1,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Covalent bonding in carbon",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Ethanol, hydrogenation, soaps and micelles",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Functional groups",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Homologous series and ethanol",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Isomers and cyclic hydrocarbons",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Isomers, naming and reactions of carbon compounds",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Properties and reactions of carbon compounds",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Properties of carbon compounds",
+       "years": [
+        2024
+       ]
+      }
+     ]
+    },
+    {
+     "number": 5,
+     "name": "Life Processes",
+     "name_hi": "जैव प्रक्रम",
+     "marks": {
+      "2023": 10,
+      "2024": 7,
+      "2025": 8,
+      "2026": 5
+     },
+     "questions": {
+      "2023": 6,
+      "2024": 4,
+      "2025": 4,
+      "2026": 4
+     },
+     "topics": [
+      {
+       "name": "Autotrophic nutrition and photosynthesis",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Blood circulation and cellular respiration",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Blood clotting and transport",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Blood clotting and transport in plants",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Breakdown of glucose",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Breathing in aquatic organisms",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Diaphragm and breathing",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Digestion by saliva",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Digestion in the small intestine",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Digestive enzymes",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Haemoglobin and transport of oxygen",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Human digestive system",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Modes of nutrition",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Nephron and excretion",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Respiration and gas exchange in plants",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Respiratory pigment and respiration",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Stomata",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Stomata and gas exchange in plants",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 6,
+     "name": "Control and Coordination",
+     "name_hi": "नियंत्रण एवं समन्वय",
+     "marks": {
+      "2023": 3,
+      "2024": 6,
+      "2025": 4,
+      "2026": 6
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 3,
+      "2025": 2,
+      "2026": 4
+     },
+     "topics": [
+      {
+       "name": "Reflex action",
+       "years": [
+        2024,
+        2026
+       ]
+      },
+      {
+       "name": "Insulin and blood sugar",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Nerve impulse and synapse",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Nervous system: differences",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Parts of the brain",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Plant hormones",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Plant movements",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Plant movements and hormones",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Tropic movements",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Voluntary and involuntary actions",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 7,
+     "name": "How do Organisms Reproduce?",
+     "name_hi": "जीव जनन कैसे करते हैं",
+     "marks": {
+      "2023": 6,
+      "2024": 6,
+      "2025": 8,
+      "2026": 9
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 2,
+      "2025": 3,
+      "2026": 4
+     },
+     "topics": [
+      {
+       "name": "Binary fission",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Bisexual flowers",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Budding in Hydra",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Contraception and modes of reproduction",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Human female reproductive system and contraception",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Modes of asexual reproduction",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Multiple fission",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Pollen germination and fertilisation",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Pollination and fertilisation",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Reproduction in plants and humans",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Vegetative propagation",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 8,
+     "name": "Heredity",
+     "name_hi": "आनुवंशिकता",
+     "marks": {
+      "2023": 6,
+      "2024": 6,
+      "2025": 5,
+      "2026": 5
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 3,
+      "2025": 3,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Sex determination",
+       "years": [
+        2023,
+        2024,
+        2026
+       ]
+      },
+      {
+       "name": "Mendel's experiments",
+       "years": [
+        2023,
+        2024
+       ]
+      },
+      {
+       "name": "Chromosomes and heredity",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Chromosomes and variation",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Dihybrid cross",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Genes and chromosomes",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Inheritance and variation",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Mendel's experiments: dominant and recessive traits",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 9,
+     "name": "Light – Reflection and Refraction",
+     "name_hi": "प्रकाश – परावर्तन तथा अपवर्तन",
+     "marks": {
+      "2023": 7,
+      "2024": 7,
+      "2025": 11,
+      "2026": 7
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 3,
+      "2025": 4,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Concave mirror and image formation",
+       "years": [
+        2023,
+        2024
+       ]
+      },
+      {
+       "name": "Image formation by a convex lens",
+       "years": [
+        2024,
+        2026
+       ]
+      },
+      {
+       "name": "Convex mirror image position",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Image formation by a convex mirror",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Lens formula for a concave lens",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Lens formula, power and combination of lenses",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Lens ray diagram and image position",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Power of a lens, magnification and refraction through a slab",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Ray diagram and sign convention",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Uses of concave and convex mirrors",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 10,
+     "name": "The Human Eye and the Colourful World",
+     "name_hi": "मानव नेत्र तथा रंग-बिरंगा संसार",
+     "marks": {
+      "2023": 5,
+      "2024": 5,
+      "2025": 1,
+      "2026": 5
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 3,
+      "2025": 1,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Accommodation of the eye",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Defects of vision and their correction",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Dispersion by a prism and presbyopia",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Dispersion of light by a prism",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Myopia and its correction",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Presbyopia",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Rainbow formation",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Scattering of light",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Structure of the human eye",
+       "years": [
+        2024
+       ]
+      }
+     ]
+    },
+    {
+     "number": 11,
+     "name": "Electricity",
+     "name_hi": "विद्युत",
+     "marks": {
+      "2023": 7,
+      "2024": 7,
+      "2025": 8,
+      "2026": 7
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 2,
+      "2025": 3,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Combination of resistors",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Electric circuit calculations",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Electric power and resistivity",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Heating effect of current",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Reading a voltmeter",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Resistance, heating effect of current",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Resistivity and its SI unit",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Resistivity, power and resistance",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Resistors in parallel and power",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Resistors in series and parallel",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 12,
+     "name": "Magnetic Effects of Electric Current",
+     "name_hi": "विद्युत धारा के चुंबकीय प्रभाव",
+     "marks": {
+      "2023": 6,
+      "2024": 6,
+      "2025": 5,
+      "2026": 6
+     },
+     "questions": {
+      "2023": 4,
+      "2024": 3,
+      "2025": 2,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Magnetic field lines",
+       "years": [
+        2024,
+        2025
+       ]
+      },
+      {
+       "name": "Domestic electric circuits",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Domestic electric circuits, earthing and fuse",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Force on a conductor and solenoid field",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Force on a current-carrying conductor",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Magnetic field due to a current-carrying wire",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Magnetic field due to parallel wires",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Magnetic field inside a solenoid",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Magnetic field of a circular coil",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Right-hand rule and Fleming's left-hand rule",
+       "years": [
+        2024
+       ]
+      }
+     ]
+    },
+    {
+     "number": 13,
+     "name": "Our Environment",
+     "name_hi": "हमारा पर्यावरण",
+     "marks": {
+      "2023": 5,
+      "2024": 5,
+      "2025": 5,
+      "2026": 5
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 3,
+      "2025": 4,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Biomagnification",
+       "years": [
+        2023,
+        2024
+       ]
+      },
+      {
+       "name": "Food chains",
+       "years": [
+        2024,
+        2025
+       ]
+      },
+      {
+       "name": "Biodegradable and non-biodegradable waste",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Consumers and decomposers",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Ecosystem and food chain",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Effect of chemicals and pesticides",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Energy flow in an ecosystem",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Food web and ozone layer",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Ozone layer depletion",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Trophic levels and energy flow",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
