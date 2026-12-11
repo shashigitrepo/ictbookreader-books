@@ -5992,6 +5992,1219 @@
      ]
     }
    ]
+  },
+  {
+   "id": "g12-physics",
+   "grade": 12,
+   "subject": "Physics",
+   "subject_hi": "भौतिक विज्ञान",
+   "total_marks": 70,
+   "sections": [
+    {
+     "name": "Section A – 16 or 18 objective questions",
+     "name_hi": "खंड क – वस्तुनिष्ठ प्रश्न",
+     "questions": 16,
+     "marks": 16
+    },
+    {
+     "name": "Section B – 2-mark questions",
+     "name_hi": "खंड ख – 2 अंक के प्रश्न",
+     "questions": 5,
+     "marks": 10
+    },
+    {
+     "name": "Section C – 3-mark questions",
+     "name_hi": "खंड ग – 3 अंक के प्रश्न",
+     "questions": 7,
+     "marks": 21
+    },
+    {
+     "name": "Section D – case-based questions",
+     "name_hi": "खंड घ – केस आधारित प्रश्न",
+     "questions": 2,
+     "marks": 8
+    },
+    {
+     "name": "Section E – 5-mark long answers",
+     "name_hi": "खंड ङ – 5 अंक के दीर्घ उत्तरीय प्रश्न",
+     "questions": 3,
+     "marks": 15
+    }
+   ],
+   "years": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "note": "Physics (code 042) main-exam papers, set 1 of each year 2023-2026 (70 marks). Chapters follow the 2026-27 NCERT books; questions on topics now removed (for example radioactivity, polarisation, Earth's magnetism, transistors) are not counted. Where a question offers a choice, the marks are shared among the choices offered. Questions that mix chapters are counted in the chapter of their larger part.",
+   "note_hi": "भौतिक विज्ञान (कोड 042) की मुख्य परीक्षा के प्रश्न-पत्र, वर्ष 2023-2026 का सेट 1 (70 अंक)। अध्याय 2026-27 की एनसीईआरटी पुस्तकों के अनुसार हैं; हटाए जा चुके विषयों के प्रश्न गिने नहीं गए। जहाँ विकल्प दिए गए हैं, वहाँ अंक विकल्पों में बराबर बाँटे गए हैं। मिले-जुले अध्यायों वाले प्रश्न बड़े भाग वाले अध्याय में गिने गए हैं।",
+   "chapters": [
+    {
+     "number": 1,
+     "name": "Electric Charges and Fields",
+     "name_hi": "वैद्युत आवेश तथा क्षेत्र",
+     "marks": {
+      "2023": 6,
+      "2024": 4,
+      "2025": 4,
+      "2026": 4
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 2,
+      "2025": 2,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Coulomb force graph",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Coulomb's law and force between two charges",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Electric field of a dipole",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Electric flux through a cube, Gauss's law",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Field at the centre of a charged ring",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Field of an infinite charged sheet",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Field on the equatorial plane of a dipole",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Fields of charged shells, work done",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Force on a charge near a dipole",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "name": "Electrostatic Potential and Capacitance",
+     "name_hi": "स्थिरवैद्युत विभव तथा धारिता",
+     "marks": {
+      "2023": 3,
+      "2024": 6,
+      "2025": 6,
+      "2026": 8
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 3,
+      "2025": 2,
+      "2026": 4
+     },
+     "topics": [
+      {
+       "name": "Capacitor with dielectric slab",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Charged spheres connected by a wire",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Electric field from potential",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Electron beam deflected between plates",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Electrostatic energy and capacitance",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Energy stored in capacitors",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Potential and field due to charges on a circle",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Potential energy of an electric dipole",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Potential of a dipole, charged spheres",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "RC charging circuit (case-based)",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "name": "Current Electricity",
+     "name_hi": "विद्युत धारा",
+     "marks": {
+      "2023": 7,
+      "2024": 6,
+      "2025": 6,
+      "2026": 7
+     },
+     "questions": {
+      "2023": 4,
+      "2024": 4,
+      "2025": 4,
+      "2026": 4
+     },
+     "topics": [
+      {
+       "name": "Cells in parallel",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Current density and conductivity",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Drift velocity",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Drift velocity and current",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Emf and internal resistance",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Heaters in series",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Internal resistance of a cell",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Kirchhoff's rules (case-based)",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Potential difference in a circuit",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Resistance and dimensions of a wire",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Resistance and drift velocity",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Resistance vs temperature",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Temperature dependence of resistance",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Wheatstone bridge",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Wheatstone bridge and resistor network",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "name": "Moving Charges and Magnetism",
+     "name_hi": "गतिमान आवेश और चुंबकत्व",
+     "marks": {
+      "2023": 7,
+      "2024": 7,
+      "2025": 10,
+      "2026": 7
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 5,
+      "2025": 5,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Biot-Savart law, field of a current loop",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Converting a galvanometer into an ammeter",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Current loop in a magnetic field",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Field inside a current-carrying wire (Ampere's law)",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Field of a circular current loop (Biot-Savart)",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Force between parallel current-carrying wires",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Force on a current segment",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Force on a current-carrying conductor, parallel wires",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Force on a moving charge in a magnetic field",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Force on a wire in a magnetic field",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Galvanometer (case-based)",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Magnetic field path and moment of a loop",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Moving coil galvanometer",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Proton in a magnetic field",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Torque on a current loop, charged particle in a field",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Torque on square and circular coils",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 5,
+     "name": "Magnetism and Matter",
+     "name_hi": "चुंबकत्व एवं द्रव्य",
+     "marks": {
+      "2023": 2,
+      "2026": 1
+     },
+     "questions": {
+      "2023": 2,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Diamagnetic substance near a magnet",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Magnetic moment of atoms",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Paramagnetic and diamagnetic materials",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 6,
+     "name": "Electromagnetic Induction",
+     "name_hi": "वैद्युतचुंबकीय प्रेरण",
+     "marks": {
+      "2023": 5,
+      "2024": 1,
+      "2025": 6,
+      "2026": 3
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 1,
+      "2025": 4,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Charge induced in a coil",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Emf induced in a rotating coil",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Energy stored in an inductor and field",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Faraday's law, self-inductance, rotating rod",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Inductance of a solenoid",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Lenz's law",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Motional emf",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Mutual inductance",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Mutual inductance and induced emf",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 7,
+     "name": "Alternating Current",
+     "name_hi": "प्रत्यावर्ती धारा",
+     "marks": {
+      "2023": 3,
+      "2024": 9,
+      "2025": 1,
+      "2026": 3
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 4,
+      "2025": 1,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Transformer",
+       "years": [
+        2024,
+        2026
+       ]
+      },
+      {
+       "name": "Average power and resonance in an LCR circuit",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Average power in an ac circuit",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Capacitive reactance",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Impedance of a series LCR circuit",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Impedance of an RC circuit, inductor on ac",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Resonance in a series LCR circuit",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Series LCR voltages",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 8,
+     "name": "Electromagnetic Waves",
+     "name_hi": "वैद्युतचुंबकीय तरंगें",
+     "marks": {
+      "2023": 3,
+      "2024": 4,
+      "2025": 4,
+      "2026": 2
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 3,
+      "2025": 2,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Displacement current",
+       "years": [
+        2023,
+        2024,
+        2025
+       ]
+      },
+      {
+       "name": "Electromagnetic spectrum",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Electromagnetic wave in a dielectric",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Electromagnetic waves in medicine",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Induced fields and displacement current",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Nature and properties of electromagnetic waves",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Uses of electromagnetic wave bands",
+       "years": [
+        2024
+       ]
+      }
+     ]
+    },
+    {
+     "number": 9,
+     "name": "Ray Optics and Optical Instruments",
+     "name_hi": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+     "marks": {
+      "2023": 9,
+      "2024": 12,
+      "2025": 7,
+      "2026": 12
+     },
+     "questions": {
+      "2023": 4,
+      "2024": 6,
+      "2025": 3,
+      "2026": 5
+     },
+     "topics": [
+      {
+       "name": "Total internal reflection",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Apparent depth",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Concave mirror image position and magnification",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Cut lens focal length",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Images by plane and convex mirrors",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Lens maker's formula",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Lens maker's formula, lens combination",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Lenses and lens combinations (case-based)",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Mirror formula",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Mirror: minimum object-image distance",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Prism and angle of minimum deviation",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Reflecting telescope",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Refraction at a spherical surface",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Telescope",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Thin lens and lens maker's formula (case-based)",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Total internal reflection in a prism (case-based)",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Wavelength of reflected and refracted light",
+       "years": [
+        2024
+       ]
+      }
+     ]
+    },
+    {
+     "number": 10,
+     "name": "Wave Optics",
+     "name_hi": "तरंग-प्रकाशिकी",
+     "marks": {
+      "2023": 7,
+      "2024": 2,
+      "2025": 7,
+      "2026": 4
+     },
+     "questions": {
+      "2023": 4,
+      "2024": 1,
+      "2025": 4,
+      "2026": 4
+     },
+     "topics": [
+      {
+       "name": "Coherent sources and fringe width",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Coherent waves",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Huygens principle, coherent sources, fringes",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Huygens' construction, refraction of a plane wave",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Interference and diffraction, Young's double slit",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Interference intensity",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Interference intensity ratio",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Shape of interference fringes",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Single-slit diffraction",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Single-slit diffraction, coinciding minima",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Wavefront",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Wavefronts, refraction by a glass ball",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Young's double slit, two wavelengths",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 11,
+     "name": "Dual Nature of Radiation and Matter",
+     "name_hi": "विकिरण तथा द्रव्य की द्वैत प्रकृति",
+     "marks": {
+      "2023": 4,
+      "2024": 5,
+      "2025": 5,
+      "2026": 7
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 4,
+      "2025": 3,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Photoelectric effect",
+       "years": [
+        2023,
+        2025
+       ]
+      },
+      {
+       "name": "de Broglie wavelength",
+       "years": [
+        2024,
+        2025
+       ]
+      },
+      {
+       "name": "Electron diffraction",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Photoelectric current graphs",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Photoelectric effect and intensity",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Photoelectric effect, maximum speed",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Photoelectric work function",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Stopping potential graph (case-based)",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Stopping potential vs frequency",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "de Broglie wavelength of a neutron and photon",
+       "years": [
+        2024
+       ]
+      }
+     ]
+    },
+    {
+     "number": 12,
+     "name": "Atoms",
+     "name_hi": "परमाणु",
+     "marks": {
+      "2023": 5,
+      "2024": 4,
+      "2025": 3,
+      "2026": 2
+     },
+     "questions": {
+      "2023": 4,
+      "2024": 2,
+      "2025": 2,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Balmer series transition",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Bohr model of hydrogen",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Bohr model time period",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Bohr orbit radius",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Distance of closest approach",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Drawbacks of Rutherford's model",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Energy levels in hydrogen atom",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Energy levels of hydrogen",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Hydrogen photon absorption",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Hydrogen spectral series",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 13,
+     "name": "Nuclei",
+     "name_hi": "नाभिक",
+     "marks": {
+      "2023": 2,
+      "2024": 3,
+      "2025": 4,
+      "2026": 3
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 1,
+      "2025": 2,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Binding energy per nucleon curve",
+       "years": [
+        2023,
+        2025
+       ]
+      },
+      {
+       "name": "Mass defect",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Mass defect, binding energy and fission",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Nuclear density",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Nuclear force potential energy curve",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Properties and density of a nucleus",
+       "years": [
+        2024
+       ]
+      }
+     ]
+    },
+    {
+     "number": 14,
+     "name": "Semiconductor Electronics: Materials, Devices and Simple Circuits",
+     "name_hi": "अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ",
+     "marks": {
+      "2023": 7,
+      "2024": 7,
+      "2025": 7,
+      "2026": 7
+     },
+     "questions": {
+      "2023": 6,
+      "2024": 3,
+      "2025": 4,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Diodes in a network",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Doping of germanium",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Doping of silicon",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Energy bands of n-type Si",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Formation of a p-n junction",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Forward-biased p-n junction",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Intrinsic and extrinsic semiconductors",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Junction diode as a rectifier (case-based)",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Potential barrier, diffusion and drift",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Rectifier output",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Unbiased p-n junction",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "V-I characteristic of GaAs",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "V-I characteristics of a diode",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "p-n junction V-I characteristics",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "p-n junction formation",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "p-type doping",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }
