@@ -2142,6 +2142,2416 @@
      ]
     }
    ]
+  },
+  {
+   "id": "g10-social-science",
+   "grade": 10,
+   "subject": "Social Science",
+   "subject_hi": "सामाजिक विज्ञान",
+   "total_marks": 80,
+   "sections": [
+    {
+     "name": "1-mark questions (MCQ, assertion–reason)",
+     "name_hi": "1 अंक के प्रश्न (बहुविकल्पी, अभिकथन–कारण)",
+     "questions": 20,
+     "marks": 20
+    },
+    {
+     "name": "2-mark very short answers",
+     "name_hi": "2 अंक के अति लघु उत्तरीय प्रश्न",
+     "questions": 5,
+     "marks": 10
+    },
+    {
+     "name": "3-mark short answers",
+     "name_hi": "3 अंक के लघु उत्तरीय प्रश्न",
+     "questions": 6,
+     "marks": 18
+    },
+    {
+     "name": "4-mark case-based questions",
+     "name_hi": "4 अंक के केस आधारित प्रश्न",
+     "questions": 3,
+     "marks": 12
+    },
+    {
+     "name": "5-mark long answers",
+     "name_hi": "5 अंक के दीर्घ उत्तरीय प्रश्न",
+     "questions": 4,
+     "marks": 20
+    }
+   ],
+   "years": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "note": "Main-exam papers 2023, 2024, 2025 and 2026 (one set each; all sets of a year follow the same blueprint). 2022 was a two-term year, so it is not counted. Chapters 1-5 are History, 6-12 Geography, 13-17 Political Science, 18-21 Economics. Map-work and source-based questions are counted in the chapter they test. A few questions whose scan could not be read fully were placed by their topic. Only questions from chapters in the current syllabus are counted.",
+   "note_hi": "2023, 2024, 2025 और 2026 की मुख्य बोर्ड परीक्षा के प्रश्न-पत्र (हर वर्ष का एक सेट)। 2022 में दो-टर्म परीक्षा थी, इसलिए उसे नहीं गिना गया। अध्याय 1-5 इतिहास, 6-12 भूगोल, 13-17 राजनीति विज्ञान, 18-21 अर्थशास्त्र हैं। मानचित्र और स्रोत-आधारित प्रश्न उसी अध्याय में गिने गए हैं जिसे वे जाँचते हैं।",
+   "chapters": [
+    {
+     "number": 1,
+     "name": "The Rise of Nationalism in Europe",
+     "name_hi": "यूरोप में राष्ट्रवाद का उदय",
+     "marks": {
+      "2023": 3,
+      "2024": 8,
+      "2025": 6,
+      "2026": 5
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 4,
+      "2025": 2,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Allegory of Germania",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Balkan nationalism",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Chronology of European unification",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Liberalism in nineteenth-century Europe",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Nation-states of Europe",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Romanticism",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "The Napoleonic Code",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Unification of Italy",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Unification of Italy and Garibaldi",
+       "years": [
+        2024
+       ]
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "name": "Nationalism in India",
+     "name_hi": "भारत में राष्ट्रवाद",
+     "marks": {
+      "2023": 8,
+      "2024": 6,
+      "2025": 7,
+      "2026": 8
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 3,
+      "2025": 3,
+      "2026": 4
+     },
+     "topics": [
+      {
+       "name": "Map work: places of the national movement",
+       "years": [
+        2023,
+        2024,
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Anti-colonial movement and nationalism",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Causes of the Non-Cooperation Movement",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Chronology of the national movement",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "First World War and Indian nationalism",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Leaders of Indian nationalism",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Nationalism and art",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Non-violent movements and chronology",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Revolutionary nationalists",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Tribal peasants and the Non-Cooperation Movement",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "name": "The Making of a Global World",
+     "name_hi": "भूमंडलीकृत विश्व का बनना",
+     "marks": {
+      "2024": 2,
+      "2025": 2,
+      "2026": 3
+     },
+     "questions": {
+      "2024": 1,
+      "2025": 2,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Migration to America in the nineteenth century",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Spread of globalisation before the sixteenth century",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "The Silk Route",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Trade flows across the Indian Ocean",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Travellers and the Silk Route",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "name": "The Age of Industrialisation",
+     "name_hi": "औद्योगीकरण का युग",
+     "marks": {
+      "2023": 4
+     },
+     "questions": {
+      "2023": 1
+     },
+     "topics": [
+      {
+       "name": "Case study: advertisements and consumers",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 5,
+     "name": "Print Culture and the Modern World",
+     "name_hi": "मुद्रण संस्कृति और आधुनिक दुनिया",
+     "marks": {
+      "2023": 4,
+      "2024": 4,
+      "2025": 5,
+      "2026": 4
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 1,
+      "2025": 2,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Case study: print and censorship",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Case study: print and reading",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Gutenberg and the spread of print",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Print and nationalist writers",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Print culture and religious reform",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "The print revolution",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Writings on caste and social reform",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 6,
+     "name": "Resources and Development",
+     "name_hi": "संसाधन एवं विकास",
+     "marks": {
+      "2023": 1,
+      "2024": 1,
+      "2026": 2
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 1,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Types of soil",
+       "years": [
+        2023,
+        2024,
+        2026
+       ]
+      },
+      {
+       "name": "Land use pattern",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 7,
+     "name": "Forest and Wildlife Resources",
+     "name_hi": "वन एवं वन्य जीव संसाधन",
+     "marks": {
+      "2024": 2,
+      "2025": 2,
+      "2026": 2
+     },
+     "questions": {
+      "2024": 1,
+      "2025": 2,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Classes of forests",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Conservation movements",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Conservation of forests",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "National parks",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "National parks and sanctuaries",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 8,
+     "name": "Water Resources",
+     "name_hi": "जल संसाधन",
+     "marks": {
+      "2023": 1,
+      "2024": 4,
+      "2025": 2,
+      "2026": 4
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 1,
+      "2025": 2,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Flood safety (source-based)",
+       "years": [
+        2024,
+        2026
+       ]
+      },
+      {
+       "name": "Multipurpose river projects",
+       "years": [
+        2023,
+        2025
+       ]
+      },
+      {
+       "name": "Inter-state river water disputes",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 9,
+     "name": "Agriculture",
+     "name_hi": "कृषि",
+     "marks": {
+      "2023": 3,
+      "2024": 1,
+      "2025": 4,
+      "2026": 3
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 1,
+      "2025": 2,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Types of farming",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Cropping seasons",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Organic farming and productivity",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Plantation agriculture",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Rabi and kharif crops",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Wheat and other crops",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 10,
+     "name": "Minerals and Energy Resources",
+     "name_hi": "खनिज तथा ऊर्जा संसाधन",
+     "marks": {
+      "2023": 7,
+      "2024": 9,
+      "2025": 5,
+      "2026": 9
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 3,
+      "2025": 3,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Classification of minerals",
+       "years": [
+        2024,
+        2026
+       ]
+      },
+      {
+       "name": "Map work: dams, power plants, industries and ports",
+       "years": [
+        2023,
+        2026
+       ]
+      },
+      {
+       "name": "Case study: conservation of energy",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Energy conservation and electricity",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Energy resources",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Importance of minerals",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Map work: crops, power plants, industries and airports",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Map work: dams, power plants, industries and airports",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Minerals and mines",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 11,
+     "name": "Manufacturing Industries",
+     "name_hi": "विनिर्माण उद्योग",
+     "marks": {
+      "2023": 4,
+      "2024": 3,
+      "2025": 5
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 1,
+      "2025": 1
+     },
+     "topics": [
+      {
+       "name": "Importance of manufacturing industries",
+       "years": [
+        2024,
+        2025
+       ]
+      },
+      {
+       "name": "Information technology and electronics industry",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Iron and steel industry",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 12,
+     "name": "Lifelines of National Economy",
+     "name_hi": "राष्ट्रीय अर्थव्यवस्था की जीवन रेखाएँ",
+     "marks": {
+      "2023": 5
+     },
+     "questions": {
+      "2023": 1
+     },
+     "topics": [
+      {
+       "name": "Transport and development",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 13,
+     "name": "Power-sharing",
+     "name_hi": "सत्ता की साझेदारी",
+     "marks": {
+      "2023": 1,
+      "2024": 4,
+      "2025": 1,
+      "2026": 5
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 3,
+      "2025": 1,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Belgium's power-sharing model",
+       "years": [
+        2024,
+        2025
+       ]
+      },
+      {
+       "name": "Belgium and Sri Lanka",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Benefits of power sharing",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Case study: power sharing",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Checks and balances",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Why power sharing is desirable",
+       "years": [
+        2024
+       ]
+      }
+     ]
+    },
+    {
+     "number": 14,
+     "name": "Federalism",
+     "name_hi": "संघवाद",
+     "marks": {
+      "2023": 5,
+      "2024": 5,
+      "2025": 5,
+      "2026": 3
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 2,
+      "2025": 2,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Case study: decentralisation",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Case study: local government",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Case study: participation and local government",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Decentralisation and local government",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Features of federalism",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Federal and unitary systems",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Match the columns",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Union, State and Concurrent lists",
+       "years": [
+        2024
+       ]
+      }
+     ]
+    },
+    {
+     "number": 15,
+     "name": "Gender, Religion and Caste",
+     "name_hi": "जाति, धर्म और लैंगिक मसले",
+     "marks": {
+      "2023": 3,
+      "2024": 2,
+      "2025": 2,
+      "2026": 3
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 2,
+      "2025": 1,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Secularism",
+       "years": [
+        2023,
+        2024,
+        2026
+       ]
+      },
+      {
+       "name": "Family laws",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Feminism and gender equality",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Gender and equality",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Gender inequality",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 16,
+     "name": "Political Parties",
+     "name_hi": "राजनीतिक दल",
+     "marks": {
+      "2023": 4,
+      "2024": 4,
+      "2025": 4,
+      "2026": 4
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 2,
+      "2025": 2,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Functions of political parties",
+       "years": [
+        2023,
+        2026
+       ]
+      },
+      {
+       "name": "Assertion and reason on political parties",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Components of a political party",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Importance of political parties",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Party systems",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Political parties",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Role of political parties",
+       "years": [
+        2024
+       ]
+      }
+     ]
+    },
+    {
+     "number": 17,
+     "name": "Outcomes of Democracy",
+     "name_hi": "लोकतंत्र के परिणाम",
+     "marks": {
+      "2023": 7,
+      "2024": 5,
+      "2025": 8,
+      "2026": 5
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 1,
+      "2025": 2,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Accountability and legitimacy of democracy",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Assessing democracy's outcomes",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Democracy and its outcomes",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Democracy compared with other governments",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Elections and democracy",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Forms of government",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Support for democracy",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 18,
+     "name": "Development",
+     "name_hi": "विकास",
+     "marks": {
+      "2023": 5,
+      "2024": 6,
+      "2025": 8,
+      "2026": 6
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 4,
+      "2025": 3,
+      "2026": 4
+     },
+     "topics": [
+      {
+       "name": "Sustainable development",
+       "years": [
+        2023,
+        2024,
+        2026
+       ]
+      },
+      {
+       "name": "Average income",
+       "years": [
+        2023,
+        2024
+       ]
+      },
+      {
+       "name": "Developmental goals",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Groundwater use and sustainable development",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Human Development Report",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Human development data",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Human development index",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Human development indices",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Life expectancy and human development",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Literacy rate",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Resource use and global ecology",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 19,
+     "name": "Sectors of the Indian Economy",
+     "name_hi": "भारतीय अर्थव्यवस्था के क्षेत्रक",
+     "marks": {
+      "2023": 5,
+      "2024": 3,
+      "2025": 5,
+      "2026": 6
+     },
+     "questions": {
+      "2023": 4,
+      "2024": 2,
+      "2025": 3,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Public and private sector",
+       "years": [
+        2024,
+        2025
+       ]
+      },
+      {
+       "name": "Sectors of the economy",
+       "years": [
+        2023,
+        2025
+       ]
+      },
+      {
+       "name": "Employment and the tertiary sector",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Employment data and sources",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Organised and unorganised sector",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Organised sector",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Raising village income and employment",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Sectors of the Indian economy",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 20,
+     "name": "Money and Credit",
+     "name_hi": "मुद्रा और साख",
+     "marks": {
+      "2023": 4,
+      "2024": 5,
+      "2025": 6,
+      "2026": 4
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 3,
+      "2025": 3,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Case study: cooperative loans",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Collateral and credit",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Formal and informal credit",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Formal sources of credit",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "How banks earn income",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Informal sources of credit",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Loans for farmers",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Reserve Bank of India and banks",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Role of credit",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Sources of credit",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 21,
+     "name": "Globalisation and the Indian Economy",
+     "name_hi": "वैश्वीकरण और भारतीय अर्थव्यवस्था",
+     "marks": {
+      "2023": 6,
+      "2024": 6,
+      "2025": 3,
+      "2026": 4
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 2,
+      "2025": 2,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Liberalisation",
+       "years": [
+        2024,
+        2026
+       ]
+      },
+      {
+       "name": "Globalisation",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Globalisation and technology",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Impact of globalisation in India",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Liberalisation and globalisation",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Multinational companies",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Technology and globalisation",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g10-information-technology",
+   "grade": 10,
+   "subject": "Information Technology (402)",
+   "subject_hi": "सूचना प्रौद्योगिकी (402)",
+   "total_marks": 50,
+   "sections": [
+    {
+     "name": "Part A – Employability Skills",
+     "name_hi": "भाग क – रोज़गार कौशल",
+     "questions": 11,
+     "marks": 10
+    },
+    {
+     "name": "Part B – objective questions (1 mark)",
+     "name_hi": "भाग ख – वस्तुनिष्ठ प्रश्न (1 अंक)",
+     "questions": 20,
+     "marks": 20
+    },
+    {
+     "name": "Part B – short answers (2 marks)",
+     "name_hi": "भाग ख – लघु उत्तरीय प्रश्न (2 अंक)",
+     "questions": 4,
+     "marks": 8
+    },
+    {
+     "name": "Part B – long answers (4 marks)",
+     "name_hi": "भाग ख – दीर्घ उत्तरीय प्रश्न (4 अंक)",
+     "questions": 3,
+     "marks": 12
+    }
+   ],
+   "years": [
+    2025,
+    2026
+   ],
+   "note": "Theory paper (50 marks) of the main exam. In this paper students answer a few of the questions offered, so every offered question is counted with its share of the marks (for example, 'answer any 4 of 6 one-mark questions' counts each of the six as 4/6 of a mark); that is why marks can show decimals. Part A (Employability Skills, 10 marks) comes from a separate book and is shown as one block. Only 2025 and 2026 are counted: the earlier papers were set on the older Information Technology syllabus (different software and units), which does not match the current chapters.",
+   "note_hi": "मुख्य परीक्षा का सैद्धांतिक प्रश्न-पत्र (50 अंक)। इसमें विद्यार्थी दिए गए प्रश्नों में से कुछ के उत्तर देते हैं, इसलिए हर दिया गया प्रश्न अपने अंकों के हिस्से के साथ गिना गया है (जैसे '6 में से कोई 4 एक-अंक प्रश्न' में हर प्रश्न 4/6 अंक गिना गया), इसी कारण अंकों में दशमलव दिख सकता है। भाग क (रोज़गार कौशल, 10 अंक) अलग पुस्तक से है और एक ही खंड में दिखाया गया है। केवल 2025 और 2026 गिने गए हैं: इससे पहले के प्रश्न-पत्र पुराने सूचना प्रौद्योगिकी पाठ्यक्रम (अलग सॉफ़्टवेयर और इकाइयाँ) पर बने थे, जो वर्तमान अध्यायों से मेल नहीं खाते।",
+   "chapters": [
+    {
+     "number": 1,
+     "name": "Introduction to Styles",
+     "name_hi": "स्टाइल्स का परिचय",
+     "marks": {
+      "2025": 3,
+      "2026": 2
+     },
+     "questions": {
+      "2025": 3,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Applying and updating styles",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Fill format",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Page styles",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Style categories",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "name": "Working with Images",
+     "name_hi": "चित्रों (इमेज) के साथ कार्य",
+     "marks": {
+      "2025": 4,
+      "2026": 4
+     },
+     "questions": {
+      "2025": 3,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Anchoring images",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Arranging objects",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Grouping objects and text wrapping",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Image filters",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Image modes",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Inserting images and text wrapping",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "name": "Advanced Features of Writer",
+     "name_hi": "Writer की उन्नत विशेषताएँ",
+     "marks": {
+      "2025": 2,
+      "2026": 3
+     },
+     "questions": {
+      "2025": 2,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Table of contents",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Templates",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Headings and outline levels",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "name": "Analyse Data using Scenarios and Goal Seek",
+     "name_hi": "सिनेरियो और गोल सीक से डेटा विश्लेषण",
+     "marks": {
+      "2025": 2,
+      "2026": 1
+     },
+     "questions": {
+      "2025": 2,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Scenarios (what-if analysis)",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Goal seek",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 5,
+     "name": "Using Macros in Spreadsheet",
+     "name_hi": "स्प्रेडशीट में मैक्रो का उपयोग",
+     "marks": {
+      "2025": 2,
+      "2026": 1
+     },
+     "questions": {
+      "2025": 2,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Macros and naming rules",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Recording a macro",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Storing a macro",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 6,
+     "name": "Linking Spreadsheet Data",
+     "name_hi": "स्प्रेडशीट डेटा लिंक करना",
+     "marks": {
+      "2025": 5,
+      "2026": 4
+     },
+     "questions": {
+      "2025": 4,
+      "2026": 4
+     },
+     "topics": [
+      {
+       "name": "Hyperlinks to files",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Subtotals",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Consolidating data",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Consolidating data and hyperlinks",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Working with sheets",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 7,
+     "name": "Share and Review a Spreadsheet",
+     "name_hi": "स्प्रेडशीट साझा करना और समीक्षा करना",
+     "marks": {
+      "2025": 1,
+      "2026": 4
+     },
+     "questions": {
+      "2025": 1,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Track changes and comments",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Comparing spreadsheets",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Track changes in a spreadsheet",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 8,
+     "name": "Introduction to Database Management System",
+     "name_hi": "डेटाबेस प्रबंधन प्रणाली का परिचय",
+     "marks": {
+      "2025": 1,
+      "2026": 4
+     },
+     "questions": {
+      "2025": 1,
+      "2026": 4
+     },
+     "topics": [
+      {
+       "name": "Advantages of a DBMS",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "DBMS software",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Data and information",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Data models",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Examples of DBMS",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 9,
+     "name": "Starting with LibreOffice Base",
+     "name_hi": "LibreOffice Base की शुरुआत",
+     "marks": {
+      "2025": 3
+     },
+     "questions": {
+      "2025": 2
+     },
+     "topics": [
+      {
+       "name": "Data types in a table",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Keys and data types",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 10,
+     "name": "Working with Multiple Tables",
+     "name_hi": "कई तालिकाओं के साथ कार्य",
+     "marks": {
+      "2025": 4,
+      "2026": 3
+     },
+     "questions": {
+      "2025": 2,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Relationships between tables",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Keys, data types and referential integrity",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Relating tables",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 11,
+     "name": "Queries in Base",
+     "name_hi": "Base में क्वेरी",
+     "marks": {
+      "2025": 2,
+      "2026": 1
+     },
+     "questions": {
+      "2025": 2,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Purpose of a query",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Sorting data",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 12,
+     "name": "Forms and Reports",
+     "name_hi": "फ़ॉर्म और रिपोर्ट",
+     "marks": {
+      "2025": 1,
+      "2026": 3
+     },
+     "questions": {
+      "2025": 2,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Form controls and validation",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Forms for data entry",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Labels in forms",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Reports",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 13,
+     "name": "Health, Safety and Security at Workplace",
+     "name_hi": "कार्यस्थल पर स्वास्थ्य, सुरक्षा और संरक्षा",
+     "marks": {
+      "2025": 6,
+      "2026": 6
+     },
+     "questions": {
+      "2025": 6,
+      "2026": 5
+     },
+     "topics": [
+      {
+       "name": "Ergonomics",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Health and safety policies",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Eye problems",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Health",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Keyboard health and safety",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Repetitive strain injury",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Typing posture",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Workplace hazards",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Workplace safety and ergonomics",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 14,
+     "name": "Workplace Quality Measures",
+     "name_hi": "कार्यस्थल गुणवत्ता उपाय",
+     "marks": {},
+     "questions": {},
+     "topics": []
+    },
+    {
+     "number": 15,
+     "name": "Prevent Accidents and Emergencies",
+     "name_hi": "दुर्घटनाओं और आपात स्थितियों की रोकथाम",
+     "marks": {
+      "2025": 4,
+      "2026": 4
+     },
+     "questions": {
+      "2025": 3,
+      "2026": 4
+     },
+     "topics": [
+      {
+       "name": "Classes of fire",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Electrical accidents",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Emergency handling",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Fire extinguishers",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Fire safety and emergency handling",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Safety guidelines",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 16,
+     "name": "Employability Skills (Part A)",
+     "name_hi": "रोज़गार कौशल (भाग क)",
+     "marks": {
+      "2025": 10,
+      "2026": 10
+     },
+     "questions": {
+      "2025": 2,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Employability skills (communication, self-management, ICT, entrepreneurship, sustainability)",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Employability skills (communication, emotional intelligence, ICT, entrepreneurship, sustainability)",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Employability skills (communication, stress, ICT, entrepreneurship, sustainability)",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g10-artificial-intelligence",
+   "grade": 10,
+   "subject": "Artificial Intelligence (417)",
+   "subject_hi": "आर्टिफिशियल इंटेलिजेंस (417)",
+   "total_marks": 50,
+   "sections": [
+    {
+     "name": "Part A – Employability Skills",
+     "name_hi": "भाग क – रोज़गार कौशल",
+     "questions": 11,
+     "marks": 10
+    },
+    {
+     "name": "Part B – objective questions (1 mark)",
+     "name_hi": "भाग ख – वस्तुनिष्ठ प्रश्न (1 अंक)",
+     "questions": 20,
+     "marks": 20
+    },
+    {
+     "name": "Part B – short answers (2 marks)",
+     "name_hi": "भाग ख – लघु उत्तरीय प्रश्न (2 अंक)",
+     "questions": 4,
+     "marks": 8
+    },
+    {
+     "name": "Part B – long answers (4 marks)",
+     "name_hi": "भाग ख – दीर्घ उत्तरीय प्रश्न (4 अंक)",
+     "questions": 3,
+     "marks": 12
+    }
+   ],
+   "years": [
+    2025,
+    2026
+   ],
+   "note": "Theory paper (50 marks) of the main exam. In this paper students answer a few of the questions offered, so every offered question is counted with its share of the marks (for example, 'answer any 4 of 6 one-mark questions' counts each of the six as 4/6 of a mark); that is why marks can show decimals. Part A (Employability Skills, 10 marks) comes from a separate book and is shown as one block. Only 2025 and 2026 are counted: the earlier papers followed the older Artificial Intelligence paper style, so they are not counted here. Unit 4 (Statistical Data) is examined through short objective questions about data science.",
+   "note_hi": "मुख्य परीक्षा का सैद्धांतिक प्रश्न-पत्र (50 अंक)। इसमें विद्यार्थी दिए गए प्रश्नों में से कुछ के उत्तर देते हैं, इसलिए हर दिया गया प्रश्न अपने अंकों के हिस्से के साथ गिना गया है (जैसे '6 में से कोई 4 एक-अंक प्रश्न' में हर प्रश्न 4/6 अंक गिना गया), इसी कारण अंकों में दशमलव दिख सकता है। भाग क (रोज़गार कौशल, 10 अंक) अलग पुस्तक से है और एक ही खंड में दिखाया गया है। केवल 2025 और 2026 गिने गए हैं: इससे पहले के प्रश्न-पत्र पुराने आर्टिफिशियल इंटेलिजेंस प्रश्न-पत्र के ढाँचे पर बने थे, जो वर्तमान अध्यायों से मेल नहीं खाते।",
+   "chapters": [
+    {
+     "number": 1,
+     "name": "Revisiting AI Project Cycle & Ethical Frameworks for AI",
+     "name_hi": "AI प्रोजेक्ट चक्र और AI के लिए नैतिक फ़्रेमवर्क",
+     "marks": {
+      "2025": 9,
+      "2026": 7
+     },
+     "questions": {
+      "2025": 7,
+      "2026": 6
+     },
+     "topics": [
+      {
+       "name": "4Ws problem canvas",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "AI bias and AI access",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "AI domains",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "AI domains and applications",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Data exploration and data features",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Ethical frameworks",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Ethical issues and bias",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Internet of Things and AI",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Multiple intelligences",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Problem statement template (4Ws)",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Sector-based and value-based ethical frameworks",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Stages of the AI project cycle",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "What makes a machine intelligent",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "name": "Advanced Concepts of Modeling in AI",
+     "name_hi": "AI में मॉडलिंग की उन्नत अवधारणाएँ",
+     "marks": {
+      "2025": 4,
+      "2026": 8
+     },
+     "questions": {
+      "2025": 3,
+      "2026": 7
+     },
+     "topics": [
+      {
+       "name": "Learning approaches",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Classification models",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Deep learning, machine learning and AI",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Neural networks and deep learning",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Regression",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Supervised and unsupervised learning",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Unsupervised learning and recommendations",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "name": "Evaluating Models",
+     "name_hi": "मॉडल का मूल्यांकन",
+     "marks": {
+      "2025": 8,
+      "2026": 9
+     },
+     "questions": {
+      "2025": 7,
+      "2026": 8
+     },
+     "topics": [
+      {
+       "name": "Confusion matrix",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Confusion matrix and evaluation",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Overfitting",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Accuracy from a confusion matrix",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Error and accuracy",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "False negatives",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "False positives and false negatives",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Precision",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Precision and recall",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Train-test split",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "name": "Statistical Data",
+     "name_hi": "Statistical Data (सांख्यिकीय डेटा)",
+     "marks": {
+      "2025": 6,
+      "2026": 1
+     },
+     "questions": {
+      "2025": 6,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Applications of AI and data science",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "CSV files",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Data science and genomics",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Data science and recommendation systems",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Data science applications",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Data science in airline route planning",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "SQL and structured data",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 5,
+     "name": "Computer Vision",
+     "name_hi": "Computer Vision (कंप्यूटर विज़न)",
+     "marks": {
+      "2025": 4,
+      "2026": 7
+     },
+     "questions": {
+      "2025": 5,
+      "2026": 6
+     },
+     "topics": [
+      {
+       "name": "Computer vision tasks",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "CNN and neural networks",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Computer vision and NLP",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Computer vision and image processing",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Computer vision in medical imaging",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Image processing",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Image-based search",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Pixels and image formats",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Pixels in images",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "RGB images",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 6,
+     "name": "Natural Language Processing",
+     "name_hi": "Natural Language Processing (प्राकृतिक भाषा संसाधन)",
+     "marks": {
+      "2025": 9,
+      "2026": 8
+     },
+     "questions": {
+      "2025": 8,
+      "2026": 7
+     },
+     "topics": [
+      {
+       "name": "Bag of words",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Automatic summarisation",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Chatbots",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Computer vision and NLP",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Features of natural language",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Human language and computer language",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "NLP applications",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Spam filtering",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Stemming",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Stemming and lemmatisation",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Stop words",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Text pre-processing",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Types of chatbots",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 7,
+     "name": "Employability Skills (Part A)",
+     "name_hi": "रोज़गार कौशल (भाग क)",
+     "marks": {
+      "2025": 10,
+      "2026": 10
+     },
+     "questions": {
+      "2025": 2,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Employability skills (communication, self-management, ICT, entrepreneurship, sustainability)",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Employability skills (emotional intelligence, ICT, entrepreneurship, sustainable development)",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Employability skills (stress, communication, entrepreneurship, digital devices, sustainability)",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Employability skills (stress, communication, entrepreneurship, sustainability, self-motivation)",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }
