@@ -291,3 +291,7 @@ Ready-made, checked text of Hindi-medium chapters for the app's Listen (read alo
 pages separated by a form feed. Made with poppler (Unicode books) and a Chanakya/Kruti Dev to Unicode converter
 (old-font books), then cleaned (running headers, split words, misplaced vowel signs). The app downloads a chapter's
 file when Listen is started and falls back to reading the PDF when there is none (`listen_text_url` in Remote Config).
+
+English-subject books (Poorvi 6-8, Kaveri 9, First Flight, Footprints, Woven Words, Hornbill, Snapshots, Kaleidoscope, Flamingo,
+Vistas) also have files here: only the story, play or poem itself (a title line before each further text in a chapter) — the
+before-you-read activities, margin word meanings, questions and exercises are left out. The app speaks the chapter name first.
