@@ -1176,6 +1176,972 @@
      ]
     }
    ]
+  },
+  {
+   "id": "g10-mathematics",
+   "grade": 10,
+   "subject": "Mathematics",
+   "subject_hi": "गणित",
+   "total_marks": 80,
+   "sections": [
+    {
+     "name": "1-mark questions (MCQ, assertion–reason)",
+     "name_hi": "1 अंक के प्रश्न (बहुविकल्पी, अभिकथन–कारण)",
+     "questions": 20,
+     "marks": 20
+    },
+    {
+     "name": "2-mark very short answers",
+     "name_hi": "2 अंक के अति लघु उत्तरीय प्रश्न",
+     "questions": 5,
+     "marks": 10
+    },
+    {
+     "name": "3-mark short answers",
+     "name_hi": "3 अंक के लघु उत्तरीय प्रश्न",
+     "questions": 6,
+     "marks": 18
+    },
+    {
+     "name": "4-mark case-based questions",
+     "name_hi": "4 अंक के केस आधारित प्रश्न",
+     "questions": 3,
+     "marks": 12
+    },
+    {
+     "name": "5-mark long answers",
+     "name_hi": "5 अंक के दीर्घ उत्तरीय प्रश्न",
+     "questions": 4,
+     "marks": 20
+    }
+   ],
+   "years": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "note": "Mathematics (Standard), main-exam papers 2023, 2024, 2025 and 2026 (one set each; all sets of a year follow the same blueprint). 2022 was a two-term year, so it is not counted. A question on two chapters is counted in the chapter that gets most of its marks (the case studies are split where the parts clearly belong to different chapters). Mathematics (Basic) has its own paper and is not included.",
+   "note_hi": "गणित (मानक), 2023, 2024, 2025 और 2026 की मुख्य बोर्ड परीक्षा के प्रश्न-पत्र (हर वर्ष का एक सेट; एक वर्ष के सभी सेट का ब्लूप्रिंट समान होता है)। 2022 में दो-टर्म परीक्षा थी, इसलिए उसे नहीं गिना गया। दो अध्यायों वाला प्रश्न उसी अध्याय में गिना गया है जिसे अधिक अंक मिले। गणित (बेसिक) का अलग प्रश्न-पत्र है, वह शामिल नहीं है।",
+   "chapters": [
+    {
+     "number": 1,
+     "name": "Real Numbers",
+     "name_hi": "वास्तविक संख्याएँ",
+     "marks": {
+      "2023": 6,
+      "2024": 6,
+      "2025": 6,
+      "2026": 6
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 3,
+      "2025": 4,
+      "2026": 4
+     },
+     "topics": [
+      {
+       "name": "Proof that a number is irrational",
+       "years": [
+        2023,
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Rational and irrational numbers",
+       "years": [
+        2023,
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "HCF",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "HCF and Euclid's division lemma",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "HCF and LCM",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "HCF in word problems",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Irrational and composite numbers",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "LCM from prime factorisation",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Last digit of a power",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Real numbers and powers",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "name": "Polynomials",
+     "name_hi": "बहुपद",
+     "marks": {
+      "2023": 3,
+      "2024": 3,
+      "2025": 4,
+      "2026": 4
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 3,
+      "2025": 3,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Graph of a polynomial",
+       "years": [
+        2024,
+        2025
+       ]
+      },
+      {
+       "name": "Relation between zeroes and coefficients",
+       "years": [
+        2024,
+        2025
+       ]
+      },
+      {
+       "name": "Zeroes and coefficients",
+       "years": [
+        2023,
+        2026
+       ]
+      },
+      {
+       "name": "Zeroes of a polynomial",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Forming a polynomial from its zeroes",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Sum and product of zeroes",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Zeroes from a graph",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Zeroes of a polynomial from its graph",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "name": "Pair of Linear Equations in Two Variables",
+     "name_hi": "दो चर वाले रैखिक समीकरण युग्म",
+     "marks": {
+      "2023": 6,
+      "2024": 6,
+      "2025": 6,
+      "2026": 6
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 3,
+      "2025": 2,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Word problem on linear equations",
+       "years": [
+        2023,
+        2024,
+        2025
+       ]
+      },
+      {
+       "name": "Coincident lines and consistency",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Consistency of a pair of linear equations",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Graphical solution of a pair of equations",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Graphical solution of linear equations",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Pair of linear equations from graphs",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Solution of a pair of linear equations",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Solving a pair of linear equations",
+       "years": [
+        2024
+       ]
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "name": "Quadratic Equations",
+     "name_hi": "द्विघात समीकरण",
+     "marks": {
+      "2023": 5,
+      "2024": 5,
+      "2025": 5,
+      "2026": 5
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 2,
+      "2025": 1,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Case study: quadratic equation",
+       "years": [
+        2023,
+        2024
+       ]
+      },
+      {
+       "name": "Word problem on quadratic equations",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Discriminant and nature of roots",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Nature of roots of a quadratic equation",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 5,
+     "name": "Arithmetic Progressions",
+     "name_hi": "समांतर श्रेढ़ियाँ",
+     "marks": {
+      "2023": 6,
+      "2024": 6,
+      "2025": 5,
+      "2026": 5
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 2,
+      "2025": 2,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "A.P.: terms and sum",
+       "years": [
+        2023,
+        2024
+       ]
+      },
+      {
+       "name": "Terms in an A.P.",
+       "years": [
+        2023,
+        2024
+       ]
+      },
+      {
+       "name": "Case study: A.P. in a charity run",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Case study: A.P. in a potato race",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Common difference of an A.P.",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Sum of n terms of an A.P.",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 6,
+     "name": "Triangles",
+     "name_hi": "त्रिभुज",
+     "marks": {
+      "2023": 7,
+      "2024": 7,
+      "2025": 8,
+      "2026": 8
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 2,
+      "2025": 3,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Similar triangles",
+       "years": [
+        2024,
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Basic proportionality theorem",
+       "years": [
+        2023,
+        2026
+       ]
+      },
+      {
+       "name": "Proof of the basic proportionality theorem",
+       "years": [
+        2023,
+        2024
+       ]
+      },
+      {
+       "name": "Similar triangles and proofs",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Similarity of triangles",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Statement and proof of the basic proportionality theorem",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 7,
+     "name": "Coordinate Geometry",
+     "name_hi": "निर्देशांक ज्यामिति",
+     "marks": {
+      "2023": 6,
+      "2024": 6,
+      "2025": 6,
+      "2026": 6
+     },
+     "questions": {
+      "2023": 4,
+      "2024": 4,
+      "2025": 3,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Section formula",
+       "years": [
+        2023,
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Distance formula",
+       "years": [
+        2023,
+        2024
+       ]
+      },
+      {
+       "name": "Distance formula and circle",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Midpoint of a line segment",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Midpoint of a diameter",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Points and lines on the coordinate plane",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Section formula and midpoints",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Third vertex of a triangle",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 8,
+     "name": "Introduction to Trigonometry",
+     "name_hi": "त्रिकोणमिति का परिचय",
+     "marks": {
+      "2023": 7,
+      "2024": 7,
+      "2025": 7,
+      "2026": 7
+     },
+     "questions": {
+      "2023": 4,
+      "2024": 4,
+      "2025": 4,
+      "2026": 4
+     },
+     "topics": [
+      {
+       "name": "Proving trigonometric identities",
+       "years": [
+        2023,
+        2024,
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Trigonometric identities",
+       "years": [
+        2023,
+        2024,
+        2025
+       ]
+      },
+      {
+       "name": "Trigonometric ratios",
+       "years": [
+        2023,
+        2026
+       ]
+      },
+      {
+       "name": "Trigonometric values",
+       "years": [
+        2024,
+        2025
+       ]
+      },
+      {
+       "name": "Trigonometric ratios and identities",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Trigonometric values and identities",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 9,
+     "name": "Some Applications of Trigonometry",
+     "name_hi": "त्रिकोणमिति के कुछ अनुप्रयोग",
+     "marks": {
+      "2023": 5,
+      "2024": 5,
+      "2025": 5,
+      "2026": 5
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 1,
+      "2025": 2,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Heights and distances",
+       "years": [
+        2023,
+        2024,
+        2025
+       ]
+      },
+      {
+       "name": "Case study: heights and distances",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Angle of elevation",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 10,
+     "name": "Circles",
+     "name_hi": "वृत्त",
+     "marks": {
+      "2023": 8,
+      "2024": 8,
+      "2025": 7,
+      "2026": 7
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 3,
+      "2025": 4,
+      "2026": 4
+     },
+     "topics": [
+      {
+       "name": "Tangent and radius of a circle",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Tangents from an external point",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Tangents to a circle",
+       "years": [
+        2023,
+        2024
+       ]
+      },
+      {
+       "name": "Case study: circle inscribed in a triangle",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Case study: tangent and trigonometry",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Chord of a circle touching an inner circle",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Tangent to a circle",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Tangents and an inscribed circle",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Tangents and angles in a circle",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Tangents at the ends of a diameter",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 11,
+     "name": "Areas Related to Circles",
+     "name_hi": "वृत्तों से संबंधित क्षेत्रफल",
+     "marks": {
+      "2023": 5,
+      "2024": 5,
+      "2025": 6,
+      "2026": 6
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 1,
+      "2025": 3,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Length of an arc",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Angle swept by the hour hand",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Arc length and area of a segment",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Area of a sector",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Area of a segment of a circle",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Case study: sectors and arcs of a circle",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Case study: sectors of a circle",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 12,
+     "name": "Surface Areas and Volumes",
+     "name_hi": "पृष्ठीय क्षेत्रफल और आयतन",
+     "marks": {
+      "2023": 5,
+      "2024": 5,
+      "2025": 4,
+      "2026": 4
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 3,
+      "2025": 2,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Combination of solids",
+       "years": [
+        2023,
+        2025
+       ]
+      },
+      {
+       "name": "Curved surface area of a cone",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Curved surface area of a cylinder",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Surface area of a hemisphere",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Surface area of a sphere",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Surface area of a sphere and hemispheres",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Volume of a cone",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Volume of a hollow cylinder",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Volume of combined solids",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 13,
+     "name": "Statistics",
+     "name_hi": "सांख्यिकी",
+     "marks": {
+      "2023": 6,
+      "2024": 5,
+      "2025": 6,
+      "2026": 6
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 3,
+      "2025": 2,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Mean of grouped data",
+       "years": [
+        2023,
+        2024
+       ]
+      },
+      {
+       "name": "Relation between mean, median and mode",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Case study: mean, median and mode",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Case study: median and mode",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Mean of grouped data and missing frequencies",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Median",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Missing frequency, mean and mode",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Modal class",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 14,
+     "name": "Probability",
+     "name_hi": "प्रायिकता",
+     "marks": {
+      "2023": 5,
+      "2024": 6,
+      "2025": 5,
+      "2026": 5
+     },
+     "questions": {
+      "2023": 4,
+      "2024": 5,
+      "2025": 3,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Probability with two dice",
+       "years": [
+        2024,
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Probability",
+       "years": [
+        2023,
+        2024
+       ]
+      },
+      {
+       "name": "Probability of an event and its complement",
+       "years": [
+        2023,
+        2024
+       ]
+      },
+      {
+       "name": "Probability with playing cards",
+       "years": [
+        2024,
+        2025
+       ]
+      },
+      {
+       "name": "Case study: probability",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Probability of an event",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Probability of days in a leap year",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Sure event and probability",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }
