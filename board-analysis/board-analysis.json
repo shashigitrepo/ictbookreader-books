@@ -7205,6 +7205,3402 @@
      ]
     }
    ]
+  },
+  {
+   "id": "g12-chemistry",
+   "grade": 12,
+   "subject": "Chemistry",
+   "subject_hi": "रसायन विज्ञान",
+   "total_marks": 70,
+   "sections": [
+    {
+     "name": "Section A – 16 or 18 objective questions",
+     "name_hi": "खंड क – वस्तुनिष्ठ प्रश्न",
+     "questions": 16,
+     "marks": 16
+    },
+    {
+     "name": "Section B – 2-mark questions",
+     "name_hi": "खंड ख – 2 अंक के प्रश्न",
+     "questions": 5,
+     "marks": 10
+    },
+    {
+     "name": "Section C – 3-mark questions",
+     "name_hi": "खंड ग – 3 अंक के प्रश्न",
+     "questions": 7,
+     "marks": 21
+    },
+    {
+     "name": "Section D – case-based questions",
+     "name_hi": "खंड घ – केस आधारित प्रश्न",
+     "questions": 2,
+     "marks": 8
+    },
+    {
+     "name": "Section E – 5-mark long answers",
+     "name_hi": "खंड ङ – 5 अंक के दीर्घ उत्तरीय प्रश्न",
+     "questions": 3,
+     "marks": 15
+    }
+   ],
+   "years": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "note": "Based on 2023–2026 CBSE Class 12 papers (set 1). Mixed questions are counted under the chapter of their larger part. Older papers had a slightly different layout. Topics removed from the current syllabus are left out.",
+   "note_hi": "2023–2026 के CBSE कक्षा 12 प्रश्नपत्रों (सेट 1) पर आधारित। मिश्रित प्रश्न बड़े भाग वाले अध्याय में गिने गए हैं। पुराने प्रश्नपत्रों का ढाँचा थोड़ा अलग था। वर्तमान पाठ्यक्रम से हटे विषय शामिल नहीं हैं।",
+   "chapters": [
+    {
+     "number": 1,
+     "name": "Solutions",
+     "name_hi": "विलयन",
+     "marks": {
+      "2023": 7,
+      "2024": 7,
+      "2025": 7,
+      "2026": 7
+     },
+     "questions": {
+      "2023": 4,
+      "2024": 4,
+      "2025": 4,
+      "2026": 4
+     },
+     "topics": [
+      {
+       "name": "Association and abnormal molar mass",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Azeotropes",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Colligative properties",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Colligative property for macromolecules",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Depression in freezing point",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Deviation from Raoult's law",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Elevation of boiling point with association",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Freezing point depression",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Freezing point from boiling point elevation",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Henry's law, dissolved oxygen",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Ideal solutions, lowering of vapour pressure",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Osmosis",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Osmosis and its application",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Raoult's law deviations, boiling at high pressure",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Solubility and boiling point elevation",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "van't Hoff factor and association",
+       "years": [
+        2024
+       ]
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "name": "Electrochemistry",
+     "name_hi": "वैद्युतरसायन",
+     "marks": {
+      "2023": 9,
+      "2024": 9,
+      "2025": 9,
+      "2026": 9
+     },
+     "questions": {
+      "2023": 6,
+      "2024": 3,
+      "2025": 5,
+      "2026": 5
+     },
+     "topics": [
+      {
+       "name": "Batteries",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Batteries and fuel cells (case-based)",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Cell potential",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Conductivity and molar conductivity",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Conductivity from resistance",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Corrosion and electrode potentials",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Electrochemistry",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Electrolysis of aqueous solution",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Emf and Gibbs energy of a cell",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Equilibrium constant, electrode potentials",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Faraday's laws, emf of a cell",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Gibbs energy and cell emf",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Kohlrausch's law, Faraday's law",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Lead storage battery",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Limiting molar conductivity, Gibbs energy of a cell",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Nernst equation",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Nernst equation, electrolysis",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Representation of a galvanic cell",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Strong and weak electrolytes",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "name": "Chemical Kinetics",
+     "name_hi": "रासायनिक बलगतिकी",
+     "marks": {
+      "2023": 7,
+      "2024": 7,
+      "2025": 7,
+      "2026": 7
+     },
+     "questions": {
+      "2023": 4,
+      "2024": 4,
+      "2025": 2,
+      "2026": 4
+     },
+     "topics": [
+      {
+       "name": "Molecularity of a reaction",
+       "years": [
+        2023,
+        2024
+       ]
+      },
+      {
+       "name": "Rate of reaction (case-based)",
+       "years": [
+        2023,
+        2025
+       ]
+      },
+      {
+       "name": "Activation energy",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Activation energy from rate constants",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Arrhenius equation",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Effect of a catalyst",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "First order rate constant from pressure data",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "First order reaction graph",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Initial rate data",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Order of reaction",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Rate law",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Rate of an elementary reaction",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "name": "The d- and f-Block Elements",
+     "name_hi": "d- एवं f- ब्लॉक के तत्व",
+     "marks": {
+      "2023": 8,
+      "2024": 7,
+      "2025": 7,
+      "2026": 7
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 4,
+      "2025": 4,
+      "2026": 4
+     },
+     "topics": [
+      {
+       "name": "Equations of KMnO4 and K2Cr2O7",
+       "years": [
+        2023,
+        2025
+       ]
+      },
+      {
+       "name": "Properties of d-block elements",
+       "years": [
+        2023,
+        2024
+       ]
+      },
+      {
+       "name": "3d series and potassium permanganate",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "3d transition series",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Ionization enthalpy of 3d elements",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Lanthanoid contraction",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Lanthanoids and d-block properties",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Magnetic moment of Cr3+",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Oxidation by acidified KMnO4",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Oxidation state of lanthanoids",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Oxidation states of actinoids",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Properties of d- and f-block elements",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Transition metals",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 5,
+     "name": "Coordination Compounds",
+     "name_hi": "उपसहसंयोजन यौगिक",
+     "marks": {
+      "2023": 6,
+      "2024": 7,
+      "2025": 7,
+      "2026": 7
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 2,
+      "2025": 4,
+      "2026": 4
+     },
+     "topics": [
+      {
+       "name": "Coordination compounds",
+       "years": [
+        2024,
+        2025
+       ]
+      },
+      {
+       "name": "Chelate effect",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Coordination compounds (case-based)",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Crystal field theory (case-based)",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Crystal field theory, tetrahedral complexes",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Homoleptic complexes",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "IUPAC names, ionisation isomers",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "IUPAC naming of coordination compounds",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Isomerism in coordination compounds",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Secondary valency",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Valence bond theory (case-based)",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 6,
+     "name": "Haloalkanes and Haloarenes",
+     "name_hi": "हैलोऐल्केन तथा हैलोऐरीन",
+     "marks": {
+      "2023": 6,
+      "2024": 6,
+      "2025": 7,
+      "2026": 6
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 4,
+      "2025": 5,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Allylic halides and nucleophilic substitution",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Boiling points of haloalkanes",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Enantiomers",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Grignard reagent, aqueous and alcoholic KOH",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Haloalkane reactions",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Preparation of alkyl fluorides",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Products of haloalkane reactions",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Reaction of a haloalkane with cyanide",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Reactions of haloalkanes",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Reactions of haloarenes and haloalkanes",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Reactivity of haloarenes",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "SN1 and SN2 reactions",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "SN1 reactivity",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "SN2 reactivity",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 7,
+     "name": "Alcohols, Phenols and Ethers",
+     "name_hi": "ऐल्कोहॉल, फ़ीनॉल एवं ईथर",
+     "marks": {
+      "2023": 6,
+      "2024": 6,
+      "2025": 5,
+      "2026": 6
+     },
+     "questions": {
+      "2023": 4,
+      "2024": 4,
+      "2025": 2,
+      "2026": 4
+     },
+     "topics": [
+      {
+       "name": "Acidity and boiling point of alcohols",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Aspirin",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Conversions of phenols and alcohols",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Dehydration and Reimer-Tiemann reaction",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Dehydration of alcohols",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Directive effect of the hydroxyl group",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Hydrogen bonding in alcohols",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Mechanism of dehydration, hydroboration",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Named reactions of phenols",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Nitration of phenol",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Oxidation of alcohols",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Phenols (case-based)",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Reactivity of alcohols",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Williamson synthesis",
+       "years": [
+        2024
+       ]
+      }
+     ]
+    },
+    {
+     "number": 8,
+     "name": "Aldehydes, Ketones and Carboxylic Acids",
+     "name_hi": "ऐल्डिहाइड, कीटोन एवं कार्बोक्सिलिक अम्ल",
+     "marks": {
+      "2023": 8,
+      "2024": 8,
+      "2025": 9,
+      "2026": 8
+     },
+     "questions": {
+      "2023": 4,
+      "2024": 5,
+      "2025": 5,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Acid strength",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Acidity of carboxylic acids",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Boiling points and reactions of carbonyl compounds",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Carboxylic acids and carbonyl compounds",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Conversions and identification of carbonyl compounds",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Conversions and tests for aldehydes and ketones",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Cyanohydrin formation",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Distinguishing tests, identifying compounds",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Grignard reagent with carbon dioxide",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Identification of an ester",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Identification of carbonyl compounds",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Identification of compounds, iodoform test",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Identification of organic compounds",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Reaction of acetic acid with PCl5",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Reactions of carbonyl compounds",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Reactions of ketones and aldehydes",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Reactivity of aldehydes",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 9,
+     "name": "Amines",
+     "name_hi": "ऐमीन",
+     "marks": {
+      "2023": 6,
+      "2024": 6,
+      "2025": 5,
+      "2026": 6
+     },
+     "questions": {
+      "2023": 5,
+      "2024": 2,
+      "2025": 3,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Amines",
+       "years": [
+        2024,
+        2025
+       ]
+      },
+      {
+       "name": "Basicity of amines",
+       "years": [
+        2023,
+        2026
+       ]
+      },
+      {
+       "name": "Acetylation of aniline",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Amines (case-based)",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Basicity of aniline",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Boiling points and basicity of amines",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Carbylamine and Gabriel phthalimide reactions",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Diazotisation of aniline",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Directive effect of the amino group",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Hoffmann bromamide reaction",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Nitration of aniline",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 10,
+     "name": "Biomolecules",
+     "name_hi": "जैव-अणु",
+     "marks": {
+      "2023": 7,
+      "2024": 7,
+      "2025": 7,
+      "2026": 7
+     },
+     "questions": {
+      "2023": 4,
+      "2024": 4,
+      "2025": 4,
+      "2026": 4
+     },
+     "topics": [
+      {
+       "name": "Reactions of glucose",
+       "years": [
+        2024,
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Amino acids",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Biomolecules",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Components of DNA",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Cyclic structure of glucose",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Glucose structure",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Glycosidic linkage in starch",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Hydrolysis of disaccharides, starch and cellulose",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Open chain structure of glucose, peptide linkage",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Peptide linkage, amino acids",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Protein structure",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Proteins, carbohydrates and vitamins",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Structure of glucose",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Vitamin deficiency",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g12-biology",
+   "grade": 12,
+   "subject": "Biology",
+   "subject_hi": "जीव विज्ञान",
+   "total_marks": 70,
+   "sections": [
+    {
+     "name": "Section A – 16 or 18 objective questions",
+     "name_hi": "खंड क – वस्तुनिष्ठ प्रश्न",
+     "questions": 16,
+     "marks": 16
+    },
+    {
+     "name": "Section B – 2-mark questions",
+     "name_hi": "खंड ख – 2 अंक के प्रश्न",
+     "questions": 5,
+     "marks": 10
+    },
+    {
+     "name": "Section C – 3-mark questions",
+     "name_hi": "खंड ग – 3 अंक के प्रश्न",
+     "questions": 7,
+     "marks": 21
+    },
+    {
+     "name": "Section D – case-based questions",
+     "name_hi": "खंड घ – केस आधारित प्रश्न",
+     "questions": 2,
+     "marks": 8
+    },
+    {
+     "name": "Section E – 5-mark long answers",
+     "name_hi": "खंड ङ – 5 अंक के दीर्घ उत्तरीय प्रश्न",
+     "questions": 3,
+     "marks": 15
+    }
+   ],
+   "years": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "note": "Based on 2023–2026 CBSE Class 12 papers (set 1). Mixed questions are counted under the chapter of their larger part. Older papers had a slightly different layout. Topics removed from the current syllabus are left out.",
+   "note_hi": "2023–2026 के CBSE कक्षा 12 प्रश्नपत्रों (सेट 1) पर आधारित। मिश्रित प्रश्न बड़े भाग वाले अध्याय में गिने गए हैं। पुराने प्रश्नपत्रों का ढाँचा थोड़ा अलग था। वर्तमान पाठ्यक्रम से हटे विषय शामिल नहीं हैं।",
+   "chapters": [
+    {
+     "number": 1,
+     "name": "Sexual Reproduction in Flowering Plants",
+     "name_hi": "पुष्पी पादपों में लैंगिक प्रजनन",
+     "marks": {
+      "2023": 7,
+      "2024": 9,
+      "2025": 5,
+      "2026": 9
+     },
+     "questions": {
+      "2023": 5,
+      "2024": 5,
+      "2025": 3,
+      "2026": 4
+     },
+     "topics": [
+      {
+       "name": "Dicot embryo",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Emasculation, papaya",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Endosperm and seeds",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Fruit and flower structure terms",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Male gametophyte development",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Megasporangium diagram",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Microsporogenesis",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Microsporogenesis and megasporogenesis",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Parts of the seed",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Pollen tube entry into the embryo sac",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Pollen viability",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Pollination and gametophyte",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Pollination and inbreeding devices",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Pollination in monoecious plants",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Pollination of Ophrys",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Seed and flower structure",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Seed dormancy, pea and castor seeds",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "name": "Human Reproduction",
+     "name_hi": "मानव जनन",
+     "marks": {
+      "2023": 6,
+      "2024": 4,
+      "2025": 8,
+      "2026": 5
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 2,
+      "2025": 3,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Early embryonic development",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Fertilisation",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Fertilisation to implantation",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Hormones and their functions",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Hormones in the menstrual cycle (case-based)",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Ligaments of female reproductive system",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Menstrual cycle",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Menstrual cycle hormones",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Ovary, follicles and ovulation",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Placental hormones",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Stages of embryo development",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "name": "Reproductive Health",
+     "name_hi": "जनन स्वास्थ्य",
+     "marks": {
+      "2023": 3,
+      "2024": 7,
+      "2025": 4,
+      "2026": 3
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 4,
+      "2025": 2,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Assisted reproductive technologies",
+       "years": [
+        2023,
+        2024,
+        2026
+       ]
+      },
+      {
+       "name": "Adoption and infertility",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Contraceptive devices",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Oral contraceptive pills",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Periodic abstinence",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Prenatal diagnosis and medical termination",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Saheli, contraceptive",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "name": "Principles of Inheritance and Variation",
+     "name_hi": "वंशागति तथा विविधता के सिद्धांत",
+     "marks": {
+      "2023": 7,
+      "2024": 8,
+      "2025": 9,
+      "2026": 10
+     },
+     "questions": {
+      "2023": 4,
+      "2024": 4,
+      "2025": 5,
+      "2026": 4
+     },
+     "topics": [
+      {
+       "name": "Linkage",
+       "years": [
+        2024,
+        2025
+       ]
+      },
+      {
+       "name": "Pedigree analysis",
+       "years": [
+        2023,
+        2026
+       ]
+      },
+      {
+       "name": "Blood group inheritance",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Chromosomal disorders",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Dihybrid cross",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Genetic disorders and patterns of inheritance",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Human karyotype and genetic disorders",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Independent assortment",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Recombination and crossing over",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Sex determination",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Sex determination in birds",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Sex-linked inheritance",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Sex-linked inheritance, colour blindness",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Test cross and selfing",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Test crosses",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 5,
+     "name": "Molecular Basis of Inheritance",
+     "name_hi": "वंशागति के आणविक आधार",
+     "marks": {
+      "2023": 8,
+      "2024": 8,
+      "2025": 7,
+      "2026": 5
+     },
+     "questions": {
+      "2023": 4,
+      "2024": 5,
+      "2025": 4,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "DNA fingerprinting",
+       "years": [
+        2023,
+        2024
+       ]
+      },
+      {
+       "name": "Genetic code",
+       "years": [
+        2024,
+        2025
+       ]
+      },
+      {
+       "name": "Bonds in a polynucleotide chain",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Chromatin and nucleosome",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "DNA and transcription",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "DNA fingerprinting applications",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Lac operon",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Lac operon (case-based)",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Meselson and Stahl experiment",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Stability of genetic material, Griffith's experiment",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Transcription",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Transcription in prokaryotes",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 6,
+     "name": "Evolution",
+     "name_hi": "विकास",
+     "marks": {
+      "2023": 4,
+      "2024": 5,
+      "2025": 4,
+      "2026": 5
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 3,
+      "2025": 2,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Human evolution",
+       "years": [
+        2023,
+        2025
+       ]
+      },
+      {
+       "name": "Adaptive radiation and evolution",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Australopithecines",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Convergent and divergent evolution",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Hardy-Weinberg principle",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Industrial melanism",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Lamarck, use and disuse",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Miller's experiment",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Natural selection",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Origin of life and evolution",
+       "years": [
+        2024
+       ]
+      }
+     ]
+    },
+    {
+     "number": 7,
+     "name": "Human Health and Disease",
+     "name_hi": "मानव स्वास्थ्य तथा रोग",
+     "marks": {
+      "2023": 8,
+      "2024": 7,
+      "2025": 6,
+      "2026": 8
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 4,
+      "2025": 3,
+      "2026": 4
+     },
+     "topics": [
+      {
+       "name": "Allergy and mast cells",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Cancer",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Cancer, benign and malignant tumours",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Components of immune system",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Drugs and abuse",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Human diseases and pathogens",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Humoral immunity and antibodies",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Immune response and tissue rejection",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Immune system and AIDS",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Immunity and snake venom antiserum",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Life cycle of Plasmodium",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Malaria",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Opioids",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Vaccination and immunity",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 8,
+     "name": "Microbes in Human Welfare",
+     "name_hi": "मानव कल्याण में सूक्ष्मजीव",
+     "marks": {
+      "2023": 4,
+      "2024": 3,
+      "2025": 5,
+      "2026": 3
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 2,
+      "2025": 3,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Biofertilisers",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Lactobacillus",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Microbes in biocontrol and biogas",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Microbes in industrial products",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Microbes in sewage and biofertilisers",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Sewage and oxygen level in a river",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Sewage treatment",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Sewage treatment and biofertilisers",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Sewage treatment flocs",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 9,
+     "name": "Biotechnology: Principles and Processes",
+     "name_hi": "जैव प्रौद्योगिकी: सिद्धांत व प्रक्रम",
+     "marks": {
+      "2023": 8,
+      "2024": 7,
+      "2025": 9,
+      "2026": 8
+     },
+     "questions": {
+      "2023": 5,
+      "2024": 4,
+      "2025": 5,
+      "2026": 5
+     },
+     "topics": [
+      {
+       "name": "Gel electrophoresis",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Restriction endonucleases",
+       "years": [
+        2024,
+        2025
+       ]
+      },
+      {
+       "name": "Action of EcoRI",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Agrobacterium tumefaciens",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Bioreactors",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Cloning vectors and tools",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Direct gene transfer into host cells",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Enzymes used in recombinant DNA technology",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "First recombinant DNA",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Formation of recombinant DNA",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "PCR amplification",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Plasmids",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Protoplast fusion, pomato",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Restriction enzymes",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Selecting transformed bacteria (case-based)",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Tools of biotechnology",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Transformation of bacterial cells",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 10,
+     "name": "Biotechnology and Its Applications",
+     "name_hi": "जैव प्रौद्योगिकी एवं उसके उपयोग",
+     "marks": {
+      "2023": 5,
+      "2024": 5,
+      "2025": 3,
+      "2026": 4
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 5,
+      "2025": 3,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "ADA deficiency and gene therapy",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Bt crops",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Bt crops and insect pests",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "GEAC",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "GEAC and genetic modification",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Gene therapy for ADA deficiency",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Golden rice",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Patents and biopiracy",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "RNA interference",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Stem cells and their applications",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Transgenic animals",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Transgenic cow Rosie",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 11,
+     "name": "Organisms and Populations",
+     "name_hi": "जीव और समष्टियाँ",
+     "marks": {
+      "2023": 2,
+      "2025": 4,
+      "2026": 4
+     },
+     "questions": {
+      "2023": 2,
+      "2025": 1,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Age pyramid",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Competitive exclusion",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Population attributes (case-based)",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Population interactions",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 12,
+     "name": "Ecosystem",
+     "name_hi": "पारितंत्र",
+     "marks": {
+      "2023": 2,
+      "2024": 3,
+      "2025": 3,
+      "2026": 4
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 2,
+      "2025": 2,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Decomposition and mineralisation",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Ecological pyramids",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Grazing and detritus food chains",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Limitations of ecological pyramids",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Productivity",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Productivity and ecosystem",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Pyramid of biomass",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Stratification",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 13,
+     "name": "Biodiversity and Conservation",
+     "name_hi": "जैव-विविधता एवं संरक्षण",
+     "marks": {
+      "2023": 6,
+      "2024": 4,
+      "2025": 3,
+      "2026": 2
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 1,
+      "2025": 1,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Biodiversity loss and conservation",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Biodiversity of India",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Biodiversity patterns (case-based)",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Biodiversity species count",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Sacred groves",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Species diversity (case-based)",
+       "years": [
+        2024
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g12-mathematics",
+   "grade": 12,
+   "subject": "Mathematics",
+   "subject_hi": "गणित",
+   "total_marks": 80,
+   "sections": [
+    {
+     "name": "Section A – 20 objective questions",
+     "name_hi": "खंड क – वस्तुनिष्ठ प्रश्न",
+     "questions": 20,
+     "marks": 20
+    },
+    {
+     "name": "Section B – 2-mark questions",
+     "name_hi": "खंड ख – 2 अंक के प्रश्न",
+     "questions": 5,
+     "marks": 10
+    },
+    {
+     "name": "Section C – 3-mark questions",
+     "name_hi": "खंड ग – 3 अंक के प्रश्न",
+     "questions": 6,
+     "marks": 18
+    },
+    {
+     "name": "Section D – 5-mark long answers",
+     "name_hi": "खंड घ – 5 अंक के दीर्घ उत्तरीय प्रश्न",
+     "questions": 4,
+     "marks": 20
+    },
+    {
+     "name": "Section E – case-based questions",
+     "name_hi": "खंड ङ – केस आधारित प्रश्न",
+     "questions": 3,
+     "marks": 12
+    }
+   ],
+   "years": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "note": "Based on 2023–2026 CBSE Class 12 papers (set 1). Questions with a choice are counted once. Topics removed from the current syllabus are left out.",
+   "note_hi": "2023–2026 के CBSE कक्षा 12 प्रश्नपत्रों (सेट 1) पर आधारित। विकल्प वाले प्रश्न एक बार गिने गए हैं। वर्तमान पाठ्यक्रम से हटे विषय शामिल नहीं हैं।",
+   "chapters": [
+    {
+     "number": 1,
+     "name": "Relations and Functions",
+     "name_hi": "संबंध एवं फलन",
+     "marks": {
+      "2023": 6,
+      "2024": 4,
+      "2025": 5,
+      "2026": 5
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 2,
+      "2025": 2,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Equivalence relation",
+       "years": [
+        2023,
+        2024
+       ]
+      },
+      {
+       "name": "Bijective function",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Equivalence relation or one-one onto",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "One-one and onto function",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "One-one and onto functions",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Types of relations (case-based)",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "name": "Inverse Trigonometric Functions",
+     "name_hi": "प्रतिलोम त्रिकोणमितीय फलन",
+     "marks": {
+      "2023": 2,
+      "2024": 4,
+      "2025": 3,
+      "2026": 3
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 1,
+      "2025": 2,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Inverse trigonometric functions",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Graph of an inverse function",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Inverse trigonometric functions (case-based)",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Principal value branch",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Principal values of inverse trigonometric functions",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Range of an inverse trigonometric function",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "name": "Matrices",
+     "name_hi": "आव्यूह",
+     "marks": {
+      "2023": 3,
+      "2024": 6,
+      "2025": 2,
+      "2026": 4
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 4,
+      "2025": 2,
+      "2026": 4
+     },
+     "topics": [
+      {
+       "name": "Matrix equation",
+       "years": [
+        2023,
+        2024
+       ]
+      },
+      {
+       "name": "Order of a matrix",
+       "years": [
+        2024,
+        2026
+       ]
+      },
+      {
+       "name": "Equal matrices",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Matrix algebra",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Matrix inverse from a polynomial equation",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Matrix multiplication",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Matrix operations",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Matrix relation",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Properties of transpose",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Scalar matrix",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Skew symmetric matrices",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "name": "Determinants",
+     "name_hi": "सारणिक",
+     "marks": {
+      "2023": 7,
+      "2024": 4,
+      "2025": 8,
+      "2026": 6
+     },
+     "questions": {
+      "2023": 4,
+      "2024": 3,
+      "2025": 4,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Adjoint and determinant",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Determinant",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Determinant equation",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Determinant of a matrix",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Determinant of an adjoint",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Determinant property",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Inverse of a matrix",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Inverse of a matrix product",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Inverse of a matrix, solving a system",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Inverse of a matrix, system of equations",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Inverse of matrices",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Solving equations by the matrix method",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "System of equations by the matrix method",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 5,
+     "name": "Continuity and Differentiability",
+     "name_hi": "सांतत्य तथा अवकलनीयता",
+     "marks": {
+      "2023": 3,
+      "2024": 7,
+      "2025": 9,
+      "2026": 7
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 6,
+      "2025": 6,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Differentiation",
+       "years": [
+        2024,
+        2025
+       ]
+      },
+      {
+       "name": "Second order derivative",
+       "years": [
+        2023,
+        2026
+       ]
+      },
+      {
+       "name": "Continuity",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Continuity and differentiability",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Continuity and differentiability of modulus functions",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Continuity at a point",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Continuity or implicit differentiation",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Derivative of a composite function",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Derivative, implicit differentiation",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Differentiability",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Differentiability of a function",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Implicit differentiation",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Parametric differentiation",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 6,
+     "name": "Application of Derivatives",
+     "name_hi": "अवकलज के अनुप्रयोग",
+     "marks": {
+      "2023": 11,
+      "2024": 7,
+      "2025": 15,
+      "2026": 7
+     },
+     "questions": {
+      "2023": 4,
+      "2024": 3,
+      "2025": 5,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Absolute maximum and minimum",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Absolute maximum value",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Decreasing functions",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Increasing and decreasing intervals",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Least value of a function",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Maxima and minima",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Maxima and minima of a polynomial (case-based)",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Maxima and minima, increasing and decreasing",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Optimisation (case-based)",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Rate of change",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Rate of change (case-based)",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Rate of change of angle (case-based)",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Rate of change of area",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Strictly decreasing function",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Strictly increasing function",
+       "years": [
+        2024
+       ]
+      }
+     ]
+    },
+    {
+     "number": 7,
+     "name": "Integrals",
+     "name_hi": "समाकलन",
+     "marks": {
+      "2023": 11,
+      "2024": 11,
+      "2025": 5,
+      "2026": 11
+     },
+     "questions": {
+      "2023": 6,
+      "2024": 7,
+      "2025": 4,
+      "2026": 5
+     },
+     "topics": [
+      {
+       "name": "Definite integral",
+       "years": [
+        2024,
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Integration",
+       "years": [
+        2023,
+        2024,
+        2025
+       ]
+      },
+      {
+       "name": "Integration by partial fractions",
+       "years": [
+        2023,
+        2024,
+        2026
+       ]
+      },
+      {
+       "name": "Definite integrals",
+       "years": [
+        2024,
+        2026
+       ]
+      },
+      {
+       "name": "Integral of sec squared",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Integration by formula",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Integration by parts",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Integration by substitution",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Integration of logarithm",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Integration with logarithms",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Property of definite integrals",
+       "years": [
+        2024
+       ]
+      }
+     ]
+    },
+    {
+     "number": 8,
+     "name": "Application of Integrals",
+     "name_hi": "समाकलनों के अनुप्रयोग",
+     "marks": {
+      "2023": 5,
+      "2024": 5,
+      "2025": 4,
+      "2026": 5
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 1,
+      "2025": 2,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Area using integration",
+       "years": [
+        2023,
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Area of an ellipse using integration",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Area under a curve",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Area under y = x times modulus x",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 9,
+     "name": "Differential Equations",
+     "name_hi": "अवकल समीकरण",
+     "marks": {
+      "2023": 5,
+      "2024": 5,
+      "2025": 2,
+      "2026": 5
+     },
+     "questions": {
+      "2023": 4,
+      "2024": 3,
+      "2025": 2,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Integrating factor",
+       "years": [
+        2024,
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Homogeneous differential equation",
+       "years": [
+        2023,
+        2024
+       ]
+      },
+      {
+       "name": "Order and degree of a differential equation",
+       "years": [
+        2023,
+        2024
+       ]
+      },
+      {
+       "name": "Differential equations",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "General solution of a differential equation",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Homogeneous functions",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Linear differential equation",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Order and degree",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 10,
+     "name": "Vector Algebra",
+     "name_hi": "सदिश बीजगणित",
+     "marks": {
+      "2023": 6,
+      "2024": 6,
+      "2025": 8,
+      "2026": 7
+     },
+     "questions": {
+      "2023": 5,
+      "2024": 4,
+      "2025": 6,
+      "2026": 5
+     },
+     "topics": [
+      {
+       "name": "Perpendicular vectors",
+       "years": [
+        2023,
+        2026
+       ]
+      },
+      {
+       "name": "Vectors",
+       "years": [
+        2024,
+        2025
+       ]
+      },
+      {
+       "name": "Angle between lines using vectors",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Angle between unit vectors",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Angle between vectors",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Area of a parallelogram using vectors",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Collinear points",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Collinear vectors",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Cross and dot product",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Diagonals of a parallelogram",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Magnitude of a vector",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Parallelogram, area using vectors",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Scalar triple product",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Section formula",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Section formula, position vectors",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Vector from two points",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Vector in a given direction",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Vector of given magnitude",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 11,
+     "name": "Three Dimensional Geometry",
+     "name_hi": "त्रि-विमीय ज्यामिति",
+     "marks": {
+      "2023": 8,
+      "2024": 8,
+      "2025": 6,
+      "2026": 7
+     },
+     "questions": {
+      "2023": 5,
+      "2024": 4,
+      "2025": 3,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Direction cosines",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Direction cosines of a line",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Distance between parallel lines",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Distance of a point from an axis",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Equation of a line through two points",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Equation of a line, distance between lines",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Image of a point in a line",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Image of a point with respect to a line",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Line perpendicular to the axes",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Line through two points, points at a distance",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Perpendicular distance from a point to a line",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Perpendicular lines",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Perpendicular lines in space",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Point on a line at a given distance",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Skew lines and shortest distance",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 12,
+     "name": "Linear Programming",
+     "name_hi": "रैखिक प्रोग्रामन",
+     "marks": {
+      "2023": 5,
+      "2024": 5,
+      "2025": 5,
+      "2026": 5
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 3,
+      "2025": 3,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Linear programming, graphical method",
+       "years": [
+        2023,
+        2024,
+        2025
+       ]
+      },
+      {
+       "name": "Corner points and optimal value",
+       "years": [
+        2023,
+        2025
+       ]
+      },
+      {
+       "name": "Bounded feasible region",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Corner points of the feasible region",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Feasible region",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Graphical solution of a linear programming problem",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Linear programming problem",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Number of corner points",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Objective function",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 13,
+     "name": "Probability",
+     "name_hi": "प्रायिकता",
+     "marks": {
+      "2023": 8,
+      "2024": 8,
+      "2025": 8,
+      "2026": 8
+     },
+     "questions": {
+      "2023": 4,
+      "2024": 3,
+      "2025": 4,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Independent events",
+       "years": [
+        2023,
+        2024,
+        2025
+       ]
+      },
+      {
+       "name": "Conditional probability",
+       "years": [
+        2023,
+        2026
+       ]
+      },
+      {
+       "name": "Probability distribution",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Total probability and Bayes' theorem (case-based)",
+       "years": [
+        2024,
+        2025
+       ]
+      },
+      {
+       "name": "Probability distribution and mean",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Probability with a Venn diagram (case-based)",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Total probability",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Total probability or events",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }
