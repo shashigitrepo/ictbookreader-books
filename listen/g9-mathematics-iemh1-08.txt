@@ -1,0 +1,29 @@
+We see patterns around us everywhere, be it in nature, in art, in music, in finance and in many other contexts in everyday life. Patterns help us make sense of the world and predict what comes next. In mathematics, sequences are special kinds of patterns formed by numbers or other objects arranged in a particular order. By understanding sequences, we can explore fascinating ideas about how numbers grow, shrink, or repeat and even use these ideas to solve real-life problems.
+In this chapter, we shall explore patterns in sequences of numbers. We will then find rules to help us predict more numbers of the sequence. Let us begin by looking at some number sequences that you have already seen in Grades 6, 7 and 8.
+1, 2, 3, 4, 5, 6, … (Natural Numbers) 1, 3, 5, 7, 9, 11, ... (Odd Numbers) 1, 3, 6, 10, 15, 21, ... (Triangular Numbers) 1, 4, 9, 16, 25, 36, ... (Square Numbers)
+The three dots … indicate that the sequence continues indefinitely.Virahānka–Fibonacci sequence.
+A recursive rule or formula does not only have to involve the previous term — it could involve the previous two or more terms.
+The most famous example of such a sequence is V1, V2, V3, … where V1 = 1, V2 = 2, and Vn = Vn–1 + Vn–2 for n ≥ 3. We compute:
+V3 = V2 + V1 = 2 + 1 = 3 V4 = V3 + V2 = 3 + 2 = 5 V5 = V4 + V3 = 5 + 3 = 8 So we get the sequence 1, 2, 3, 5, 8, 13, 21, 34, … where each term is obtained by adding the previous two.
+Can you write the next two terms of this sequence? Do you recognise this sequence from previous grades? That’s right, it is the Virahānka–Fibonacci sequence! It was first written down explicitly and studied by Virahānka in his work Vṛttajātisamuchaya in the 7th century CE. He discovered it in the context of Prakrit meter and poetry! It was further studied by the linguist-mathematicians Gopāla (c. 1135 CE) and Hemachandra (c. 1150 CE). The sequence was later also studied by the Italian mathematician Fibonacci (c. 1200 CE).
+The Virahānka sequence plays an important role throughout mathematics and science. We will encounter it again many times in later grades.This constant multiplier is also known as the common ratio of the.
+sequence. We see that the ratios of consecutive pairs of terms are all the same.
+48 = 2.
+Such a sequence with a common ratio is known as a Geometric Progression or GP. In general, a GP may be described in the form of a sequence as a, ar, ar2, ar3, … , arn–1, where ‘a’ is the first term, ‘r’ is the
+common ratio and  tn = arn–1 is the nth term.
+Example 6: Is 1, 2, 4, 8, 16, … a geometric progression? If so, what is the common ratio?
+Example 7: Is 1, 3, 9, 27, 81, … a geometric progression? If so, what is the common ratio?
+Example 8: Is 1, –1, 1, –1, 1, … a geometric progression? If so, what is the common ratio?
+Example 9: Check whether the sequence 5, 15 64 , … is a geometric progression and find its nth term.
+In the given sequence t1 = 5, t2 = 15
+Let us evaluate the ratios of consecutive pairs of terms. = 15 15 1 3 .  5 
+  4 4 5 4
+= 45 15 45 4 3 .  
+  16 4 16 15 4
+135 45 135 16 3 . =
+ 
+  64 16 64 45 4 The ratio of consecutive pairs of terms is a constant 3 4. Hence thegiven sequence is a GP with a = 5 and r = 3 4. The nth term = a × r (n–1) 3 = 5 ×
+. Substitute n = 1, 2, 3, … in this expression to check if you get 4 the terms of the given sequence.
+Exercise: Check whether the following sequences are geometric progressions and find their nth terms. (i)  2, 10, 50, 250, … (ii)  4, 8 16 32 , … , , 3 9 27 3 3
+−, … 3 (iii) 3 , , , 2 4 8 Exercise: Can you find a recursive rule for the formula tn = 3 × 10n–1 that generates the geometric progression 3, 30, 300, 3000, … ?
+Stage 0 represents a piece of paper cut in the shape of an equilateral triangle. Let us join the midpoints of the three sides of the triangle leading to four smaller equilateral triangles. Now remove the central triangle. You will get the figure in Stage 1 with a triangular hole in the centre. Repeat the process on all three black triangles in Stage 1. This will lead to the figure in Stage 2. In a similar manner, we arrive at Stage 3 from Stage 2. The process can be continued forever! This fascinating pattern is known as the Sierpiński triangle. This is actually a fractal. We will learn more about fractals in a later grade.

@@ -1,0 +1,76 @@
+Electrical drives are an integral part of industrial and automation processes, particularly where precise control in speed of motor is the prime requirement. In addition, all modern electric trains or locomotive systems have been powered by electrical drives. Robotics is another major area where adjustable speed drives offer precise speed and position control. In this chapter, you will learn about electrical drives, such as AC drives, and soft starters.
+In an electrical network, ‘AC’ stands for ‘alternating current’ and drives represent the ‘controlling’ of the circuit or system. Therefore, AC drives are used to control the operating speed of an electrical system specially AC or DC motors. By using AC drives, one can change the rotating speed of the motor torque, or the direction of rotation.
+AC Drive in Our Daily Life.
+An AC drive has a special place in modern electrical and electronic equipment. They have a better interfacing menu, which helps a person in operating the AC drive easily.AC drives can minimise power supply requirement, as the input power to the AC motor is properly utilised to generate maximum power through it.
+The following comparison can illustrate the role of an AC drive in the manufacturing system.
+Manufacturing Unit.
+without AC Drive.
+In some places, there is a requirement to maintain airflow to cool heavy machines. The speed of an electric motor cannot vary without any drive. By using a damper (onoffvalve), airflow can be regulated (Fig. 7.3). Airflow can be reduced by using a damper but electricity consumption will remain the same.
+Fig. 7.4 shows that the bottles fall from the conveyor if the speed of the conveyor is not maintained.
+Manufacturing Unit.
+with AC Drive.
+By using a motor drive, motor speed can vary easily. An AC drive acts as an electrical and electronic control unit between the power supplyand motor as shown in Fig. 7.5. By using AC drives, electric energy can be saved.
+Fig. 7.6 shows that an AC drive can assist in a manufacturing unit. It helps to maintain the speed of a conveyor.
+Without AC Drives.
+If AC drives are not used, it will be hard to adjust the frequency or speed of motor. To adjust the speed of the motor or frequency, bulky pulleys need to be installed as shown in Fig. 7.7.
+With AC Drives.
+Fig. 7.8 shows that an AC drive can be used to control thespeed of the motor and the frequency over which it is operating.
+Why Electrical Drives.
+are Needed?.
+Adjustable speed drives are necessary for precise and continuous control of speed, position, or torque due to different loads. There are many other reasons too to use adjustable speed drives. Some of these are: •  To achieve high efficiency in the electrical system. •  To increase accuracy for stopping or reversing the operations of the motor. •  To control the starting current. •  To provide protection. •  To establish advanced control with variation of parameters like temperature and pressure. Fig. 7.9 illustrates how the AC drives can be used in a power station.
+The block diagram of an electric drive is shown in Fig. 7.10.
+Parts of Electrical.
+Drive.
+The main parts of an electrical drive are power modulator, motor, controlling unit and sensing units. These parts are explained below in detail. Power modulator regulates the output power of the source.It controls the power from the source to the motor. The power modulator converts energy according to the requirement of the motor. For example, if the source is DC and an induction motor is used then power modulator converts DC into AC.
+Control unit controls the power modulator, which operates at small voltage and power levels. The control unit also operates the power modulator as desired. It also generates the commands for the protection of the power modulator and motor.
+Sensing unit senses certain drive parameters like the motor current and speed. It is mainly required either for protection or for closed loop operation.
+Application of Electric Drive.
+It is used in a large number of industrial and domestic applications like transportation systems, rolling mills, paper machines, textile mills, machine tools, fans, pumps, robots and washing machine.
+A variable speed drive used to control DC motors are known as DC drives and a variable speed drive used to control AC motors are called AC drives.
+Classification of AC Drives.
+AC drives are used to drive the AC motor especially three phase induction motors because these are predominant over other motors in most of the industries. In industrial terms, an AC drive is also called variable frequency drive (VFD), variable speed drive (VSD) or adjustable speed drive (ASD).
+Principle of Variable.
+Frequency Drives (VFD).
+Though there are different types of VFDs (or AC drives), all of them work on same principle, which is converting fixed incoming voltage and frequency into variable voltageand frequency output as shown in Fig. 7.11. The frequency of the drive determines how fast the motor can run. The combination of voltage and frequency decides the amount of torque that the motor can generate. A VFD is made of power electronic converters, filter, a central control unit, a microprocessor or microcontroller and other sensing devices. The block diagram of a typical VFD is shown in Fig. 7.12. The different stages of a VFD, such as drive outputs, motor and output are shown in Fig. 7.13.
+Rectifier converts AC power into DC power with negligible ripples.
+Full Wave Centre Tapped Rectifier.
+The process of converting AC power into DC power is called rectification. It can be achieved by using a single diode or a group of diodes.Definition of Full Wave Rectifier.
+A full wave rectifier converts both half cycles of the AC signal into a pulsating DC signal.
+As shown in Fig. 7.14, the full wave rectifier converts both positive and negative half cycles of the input AC signal into output pulsating DC signal.
+Centre Tapped Transformer.
+When an additional wire is connected across the middle of the secondary winding of a transformer, it is known as a centre tapped transformer.
+A centre tapped transformer has another important feature. The secondary winding of the centre tapped transformer divides the input AC power or AC signal (VP) into two parts.
+Voltages V1 and V2 are equal in magnitude but opposite in direction. That is, the voltages (V1 and V2) produced by the upper and lower part of the secondary winding are 180 degrees out of phase with each other.Components of a Centre.
+Tapped Rectifier.
+The centre tapped full wave rectifier is made of an AC source, a centre tapped transformer, two diodes and a load resistor as shown in Fig. 7.17. The AC source is connected to the primary winding of the centre tapped transformer. A centre tap (additional wire) connected in the middle of the secondary winding divides the input voltage into two parts as shown in Fig. 7.18.
+How a Centre Tapped Full Wave.
+Rectifier Works.
+When input AC voltage is applied to the primary winding, it is then step down by the secondary winding of the centre tapped transformer. This secondary voltage is divided into two parts: positive and negative. During the positive half cycle of the input AC signal, terminal A becomes positive, terminal B becomes negative and centre tap is grounded (zero volts). Positive terminal A is connected to the p-side of diode D1 and negative terminal B is connected to the n-side of diode D1 as shown in Fig. 7.18. Therefore, diode D1 is forward biased during the positive half cycle and allows electric current through it.
+On the other hand, negative terminal B is connected to the p-side of diode D2 and positive terminal A is connected to the n-side of diode D2 as shown in Fig. 7.18. Therefore, diode D2 is reverse biased during the positive half cycle.
+During the negative half cycle of the input AC signal, terminal A becomes negative, terminal B becomes positive and centre tap is grounded (zero volts). Negative terminal A is connected to the p-side of diodeD1 and positive terminal B is connected to the n-side of diode D1 as shown in Fig. 7.19. Therefore, diode D1 is reverse biased during the negative half cycle and does not allow electric current through it.
+On the other hand, positive terminal B is connected to the P-side of diode D2 and negative terminal A is connected to the N-side of diode D2 as shown in Fig. 7.19. Therefore, diode D2 is forward biased during the negative half cycle and allows electric current through it.
+Thus, diode D1 allows electric current during the positive half cycle and diode D2 allows electric current during the negative half cycle of the input AC signal. As a result, both half cycles (positive and negative) of the input AC signal are allowed. Therefore, the output DC voltage is almost equal to the input AC voltage as shown in Fig. 7.20.
+Filter section then removes ripples and produces the fixed DC from pulsating DC.
+Capacitor Filter.
+The output of a centre tapped full wave rectifier is pulsating DC as shown in Fig. 7.20. Pulsating means that the output is not constant or smooth. To smoothen the pulsating output, use filters as shown in Fig. 7.21.Filter is made of capacitor and resistor as shown in Fig. 7.22. This filter is known as resistor capacitor (RC) filter.
+The charging and discharging time of the capacitor is different. The charging time of the capacitor is less compared to the discharging time of the capacitor. The output of the rectifier is pulsating DC voltage. The rising edge of the pulsating DC output will charge the capacitor.
+In addition, the falling edge of the pulsating DC will discharge the capacitor. Due to the low charging time and the high discharging time of the capacitor, the output voltage will be smooth. Fig. 7.23 shows the charging and discharging part in the DC output waveform. The output waveform shape is shown in Fig. 7.24. Central controller is like the brain of the VFD. It controls and monitors the operation of the VFD. Inside the central controller, a microcontroller or microprocessor is used for controlling the operation.
+LED Panel of VFD.
+The indicator and operation of an LED panel are described below to set parameters and monitor the VFD, as shown in Fig. 7.26.
+Control Schemes of VFD.
+There are different speed control techniques implemented for variable frequency drives. The major classification of control techniques used in modern VFDs is given below.•  Scalar Control •  Vector Control •  Direct Torque Control The speed of a conveyor can be controlled by using AC drives, for instance, a machine, which operates at different speeds using an AC drive. For example, a conveyor may have bottles bunched close together for filling and then spread out for labelling. For this, two motors and two drives would be required. One motor to run the filling section at a given speed and a second motor to run the labelling section slightly faster, spreading the bottles out. This action can be precisely executed by an AC drive.
+In technical terms, a soft starter is any device that reduces the torque applied to an electric motor. It generally consists of solid state devices like thyristors to control the application of supply voltage to the motor. The starter works on the premise that the torque is proportional to the square of the starting current, which in turn is proportional to the applied voltage. Thus, the torque and current can be adjusted by reducing the voltage at the time of starting the motor. Fig. 7.29 shows a soft starter.
+Panel Description.
+Fig. 7.30 describes the functionality of a panel.Power SCR.
+SCR or silicon controlled rectifier is a three-pin device, with three basic terminals – anode, cathode and gate. SCR has four layers. The gate terminal is the control terminal when external voltage is applied across the anode-cathode voltage. Fig. 7.31 shows a silicon control rectifier.
+Fig. 7.32 shows that an equivalent circuit of SCR can be formed by dividing the SCR as PNP and NPN transistor. The transistor types have been discussed in the Class XI textbook.
+SCR Firing.
+In the case of SCR, the word ‘firing’ defines the sudden discharge of electrons.
+This discharge can be controlled by applying voltage at the gate terminal.
+As SCR is used as a switch, applying appropriate voltage at the gate terminal will turn ‘ON’ the SCR.
+LCD Display Description.
+Fig. 7.33 describes the functionalities of LCD display.LED Indicators Description.
+The three light emitting diodes in Fig. 7.34 indicate the status of the soft starter and motor/machine. Depending on the operating mode, the TRIP and RUN indicators will also flash to alert the user about a coming event or action.
+Control Key Description.Function Keys.
+Mains and Motor Connections.
+1.  Three-phase mains supply connection, L1, L2, L3. 2.  Protective earth (PE) connection for mains supply. 3.  Motor power supply connection T1, T2, T3. 4.  Motor earth, connection (Fig. 7.35).

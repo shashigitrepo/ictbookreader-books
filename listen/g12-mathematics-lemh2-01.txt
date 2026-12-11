@@ -1,0 +1,144 @@
+v Just as a mountaineer climbs a mountain – because it is there, so.
+a good mathematics student studies new material because.
+it is there. — JAMES B. BRISTOL v.
+Differential Calculus is centred on the concept of the derivative. The original motivation for the derivative was the problem of defining tangent lines to the graphs of functions and calculating the slope of such lines. Integral Calculus is motivated by the problem of defining and calculating the area of the region bounded by the graph of the functions.
+If a function f  is differentiable in an interval I, i.e., its derivative f ′exists at each point of I, then a natural question arises that given f ′at each point of I, can we determine the function? The functions that could possibly have given function as a derivative are called anti derivatives (or primitive) of the function. Further, the formula that gives all these anti derivatives is called the indefinite integral of the function and such process of finding anti derivatives is called integration. Such type of problems arise in many practical situations. For instance, if we know the instantaneous velocity of an object at any instant, then there arises a natural question, i.e., can we determine the position of the object at any instant? There are several such practical and theoretical situations where the process of integration is involved. The development of integral calculus arises out of the efforts of solving the problems of the following types: (a) the problem of finding a function whenever its derivative is given, (b) the problem of finding the area bounded by the graph of a function under certain conditions. These  two problems lead to the two forms of the integrals, e.g., indefinite and definite integrals, which together constitute the Integral Calculus.There is a connection, known as the Fundamental Theorem of Calculus, between indefinite integral and definite integral which makes the definite integral as a practical tool for science and engineering. The definite integral is also used to solve many interesting problems from various disciplines like economics, finance and probability.
+In this Chapter, we shall confine ourselves to the study of indefinite and definite integrals and their elementary properties including some techniques of integration.
+Integration is the inverse process of differentiation. Instead of differentiating a function, we are given the derivative of a function and asked to find its primitive, i.e., the original function. Such a process is called integration or anti differentiation. Let us consider the following examples:
+We know that
+(sin ) = cos x ... (1)
+( ) = x2 ... (2) 3
+and
+( ) = ex ... (3)
+We observe that in (1), the function cos x is the derived function of sin x. We say x and that sin x is an anti derivative (or an integral) of cos x. Similarly, in (2) and (3), 3 ex are the anti derivatives (or integrals) of x2 and ex, respectively. Again, we note that for any real number C, treated as constant function, its derivative is zero and hence, we can write (1), (2) and (3) as follows :
++ C) = (sin + C) cos
+, ( + C)
+and
+( 3 Thus, anti derivatives (or integrals) of the above cited functions are not unique. Actually, there exist infinitely many anti derivatives of each of these functions which can be obtained by choosing C arbitrarily from the set of real numbers. For this reason C is customarily referred to as arbitrary constant. In fact, C is the parameter by varying which one gets different anti derivatives (or integrals) of the given function.
+More generally, if there is a function F such that
+F ( ) = ( )
+, ∀x ∈ I (interval),
+then for any arbitrary real number C, (also called constant of integration)
+= f (x), x ∈ I F ( ) + CThus,
+{F + C, C ∈ R} denotes a family of anti derivatives of f. Remark  Functions with same derivatives differ by a constant. To show this, let g and h be two functions having the same derivatives on an interval I. Consider the function f = g – h defined by f (x) = g(x) – h(x), ∀x ∈ I
+Then
+dx = f′ = g′  – h′ giving  f′ (x) = g′ (x) – h′ (x) ∀x ∈ I
+f′ (x) = 0, ∀x ∈ I by hypothesis, or i.e., the rate of change of f with respect to x is zero on I and hence f is constant.
+In view of the above remark, it is justified to infer that the family {F + C, C ∈ R} provides all possible anti derivatives of f.
+We introduce a new symbol, namely,
+( ) which will represent the entire class of anti derivatives read as the indefinite integral of f with respect to x. Symbolically, we write
+( ) = F ( ) + C .
+Notation Given that
+( ) , we write y =
+( ) .
+For the sake of convenience, we mention below the following symbols/terms/phrases with their meanings as given in the Table (7.1).
+Symbols/Terms/Phrases.
+Meaning.
+( ) Integral of f with respect to x
+f (x) in
+( ) Integrand
+x in
+( ) Variable of integration Integrate Find the  integral An integral of f A function F such that F′(x) = f (x) Integration The process of finding the integral Constant of Integration Any real number C, considered as constant functionWe already know the formulae for the derivatives of many important functions.
+From these formulae, we can write down immediately the corresponding formulae
+(referred to as standard formulae) for the integrals of these functions, as listed below
+which will be used to find integrals of other functions.
+Derivatives.
+Integrals (Anti derivatives).
+(i)
+;
+C
+, n ≠ –1 1 1
+Particularly, we note that
+1 C
+sin cos cos sin C (ii) ;
+(iii)
+– cos sin ;
+sin cos C
+(iv)
+tan sec ;
+sec tan C
+(v)
+– cot cosec ;
+cosec cot C
+sec sec tan sec tan sec C (vi) ;
+– cosec cosec cot (vii) ;
+cosec cot – cosec C
+1 sin sin C (viii) ; 1 1
+1 – cos cos C (ix) ; 1
+1
+1 tan tan C (x) ; 1 1
+(xi)
+( ) ;
+C1 1 (xii)
+log | | ;
+log | | C
+C (xiii) ; ANote  In practice, we normally do not mention the interval over which the various functions are defined. However, in any specific problem one has to keep it in mind.
+In this sub section, we shall derive some properties of indefinite integrals. (I) The process of differentiation and integration are inverses of each other in the sense of the following results : ( ) = f (x)
+( ) and
+= f (x) + C, where C is any arbitrary constant. Proof Let F be any anti derivative of f, i.e., F( ) = f (x)
+Then
+( ) = F(x) + C
+( )
+F ( ) + C Therefore =
+=
+F ( ) = ( ) Similarly, we note that f ′(x) = ( )
+and hence
+( ) = f (x) + C where C is arbitrary constant called constant of integration. (II) Two indefinite integrals with the same derivative lead to the same family of curves and so they are equivalent.Proof Let f and g be two functions such that
+( ) =
+( )
+or
+( ) ( ) = 0
+Hence
+( ) ( ) = C, where C is any real number (Why?)
+or
+( ) =
+( ) C So the families of curves { ( ) C , C R
+and
+( ) C , C R are identical.
+Hence, in this sense, are equivalent. ( ) and ( ) A Note The equivalence of the families { ( ) + C ,C
+R and
+( ) + C ,C
+R is customarily expressed by writing ( ) = ( ) , without mentioning the parameter.
+(III)
+( ) + ( ) ( ) + ( )
+Proof.
+By Property (I), we have
+[ ( ) + ( )] = f (x) + g (x) ... (1) On the otherhand, we find that
+( ) + ( ) =
+( ) + ( )
+= f (x) + g (x) ... (2) Thus, in view of Property (II), it follows by (1) and (2)  that ( ) ( ) =
+( ) ( ) .
+(IV) For any real number k,
+( ) ( )Proof By the Property (I), ( ) ( )
+.
+Also
+( ) =
+( ) = ( )
+Therefore, using the Property (II), we have
+( ) ( ) . (V) Properties (III) and (IV) can be generalised to a finite number of functions f1, f2, ..., fn and the real numbers, k1, k2, ..., kn giving ( ) ( ) ( )
+=
+( ) ( ) ( ) . To find an anti derivative of a given function, we search intuitively for a function whose derivative is the given function. The search for the requisite function for finding an anti derivative is known as integration by the method of inspection. We illustrate it through some examples. Example 1 Write an anti derivative for each of the following functions using the method of inspection:
+1 (i)
+cos 2x (ii)
+3x2 + 4x3 (iii)
+(i)
+We look for a function whose derivative is cos 2x. Recall that
+dx sin 2x = 2 cos 2x
+cos 2x = 1
+1 sin 2 or
+dx (sin 2x) = 2
+2 Therefore, an anti derivative of cos 2x is 1 sin 2 2 (ii)
+We look for a function whose derivative is 3x2 + 4x3. Note that
+= 3x2 + 4x3.
+Therefore, an anti derivative of 3x2 + 4x3  is  x3 + x4.1 1 (iii) We have
+( 2 ) 2
+2 – log + C = 3 1 2 2 =
+2 – log + C 5 Example 3 Find the following integrals: (sin cos ) (ii) cosec (cosec cot ) (i) 1 sin (iii) cos
+(i) We have (sin cos ) sin cos = – cos sin C (ii) We have (cosec (cosec + cot ) cosec cosec cot = – cot cosec C (iii) We have 1 sin 1 sin cos cos cos =
+sec tan sec = tan sec C Example 4 Find the anti derivative F of  f defined by f (x) = 4x3 – 6, where F (0) = 3 Solution One anti derivative of f (x) is x4 – 6x since ( 6 ) = 4x3 – 6 Therefore, the anti derivative F is given by F(x) = x4 – 6x + C, where C is constant.Given that F(0) = 3, which gives, 3 = 0 – 6 × 0 + C    or    C = 3 Hence, the required anti derivative is the unique function F defined by F(x) = x4 – 6x + 3.
+Remarks.
+(i)
+We see that if F is an anti derivative of f, then so is F + C, where C is any constant. Thus, if we know one anti derivative F of a function f, we can write down an infinite number of anti derivatives of f by adding any constant to F expressed by F(x)  + C, C ∈ R. In applications, it is often necessary to satisfy an additional condition which then determines a specific value of C giving unique anti derivative of the given function. (ii) Sometimes, F is not expressible in terms of elementary functions viz., polynomial, logarithmic, exponential, trigonometric functions and their inverses etc. We are therefore blocked for finding
+( ) . For example, it is not possible to find
+by inspection since we can not find a function whose derivative is (iii)
+When the variable of integration is denoted by a variable other than x, the integral formulae are modified accordingly. For instance 1 C C 4 1 5

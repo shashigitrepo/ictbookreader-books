@@ -1,0 +1,60 @@
+Have you ever thought how the keys on the computer keyboard that are in human recognisable form are interpreted by the computer system? This section briefly discusses text interpretation by the computer.
+We have learnt in the previous chapter that computer understands only binary language of 0s and 1s. Therefore, when a key on the keyboard is pressed, it is internally mapped to a unique code, which is further converted to binary. Example 2.1  When the key ‘A’ is pressed (Figure 2.1), it is internally mapped to a decimal value 65 (code value), which is then converted to its equivalent binary value for the computer to understand.
+Similarly, when we press alphabet ‘अ’ on hindi keyboard, internally it is mapped to a hexadecimal value 0905, whose binary equivalent is 0000100100000101.
+So what is encoding? The mechanism of converting data into an equivalent cipher using specific code iscalled encoding. It is important to understand why code value 65 is used for the key “A” and not any other value? Is it same for all the keyboards irrespective of their make?
+Yes, it is same for all the keyboards. This has been possible because of standard encoding schemes where each letter, numeral and symbol is encoded or assigned a unique code. Some of the well-known encoding schemes are described in the following sections.
+Interchange (ASCII).
+In the early 1960s, computers had no way of communicating with each other due to different ways of representing keys of the keyboard. Hence, the need for a common standard was realised to overcome this shortcoming. Thus, encoding scheme ASCII was developed for standardising the character representation. ASCII is still the most commonly used coding scheme.
+Initially ASCII used 7 bits to represent characters. Recall that there are only 2 binary digits (0 or 1). Therefore, total number of different characters on the English keyboard that can be encoded by 7-bit ASCII code is 27 = 128. Table 2.1 shows some printable characters for ASCII code. But ASCII is able to encode character set of English language only.
+Example 2.2  Encode the word DATA and convert the encoded value into binary values which can be understood by a computer.•  ASCII value of D is 68 and its equivalent 7-bit binary code = 1000100 •  ASCII value of A is 65 and its equivalent 7-bit binary code = 1000001 •  ASCII value of T is 84 and its equivalent 7-bit binary code = 1010100 •  ASCII value of A is 65 and its equivalent 7-bit binary code = 1000001 Replace each alphabet in DATA with its ASCII code value to get its equivalent ASCII code and with 7-bit binary code to get its equivalent binary number as shown in Table 2.2.
+(ISCII).
+In order to facilitate the use of Indian languages on computers, a common standard for coding Indian scripts called ISCII was developed in India during mid 1980s. It is an 8-bit code representation for Indian languages which means it can represent 28=256 characters. It retains all 128 ASCII codes and uses rest of the codes (128) for additional Indian language character set. Additional codes have been assigned in the upper regionSystems.
+To convert a decimal number to any other number system (binary, octal or hexadecimal), use the steps given below. Step 1: Divide the given  number by the base value (b) of the number system in which it is to be converted Step 2: Note the remainder Step 3: Keep on dividing the quotient by the base value and note the remainder till the quotient is zero Step 4: Write the noted remainders in the reverse order (from bottom to top)
+(A)	 Decimal to Binary Conversion.
+Since the base value of binary system is 2, the decimal number is repeatedly divided by 2 following the steps(B)	 Decimal to Octal Conversion.
+Since the base value of octal is 8, the decimal number is repeatedly divided by 8 to obtain its equivalent octal number.
+The octal equivalent of letter “A” by using its ASCII code value (65)10 is calculated as shown in Figure 2.6.
+Example 2.4  Convert (122)10 to octal number.
+Therefore, (122)10= (172)8
+(C)	 Decimal to Hexadecimal Conversion.
+Since the base value of hexadecimal is 16, the decimal number is repeatedly divided by 16 to obtain its equivalent hexadecimal number. The hexadecimalequivalent of letter ‘A’ using its ASCII code (65)10 is calculated as shown in Figure 2.7.
+Example 2.5  Convert (122)10 to hexadecimal number.
+Decimal Number System.
+(A)	 Binary Number to Decimal Number.
+Since binary number system has base 2, the positional values are computed in terms of powers of 2. Using the above mentioned steps we can converta binary number to its equivalent decimal value as shown below: Example 2.6  Convert (1101)2 into decimal number.
+(B)	 Octal Number to Decimal Number.
+The following example shows how to compute the decimal equivalent of an octal number using base value 8. Example 2.7  Convert (257)8 into decimal number.
+(C)	 Hexadecimal Number to Decimal Number.
+For converting a hexadecimal number into decimal number, use steps given in this section with base value 16 of hexadecimal number system. Use decimal value equivalent to alphabet symbol of hexadecimal number in the calculation, as shown in Table 2.6. Example 2.8  Convert (3A5)16 into decimal number.
+Hexadecimal Number and Vice-Versa.
+A binary number is converted to octal or hexadecimal number by making groups of 3 and 4 bits, respectively, and replacing each group by its equivalent octal/ hexadecimal digit.(A)	 Binary Number to Octal Number.
+Given a binary number, an equivalent octal number represented by 3 bits is computed by grouping 3 bits from right to left and replacing each 3-bit group by the corresponding octal digit. In case number of bits in a binary number is not multiple of 3, then add required number of 0s on most significant position of the binary number. Example 2.9  Convert (10101100)2 to octal number. Make group of 3-bits of the given binary number (right to left)             010    101    100 Write octal number for each 3-bit group 2        5        4 Therefore, (10101100)2 = (254)8
+(B)	 Octal Number to Binary Number.
+Each octal digit is an encoding for a 3-digit binary number.
+Octal number is converted to binary by replacing each octal digit by a group of three
+(C)	 Binary Number to Hexadecimal Number.
+Given a binary number, its equivalent hexadecimal number is computed by making a group of 4 binary digits from right to left and substituting each 4-bit group by its corresponding hexadecimal alphanumeric symbol. If required, add 0 bit on the most significant position of the binary number to have number of bits in a binary number as multiple of 4.
+Example 2.11  Convert (0110101100)2 to hexadecimal number. Make group of 4-bits of the given binary number (right to left) 0001  1010  1100 Write hexadecimal symbolfor each group                                     1        A        C Therefore, (0110101100)2 = (1AC)16
+(D)	 Hexadecimal Number to Binary Number.
+(A)	 Decimal Number with Fractional Part to another.
+Number System.
+To convert the fractional part of a decimal number to another number system with base value b, repeatedly multiply the fractional part by the base value b till the fractional part becomes 0. Use integer part from top to bottom to get equivalent number in that number system. If the fractional part does not become 0 in successive multiplication, then stop after, say 10 multiplications. In some cases, fractional part may start repeating, then stop further calculation. Example 2.13  Convert (0.25)10 to binary.
+Integer part 0.25 × 2 = 0.50 0 0.50 × 2 = 1.00 1 Since the fractional part is 0, the multiplication is stopped. Write the integer part from top to bottom to get binary number for the fractional part. Therefore, (0.25)10 = (0.01)2Example 2.14  Convert (0.675)10 to binary.
+Integer part 0.675 × 2 =  1.350 1 0.350 × 2 =  0.700 0 0.700 × 2 =  1.400 1 0.400 × 2 =  0.800 0 0.800 × 2 =  1.600 1 0.600 × 2 =  1.200 1 0.200 × 2 =  0.400 0 Since the fractional part (.400) is the repeating value in the calculation, the multiplication is stopped. Write the integer part from top to bottom to get binary number for the fractional part.
+Therefore, (0.675)10=  (0.1010110)2 Example 2.15  Convert (0.675)10 to octal.
+Integer part 0.675 × 8 = 5.400 5 0.400 × 8 = 3.200 3 0.200 × 8 = 1.600 1 0.600 × 8 = 4.800 4 0.800 × 8 = 6.400 6 Since the fractional part (.400) is repeating, the multiplication is stopped. Write the integer part from top to bottom to get octal number for the fractional part.
+Therefore, (0.675)10= (0.53146)8 Example 2.16  Convert (0.675)10 to hexadecimal form.
+Integer part 0.675 × 16 = 10.800 A (Hexadecimal symbol for 10) 0.800 × 16 = 12.800 C (Hexadecimal symbol for 12) Since the fractional part (.800) is repeating, the multiplication is stopped. Write the integer part from top to bottom to get hexadecimal equivalent for the fractional part.
+Therefore, (0.675)10=(0. AC)16
+(B)	 Non-decimal Number with Fractional Part to.
+Decimal Number System.
+Compute positional value of each digit in the given number using its base value. Add the product ofpositional value and the digit to get the equivalent decimal number with fractional part.
+Example 2.17  Convert (100101.101)2 into decimal.
+Example 2.18  Convert (605.12)8 into decimal number.
+(C) Fractional.
+Binary.
+Number.
+Octal.
+Hexadecimal Number.
+To convert the fractional binary number into octal or hexadecimal value, substitute groups of 3-bit or 4-bit in integer part by the corresponding digit. Similarly, make groups of 3-bit or 4-bit for fractional part starting from left to right, and substitute each group by its equivalent digit or symbol in Octal or Hexadecimal number system. Add 0s at the end of the fractional part to make a perfect group of 3 or 4 bits. Example 2.19  Convert (10101100.01011)2 to octal number. Make perfect group of 3 bits 010  101  100 . 010  110
+Therefore, (10101100.01011)2 = (254.26)8 Note: Make 3-bit groups from right to left for the integer part and left to right for the fractional part.Convert (10101100.010111)2 to

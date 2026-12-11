@@ -1,0 +1,25 @@
+What is map projection? Why are map projections drawn? What.
+are the different types of projections? Which projection is most.
+suitably used for which area? In this chapter, we will seek the.
+answers of such essential questions.
+Map projection is the method of transferring the graticule of latitude.
+and longitude on a plane surface. It can also be defined as the.
+transformation of spherical network of parallels and meridians on.
+a plane surface. As you know that, the earth on which we live in is.
+not flat. It is geoid in shape like a sphere. A globe is the best model.
+of the earth. Due to this property of the globe, the shape and sizes.
+of the continents and oceans are accurately shown on it. It also.
+shows the directions and distances very accurately. The globe is.
+divided into various segments by the lines of latitude and longitude.
+The horizontal lines represent the parallels of latitude and the.
+vertical lines represent the meridians of the longitude. The network.
+of parallels and meridians is called graticule. This network facilitates.
+drawing of maps. Drawing of the graticule on a flat surface is.
+called projection.
+But a globe has many limitations. It is expensive. It can neither.
+be carried everywhere easily nor can a minor detail be shown on it.
+Besides, on the globe the meridians are semi-circles and the parallels.
+are circles. When they are transferred on a plane surface, they.
+become intersecting straight lines or curved lines.NEED FOR MAP PROJECTION.
+The need for a map projection mainly arises to have a detailed study of a region, which is not possible to do from a globe. Similarly, it is not easy to compare two natural regions on a globe. Therefore, drawing accurate large-scale maps on a flat paper is required. Now, the problem is how to transfer these lines of latitude and longitude on a flat sheet. If we stick a flat paper over the globe, it will not coincide with it over a large surface without being distorted. If we throw light from the centre of the globe, we get a distorted picture of the globe in those parts of paper away from the line or point over which it touches the globe. The distortion increases with increase in distance from the tangential point. So, tracing all the properties like shape, size and directions, etc. from a globe is nearly impossible because the globe is not a developable surface.
+In map projection we try to represent a good model of any part of the earth in its true shape and dimension. But distortion in some form or the other is inevitable. To avoid this distortion, various methods have been devised and many types of projections are drawn. Due to this reason, map projection is also defined as the study of different methods which have been tried for transferring the lines of graticule from the globe to a flat sheet of paper.

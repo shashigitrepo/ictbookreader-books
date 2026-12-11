@@ -1,0 +1,77 @@
+You have learnt in previous chapter that organising and presenting data makes them comprehensible. It facilitates data processing. A number of statistical techniques are used to analyse the data e.g.
+1. Measures of Central Tendency 2. Measures of Dispersion 3. Measures of Relationship While measures of central tendency provide the value that is an ideal representative of a set of observations, the measures of dispersion take into account the internal variations of the data, often around a measure of central tendency. The measures of relationship, on the other hand, provide the degree of association between any two or more related phenomena, like rainfall and incidence of flood or fertiliser consumption and yield of crops. In this chapter, you will learn the measures of central tendency.
+The measurable characteristics such as rainfall, elevation, density of population, levels of educational attainment or age groups vary. If we want to understand them, how would we do ? We may, perhaps, require a single value or number that best represents all the observations. This single value usually lies near the centre of a distribution rather than at either extreme. The statistical techniques used to find out the centre of distributions are referred as measures of central tendency. The number denoting the central tendency is the representative figure for the entire data set because it is the point about which items have a tendency to cluster.
+Measures of central tendency are also known as statistical averages. There are a number of the measures of central tendency, such as the mean, median and the mode.
+Mean.
+The mean is the value which is derived by summing all the values and dividing it by the number of observations.Median.
+The median is the value of the rank, which divides the arranged series into two equal numbers. It is independent of the actual value. Arranging the data in ascending or descending order and then finding the value of the middle ranking number is the most significant in calculating the median. In case of the even numbers the average of the two middle ranking values will be the median.
+Mode.
+Mode is the maximum occurrence or frequency at a particular point or value. You may notice that each one of these measures is a different method of determining a single representative number suited to different types of the data sets.
+Mean.
+Mean is the simple arithmetic average of the different values of a variable. For ungrouped and grouped data, the methods for calculating mean are necessarily different. Mean can be calculated by direct or indirect methods, for both grouped and ungrouped data.
+Computing Mean from Ungrouped Data.
+While calculating mean from ungrouped data using the direct method, the values for each observation are added and the total number of occurrences are divided by the sum of all observations. The mean is calculated using the following formula:
+X N Where, = Mean X = Sum of a series of measures = A raw score in a series of measures = The sum of all the measures N = Number   of measures
+the mean rainfall for Malwa Plateau in Madhya N
+N Pradesh from the rainfall of the districts of the region given in Table 2.1:The mean for the data given in Table 2.1 is computed as under:
+X = ∑x
+,
+. It could be noted from the computation of the mean that the raw rainfall data have been added directly and the sum is divided by the number of observations i. e., districts. Therefore, it is known as direct method.
+For a large number of observations, the indirect method is normally used to compute the mean. It helps in reducing the values of the observations to smaller numbers by subtracting a constant value from them. For example, as shown in Table 2.1, the rainfall values lie between 800 and 1100 mm. We can reduce these values by selecting ‘assumed mean’ and subtracting the chosen number from each value. In the present case, we have taken 800 as assumed mean. Such an operation is known as coding. The mean is then worked out from these reduced numbers (Column 3 of Table 2.1).
+The following formula is used in computing the mean using indirect method:
+X
+Where, = Subtracted constant = Sum of the coded scores = Number of individual observations in a series Mean for the data as shown in Table 2.1 can be computed using the indirect method in the following manner :
+884 X 800 7 = 800+ 884 7 X . mm Note that the mean value comes the same when computed either of the two methods.
+Computing Mean from Grouped Data.
+The mean is also computed for the grouped data using either direct or indirect method.
+When scores are grouped into a frequency distribution, the individual values lose their identity. These values are represented by the midpoints of the classintervals in which they are located. While computing the mean from grouped data using direct method, the midpoint of each class interval is multiplied with its corresponding frequency ( f ); all values of fx (the X are the midpoints) are added to obtain that is finally divided by the number of observations i. e., N. Hence, mean is calculated using the following formula :
+X
+Where :
+X = Mean = Frequencies = Midpoints of class intervals = Number of observations (it may also be defined as
+)
+Example 2.2 : Compute the average wage rate of factory workers using data given in Table 2.2:
+Where N = = 99 Table 2.3 provides the procedure for calculating the mean for grouped data. In the given frequency distribution, ninety-nine workers have been grouped into five classes of wage rates. The midpoints of these groups are listed in the third column. To find the mean, each midpoint (X) has been multiplied by the frequency ( f ) and their sum ( ) divided by N.The mean may be computed as under using the given formula :
+X
+10,160 99
+= 102.6
+The following formula can be used for the indirect method for grouped data. The principles of this formula are similar to that of the indirect method given for ungrouped data. It is expressed as under
+Where, Midpoint of the assumed mean group (The assumed mean group in Table 2.3 is 90 – 110 with 100 as midpoint.) Frequency Deviation from the assumed mean group (A) Sum of cases or Interval width (in this case, it is 20) From Table 2.3 the following steps involved in computing mean using the direct method can be deduced : (i) Mean has been assumed in the group of 90 – 110. It is preferably assumed from the class as near to the middle of the series as possible. This procedure minimises the magnitude of computation. In Table 2.3, A (assumed mean) is 100, the midpoint of the class 90 – 110. (ii)
+The fifth column (u) lists the deviations of midpoint of each class from the midpoint of the assumed mean group (90 – 110). (iii)
+The sixth column shows the multiplied values of each f by its corresponding d to give fd. Then, positive and negative values of fd are added separately and their absolute difference is found ( ). Note that the sign attached to
+is replaced in the formula following A, where ± is given. The mean using indirect method is computed as under :
+= 100 + 260 99 = 100 + 2.6 = 102.6 Note :   The  Indirect mean method will work for both equal and unequal class intervals.Median is a positional average. It may be defined “as the point in a distribution with an equal number of cases on each side of it”. The Median is expressed using symbol M.
+Computing Median for Ungrouped Data.
+When the scores are ungrouped, these are arranged in ascending or descending order. Median can be found by locating the central observation or value in the arranged series. The central value may be located from either end of the series arranged in ascending or descending order. The following equation is used to compute the median :
+Value of  N 1 th item 2
+Example 2.3:  Calculate median height of mountain peaks in parts of the Himalayas using the  following:
+8,126 m, 8,611m, 7,817 m, 8,172 m, 8,076 m, 8,848 m, 8,598 m.
+Computation : Median (M) may be calculated in the following steps : (i) Arrange the given data in ascending or descending order. (ii) Apply the formula for locating the central value in the series. Thus : Value of ( N 1 ) th item 2
+= 7 1 th item 2
+8 2 th item
+Arrangement of data in ascending order –
+7,817; 8,076; 8,126; 8,172; 8,598; 8,611; 8,848
+4th item Hence, M = 8,172 m
+Computing Median for Grouped Data.
+When the scores are grouped, we have to find the value of the point where an individual or observation is centrally located in the group. It can be computed using the following formula :Where, M = Median for grouped data = Lower limit of the median class = Interval = Frequency of the median class = Total number of frequencies or number of observations = Cumulative frequency of the pre-median class.
+Example 2.4  : Calculate the median for the following distribution :
+class.
+50-60 60-70 70-80
+80-90 90-100 100-110 3 7 11 16 8 5
+DM= N 2 = 50 2
+The median is computed in the steps given below : (i)
+The frequency table is set up as in Table 2.4. (ii) Cumulative frequencies (F) are obtained by adding each normal frequency of the successive interval groups, as given in column 3 of
+2 i.e. 50 Median number is obtained by N (iii) 2 = 25 in this case, as shown in
+column 4 of Table 2.4. (iv) Count into the cumulative frequency distribution (F) from the top towards bottom until the value next greater than 2 is reached. In this
+example, 2 is 25, which falls in the Class interval of 40-44 with cumulative frequency of 37, thus the cumulative frequency of the premedian class is 21 and actual frequency of the median class is 16. (v) The median is then computed by substituting all the values determined in the step 4 in the following equation :
+( )10 80 (25 - 21) 16 5 80 4 8 5 80 2 80 2.5 M 82.5
+The value that occurs most frequently in a distribution is referred to as mode. It is symbolised as Z or M0. Mode is a measure that is less widely used compared to mean and median. There can be more than one type mode in a given data set.
+Computing Mode for Ungrouped Data.
+While computing mode from the given data sets all measures are first arranged in ascending or descending order. It helps in identifying the most frequently occurring measure easily.
+Example 2.5 :  Calculate mode for the following test scores in geography for ten students :
+61, 10, 88, 37, 61, 72, 55, 61, 46, 22 Computation :  To find the mode the measures are arranged in ascending order as given below:
+10, 22, 37, 46, 55, 61, 61, 61, 72, 88.
+The measure 61 occurring three times in the series is the mode in the given dataset.  As no other number is in the similar way in the dataset, it possesses the property of being unimodal.
+Example 2.6 :  Calculate the mode using a different sample of ten other students, who scored:
+82, 11, 57, 82, 08, 11, 82, 95, 41, 11. Computation  :    Arrange the given measures in an ascending order as shown below :
+08, 11, 11, 11, 41, 57, 82, 82, 82, 95 It can easily be observed that measures of 11 and 82 both are occurring three times in the distribution. The dataset, therefore, is bimodal in appearance. If three values have equal and highest frequency, the series is trimodal. Similarly, a recurrence of many measures in a series makes it multimodal. However, when there is no measure being repeated in a series it is designated as without mode.
+The three measures of the central tendency could easily be compared with the help of normal distribution curve. The normal curve refers to a frequency distribution in which the graph of scores often called a bell-shaped curve. Many

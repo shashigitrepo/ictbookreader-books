@@ -1,0 +1,136 @@
+commodities have changed. Some items have become costlier, while others have become cheaper. On his return from the market, he tells his father about the change in price of the each and every item, he bought. It is bewildering to both. The industrial sector consists of many subsectors. Each of them is changing. The output of some subsectors are rising, while it is falling in some subsectors. The changes are not uniform. Description of the You have learnt in the previous chapters individual rates of change will be how summary measures can be difficult to understand. Can a single obtained from a mass of data. Now you
+figure summarise these changes? will learn how to obtain summary
+Look at the following  cases: measures of change in a group of related variables.
+Rabi goes to the market after a long An industrial worker was earning a gap. He finds that the prices of most salary of Rs 1,000 in 1982. Today, heearns Rs 12,000. Can his standard of in different sectors of an industry,
+living be said to have risen 12 times production of various agricultural
+during this period? By how much crops, cost of living etc.
+should his salary be  raised so that he
+is as well offas before?
+You must be reading about the sensex
+in the newspapers. The sensex crossing
+8000 points is, indeed, greeted with
+euphoria. When, sensex dipped 600
+points recently, it eroded investors’
+wealth by Rs 1,53,690 crores. What
+exactly is sensex?
+Conventionally, index numbers are The government says inflation rate will expressed in terms of percentage. Of the not accelerate due to the rise in the price two periods, the period with which the of petroleum products. How does one comparison is to be made, is known as measure inflation? the base period. The value in the base These are a sample of questions period is  given the index number 100. you confront in your daily life. A study If you want to know how much  the of the index number helps  in analysing price has changed in 2005 from  the these questions. level in 1990, then 1990 becomes the
+base. The index number of any period
+is in proportion with it. Thus an index An index number is a statistical device number of 250 indicates that the value for measuring changes in the is two and half times that of the base magnitude of a group of related period. variables. It  represents the general Price index numbers measure and trend of diverging ratios, from which it permit comparison of the prices of is calculated. It is a measure of the certain goods. Quantity index numbers average change in a group of related measure the changes in the physical variables over two different situations. volume of  production, construction or The comparison may be between like employment. Though price index categories such as persons, schools, numbers are more widely used, a hospitals etc. An index number also
+measures changes in the value of the
+production index is also an important
+indicator of the level of the output in variables such as prices of specified list the economy. of commodities, volume of productionThe Aggregative Method.
+In the following sections, the principles
+of constructing an index number will
+be illustrated through price index
+P P 100 numbers.
+P Let us look at the following example:
+Where  P1 and P0 indicate the price of the commodity  in the current period and  base period respectively. Using the Calculation of simple aggregative price data from example 1, the simple index
+4 6 5 3 100 138 5 . 2 5 4 2
+Here, price is said to have risen by 38.5 per cent. Do you know that such an index is of limited use? The reason is that  the units of measurement of prices of various commodities are  not  the same. As you observe in this example, the It is unweighted, because the relative percentage changes are different for
+importance of the items has not been properly reflected. The items are treated every commodity. If the percentage as having equal importance or weight. changes were the same for all four But what happens in reality? In reality items, a single measure would have the items purchased differ in order of been sufficient to describe the change. importance.  Food items occupy a large However, the percentage changes  differ proportion of our expenditure. In that and reporting the percentage change case  an equal rise in the price of an for every item will be confusing. It item with large weight and that of an happens when the number of item with low weight will have different commodities is large, which is common
+implications for the overall change in the price index. in any real market situation. A price The formula for a weighted
+There are two methods of P q P 100 constructing an index number. It can P q be computed by the aggregative An index number becomes a weighted index when the relative importance of items is taken care of.Here weights are quantity weights. To construct a weighted aggregative index, a well-specified basket of commodities is taken and its worth each year is calculated. It thus measures the changing value of a fixed aggregate of This method uses the base period goods. Since the total value changes quantities as weights. A weighted with a fixed basket, the change is due aggregative price index using base to price change. Various methods of period quantities as weights, is  also calculating a weighted aggregative index use different baskets with respect provides an explanation to the question to time. that if the expenditure on base period basket of commodities was Rs 100, how much should be the expenditure in the current period on the same basket of commodities? As you can see here, the value of base period quantities has risen by 35.3 per cent due to price rise. Using base period quantities as weights, the price is said to have risen by 35.3 percent. Since the current period quantities differ from the base period quantities, the index number using current period weights gives a different value of the index number. P q P 100 P q
+It uses the current period quantities as weights. A weighted aggregative price index using current  period quantities as weights is known as P q P 100 answering the question that, if the P qcurrent period basket of commodities
+was consumed in the base period and
+is the weighted arithmetic mean of price
+if we were spending Rs 100 on it, how
+relatives defined as
+much should be the expenditure in P current period on the same basket of W
+100 commodities. Paasche’s price index of P P 132.1 is interpreted as a price rise of W 32.1 per cent. Using current period where W = Weight. weights, the price is said to have risen
+by 32.1 per cent. weights may be determined by the
+Method of Averaging relatives.
+proportion or percentage of
+expenditure on them in total When there is only one commodity, the expenditure during the base period. It price index is the ratio of the price of can also refer to current period the commodity in the current period to depending on the formula  used. These that in the base period, usually are, essentially, the value shares of expressed in percentage terms. The different commodities in the total method of averaging relatives takes the expenditure. In general the base period average of these relatives when there weight is preferred to the current period are many commodities. The price index weight. It is because calculating the
+weight every year is inconvenient. It defined as also refers to the changing values of
+different baskets. They are strictly not 1
+p comparable. Example 3 shows the type P 100 n p of information one needs for calculating
+where  P1 and  Po indicate the price of
+the ith commodity  in the current period
+and  base period respectively. The  ratio
+(P1/P0) × 100 is also referred to as price
+relative of the commodity. n stands for
+the number of commodities. In the
+current exmple
+1 4 6 5 3 100 149 4 2 5 4 2
+Thus,  the prices of the commodities
+have risen by 49 per cent.The weighted price index is
+measures the average change in retail prices. Consider the  statement that  the P W 100 P P this statement mean? It means that if W the industrial worker was spending Rs 100 in 2001 for a typical basket of commodities, he needs Rs 277 in December 2014 to be able to buy an identical basket of commodities. It is not necessary that he/she buys the The price index has risen by 56 basket. What is important is whether per cent. The values of the unweighted he has the capability to buy it. index differ, as they should. The higher rise in the weighted index is due to the doubling of the most important item A number.
+This exercise shows that the cost of living has declined by 2.14  per cent. What does an index larger than 100 indicate? It means a higher cost of living necessitating an upward adjustment in wages and salaries. The rise is equal to the amount, it exceeds 100. If the index is 150, 50 per cent
+Consumer price index.
+upward adjustment is required. The salaries of the employees have to be raised by 50 per cent.Consumer Price Index Number.
+This index is now being prepared
+with base 2012 = 100 and many Government agencies in India prepare improvements have been made in a large number of consumer price accordance with international index numbers. Some of them are as standards. The basket of items and follows: weighing diagrams for the revised series • Consumer Price Index Numbers for has been prepared using the Modified Industrial Workers with base Mixed Reference Period (MMRP) data 2001=100. Value of Index in May of the Consumer Expenditure Survey 2017 was 278. (CES), 2011-12 of the 68th Round of • All-India Consumer Price Index National Sample Survey (NSS). The Numbers for Agricultural weights are as follows: Labourers with base 1986-
+87=100. Value of Index in May
+2017 was 872.
+• All-India Consumer Price Index
+Numbers for Rural Labourers with
+base 1986-87=100. Value of Index
+in May 2017 was 878.
+• All-India Rural Consumer Index
+with base 2012 = 100. Value of
+Index in May 2017 was 133.3
+• All-India Urban Consumer Price Data are provided on the rate of change Index with base 2012 = 100. Value per year of each of the sub-groups and of Index in May 2017 was 129.3 main groups. So, we can find out from All-India Combined Consumer this data which prices are rising most Price with base 2012 = 100. Value of all and are, thereby, contributing to of Index in May 2017 was 131.4 inflation. In addition, these indices are The Consumer Food Price Index available at the state level. (CFPI) is the same as the Consumer The detailed methods used for Price Index for ‘Food and Beverages’ calculating each of these index except that it does not include alcoholic
+numbers is different and it is not beverages’ and ‘Prepared meals,
+necessary to go into these details. snacks, sweets, etc’.
+The Reserve Bank of India is using
+Wholesale Price Index.
+the All-India Combined Consumer
+Price Index as the main measure of how
+consumer prices are changing.
+Therefore, some details are necessary price level. Unlike the CPI, it does not about this index number. have any reference consumer category.It does not include  items pertaining to ‘Core Inflation’ which make up around services like barber charges, repairing, 55% of the total weight of the wholesale etc.
+price index.
+What does the statement “WPI with
+Index of Industrial production.
+2004-05 as base is 253 in October,
+2014” mean? It means that the general
+Unlike the Consumer Price Index or the Wholesale Price Index, this is an index price level has risen by 153 per cent which tries to measure quantities. With during this period. effect from April 2017, the base year The Wholesale Price Index is now has been fixed at 2011-12 = 100. The being prepared with base 2011-12 = reason for the fast changes in the base 100. The value of the index for May year is that every year a large number of 2017 was 112.8. This index uses the
+items either stop being manufactured or become inconsequential, while many prices that are prevailing at the other new items start getting wholesale level. Only the prices of goods manufactured. are included. The main types of goods While the price indices were and their weights are as follows: essentially weighted averages of price relatives, the index of industrial production is a weighted arithmetic mean of quantity relatives with weights being allotted to various items in proportion to value added by manufacture in the base year by using Laspeyre’s formula:
+q W Usually the data on Wholesale
+IIP 100 W Prices is available quickly. The ‘All Commodities Inflation Rate’ is often referred to as ‘Headline Inflation’.
+Where IIP01 is the index, qi1 is the Sometimes the focus is on food items quantity relative for year 1 with year 0 which comprise 24.23% of the total as base for good i, Wi is the weight weight. This Food Index is made up of allotted to the good i. There are n goods Food Articles from the Primary Articles in the production index. group and Food Products from the The index of Industrial Production Manufactured Products group. Other is available at the level of Industrial economists like to focus on the Sectors and sub-sectors. The main wholesale prices in manufactured branches are ‘Mining’, ‘Manufacturing’ goods (other than food articles and also and ‘Electricity’. Sometimes the focus excluding fuel) and for this they study is on what are called “core” industriesnamely coal, crude oil, natural gas,
+refinery products, fertilisers, steel, Sensex  is the short form of Bombay cement and electricity. The Eight Core Stock Exchange Sensitive Index with Industries have a combined weight of 1978–79 as base. The value of the 40.27 per cent in the IIP. sensex is with reference to this period.
+The index of Industrial Production
+is also available according to the “use”
+of the product, that is, for example,
+It is the benchmark index for the Indian
+stock market. It consists of 30 stocks “Primary Goods”, “Consumer
+which represent 13 sectors of the Durables” and so on.
+economy and the companies listed are
+leaders in their respective industries. If
+Human Development Index.
+Another useful index widely used to
+know the development of a country is the sensex rises, it indicates that the
+Human Development Index (HDI) about market is doing well and investors
+which you might have studied in expect better earnings from companies.
+Class X.
+It also indicates a growing confidence ofinvestors in the basic health of  the and Paasche’s index is the weights used economy. in these formulae. • Besides, there are many sources of data with different  degrees of reliability. Data of poor reliability will  give misleading results. Hence, due care You should keep certain important issues should be taken in the collection of data. in mind, while constructing an index If  primary data are not being used, then number. • You need to be clear about the
+the most reliable source of secondary purpose of the index. Calculation of a
+data should be chosen. volume index will be inappropriate, when one needs a value index. • Besides this, the items are not equally important for different groups of consumers when  a consumer price index is constructed. The rise in petrol price may not directly impact the living condition of the poor agricultural labourers. Thus  the items to be included in any index have to be selected carefully to  be as representative as possible.  Only then you will get a meaningful picture of Why do we need to use the index the change. numbers? Wholesale price index number • Every index should have a base  year. (WPI), consumer price index number This base year should be as normal as (CPI) and industrial production index possible. Years having extreme values (IIP) are  widely used in policy making. should not be selected as base year. The • Consumer  index number (CPI) or period should also not belong to too far cost of living index numbers are helpful in the past. The comparison between in wage negotiation, formulation of 1993 and 2005 is much more income policy, price policy, rent control, meaningful than a comparison between taxation and general economic policy 1960 and 2005. Many items in a 1960 formulation. typical consumption basket  have • The wholesale price index (WPI) is disappeared at present. Therefore, the used to eliminate the effect of changes in base year for any index number is prices on aggregates, such as  national routinely updated. income, capital formation, etc. • Another issue is the choice of the
+• The WPI is widely used to measure formula, which depends on the nature
+the rate of inflation. Inflation is a general of question to be studied. The only
+and continuing increase in prices. If inflation becomes sufficiently large, difference between  the Laspeyre’s indexmoney may lose its traditional function
+• Agricultural production index
+as a medium of exchange and as a unit
+provides us a ready reckoner of the
+of account. Its primary impact lies in
+performance of agricultural sector.
+lowering the value of money. The weekly
+• Sensex is a useful guide for
+inflation rate is given by
+investors in the stock market. If the
+sensex is rising, investors are optimistic where Xt and Xt-1 refer of the future  performance of the
+economy. It is an appropriate time for to the WPI for the tth and (t-1)th  weeks. investment. • CPI are  used in calculating the
+purchasing power of money and real
+Where can we get these index.
+wage:
+numbers?.
+(i) Purchasing power of money = 1/ Some of the widely used index Cost of living index numbers — WPI, CPI, Index Number of (ii) Real wage = (Money wage/Cost of Yield of Principal Crops, Index of living index) × 100 Industrial Production, Index of Foreign If the CPI (1982=100) is 526 in Trade — are available in Economic January 2005 the equivalent of a rupee
+in January, 2005 is given by
+Rs 100 0 19 . . It means that it is 526
+worth  19 paise in 1982. If the money
+wage of the consumer is Rs 10,000, his
+real wage will be
+100 Rs 10 000 , Rs 1 901 , 526
+It  means Rs 1,901 in 1982  has
+the same purchasing power  as Rs Estimating index number enables you 10,000 in January, 2005. If he/she to calculate a single measure of change was getting Rs  3,000 in 1982, he/she of a large number of items. Index is worse offdue to the rise in price. To numbers can be calculated for price, maintain  the 1982 standard of living quantity, volume, etc. the salary should be raised to Rs It is also clear from the formulae that 15,780 which is obtained by the index numbers need to be interpreted multiplying the base period salary by carefully. The items to be included and the factor 526/100. the choice  of the base period are • Index of industrial production gives important. Index numbers are extremely us  a quantitative figure about the change important in policy making as is evident
+in production in the industrial sector. by their various uses.

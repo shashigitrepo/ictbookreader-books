@@ -1,0 +1,41 @@
+In this chapter.
+We are living in a connected world. Information is being produced, exchanged, and traced across the globe in real time. It's possible as almost everyone and everything in the digital world is interconnected through one way or the other.
+A group of two or more similar things or people interconnected with each other is called network (Figure 5.1). Some of the examples of network in our everyday life include: • Social network • Mobile network • Network of computers • Airlines, railway, banks, hospitals networks.A computer network (Figure 5.2) is an interconnection among two or more computers or computing devices. Such interconnection allows computers to share data and resources among each other. A basic network may connect a few computers placed in a room. The network size may vary from small to large depending on the number of computers it connects. A computer network can include different types of hosts (also called nodes) like server, desktop, laptop, cellular phones.Web.
+Browser.
+On the other hand, a dynamic web page is one in which the content of the web page can be different for different users. The difference in content may be because of different choices made by the user. When a request for a dynamic web page is made to the web server, it does not simply retrieve the page and send. Before sending the requested web page, the server may perform some additional processes like getting information from the database, updating date and time, updating weather information, etc. The content of such pages changes frequently. They are more complex and thus take more time to load than static web pages.
+Dynamic web pages can be created using various languages such as JavaScript, PHP, ASP.NET, Python, Java, Ruby, etc. These are complex to construct and design, as the code to perform the additional operations has to be added. Such server side code allows the server to change its content each time the page is loaded. Further, most dynamic pages are linked to databases so that each time the page is uploaded, the required information from the databases is retrieved to update the web page. Few common examples of dynamic web pages are those web pages displaying the date, time, and weather report or having e-commerce applications.STEP 1: HTTP Request
+Web.
+Browser.
+STEP 4: HTTP Response
+A web server is used to store and deliver the contents of a website to clients such as a browser that request it. A web server can be software or hardware. When talking about a web server as  computer hardware, it stores web server software and a website's contents (HTML pages, images, CSS stylesheets, and JavaScript files). The server needs to be connected to the Internet so that its contents can be made accessible to others. When talking about a web server as a software, it is a specialised program that understands URLs or web addresses coming as requests from browsers, and responds to those requests. The server is assigned a unique domain name so that it can be accessed from anywhere using the domain name. To develop and test a website using a personal computer, we need to first install a web server on that computer. The web browser from the client computer sends a request (HTTP request) for a page containing the desired data or service. The web server then accepts, interprets, searches and responds (HTTP response) to the request made by the web browser. The requested web page is then displayed in the browser of the client. If the server is not able to locate the page, it sends a page containingthe error message (Error 404 – page not found) to the client’s browser.
+Web hosting is a service that allows us to put a website or a web page onto the Internet, and make it a part of the World Wide Web. Once a website is created using a hardware server, we need to connect it to the Internet so that users across the globe can access. On the other hand, we can rent server resources (CPU, RAM, andMozilla.
+Microsoft.
+Google.
+Internet.
+Chrome.
+Firefox.
+Explorer.
+Opera.
+Apple.
+Mosaic was the
+Safari.
+first web browser developed by the National Centre for
+The initial web browsers like Mosaic used to support Supercomputing
+HTML documents containing plain text (static website) Application (NCSA).
+only, but nowadays with the advancement of technology, modern web browsers allow us to view interactive anddynamic websites. In addition to this, most modern
+browsers allow a wide range of visual effects, use
+encryption for advanced security and also have cookies
+that can store the browser settings and data.
+Every web browser has got certain settings that define Mozilla Firefox is the manner in which the browser will behave. These an open source settings may be with respect to privacy, search engine web browser which preferences, download options, auto signature, autofill is available free of and autocomplete feature, theme and much more. Each cost and can be browser application allows us to change or customise easily downloaded its settings in a user friendly manner. Let’s learn how from the Internet. to change the browser settings using the open source
+browser, Mozilla Firefox.
+Open Mozilla Firefox, and on the top right corner of the
+browser window, click the Menu button.
+From the drop down button, select Options. The
+preferences and Options window will be displayed in
+the browser.On the left side, there are multiple Panels to choose from: General, Home, Search, Privacy and Security and Sync. General Panel: Some of the options that the panel contains are as follows: • setting the default browser • language and appearance of text • downloading files and applications • firefox update settings • browsing and network settings Home Panel: This panel contains options to set the home page of the browser, browser window and tab settings. Search Panel: This panel contains options to edit the settings of the search engine used by Firefox.
+Privacy and Security Panel: This panel contains.
+options to secure the browser and data. It includes the following: • enhanced tracking protection • forms and passwords • history and address bar • cookies and site data • permission to view pop ups windows and install addonsSync Panel: This panel contains options to set up and manage a Firefox account which is needed to access all services given by Mozilla.
+Make the desired settings and close the browser settings window. The changes made in the browser settings will be applied.
+Add-ons and plug-ins are the tools that help to extend and modify the functionality of the browser. Both the tools boost the performance of the browser, but are different from each other.
+A plug-in is a complete program or may be a third-party software. For example, Flash and Java are plug-ins. A Flash player is required to play a video in the browser. A plug-in is a software that is installed on the host computer and can be used by the browser for multiple functionalities and can even be used by other applications as well.
+On the other hand, an add-on is not a complete program and so is used to add only a particular functionality to the browser. An add-on is also referred to as extension in some browsers. Adding the functionality of a sound and graphics card is an example of an add-on.To add an extension, click the Options button on the top right corner of the browser and select the Addons option. Click the Extensions Panel option on the left. On the right, options to Manage your Extensions will appear. There will be a list of enabled, disabled and

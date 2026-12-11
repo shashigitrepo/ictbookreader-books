@@ -1,0 +1,37 @@
+vLet the relation of knowledge to real life be very visible to your pupils.
+and let them understand how by knowledge the world could be.
+transformed. – BERTRAND RUSSELL v.
+Introduction.
+In the preceding Chapter 10, we have studied various forms of the equations of a line. In this Chapter, we shall study about some other curves, viz., circles, ellipses, parabolas and hyperbolas. The names parabola and hyperbola are given by Apollonius. These curves are in fact, known as conic sections or more commonly conics because they can be obtained as intersections of a plane with a double napped right circular cone. These curves have a very wide range of applications in fields such as planetary motion, design of telescopes and antennas, reflectors in flashlights and automobile headlights, etc.  Now, in the subsequent sections we will see how the intersection of a plane with a double napped right circular cone results in different types of curves.
+Sections of a Cone.
+Let l be a fixed vertical line and m be another line intersecting it at a fixed point V and inclined to it at an angle α (Fig10.1).
+Suppose we rotate the line m around the line l in such a way that the angle α remains constant.  Then the surface generated is a double-napped right circular hollow cone herein after referred ascone and extending indefinitely far in both directions (Fig10.2).
+The point V is called the vertex; the line l is the axis of the cone. The rotating line m is called a generator of the cone.  The vertex separates the cone into two parts called nappes.
+If we take the intersection of a plane with a cone, the section so obtained is called a conic section. Thus, conic sections are the curves obtained by intersecting a right circular cone by a plane.
+We obtain different kinds of conic sections depending on the position of the intersecting plane with respect to the cone and by the angle made by it with the vertical axis of the cone. Let β be the angle made by the intersecting plane with the vertical axis of the cone (Fig10.3).
+The intersection of the plane with the cone can take place either at the vertex of the cone or at any other part of the nappe either below or above the vertex.
+than the vertex) of the cone, we have the following situations:
+When β = 90o,  the section is a circle (Fig10.4).
+(a).
+(b).
+When α < β <  90o, the section is an ellipse (Fig10.5).
+(c).
+When β = α; the section is a parabola (Fig10.6). (In each of the above three situations, the plane cuts entirely across one nappe of the cone).
+When 0 ≤ β < α; the plane cuts through both the nappes and the curves of
+(d).
+intersection is a hyperbola (Fig10.7).When the plane cuts at the vertex of the cone, we have  the following  different cases:
+(a).
+When α < β ≤ 90o, then the section is a point (Fig10.8).
+(b).
+When β = α, the plane contains a generator of the cone and the section is a straight line  (Fig10.9). It is the degenerated case of a parabola.
+When 0 ≤ β < α, the section is a pair of intersecting straight lines (Fig10.10).
+(c).
+It is the degenerated case of a hyperbola.In the following sections, we shall obtain the equations of each of  these conic sections in standard form  by defining them based on geometric properties.
+Circle.
+Definition 1 A circle is the set of all points in a plane that are equidistant from a fixed point in the plane.
+The fixed point is called the centre of the circle and the distance from the centre to a point on the circle is called the radius of the circle (Fig 10.11).The equation of the circle is simplest if the centre of the circle is at the origin. However, we derive below the equation of the circle with a given centre and radius (Fig 10.12).
+Given C (h, k) be the centre and r the radius of circle. Let P(x, y) be any point on the circle (Fig10.12).  Then,  by the definition, | CP | = r . By the distance formula, we have ( ) ( ) i.e.
+(x – h)2 + (y – k)2 = r2 This is the required equation of the circle with centre at (h,k) and radius r . Example 1  Find an equation of the circle with centre at (0,0) and radius r. Solution Here  h = k = 0. Therefore, the equation of the circle is x2 + y2 = r2. Example 2 Find the equation of the circle with centre (–3, 2) and radius 4. Solution Here h = –3, k = 2 and r = 4. Therefore, the equation of the required circle is (x + 3)2 + (y –2)2 = 16 Example 3 Find the centre and the radius of the circle x2 + y2 + 8x + 10y – 8 = 0 Solution  The given equation is (x2 + 8x)  + (y2 + 10y) = 8 Now, completing the squares within the parenthesis, we get (x2 + 8x + 16)  +  (y2 + 10y + 25)  = 8 + 16 + 25 i.e.
+(x + 4)2 + (y + 5)2 = 49 i.e.
+{x – (– 4)}2 + {y – (–5)}2 = 72 Therefore, the given circle has centre at (– 4, –5) and radius 7.Example 4 Find the equation of the circle which passes through the points (2, – 2), and (3,4) and whose centre lies on the line x + y = 2. Solution Let the equation of the circle be (x – h)2 + (y – k)2 = r2. Since the circle passes through (2, – 2) and (3,4), we have (2 – h)2 + (–2 – k)2 = r2 ... (1) and
+(3 – h)2 + (4 – k)2 = r2 ... (2) Also since the centre lies on the line x + y = 2, we have h + k = 2 ... (3) Solving the equations (1), (2) and (3), we get h = 0.7,   k = 1.3  and r2 = 12.58 Hence, the equation of the required circle is (x – 0.7)2 + (y – 1.3)2 = 12.58.

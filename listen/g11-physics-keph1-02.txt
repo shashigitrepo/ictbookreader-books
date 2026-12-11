@@ -1,0 +1,78 @@
+CHAPTER TWO.
+Motion is common to everything in the universe. We walk, run and ride a bicycle.  Even when we are sleeping, air moves into and out of our lungs and blood flows in arteries and veins.  We see leaves falling from trees and water flowing down a dam.  Automobiles and planes carry people from one place to the other. The earth rotates once every twenty-four hours and revolves round the sun once in a year. The Sun itself is in motion in the Milky Way, which is again moving within its local group of galaxies.
+Motion is change in position of an object with time. How does the position change with time ? In this chapter, we shall learn how to describe motion. For this, we develop the concepts of velocity and acceleration. We shall confine ourselves to the study of motion of objects along a straight line, also known as rectilinear motion. For the case of rectilinear motion with uniform acceleration, a set of simple equations can be obtained. Finally, to understand the relative nature of motion, we introduce the concept of relative velocity.
+In our discussions, we shall treat the objects in motion as point objects. This approximation is valid so far as the size of the object is much smaller than the distance it moves in a reasonable duration of time.  In a good number of situations in real-life, the size of objects can be neglected and they can be considered as point-like objects without much error.
+In Kinematics, we study ways to describe motion without going into the causes of motion. What causes motion described in this chapter and the next chapter forms the subject matter of Chapter 4.SPEED.
+The average velocity tells us how fast an object has been moving over a given time interval but does not tell us how fast it moves at different instants of time during that interval.  For this,
+we define instantaneous velocity or simply.
+velocity v at an instant t.
+The velocity at an instant is defined as the limit of the average velocity as the time interval Dt becomes infinitesimally small. In other words,
+(2.1a)
+(2.1b)
+where the symbol lim Now, we decrease the value of Dt from 2 s to 1  stands for the operation of taking limit as  Dtg0 of the quantity on its
+s.  Then line P1P2 becomes Q1Q2   and its slope right. In the language of calculus, the quantity
+gives the value of the average velocity over the interval 3.5 s to 4.5 s. In the limit Dt ® 0, on the right hand side of Eq. (2.1a) is the differential coefficient of x with respect to t and
+the line P1P2 becomes tangent to the positiontime curve at the point P and the velocity at t is denoted by t .  It is the rate of change of = 4 s is given by the slope of the tangent at
+that point. It is difficult to show this.
+position with respect to time, at that instant.
+process graphically. But if we use.
+We can use Eq. (2.1a) for obtaining the
+numerical method to obtain the value of.
+value of velocity at an instant either
+the velocity, the meaning of the limiting.
+graphically or numerically. Suppose that we.
+process becomes clear. For the graph shown.
+want to obtain graphically the value of in Fig. 2.1, x = 0.08 t3.  Table 2.1 gives the velocity at time  t = 4 s  (point P) for the motion
+value of Dx/Dt calculated for Dt equal to 2.0 s, of the car represented in Fig.2.1 calculation.
+1.0 s, 0.5 s, 0.1 s and 0.01 s centred at t = Let us take Dt = 2 s centred at t = 4 s. Then, 4.0 s. The second and third columns give the by the definition of the average velocity, the slope of line P1P2  ( Fig. 2.1) gives the value of
+value of t1=  t and t and the average velocity over the interval   3 s to 5 s. fourth and the fifth columns give the
+t at t = 4 s.corresponding values of x, i.e. x (t1) = 0.08 t1
+and x (t2) = 0.08 t2
+3. The sixth column lists the difference ∆x = x (t2) – x (t1) and the last column gives the ratio of ∆x and ∆t, i.e. the
+Note that for uniform motion, velocity is.
+average velocity corresponding to the value
+the same as the average velocity at all.
+of ∆t listed in the first column.
+instants.
+We see from Table 2.1 that as we decrease Instantaneous speed or simply speed is the the value of ∆t from 2.0 s to 0.010 s, the value of magnitude of velocity. For example, a velocity of the average velocity approaches the limiting + 24.0 m s–1 and a velocity of – 24.0 m s–1 — value 3.84 m s–1 which is the value of velocity at both have an associated speed of 24.0 m s-1.  It should be noted that though average speed over t = 4.0 s, i.e. the value of  dx dt at t = 4.0 s. In this
+a finite interval of time is greater or equal to the magnitude of the average velocity, manner, we can calculate velocity at each instantaneous speed at an instant is equal to instant for motion of the car. the magnitude of the instantaneous velocity at The graphical method for the determination that instant. Why so ? of the instantaneous velocity is always not a convenient method.  For this, we must carefully plot the position–time graph and calculate the The velocity of an object, in general, changes value of average velocity as ∆t becomes smaller during its course of motion. How to describe and smaller.  It is easier to calculate the value
+this change? Should it be described as the rate of velocity at different instants if we have data
+of change in velocity with distance or with of positions at different instants or exact
+time ?   This was a problem even in Galileo’s expression for the position as a function of time.
+time. It was first thought that this change could Then, we calculate ∆x/∆t from the data for be described by the rate of change of velocity decreasing the value of ∆t and find the limiting with distance. But, through his studies of value as we have done in Table 2.1 or use
+motion of freely falling objects and motion of objects on an inclined plane, Galileo concluded differential calculus for the given expression and that the rate of change of velocity with time is calculate dx a constant of motion for all objects in free fall. dt at different instants as done in On the other hand, the change in velocity with the following example. distance is not constant – it decreases with the increasing distance of fall. This led to the concept of acceleration as the rate of change of velocity with time. The average acceleration a over a time interval is defined as the change of velocity divided by the time interval :
+(2.2) Answer  In notation of differential calculus, the velocity is
+where v2 and v1 are the instantaneous velocities or simply velocities at time  t2 and t1 . It is the average change of velocity per unit time. The SI At   t = 0 s,      v = 0 m s–1   and at   t = 2.0 s, unit of acceleration is m s–2 . v = 10 m s-1 .
+On a plot of velocity versus time, the average acceleration is the slope of the straight line connecting the points corresponding to (v2, t2) and (v1, t1).(c) An object is moving in negative direction same way as the instantaneous velocity : with a negative acceleration. (d) An object is moving in positive direction till time t1, and then turns back with the (2.3) same negative acceleration. The acceleration at an instant is the slope An interesting feature of a velocity-time of the tangent to the v–t curve at that graph for any moving object is that the area instant.
+under.
+the.
+curve.
+represents.
+the.
+Since velocity is a quantity having both
+displacement over a given time interval. A.
+magnitude and direction, a change in general proof of this statement requires use of velocity may involve either or both of these calculus. We can, however, see that it is true factors.  Acceleration, therefore, may result for the simple case of an object moving with from a change in speed (magnitude), a constant velocity u. Its velocity-time graph is change in direction or changes in both.  Like as shown in Fig. 2.4. velocity, acceleration can also be positive, negative or zero.  Position-time graphs for motion with positive, negative and zero acceleration are shown in Figs. 2.4 (a), (b) and (c), respectively.  Note that the graph curves upward for positive acceleration; downward for negative acceleration and it is a straight line for zero acceleration.
+Although acceleration can vary with time, our study in this chapter will be restricted to motion with constant acceleration. In this case, the average acceleration equals the constant value of acceleration during the interval. If the velocity of an object is vo at t = 0 and v at time t, we have
+(2.4)
+Let us see how velocity-time graph looks like for some simple cases. Fig. 2.3 shows     velocitytime graph for motion with constant acceleration for the following cases : (a) An object is moving in a positive direction with a positive acceleration. (b) An object is moving in positive direction with a negative acceleration.Note that the x-t, v-t, and a-t graphs shown.
+in several figures in this chapter have sharp.
+kinks at some points implying that the.
+functions are not differentiable at these.
+points. In any realistic situation, the.
+functions will be differentiable at all points.
+and the graphs will be smooth.
+What this means physically is that.
+acceleration and velocity cannot change.
+values abruptly at an instant. Changes are.
+always continuous.
+EQUATIONS.
+FOR.
+UNIFORMLY ACCELERATED MOTION.
+(constant acceleration only).ways.  Note carefully the methods used.initial velocity increases the stopping distance by a factor of 4 (for the same deceleration).
+For  the car of a particular make, the braking distance was found to be 10 m, 20 m, 34 m and 50 m corresponding to velocities of 11, 15, 20 and 25 m/s which are nearly consistent with the above formula.
+Stopping distance is an important factor considered in setting speed limits, for example, in school zones.
+situation demands our immediate action, it takes some time before we really respond. Reaction time is the time a person takes to observe, think and act.  For example, if a person is driving and suddenly a boy appears on the road, then the time elapsed before
+Answer  The ruler drops under free fall. he slams the brakes of the car is the
+Therefore, vo = 0, and a = – g = –9.8 m s–2. The reaction time. Reaction time depends
+distance travelled d and the reaction time tr are on complexity of the situation and on
+related by an individual. You can measure your reaction time by a simple experiment. Take a ruler and ask your friend to drop it vertically through the gap between Or, your thumb and forefinger (Fig. 2.8). Given d = 21.0 cm and g = 9.8 m s–2  the reaction After you catch it, find the distance d time is travelled by the ruler. In a particular case, d was found to be 21.0 cm. Estimate reaction time.

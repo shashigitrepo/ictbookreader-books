@@ -1,0 +1,137 @@
+In Class IX, you have studied the classification of given data into ungrouped as well as grouped frequency distributions. You have also learnt to represent the data pictorially in the form of various graphs such as bar graphs, histograms (including those of varying widths) and frequency polygons. In fact, you went a step further by studying certain numerical representatives of the ungrouped data, also called measures of central tendency, namely, mean, median and mode. In this chapter, we shall extend the study of these three measures, i.e., mean, median and mode from ungrouped data to that of grouped data. We shall also discuss the concept of cumulative frequency, the cumulative frequency distribution and how to draw cumulative frequency curves, called
+The mean (or average) of observations, as we know, is the sum of the values of all the observations divided by the total number of observations. From Class IX, recall that if x1, x2,. . ., xn are observations with respective frequencies f1, f2, . . ., fn, then this means observation x1 occurs f1 times, x2 occurs f2 times, and so on.
+Now, the sum of the values of all the observations = f1x1 + f2x2 + . . . + fnxn,  and the number of observations = f1 + f2 + . . . + fn.
+So, the mean x of the data is given by
+Recall that we can write this in short form by using the Greek letter  (capital sigma) which means summation. That is,which, more briefly, is written as x =  , if it is understood that i varies from 1 to n. Let us apply this formula to find the mean in the following example.
+Example 1 : The marks obtained by 30 students of Class X of a certain school in a Mathematics paper consisting of 100 marks are presented in table below. Find the mean of the marks obtained by the students.
+Marks obtained.
+10 20 36 40 50 56 60 70 72 80 88 92 95
+(xi).
+Number of.
+1 1 3 4 3 2 4 4 1 1 2 3 1
+students ( fi).
+Solution: Recall that to find the mean marks, we require the product of each xi with the corresponding frequency fi. So, let us put them in a column as shown in Table 13.1.
+Marks obtained (xi).
+Number of students ( fi).
+fixi.
+10 1 10 20 1 20 .
+36 3 108 40 4 160 50 3 150 56 2 112 60 4 240 70 4 280 72 1 72 80 1 80 88 2 176 92 3 276 95 1 95
+Total.
+fi = 30 fixi = 1779Class interval.
+Number of students.
+Class mark = Upper class limit + Lower class limit.Class interval.
+Number of students ( fi).
+Class mark (xi).
+fixi.
+10 - 25 2 17.5 35.0 25 - 40 3 32.5 97.5 40 - 55 7 47.5 332.5 55 - 70 6 62.5 375.0 70 - 85 6 77.5 465.0 85 - 100 6 92.5 555.0 Σ fi = 30 Σ fixi = 1860.0
+Total.
+The sum of the values in the last column gives us Σ fixi. So, the mean x of the given data is given by 1860.0 62 30 This new method of finding the mean is known as the Direct Method. We observe that Tables 13.1 and 13.3 are using the same data and employing the same formula for the calculation of the mean but the results obtained are different. Can you think why this is so, and which one is more accurate? The difference in the two values is because of the mid-point assumption in Table 13.3, 59.3 being the exact mean, while 62 an approximate mean.
+Sometimes when the numerical values of xi and fiare large, finding the product of xi and fibecomes tedious and time consuming. So, for such situations, let us think of a method of reducing these calculations.
+We can do nothing with the fi’s, but we can change each xi to a smaller number so that our calculations become easy. How do we do this? What about subtracting a fixed number from each of these xi’s? Let us try this method.
+The first step is to choose one among the xi’s as the assumed mean, and denote it by ‘a’. Also, to further reduce our calculation work, we may take ‘a’ to be that xi which lies in the centre of x1, x2, . . ., xn. So, we can choose a = 47.5 or a = 62.5. Let us choose a = 47.5.
+The next step is to find the difference di between a and each of the xi’s, that is, the deviation of ‘a’ from each of the xi’s. i.e.,
+di = xi – a = xi – 47.5The third step is to find the product of di with the corresponding fi, and take the sum of all the fidi’s. The calculations are shown in Table 13.4.
+Class interval.
+Number of.
+Class mark.
+di = xi – 47.5.
+fidi.
+students ( fi).
+(xi).
+10 - 25 2 17.5 –30 –60 25 - 40 3 32.5 –15 –45 40 - 55 7 47.5 0 0 55 - 70 6 62.5 15 90 70 - 85 6 77.5 30 180 85 - 100 6 92.5 45 270
+Total.
+Σfi = 30 Σfidi = 435
+So, from Table 13.4, the mean of the deviations, d = .
+Now, let us find the relation between d and x . Since in obtaining di, we subtracted ‘a’ from each xi, so, in order to get the mean x , we need to add ‘a’ to d . This can be explained mathematically as:
+Mean of deviations,
+( ) So,
+=
+=
+= x So,
+i.e.,Substituting the values of a, Σfidi and Σfi from Table 13.4, we get
+435 47.5 47.5 14.5 62 . 30 Therefore, the mean of the marks obtained by the students is 62.
+The method discussed above is called the Assumed Mean Method.
+Activity 1 : From the Table 13.3 find the mean by taking each of xi (i.e., 17.5, 32.5, and so on) as ‘a’. What do you observe? You will find that the mean determined in each case is the same, i.e., 62. (Why ?) So, we can say that the value of the mean obtained does not depend on the choice of ‘a’.
+Observe that in Table 13.4, the values in Column 4 are all multiples of 15. So, if we divide the values in the entire Column 4 by 15, we would get smaller numbers to multiply with fi. (Here, 15 is the class size of each class interval.)
+So, let ui =
+, where a is the assumed mean and h is the class size.
+Now, we calculate ui in this way and continue as before (i.e., find fiui and then Σfiui). Taking h = 15, let us form Table 13.5.
+ix – a.
+Class interval.
+x i.
+di = xi – a.
+ui =.
+fiui.
+10 - 25 2 17.5 –30 –2 –4 25 - 40 3 32.5 –15 –1 –3 40 - 55 7 47.5 0 0 0 55 - 70 6 62.5 15 1 6 70 - 85 6 77.5 30 2 12 85 - 100 6 92.5 45 3 18 Σfi = 30 Σfiui = 29
+Total.
+Let
+Here, again let us find the relation between u and x .We have,
+( ) 1 Therefore,
+1 =
+1 x =
+So, i.e.,
+So, Now, substituting the values of a, h,  fiui and fifrom Table 14.5,  we get 29 47.5 15 30 = 47.5 + 14.5 = 62 So, the mean marks obtained by a student is 62. The method discussed above is called the Step-deviation method.
+We note that : the step-deviation method will be convenient to apply if all the di’s have a common factor. The mean obtained by all the three methods is the same. The assumed mean method and step-deviation method are just simplified forms of the direct method. The formula x = a + hu still holds if a and h are not as given above, but are any non-zero numbers such that ui = . Let us apply these methods in another example.Example 2 : The table below gives the percentage distribution of female teachers in the primary schools of rural areas of various states and union territories (U.T.) of India. Find the mean percentage of female teachers by all the three methods discussed in this section.
+Percentage of.
+15 - 25 25 - 35 35 - 45 45 - 55 55 - 65 65 - 75 75 - 85
+female teachers.
+Number of.
+6 11 7 4 4 2 1
+States/U.T.
+Solution : Let us find the class marks, xi, of each class, and put them in a column (see Table 13.6):
+Percentage of female.
+Number of.
+x i.
+teachers.
+States /U.T. ( fi).
+15 - 25 6 20 25 - 35 11 30 35 - 45 7 40 45 - 55 4 50 55 - 65 4 60 65 - 75 2 70 75 - 85 1 80
+Here we take a = 50, h = 10, then di = xi – 50 and . We now find di and ui and put them in Table 13.7.−50.
+Percentage of.
+Number of.
+di = xi – 50.
+fixi.
+fidi.
+fiui.
+female.
+states/U.T.
+teachers.
+( fi).
+15 - 25 6 20 –30 –3 120 –180 –18 25 - 35 11 30 –20 –2 330 –220 –22 35 - 45 7 40 –10 –1 280 –70 –7 45 - 55 4 50 0 0 200 0 0 55 - 65 4 60 10 1 240 40 4 65 - 75 2 70 20 2 140 40 4 75 - 85 1 80 30 3 80 30 3
+Total.
+–36.
+From the table above, we obtain Σfi = 35, Σfixi = 1390, Σfidi = – 360, Σfiui = –36.
+1390 Using the direct method, 39.71 35 Using the assumed mean method,
+( 360) =
+50 39.71 35 Using the step-deviation method,
+– 36 50 10 39.71 35 Therefore, the mean percentage of female teachers in the primary schools of rural areas is 39.71. Remark : The result obtained by all the three methods is the same. So the choice of method to be used depends on the numerical values of xi and fi. If xi and fiare sufficiently small, then the direct method is an appropriate choice. If xi and fiare numerically large numbers, then we can go for the assumed mean method or step-deviation method. If the class sizes are unequal, and xi are large numerically, we can still apply the step-deviation method by taking h to be a suitable divisor of all the di’s.Example 3 : The distribution below shows the number of wickets taken by bowlers in one-day cricket matches. Find the mean number of wickets by choosing a suitable method. What does the mean signify?
+Number of.
+20 - 60 60 - 100
+100 - 150 150 - 250 250 - 350 350 - 450
+wickets.
+Number of.
+7
+5 16 12 2 3
+bowlers.
+Solution : Here, the class size varies, and the xi ,s are large. Let us still apply the stepdeviation method with a = 200 and h = 20. Then, we obtain the data as in Table 13.8.
+Number of.
+di = xi – 200.
+ui fi.
+wickets.
+bowlers.
+taken.
+( fi).
+20 - 60 7 40 –160 –8 –56
+60 - 100 5 80 –120 –6 –30
+100 - 150 16 125 –75 –3.75 –60
+150 - 250 12 200 0 0 0
+250 - 350 2 300
+100 5 10
+350 - 450 3 400 200 10 30
+Total.
+–106.
+106
+106 So, Therefore, x = 200 +
+20 = 200 – 47.11 = 152.89. 45
+45
+This tells us that, on an average, the number of wickets taken by these 45 bowlers in one-day cricket is 152.89.
+Now, let us see how well you can apply the concepts discussed in this section!

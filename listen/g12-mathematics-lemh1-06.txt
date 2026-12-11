@@ -1,0 +1,43 @@
+v With the Calculus as a key, Mathematics can be successfully applied.
+to the explanation of the course of Nature.” — WHITEHEAD v.
+In Chapter 5, we have learnt how to find derivative of composite functions, inverse trigonometric functions, implicit functions, exponential functions and logarithmic functions. In this chapter, we will study applications of the derivative in various disciplines, e.g., in engineering, science, social science, and many  other fields. For instance, we will learn how the derivative can be used (i) to determine rate of change of quantities, (ii) to find the equations of tangent and normal to a curve at a point, (iii) to find turning points on the graph of a function which in turn will help us to locate points at which largest or smallest value (locally) of a function occurs. We will also use derivative to find intervals on which a function is increasing or decreasing. Finally, we use the derivative to find approximate value of certain quantities.
+Recall that by the derivative ds dt , we mean the rate of change of distance s with
+respect to the time t. In a similar fashion, whenever one quantity y varies with another , then dy dx (or f′(x)) represents the rate of quantity x, satisfying some rule
+( )
+change of y with respect to x and
+(or f′(x0)) represents the  rate of change
+of y with respect to x at . Further, if two variables x and y are varying with respect to another variable t, i.e., if
+( ) and
+( ) , then by Chain Rule
+dt ,  if
+0Thus, the rate of change of y with respect to x can be calculated using the rate of change of y and that of x both with respect to t.
+Let us consider some examples. Example 1 Find the rate of change of the area of a circle per second with respect to its radius r when r = 5 cm. Solution The area A of a circle with radius r is given by A = πr2. Therefore, the rate
+A of change of the area A with respect to its radius r is given by
+( ) 2
+A π . Thus, the area of the circle is changing at the rate of When r = 5 cm,
+10
+10π cm2/s.
+Example 2 The volume of a cube is increasing at a rate of 9 cubic centimetres per second. How fast is the surface area increasing when the length of an edge is 10 centimetres ? Solution Let x be the length of a side, V be the volume and S be the surface area of the cube. Then, V = x3 and S = 6x2, where x is a function of time t.
+V Now
+dt = 9cm3/s (Given)
+V ( ) ( ) Therefore 9 = (By Chain Rule)
+3 =
+3 or ... (1)
+Now
+(6 ) (6 ) (By Chain Rule)
+3 36 12x = (Using (1))
+3.6 cm /s Hence, when x = 10 cm,Example 3 A stone is dropped into a quiet lake and waves move in circles at a speed of 4cm per second. At the instant, when the radius of the circular wave is 10 cm, how fast is the enclosed area increasing? Solution The area A of a circle with radius r is given by A = πr2. Therefore, the rate of change of area A with respect to time t is A = 2π r dr ( ) ( ) (By Chain Rule)
+It is given that dt = 4cm/s
+A dt = 2π(10) (4) = 80π Therefore, when r = 10 cm, Thus, the enclosed area is increasing at the rate of 80π cm2/s, when r = 10 cm.
+ANote  dy.
+dx is positive if y increases as x increases and is negative if y decreases as x increases. Example 4 The length x of a rectangle is decreasing at the rate of 3 cm/minute and the width y is increasing at the rate of 2cm/minute. When x =10cm and y = 6cm, find the rates of change of (a) the perimeter and (b) the area of the rectangle. Solution Since the length x is decreasing and the width y is increasing with respect to time, we have
+3 cm/min and
+2 cm/min (a) The perimeter P of a rectangle is given by P = 2 (x + y) P Therefore
+(b) The area A of the rectangle is given by A = x . y A Therefore
+= – 3(6) + 10(2) (as x = 10 cm and y = 6 cm) = 2 cm2/minExample 5 The total cost C(x) in Rupees, associated with the production of x units of an item is given by C(x) = 0.005 x3 – 0.02 x2 + 30x + 5000 Find the marginal cost when 3 units are produced, where by marginal cost we mean the instantaneous rate of change of total cost at any level of output. Solution Since marginal cost is the rate of change of total cost with respect to the output, we have
+0.005(3 ) 0.02(2 ) 30 Marginal cost (MC) =
+When x = 3, MC =
+0.015(3 ) 0.04(3) 30 = 0.135 – 0.12 + 30 = 30.015 Hence, the required marginal cost is ` 30.02 (nearly).
+Example 6 The total revenue in Rupees received from the sale of x units of a product is given by R(x) = 3x2 + 36x + 5. Find the marginal revenue, when x = 5, where by marginal revenue we mean the rate of change of total revenue with respect to the number of items sold at an instant. Solution Since marginal revenue is the rate of change of total revenue with respect to the number of units sold, we have R Marginal Revenue (MR) =
+6 36
+When x = 5, MR = 6(5) + 36 = 66 Hence, the required marginal revenue is ` 66.

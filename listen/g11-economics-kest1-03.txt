@@ -1,0 +1,112 @@
+census and sampling. In this chapter, you will know how the data, that you collected, are to be classified. The purpose of classifying raw data is to bring order in them so that they can be subjected to further statistical analysis easily. Have you ever observed your local junk dealer or kabadiwallah to whom you sell old newspapers, broken household items, empty glass bottles, plastics, etc? He purchases these things from you and sells them to those who recycle them. But with so much junk in his shop it would be very difficult for him to manage his trade, if he had not organised them properly. To ease his situation he suitably In the previous chapter you have learnt about how data is collected. You also groups or “classifies”  various junk. He came to know the difference between puts old newspapers together andties them with a rope. Then collects all
+junk according to the markets for empty glass bottles in a sack.  He heaps
+reused goods. For example, under the the articles of metals in one corner of
+group “Glass” he would put empty his shop and sorts them into groups
+bottles, broken mirrors and like “iron”, “copper”, “aluminium”,
+windowpanes, etc. Similarly when you “brass” etc., and so on. In this way he
+classify your history books under the groups his junk into different classes
+group “History” you would not put a — “newspapers, “plastics”, “glass”,
+book of a different subject in that “metals” etc. — and brings order in
+group. Otherwise the entire purpose of them. Once his junk is arranged and
+grouping would be lost. Classification, classified, it becomes easier for him to find a particular item that a buyer may demand.
+Likewise when you arrange your schoolbooks in a certain order, itIn Spatial Classification the data.
+are classified with reference to geographical locations such as countries, states, cities, districts, etc.status, etc. They cannot be measured. Yet these attributes can be classified on the basis of either the presence or the absence of a qualitative characteristic. Such a classification of data on attributes is called a
+following example, we find population Example 2 shows the yeild of wheat in of a country is grouped on the basis of different countries. the qualitative variable “gender”. An observation could either be a male or a female. These two characteristics could be further classified on the basis of marital status as given below:
+The classification at the first stage is based on the presence and absence of an attribute, i.e., male or not male (female). At the second stage, each class — male and female, is further subdivided on the basis of the presence or absence of another attribute, i.e., whether married or unmarried. Characteristics,  like height, weight, age, income, marks of students, etc., are quantitative in nature. When the collected data of such characteristics are grouped into classes, it becomes a Sometimes you come across characteristics that cannot beHow to prepare a Frequency.
+individual observations are not used in
+Distribution?.
+further calculations. Instead, the class mark is used.
+While preparing a frequency distribution, the following five questions need to be addressed: 1. Should we have equal or unequal sized class intervals? 2. How many classes should we have? 3. What should be the size of each class? 4. How should we determine the class limits? 5. How should we get the frequency for each class?
+Should we have equal or unequal.
+sized class intervals?.
+There are two situations in which representation of a frequency
+unequal sized intervals are used. First, distribution. Fig. 3.1 shows the
+when we have data on income and diagrammatic presentation of the
+other similar variables where the range is very high. For example, income per frequency distribution of the data in day may range from nearly Zero to our example above. To obtain the frequency curve we plot the class marks
+many hundred crores of rupees. In on the X-axis and frequency on the Y-
+such a situation, equal class intervals axis.
+are not suitable because (i) if the classintervals are of moderate size and equal, interlinked. We cannot decide on one there would be a large number of without deciding on the other. classes. (ii) If class intervals are large, In Example 4, we have the number we would tend to suppress information of classes as 10. Given the value of on either very small levels or very high range as 100, the class intervals are levels of income. automatically 10. Note that in the Second, if  a large number of values present context we have chosen class are concentrated in a small part of the intervals that are equal in magnitude. range, equal class intervals would lead However, we could have chosen class to lack of information on many values. intervals that are not of equal In all other cases, equal sized class
+intervals are used in frequency
+magnitude. In that case, the classes
+would have been of unequal width. distributions.
+How should we determine the class.
+How many classes should we have?.
+limits?.
+The number of classes is usually between six and fifteen. In case, we are Class limits should be definite and using equal sized class intervals then clearly stated. Generally, open-ended number of classes can be the calculated classes such as “70 and over” or “less by dividing the range (the difference than 10” are not desirable.
+The lower and upper class limits
+should be determined in such a manner class intervals. that frequencies of each class tend to
+concentrate in the middle of the class
+intervals.
+Class intervals are of two types:
+(i) Inclusive class intervals: In this case, values equal to the lower and
+upper limits of a class are included in
+What should be the size of each.
+the frequency of that same class.
+class?.
+(ii) Exclusive class intervals: In this case, an item equal to either the upper The answer to this question depends or the lower class limit is excluded from on the answer to the previous question. the frequency of that class. Given the range of the variable, we can
+determine the number of classes once In the case of discrete variables, we decide the class interval. Thus, we both exclusive and inclusive class find that these two decisions are intervals can be used.In the case of continuous variables,
+intervals “0 to 10” and “20 to 30” inclusive class intervals are used very
+respectively. This can be called the case of lower limit excluded. often.
+Examples.
+Or else we could put the values 10, 30 etc., into the class intervals “10 to Suppose we have data on marks 20” and “30 to 40” respectively. This obtained by students in a test and all can be called the case of upper limit the marks are in full numbers excluded. (fractional marks are not allowed). Suppose the marks obtained by the
+Example of Continuous Variable.
+students vary from 0 to 100.
+Suppose we have data on a variable This is a case of a discrete variables since fractional marks are not allowed.
+such as height (centimeters) or weight (kilograms). This data is of the In this case, if we are using equal sized continuous type. In such cases the class intervals and decide to have 10 class intervals may be defined in the class intervals then the class intervals can take either of the following forms:
+following manner:
+30 Kg - 39.999... Kg
+40 Kg - 49.999... Kg 0-10 50 Kg - 59.999... Kg etc. 11-20 21-30 These class intervals are - understood in the following manner: - 30 Kg and above and under 40 Kg 91-100 40 Kg and above and under 50 Kg
+50 Kg and above and under 60 Kg, etc. 0-10 10-20 20-30 - - 90-100
+In the case of exclusive class intervals, we have to decide in advance what is to be done if we get a value equal to the value of a class limit. For example we could decide that values such as 10, 30 etc., should be put into the classAdjustment in Class Interval.
+value of class-mark would be modified as the following: A close observation of the Inclusive Method in Table 3.4 would show that though the variable “income” is a continuous variable, no such continuity is maintained when the classes are made. We find “gap” or discontinuity between the upper limit of a class and the lower limit of the next class. For example, between the upper limit of the first class: 899 and the lower limit of the second class: 900, we find a “gap” of 1. Then how do we ensure the continuity of the variable while classifying data? This is achieved by making an adjustment in the class interval. The adjustment is done in the following way:
+How should we get the frequency.
+1. Find the difference between the
+for each class?.
+lower limit of the second class and In simple terms, frequency of an the upper limit of the first class. For example, in Table 3.4 the lower limit of the second class is 900 and the upper limit of the first class is
+data. In our Table 3.1, we observe that the value 40 occurs thrice; 0 and 10 899. The difference between them occur only once; 49 occurs five times is 1, i.e. (900 – 899 = 1) and so on. Thus the frequency of 40 is 2. Divide the difference obtained in (1) by two i.e. (1/2 = 0.5)
+3, 0 is 1, 10 is 1, 49 is 5 and so on. 3. Subtract the value obtained in (2)
+But when the data are grouped into classes as in example 3, the Class from lower limits of all classes (lower Frequency refers to the number of class limit – 0.5) values in a particular class. The 4. Add the value obtained in (2) to upper limits of all classes (upper
+counting of class frequency is done by class limit + 0.5).
+tally marks against the particular class. After the adjustment that restores
+Finding class frequency by tally.
+continuity of data in the frequency
+marking.
+distribution, the Table 3.4 is modified into Table 3.5
+A tally (/) is put against a class for each After the adjustments in class limits,
+student whose marks are included in the equality (1) that determines the that class. For example, if the marksobtained by a student are 57, we put a raw data making it concise and tally (/) against class 50 –60. If the comprehensible, it does not show the marks are 71, a tally is put against the details that are found in raw data. class 70–80. If someone obtains 40 There is a loss of information in marks, a tally is put against the class classifying raw data though much is 40–50. Table 3.6 shows the tally gained by summarising it as a marking of marks of 100 students in classified data. Once the data are mathematics from Table 3.1. grouped into classes, an individual The counting of tally is made easier observation has no significance in when four of them are put as //// and further statistical calculations. In the fifth tally is placed across them as Example 4, the class 20–30 contains 6 . Tallies are then counted as observations: 25, 25, 20, 22, 25 and groups of five. So if there are 16 tallies 28. So when these data are grouped as in a class, we put them as a class 20–30 in the frequency / for the sake of convenience. distribution, the latter provides only the number of records in that class (i.e. Thus frequency in a class is equal to the number of tallies against that class.
+frequency = 6) but not their actual
+Loss of Information.
+The classification of data as a frequency distribution has an inherent shortcoming. While it summarises thenotice that most of the observations are
+concentrated in classes 40–50,
+class. This is true for other classes as 50–60 and 60–70. Their respective
+well. Thus the use of class mark instead frequencies are 21, 23 and 19. It means
+of the actual values of the observations that out of 100 students, 63 in statistical methods involves (21+23+19) students are concentrated considerable loss of information. in these classes. Thus, 63 per cent are However, being able to make more in the middle range of 40-70. The sense of the raw data as shown more remaining 37 per cent of data are in than makes this up. classes 0–10, 10–20, 20–30, 30–40,
+70–80, 80–90 and 90–100. These
+Frequency distribution with.
+unequal classes.
+classes are sparsely populated with
+observations. Further you will also By now you are familiar with frequency notice that observations in these classes distributions of equal class intervals. deviate more from their respective class You know how they are constructed out marks than in comparison to those in of raw data. But in some cases
+other classes. But if classes are to be frequency distributions with unequal
+class intervals are more appropriate. If
+formed in such a way that class marks
+you observe the frequency distribution coincide, as far as possible, to a value
+of Example 4, as in Table 3.6, you will around which the observations in aclass tend to concentrate, then unequal The class marks of the table are plotted
+class interval is more appropriate.
+on X-axis and the frequencies are
+plotted on Y-axis. Table 3.7 shows the same frequency
+distribution of Table 3.6 in terms of
+Frequency array.
+40–45, 45–50, 50–55, 55–60, 60–65 and
+65–70 have class interval of 5. The other So far we have discussed the
+classes: 0–10, 10–20, 20–30, 30–40, 70–
+classification of data for a continuous
+variable using the example of 80, 80–90 and 90–100 retain their old
+class interval of 10. The last column of
+percentage marks of 100 students in
+mathematics. For a discrete variable, this table shows the new values of class the classification of its data is known marks for these classes. Compare them as a Frequency Array. Since a discrete with the old values of class marks in Table variable takes values and not 3.6. Notice that the observations in these intermediate fractional values between classes deviated more from their old class two integral values, we have frequencies mark values than their new class mark that correspond to each of its integral values. Thus the new class mark values values. are more representative of the data in these The example in Table 3.8 illustrates classes than the old values.
+Figure 3.2 shows the frequency
+curve of the distribution in Table 3.7.
+Table 3.8The variable “size of the household”
+and the values of advertisement is a discrete variable that only takes
+expenditure are classed in different rows. Each cell shows the frequency of integral values as shown in the table. the corresponding row and column values. For example, there are 3 firms whose sales are between Rs 135 and Rs145 lakh and their advertisement expenditures are between Rs 64 and Rs 66 thousand. The use of a bivariate distribution would be taken up in Chapter 8 on correlation.
+The data collected from primary and secondary sources are raw or unclassified. Once the data are collected, the next step is to classify them for further statistical analysis. Classification brings order in the data. The chapter enables you to know how data can be classified through frequency distribution in a Table 3.9 shows the frequency comprehensive manner. Once you distribution of two variables, sales and know the techniques of classification, advertisement expenditure (in Rs. it will be easy for you to construct a lakhs) of 20 companies. The values of frequency distribution, both for sales are classed in different columns continuous and discrete variables.

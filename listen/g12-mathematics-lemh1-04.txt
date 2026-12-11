@@ -1,0 +1,57 @@
+v All Mathematical truths are relative and conditional. — C.P. STEINMETZ v.
+In the previous chapter, we have studied about matrices and algebra of matrices. We have also learnt that a system of algebraic equations can be expressed in the form of matrices. This means, a system of linear equations like
+can be represented as
+. Now, this
+system of equations has a unique solution or not, is determined by the number a1 b2 – a2 b1. (Recall that if
+or, a1 b2 – a2 b1 ≠ 0,  then the system of linear
+equations has a unique solution). The number a1 b2 – a2 b1
+which determines uniqueness of solution is associated with the matrix A
+and is called the determinant of A or det A. Determinants have wide applications in Engineering, Science, Economics, Social Science, etc.
+In this chapter, we shall study determinants up to order three only with real entries. Also, we will study various properties of determinants, minors, cofactors and applications of determinants in finding the area of a triangle, adjoint and inverse of a square matrix, consistency and inconsistency of system of linear equations and solution of linear equations in two or three variables using inverse of a matrix.
+To every square matrix A = [aij] of order n, we can associate a number (real or complex) called determinant of the square matrix A, where aij = (i, j)th element of A.This may be thought of as a function which associates each square matrix with a unique number (real or complex). If M is the set of square matrices, K is the set of numbers (real or complex) and f : M → K is defined by f (A) = k, where A ∈ M and k ∈ K, then f (A) is called the determinant of A. It is also denoted by |A| or det A or ∆.
+If A =
+, then determinant of A is written as |A| = d = det (A)
+Remarks.
+(i) For matrix A, |A| is read as determinant of A and not modulus of A. (ii) Only square matrices have determinants.
+Let A = [a] be the matrix of order 1, then determinant of A is defined to be equal to a
+Let A = be a matrix of order 2 × 2,
+then the determinant of A is defined as:
+det (A) = |A| = ∆ =
+2 4 2 . –1
+2 4 2 = 2(2) – 4(–1) = 4 + 4 = 8. –1
+1 – 1
+1 = x (x) – (x + 1) (x – 1)  = x2 – (x2 – 1) = x2 – x2 + 1 = 1 – 1
+Determinant of a matrix of order three can be determined by expressing it in terms of second order determinants. This is known as expansion of a determinant along a row (or a column). There are six ways of expanding a determinant of order3 corresponding to each of three rows (R1, R2 and R3) and three columns (C1, C2 and C3) giving the same value as shown below.
+Consider the determinant of square matrix A = [aij]3 × 3
+i.e., | A | =
+Expansion along first Row (R1).
+Step 1 Multiply first element a11 of R1 by (–1)(1 + 1) [(–1)sum of suffixes in a11] and with the second order determinant obtained by deleting the elements of first row (R1) and first column (C1) of | A | as a11 lies in R1 and C1,
+i.e., Step 2 Multiply 2nd element a12 of R1 by (–1)1 + 2 [(–1)sum of suffixes in a12] and the second order determinant obtained by deleting elements of first row (R1) and 2nd column (C2) of | A | as a12 lies in R1 and C2,
+i.e., Step 3 Multiply third element a13 of R1 by (–1)1 + 3 [(–1)sum of suffixes in a13] and the second order determinant obtained by deleting elements of first row (R1) and third column (C3) of | A | as a13 lies in R1 and C3,
+i.e., Step 4 Now the expansion of determinant of A, that is, | A | written as sum of all three terms obtained in steps 1, 2 and 3 above is given by
+(–1) det A = |A| = (–1)1 + 1 a11
++
+(–1)
+or... (1) ANote  We shall apply all four steps together.
+Expansion along second row (R2).
+a a a | A | = a a a Expanding along R2, we get (–1) (–1) | A | =
+(–1)
+... (2)
+Expansion along first Column (C1).
+| A | =
+By expanding along C1, we get (–1) ( 1) | A | =
+(–1) +... (3) Clearly, values of |A| in (1), (2) and (3) are equal. It is left as an exercise to the reader to verify that the values of |A| by expanding along R3, C2 and C3 are equal to the value of |A| obtained in (1), (2) or (3).
+Hence, expanding a determinant along any row or column gives same value.
+Remarks.
+(i) For easier calculations, we shall expand the determinant along that row or column which contains maximum number of zeros. (ii)
+While expanding, instead of multiplying by (–1)i + j, we can multiply by +1 or –1 according as (i + j) is even or odd.
+Let A = 2 2
+1 1 (iii)
+and B = . Then, it is easy to verify that A = 2B. Also 2 0 4 0 |A| = 0 – 8 = – 8 and |B| = 0 – 2 = – 2. Observe that, |A| = 4(– 2) = 22|B| or |A| = 2n|B|, where n = 2 is the order of square matrices A and B.
+In general, if A = kB where A and B are square matrices of order n, then | A| = kn | B |, where n = 1, 2, 3 1 2 4 Example 3 Evaluate the determinant  ∆ = –1 3 0 . 4 1 0
+Solution Note that in the third column, two entries are zero. So expanding along third column (C3), we get
+–1 3 1 2 1 2 4 – 0 0 4 1 4 1 –1 3 = 4 (–1 – 12) – 0 + 0  = – 52
+0 sin –cos –sin 0 sin . cos –sin 0Solution Expanding along R1, we get 0 sin –sin sin –sin 0 0 – sin – cos –sin 0 cos 0 cos –sin = 0 – sin α (0 – sin β cos α) – cos α (sin α sin β – 0) = sin α sin β cos α – cos α sin α sin β = 0 Example 5 Find values of x for which 3 3 2 . 1 4 1 3 2 1 4 1 i.e.
+3 – x2 = 3 – 8 i.e.
+x2 = 8 Hence
+2 2

@@ -1,0 +1,72 @@
+Over the last two years, we have used algebra to model different situations. We have learned how to solve algebraic equations and find the values of unknown letter-numbers. Let’s now have some fun with algebra. We shall investigate tricks and puzzles, and explain why they work using algebra. We will also see how to invent new tricks and puzzles to entertain others.
+1.  Think of a number. 2.  Double it. 3.  Add four. 4.  Divide by two. 5.  Subtract the original number you thought of. I predict you get 2. Am I right? Try it out with different starting numbers. Do you always end up with the same value, 2? Why? We saw that we can understand such tricks through algebra.
+1.  Think of a number: x 2.  Double it: 2x 3.  Add four: 2x + 4 4.  Divide by 2: x + 2 5.  Subtract the original number you thought of: x + 2 – x = 2 Therefore, no matter what the starting number is, the end result will always be 2!How would you change this game to make the final answer 3? What about 5? Can you come up with more complicated steps that always lead to the same final value? Let us now look at a different trick of this type.
+How did Shubham figure out the date chosen by Mukta? •  Let the month be M and the day be D. •  Multiply M by 5: 5M•  Add 6: 5M + 6 •  Multiply by 4: 20M + 24 •  Add 9: 20M + 33 •  Multiply by 5: 100M + 165 •  Add the day: 100M + 165 + D Mukta’s answer was 291. •  291 = 100M + 165 + D •  291 – 165 = 100M + D •  126 = 100M + D Since D is a day within a month, it is atmost 31 and requires only 2 digits. So the last 2 digits are D and what comes before that is M. In this case, M is 1 and D is 26, i.e., the 26th of January. Mukta thinks of another date, follows the same steps, and reports her answer as 1390. What date did Mukta start with this time? •  Subtracting 165 from 1390, we get 1225. •  This means that the date she thought of was 25th December. Find the dates if the final answers are the following: (i)  1269 (ii)  394 (iii)  296 You can try this trick with your friends. Ask them to choose the starting date as their birthday. Can you change the steps in this trick and still find the original date? Instead of subtracting 165 from the final answer, you might have to subtract some other number.
+Try to devise your own ‘Think of a Number’ trick.
+In a number pyramid, each number is the sum of the two numbers directly below it (see the figure).
+23 10 13 1
+9 4Use the same rule to fill these pyramids: ? ?
+?
+? ? ?
+?
+?
+? ? 6
+2 3
+4 3 5 4 5 0
+How do we fill this pyramid?
+10 4
+? 1
+? ?
+10
+10 4 4 1
+1
+10 10 4 6
+4
+6 1
+3 1
+3
+10 4
+6 1
+3 3
+What about filling in the numbers in this pyramid? Where do we start?
+60 ?
+? 12
+? 8Let us fill the empty boxes with letter-numbers.
+60
+12
+8
+From the rules for filling up pyramids, we get the following equations. •  a + b = 60 •  12 + c = a •  c + 8 = b From this, we see that, •  (12 + c) + (c + 8) = a + b = 60 Hence, •  20 + 2c = 60 •  2c = 60 – 20 = 40 •  c = 20. Once we know c, we can find a and b, and complete the pyramid.
+60 32
+28 12
+20 8
+Fill the following pyramids:
+50
+35 22
+40 9 7 4 6 5 7
+3 5
+What is the relationship between the numbers in the bottom row and the number at the top? Let us start with the simplest pyramid.What about a pyramid with three rows?
+Using letter numbers for the bottom row, we can write an expression for the top row. a + 2b + cCalendar Magic.
+A page from a calendar is given below. Your friend picks a 2 × 2 grid from this calendar, adds the 4 numbers in this grid and tells you the sum.
+6 7 6 + 7 + 13 + 14 = 40 13 14
+Can we find the 4 numbers in the grid from just knowing this sum?
+Let us use algebra. Consider a 2 × 2 grid. Let a represent the top left number. What are the other numbers in terms of a?
+a + 1 a + 7 a + 8
+Adding all four numbers, the sum is a + (a + 1) + (a + 7) + (a + 8) = 4a + 16. Suppose you are told that the sum is 36. Can you find the 4 numbers in the grid? •  4a + 16 = 36 •  4a = 20 (subtracting 16 from both sides) •  a = 5 (dividing both sides by 4) Now that we have found a, we know that the other three numbers are a + 1, a + 7 and a + 8. Therefore, the grid must be the following:
+5 6 12 13Create your own calendar trick. For instance, choose a grid of a different size and shape.
+Algebra Grids.
+In the following grid, shapes represent numbers. In each row, the last column is the sum of the values to its left. How do we find the values of the shapes? + + = 27
+So,
+= 9 27 Now,
++ + = 19
+19 + + 9
+= 19
+2 ×
++ 9
+= 19
+= 5
+In the following grids, find the values of the shapes and fill in the empty squares:
+18 27 15 21
+Fill the digits 2, 3, and 5 in × , using each digit once. What is the largest product possible?Let us approach this problem systematically. There are six ways to place three digits: •  We can fill the first box with 2, 3 or 5. •  For each of these choices, we have 2 ways of filling the remaining 2 digits. •  The six options are 23 × 5, 25 × 3, 32 × 5, 35 × 2, 52 × 3, 53 × 2. How do we find the largest product among these six options? We can group them in pairs where the multiplier is the same. •  35 × 2 and 53 × 2 •  25 × 3 and 52 × 3 •  23 × 5 and 32 × 5 In each pair, the one with the larger multiplicand generates the larger product, so we can reduce the comparison to these three expressions. •  53 × 2 •  52 × 3 •  32 × 5 It is clear that 52 × 3 is bigger than 53 × 2, so we only need to compare 52 × 3 and 32 × 5. Let us expand these. •  32 × 5 = (3 × 10 × 5) + (2 × 5) •  52 × 3 = (5 × 10 × 3) + (2 × 3) The first terms in both expressions are the same. The second term shows that 32 × 5 is larger, and hence the largest of the six possible products we can form with 2, 3 and 5. In this case, we used the largest digit as the multiplier. The other two digits were arranged in decreasing order to form the multiplicand. Will this always be the case? Let us find out using algebra. Suppose p, q, and r are the three digits such that p < q < r.
+As before, we have six possible products, which we group by the multiplier:
+In each pair, the multiplicand with the larger tens digit forms the larger product. So we have three products to compare:Since q > p, we can see that rp × q is bigger than rq × p. This leaves us with a comparison between qp × r and rp × q. If we expand these, we get
+Once again, the first term is the same in both expressions. Since r > q the second term of the first expression is larger, so the largest product is qp × r. This matches our earlier observation that the largest digit should be the multiplier and the other two digits should be arranged in decreasing order to form the multiplicand.
