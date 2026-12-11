@@ -1,0 +1,18 @@
+A tuple is an ordered sequence of elements of different data types, such as integer, float, string, list or even a tuple. Elements of a tuple are enclosed in parenthesis (round brackets) and are separated by commas. Like list and string, elements of a tuple can be accessed using index values, starting from 0.
+If there is only a single element in a tuple then the element should be followed by a comma. If we assign the value without comma it is treated as integer. It should be noted that a sequence without parenthesis is treated as tuple by default.Elements of a tuple can be accessed in the same way as a list or string using indexing and slicing.
+Tuple is an immutable data type. It means that the elements of a tuple cannot be changed after it has been created. An attempt to do this would lead to an error.However an element of a tuple may be of mutable type, e.g., a list.
+Python allows us to join tuples using concatenation operator depicted by symbol +. We can also create a new tuple which contains the result of this concatenation operation.
+Concatenation operator can also be used for extending an existing tuple. When we extend a tuple using concatenation a new tuple is created.Repetition operation is depicted by the symbol *. It is used to repeat elements of a tuple. We can repeat the tuple elements. The repetition operator requires the first operand to be a tuple and the second operand to be an integer only.
+The in operator checks if the element is present in the tuple and returns True, else it returns False.
+The not in operator returns True if the element is not present in the tuple, else it returns False.
+Like string and list, slicing can be applied to tuples also.Python provides many functions to work on tuples. Table 10.1 list some of the commonly used tuple methods and built-in functions.Assignment of tuple is a useful feature in Python. It allows a tuple of variables on the left side of the assignment operator to be assigned respective values from a tuple on the right side. The number of variables on the left should be same as the number of elements in the tuple.
+If there is an expression on the right side then first that expression is evaluated and finally the result is assigned to the tuple.A tuple inside another tuple is called a nested tuple. In the program 10-1, roll number, name and marks (in percentage) of students are saved in a tuple. To store details of many such students we can create a nested tuple. Program 10-1  This is a program to create a nested tuple to store roll number, name and marks of students
+Output:
+Program 10-2  Write a program to swap two numbers without using a temporary variable.Output:
+Program 10-3  Write a program to compute the area and circumference of a circle using a function.
+Output:
+Program 10-4  Write a program to input n  numbers from the user. Store these numbers in a tuple. Print the maximum and minimum number from this tuple.Output:
+The data type dictionary fall under mapping. It is a
+The key-value pair is called an item. A key is separated from its value by a colon(:) and consecutive items are separated by commas. Items in dictionaries are ordered, so we will get back the data in the same order in which we had entered  the data initially in the dictionary.For the SMIS System given in Chapter 5, let us do.
+the following.
+Write a program  to take in the roll number, name and percentage of marks for n students of Class X. Write user defined functions to •  accept details of  the n students (n is the number of students) •  search details of a particular student on the basis of roll number and display result •  display the result of all the students •  find the topper amongst them •  find the subject toppers amongst them

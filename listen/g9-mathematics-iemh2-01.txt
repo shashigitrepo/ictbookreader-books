@@ -1,0 +1,18 @@
+Consider the following statement:
+Such a statement that is either true or false is called a proposition. Now consider the following proposition:
+The first proposition is of the form ‘if X then Y’. The second is of the form ‘if Y then X’. We say that the second proposition is the converse of the first proposition.
+The statement ‘if X then Y’ is also written as ‘X implies Y’. We will use both formulations interchangeably.
+If a proposition is true, then is its converse always true?Discussion.
+Consider the following argument.
+What does this argument prove? Statement P or Q?To clearly understand this, let us reframe the argument as follows — (i) n has an odd number of factors
+which implies.
+(ii) the existence of a factor-partner pair in which the same number repeats, say (f, f)
+(iii) n is a square number: n = f × f This only proves Q. It doesn’t prove that every square number has an odd number of factors (Proposition P).
+Is P true? It is. The argument above can be modified to prove this. We start with (iii). Clearly, (iii) implies (ii). Does (ii) imply (i)? Not necessarily because (ii) does not state the number of pairs with repeating factors. For example, if the number of such pairs is two — say (f, f) and (g, g) — what can we say about the number of factors? In such a case, the given number will have an even number of factors.
+However, a number cannot have more than one factor pair with repeating factors. Thus, a square number necessarily has an odd number of factors. Hence Statement P is also true.
+In this example, ‘n is a perfect square’ and ‘n has an odd number of factors’ imply each other.
+Proposition P: If two triangles have the same area, then they are congruent. Converse Q: If two triangles are congruent, then they have the same area. Determine if these statements are true or not. Justify the true statements and give a counterexample for each false statement.
+These examples show that a proposition can be true but not its converse. Or it can happen that both the proposition and its converse are true.A Note.
+We have seen that ‘If X then Y’ can also be written as ‘X implies Y’. These are not the only ways to express this meaning. It can be conveyed through other words and sentence structures as well. For example, ‘Y when X’ also gives the same meaning. The following two statements, for instance, have the same meaning.
+Proposition: If a number is a perfect square, then it has an odd number of factors.
+Proposition: A number has an odd number of factors when it is a perfect square.

@@ -1,0 +1,135 @@
+Unknown Weights.
+We have a weighing scale that behaves as follows. The numbers represent same units of weight:
+Find the unknown weights in the following cases:Discuss the answers with your classmates. Give reasons why you think your answer is right.
+Find the unknown weight of the sack in the following cases. In Fig. 7.10, all the sacks have the same weight.
+[Hint: If we remove equal weights from both the plates, will the weighing scale still be balanced? Remove one sack from each plate for Fig. 7.10.][Hint: Can you remove objects so that the sacks are only on one plate?]
+Let us find an unknown value in a different setting.
+Matchstick Pattern.
+Consider this sequence of matchstick arrangements.
+Recall that we have studied this sequence in an earlier chapter.The figure shows the first 4 matchstick arrangements along with their position numbers in the sequence.
+Jasmine decides to make a matchstick arrangement that appears in this sequence, using exactly 99 sticks. What will be the position number of this arrangement in the sequence?
+To answer this question, it is useful to know the number of matchsticks in each position. We see that the arrangement at position 1 has 2 × (1) + 1 = 3 matchsticks, the arrangement at position 2 has 2 × (2) + 1 = 5 matchsticks, the arrangement at position 3 has 2 × (3) + 1 = 7 matchsticks, and so on. So, the nth position will have 2n+1 matchsticks. To answer Jasmine’s question, we have to find the value of n such that 2n + 1 has the value 99, or, 2n + 1 = 99.
+Can you find ways to get the value of n, such that 2n + 1 = 99?
+Is it possible to make a matchstick arrangement that appears in this sequence using exactly 200 sticks?
+A statement of equality between two algebraic expressions is called an equation. Nowadays, when using symbols, we write an equation as two algebraic expressions with an equal sign ‘=’ between them.
+Here are some more examples of equations: 3x + 4 = 7, 20 = y – 3,
+3 = 50, 2z + 4 = 5z – 14 etc.
+The process of finding the value(s) of the letter−numbers for which the equality holds, or for which the value of the Left Hand Side (LHS) of the equation becomes equal to the Right Hand Side (RHS) of the equation, is called solving the equation.
+As we saw in the matchstick problem, framing an equation using an unknown quantity as a letter−number can help us find its value.
+2n + 1 = 99For the weighing scale problems in figures 7.6, 7.7, 7.8, 7.9, 7.10, and 7.11, frame equations by using letter-numbers to denote the unknown weight. For the problem in Fig. 7.6, let us denote the weight of one fried egg as e.
+Since each slice of bread is 2, we have 2 + 2 + 2 = 6 on one side and e + e on the other side. Since they are equal, we have 6 = e + e, or 2e = 6. For the problem in Fig. 7.7, = 4, and we can denote the weight of one as y. So, we have 16 on one side, and 4 + 2y on the other side. Thus, we have the equation 4 + 2y = 16.
+Solve the equations that you frame and check if you get the same value for the unknown weight as you got previously.
+Frame 5 equations. Find methods to solve them.
+How did you solve the various equations framed in the previous section? One way to solve an equation is to substitute different values in place of the letter−number and to check which value makes LHS = RHS. For example, consider the equation 2n + 1 = 99.
+If we substitute n = 5, we get LHS = 2 × (5) + 1 = 11. It is far away from 99, the RHS.
+We can try n = 10. The LHS is 21. It is still not equal to 99. Can we try n = 30? The LHS is now 61, still much lower than 99. Let us try n = 40. The LHS is 81. We are getting closer to 99. When n = 50, the LHS is 101. This is just a bit too high. When n = 49, the LHS is 99! Therefore, the solution to the equation 2n + 1 = 99 is n = 49.
+Can this equation have any other solution? This method is called the trial and error method. The trial and error method can be inefficient.
+Try solving 5x – 4 = 7 using trial and error.Recall that in the case of the weighing scale, we didn’t use the trial and error method! For some problems, finding the solution was straightforward. For others, we used the fact that when we remove equal weights from both the plates of a balanced weighing scale, it remains balanced. Do equations have a similar property?
+Consider an equation 15 + 8 = 23. If we add, subtract, multiply or divide the same number on both sides, will it still preserve the equality of LHS and RHS?
+For example, you can check by adding 10 to both sides.
+Since the LHS and the RHS of an equation have the same value, performing the same operation on both sides will clearly not change their equality.
+In the weighing scale problems, we removed equal weights so that all the unknown weights were on only one plate of the scale. This made the problem easier to solve. We can use this same strategy to solve an equation as well! Let us first solve some arithmetic problems.
+Example 1: It is known that 14593 – 1459 + 145 – 14 + 88 = 13353. What is the value of 14593 – 1459 + 145 – 14?
+To find the value, do we need to evaluate 14593 – 1459 + 145 – 14? No, we can get it by subtracting 88 from 13353.
+Why can we do this?
+We can do this because addition and subtraction are inverse operations. So, the value of the required expression can be found by subtracting 88 from both sides (LHS and RHS), which removes the term 88 and leaves only the expression to be evaluated on the LHS.
+14593 – 1459 + 145 – 14 + 88 – 88 = 13353 – 88
+Example 2: It is known that 23 × 41 × 11 × 8 × 7 = 5,80,888. What is the value of the expression 23 × 41 × 11 × 8?
+Using the fact that multiplication and division are inverse operations, we can simply divide 5,80,888 by 7 to get the value of the expression.
+Is this the same as dividing both sides by 7, which removes the factor 7 and leaves only the expression to be evaluated on the LHS?
+Example 3: It is known that 12345 – 5432 + 135 – 24 – (–67) = 7091. What is the value of the expression 12345 – 5432 + 135 – 24?This problem also can be solved using the fact that addition and subtraction are inverse operations. However, we can use the following method that is perhaps easier to visualise.
+To retain only the expression to be evaluated on the LHS, we need to remove the term –(–67). We can remove this term by adding (–67) to both sides of the equation.
+12345 – 5432 + 132 – 24 – (–67) + (–67) = 7091 + (–67) 12345 – 5432 + 132 – 24 – (–67) + (–67) = 7091 + (–67) Thus, 12345 – 5432 + 132 – 24 = 7024. Example 4: It is known that ( 113) × 24 × 14 × ( 9) = 94080 35 8 1017 . What is the value of the expression ( 113) × 24 × 14? 35
+Solution: To retain only the expression to be evaluated on the LHS we need to remove the factor ( 9). We can do that by dividing both sides by ( 9). 8 8
+113) × 24 × 14 × ( 9) = 94080 1017 ÷ ( 9) 35 8 8 8
+9) × ( 8) = 94080 113) × 24 × 14 × ( 1017 × ( 8) 35 8
+9 9
+Thus, 113) × 24 × 14 = 11760 35 113 .
+Let us use these ideas to solve the equation 5x – 4 = 7.
+What can we do so that 5x is on one side and the equality between the LHS and the RHS still holds?
+To retain only 5x on the LHS, we need to remove the term – 4. This can be done by adding 4 to both sides. Thus, 5x – 4 + 4 = 7 + 4. Hence, 5x = 11.
+To retain only the unknown x on the LHS, we need to remove the factor 5. This  can be done by dividing both sides by 5. Thus, 5x 5 = 11 5  .
+So, x = 11 5  .Can we check that x = 11 5 is the correct solution to the equation? We can check this by substituting x with the value 11 5 in the equation 5x – 4 = 7, and checking if the LHS = RHS. Substituting x with 11 5 in the LHS we get, LHS = 5 ( 5 ) – 4 11
+= 5 ( 5 ) – 4 11
+= 11 – 4 = 7 This is the same as the RHS. So, 11 5 is indeed the correct solution to the equation. Example 5: Solve the equation 11y + (–5) = 61.
+To retain only the unknown term 11y on one side, we need to remove the term –5. This can be done by subtracting (–5) from both sides.
+11y + (–5) – (–5) = 61 – (–5). That is, 11y = 66. We can directly find the value of y,  seeing that 11 × 6 = 66. We can also divide both sides by 11 to find y.
+11y ÷11 = 66 ÷ 11. So y = 6 is the solution to the equation 11y + (–5) = 61. Can you check that this solution is correct? Example 6: Solve 6y + 7 = 4y + 21. In this equation, expressions with an unknown are on both sides. We have seen how to solve equations when the unknown term is on one side. What can be done to bring the unknown terms to the same side?
+Subtracting 4y from both sides, we get 6y + 7 – 4y = 4y + 21 – 4y. So, 2y + 7 = 21.Subtracting 7 from both sides we get 2y + 7 – 7 = 21 – 7, which gives 2y = 14. We can directly find the value of y, seeing that 2 × (7) = 14. We can also divide both sides by 2 to find y.
+2y ÷ 2 = 14 ÷ 2, which gives y = 7.Solving Problems.
+Forming and solving equations gives us the ability to find solutions to many problems in our lives. Let us see a few such examples.
+Example 7: Ranjana creates a sequence of arrangements with square tiles as shown below. Can she extend the sequence and make an arrangement using 100 tiles? If yes, which step in the sequence will it be?
+She can look at the pattern in different ways. They are shown below.We have the expression 3k + 1 which gives the number of tiles needed to make an arrangement in Step k.
+To check whether an arrangement is possible using 100 tiles at some Step k, we can solve the equation: 3k + 1 = 100. Find the value of k.
+Example 8: Madhubanti wants to organise a party. She decides to buy snacks for the party from the chaat shop in town. Each plate of snacks costs ₹25. The shop charges an additional fixed amount of ₹50  to deliver the snacks to Madhubanti’s house.
+There are 5 members in Madhubanti’s family, including herself. Her parents tell her she can spend ₹500 on this party.  How many friends can she invite to the party if she wants to give a plate of snacks to each person, including her family and friends?
+Fatima’s method of solving this problem is shown below. She represented the situation using a rough diagram.
+Snack Delivery cost cost
+25 × + 50
+Out of ₹500, if we subtract the fixed delivery charge, then Madhubanti is left with ₹450.
+So the question becomes “How many plates of snacks, each costing ₹25, can be bought for ₹450?”. The answer to this is 450 ÷ 25 = 18.
+18 plates of snacks can be bought for ₹450. Considering her 5 family members, she can invite 18 – 5 = 13 friends to her party.Mahesh represented the unknown Srikanth decided to represent the quantity of the total number unknown quantity of the total number of people who can attend the of friends Madhubanthi can invite as f. party, including Madhubanthi What will be the cost in this case? and her family members, as p.
+Cost incurred = 25 (f + 5). Cost incurred = 25p + 50. Since Madhubanthi has ₹450 for Since this cost should be 500, we snacks, we have the equation have the equation 25 (f + 5) = 450. 25p + 50 = 500. Dividing both sides by 25, Subtracting 50 from both sides, f + 5 = 18. we get Subtracting 5 from both sides, 25p = 500 – 50. f = 13. 25p = 450. Dividing both sides by 25, we get p = 450 ÷ 25 = 18. 18 people can be at her party, including her 5 family members. That means 13 friends can be invited.
+Example 9: Two friends want to save money. Jahnavi starts with an initial amount of ₹4000, and in addition, saves ₹650 per month. Sunita starts with ₹5050 and saves ₹500 per month. After how many months will they have the same amount of money? Let m denote the number of months after which their savings are equal. What are Jahnavi’s savings after m months? Jahnavi’s savings = 4000 + 650 m. What are Sunita’s savings after m months? Sunita’s savings = 5050 + 500 m. As these amounts are equal after m months, we get the following equation: 4000 + 650 m = 5050 + 500 m 4000 + 650 m – 500 m = 5050 (subtracting 500 m from both sides) 4000 + 150 m = 5050 150 m = 5050 – 4000 (subtracting 4000 from both sides)150 m = 1050 m = 1050 ÷150 (dividing both sides by 150) m = 7. So, after 7 months, both will have the same amount of money. Check the answer.
+Let us solve a few equations.
+Example 10: Solve 28 (x + 4) + 300 = 1000. Here are some ways to solve this equation.
+Subtracting 300 from 28 (x + 4) + 300 = 1000
+28 (x + 4) + 300 = 1000 both sides, we get Simplifying the LHS, Since 28, 300, and 1000 28 (x + 4) = 1000 – 300 are divisible by 4, we get 28x + 112 + 300 = 1000 a simpler equation if we 28 (x + 4) = 700. divide both sides by 4.
+28x + 412 = 1000 Dividing both sides by 28 (x + 4) + 300 = 1000
+Subtracting 412 from 28, we get 4 4
+both sides, we get x + 4 = 700 ÷ 28 28x = 1000 – 412 Using the rules of fraction x + 4 = 25. addition, we get 28x = 588 So x = 25 – 4, which gives 28 (x + 4) + 300 4 = 1000 Dividing both sides by 4 4
+28, x = 21.
+7 (x + 4) + 75 = 250
+x = 588 ÷ 28
+Subtracting 75 from both
+x = 21. sides,
+7 (x + 4) = 175
+7x + 28 = 175
+Subtracting 28 from both sides,
+7x = 147
+x = 147 7 = 21.Example 11: Riyaz created a math trick, which he tries out on his friend Akash.
+Riyaz asked Akash to perform the following steps without revealing the answer to any of the intermediate steps. 1. Think of a number. 2. Subtract 3 from the number. 3. Multiply the result by 4. 4. Add 8 to the product. 5. Reveal the final answer.
+The final answer revealed by Akash was 24. Using this, Riyaz correctly figured out the starting number that Akash had thought of. Find this number.
+Try the steps using different numbers as the starting number. Do you see any relation between the starting number and  final answer?
+The answer can be found by algebraically modeling this scenario. In other words, we can form an equation using an unknown. Let the unknown starting number be x. What are the expressions we get after each step?
+Steps.
+Expression.
+Think of a number. Subtract 3 from the number. x – 3 Multiply the result by 4. 4 (x – 3) = 4x – 12 Add 8 to the product. 4x – 12 + 8 = 4x – 4
+Since Akash’s final answer was 24, we have the equation:
+4x – 4 = 24 4 (x – 1) = 24 x – 1 = 6 (Dividing both sides by 4) Thus, Akash thought of the number 7. Can you think of a simple rule that you can use to get the starting number from the final answer?Example 12: Ramesh and Suresh have 60 marbles between them. Ramesh has 30 more marbles than Suresh. How many marbles does each boy have?
+In this problem, we have two unknowns. If we denote the number of marbles with Ramesh as x and the number of marbles with Suresh as y, then what are the different equations that we have? 1. The total number of marbles is 60. x + y = 60.
+2. Ramesh has 30 marbles more than Suresh. x = y + 30.
+How do we find the unknowns using these equations? So far, we have only developed a strategy to solve an equation with one unknown! To get such an equation, we can do the following.
+Denote the number of marbles with Suresh as y, and the number of marbles with Ramesh as y + 30.
+Since the total number of marbles is 60, we have the equation: y + (y + 30) = 60 2y + 30 = 60.
+Use this to find both the unknowns.
+Generating Equations.
+So far, we have solved a given equation to find the value of the letter−number. Can we do the reverse — write equations using a given value of the letter−number?
+Write equations whose solution is y = 5. Share the equations you made with each other and discuss the methods used.Two such equations are y + 1 = 6 and 3y = 15.
+Consider the following chains of equations, where one is obtained from the previous one by performing the same operation on both sides.
+y + 1 = 6 3y = 15
+– y – 1 = – 6 3y + 6 = 21
+–1  = – 6 + y y  + 2 = 7
+5 = y y = 5
+Can you form a chain going from the bottom equation to the top? Compare the operations used when going from the top to the bottom and from the bottom to the top.
+Without calculating, can you find the value of the unknown in each equation in the chains above? [Hint: We have seen that the value that satisfies an equation also satisfies the new equation obtained by performing the same operation on both sides of the original equation.]
+Example 13: Can you give a real-life situation that can be modelled as the equation, 100x + 75 = 250?
+Solution: If we think of these numbers as representing money, we can see that the total money is ₹250.
+There are two terms that are adding to ₹250. The second term in the LHS, ₹75, is fixed and does not change. The value of the first term would change based on ‘x’. So we can think of 100 as the number of units and ‘x’ as the cost per unit. For instance, x could represent the cost of a plate of snacks and 75 could be the delivery charge.Modern Notation.
+Ancient Indian Notation.
+2x + 1 (in each term the indication of unknown/known came first) 2x – 8 (a dot over the number indicated that it was negative) 3x + 4 = 2x + 8 (the two sides of an equation were presented one below the other)
+Example 16: Bījgaṇita by Bhāskarāchārya (1150 CE) mentions this problem.
+One man has ₹300 rupees and 6 horses. Another man has 10 horses and a debt of ₹100. If they are equally rich and the price of each horse is the same, tell me the price of one horse.
+Let price of one horse = ₹ x According to the problem 300 + 6x = 10x – 100 300 + 6x + (100) = 10x 400 + 6x = 10x 400 = 10x – 6x 400 = 4x 400 ÷ 4 = x 100 = x Therefore, the price of one horse = ₹ 100.Such problems and solutions were well understood in ancient India. In fact, a very systematic way to solve problems with single unknowns was first proposed by Aryabhata (499 CE) and Brahmagupta has outlined it in his Brāhmasphuṭasiddhānta (628 CE). Let us understand his method. Let us look at a few equations of the following form:
+5x + 4 = 3x + 8, or 3x – 6 = 2x + 4.
+Can we come up with a formula to solve these equations? That is, for the first equation, can we perform some operations using 5, 4, 3, and 8 that will directly give us the solution? Using a similar method, can you solve the second equation using the numbers 3, – 6, 2 and 4?
+To get a formula, we can generalise equations of this form by taking the four numbers as A, B, C, and D. That is,
+Ax + B = Cx + D. Brahmagupta gives the solution to equations of this form with this formula: x = D – B A – C .
+Using this approach, we can find the solution to the equation:
+650m + 4000 = 500m + 5050 simply by calculating,
+m = 5050 – 4000 650 – 500 .
+Using this formula can you solve this equation 2x + 3 = 4x + 5?
+Ancient Indian mathematicians were excellent at converting complex mathematical ideas into simple procedures so that everyone could use these procedures to solve problems!
+Bījagaṇita or algebra is the branch of mathematics that uses letter symbols to solve mathematical problems. We have seen some examples in previous pages. By studying algebra, we learn to generalise patterns — in numbers, shapes, and situations. We express these generalisations using the language of algebra, which is both precise and powerful.
+Bījagaṇita also gives us a way to justify mathematical claims (like why the sum of two odd numbers is always even) and to solve problems of many kinds.The power of algebra was well recognised by ancient Indian mathematicians. We hope you recognise it too — and enjoy using it!A Magic Trick.
+I predict that you now have 8. Am I correct? Try the trick on your friends and family! Can you explain why the trick works? [Hint: Denote the first number thought of by x.] Can you make your own such tricks?

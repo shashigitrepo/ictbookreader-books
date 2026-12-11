@@ -1,0 +1,137 @@
+As the summer heat rises, hill stations, are crowded with more and more visitors. Ice-cream sales become more brisk. Thus, the temperature is related to number of visitors and sale of ice-creams. Similarly, as the supply of tomatoes increases in your local mandi, its price drops. When the local harvest starts reaching the market, the price of tomatoes drops from Rs 40 per kg to Rs 4 per kg or even less. Thus supply is related to price. Correlation In previous chapters you have learnt analysis is a means for examining such how to construct summary measures relationships systematically. It deals out of a mass of data and changes with questions such as: among similar variables. Now you will • Is there any relationship between learn how to examine the relationship two variables? between two variables.given a cause and effect interpretation. Others may be just coincidence.  The relation between the  arrival of migratory birds in a sanctuary and  the birth rates in the locality  cannot be given any cause and effect interpretation. The relationships are • It the value of one variable changes, simple coincidence. The relationship does the value of the other also between size of the shoes and money change? in your pocket is another such example. Even if relationships exist, they are difficult to explain it. In another instance a third variable’s impact on two variables may give rise to a relation between the two variables. Brisk sale of ice-creams may be related to higher number of deaths due to drowning. The victims are not drowned due to eating of iceDo both the variables move in the creams. Rising temperature leads to same direction? brisk sale of ice-creams. Moreover, large number of people start going to swimming pools to beat the heat. This might have raised the number of deaths by drowning. Thus, temperature is behind the  high correlation between the sale of ice-creams and deaths due to drowning.
+What Does Correlation Measure?.
+• How strong is the relationship? Correlation studies and measures the direction and intensity of relationship among variables. Let us look at various types of
+Correlation measures covariation, not relationship. The relation between
+causation. Correlation should never be interpreted as implying cause and movements  in quantity demanded and effect  relation. The  presence  of the price of a commodity is an integral part of the theory of demand, which you
+correlation between two variables  X will study in Class XII. Low agricultural
+and Y simply means that when the productivity is related to low rainfall.
+value of one variable is found to change in one direction, the value of the other Such examples of relationship may bevariable is found to change either in the A scatter diagram visually presents same direction (i.e. positive change) or the nature of association without giving in the opposite direction (i.e. negative any specific numerical value.  A change), but in a definite way. For numerical measure of linear simplicity we assume here that the relationship between two variables is correlation, if it exists, is linear, i.e. the given by Karl Pearson’s coefficient of relative movement of the two variables correlation.  A relationship is said to can be represented by drawing a be linear if it can be represented straight line on graph paper. by a straight line. Spearman’s coefficient of correlation measures the
+Types of Correlation.
+linear association between ranks
+Correlation is commonly classified
+assigned to indiviual items according to their attributes. Attributes are those into negative and positive correlation. The correlation is said to
+variables which cannot be numerically
+be positive when the variables move
+measured such as intelligence of together in the same direction. When people, physical appearance, honesty, the income rises, consumption also etc. rises.
+When income falls, consumption also falls. Sale of ice-
+Scatter Diagram.
+cream and temperature move in the A scatter diagram is a useful same direction. The correlation is technique for visually examining the negative when they move in opposite form of relationship, without directions. When the price of apples calculating any numerical value. In falls its demand increases. When the this technique, the values of the two prices rise its demand decreases. variables are plotted as points on a When you spend more time in graph paper. From a scatter diagram, studying,  chances of your failing one can get a fairly good idea of the decline. When you spend less hours nature of relationship. In a scatter in your studies, chances of scoring diagram the degree of closeness of the low marks/grades increase. These scatter points and their overall direction are instances of negative correlation. enable us to examine the relationThe variables move in opposite ship. If all the points lie on a line, the direction. correlation is perfect and is said to be in unity. If the scatter points are widely dispersed around the line, the correlation is low. The correlation is Three important  tools used to study said to be linear if the scatter points lie correlation are scatter diagrams, Karl near a line or on a line. Pearson’s coefficient of correlation and Scatter diagrams spanning over Spearman’s rank correlation.
+Fig. 6.1 to Fig. 6.5  give us an idea ofthe relationship between two variables.
+correlation coefficient. It gives a precise Fig. 6.1 shows a scatter around an
+numerical value of the degree of linear upward rising line indicating the
+relationship between two variables X movement of the variables in the same
+and Y. direction. When X rises Y will also rise.
+It is important to note that Karl This is positive correlation. In Fig. 6.2
+Pearson’s coefficient of correlation the points are found to be scattered
+should be used only when there is a around a  downward sloping line.  This
+linear relation between the variables. time the variables move in opposite
+When there is a non-linear relation directions. When X rises Y falls and vice
+between X and Y, then calculating the versa. This is negative correlation.  In
+Karl Pearson’s coefficient of correlation Fig.6.3 there is no upward rising or
+can be misleading. Thus, if the true downward sloping line around which
+relation is of the linear type as shown the  points are scattered. This is an
+by the scatter diagrams in figures 6.1, example of no correlation. In Fig. 6.4
+6.2, 6.4 and 6.5, then the Karl and Fig. 6.5, the points are no longer
+Pearson’s coefficient of correlation scattered around an upward rising or
+should be calculated and it will tell us downward falling line. The points
+the direction and intensity of the themselves are on the lines. This is
+relation between the variables. But if referred to as perfect positive correlation
+the true relation is of the type shown in and perfect negative correlation
+the scatter diagrams in Figures 6.6 or respectively.
+6.7, then it means there is a non-linear relation between X and Y and we should not try to use the Karl Pearson’s coefficient of correlation. It is, therefore, advisable to first examine the scatter diagram of the relation between the variables before calculating the Karl Pearson’s correlation coefficient. Let X1, X2, ..., XN be N values of X and Y1, Y2 ,..., YN  be the corresponding A careful observation of the scatter diagram gives an idea of  the nature
+values of Y. In the subsequent and intensity of the relationship.
+presentations, the subscripts indicating the unit are dropped for the sake of
+Karl Pearson’s Coefficient of.
+simplicity. The arithmetic means of X
+Correlation.
+and Y are defined as This is also known as product moment correlation coefficient or simpleand their variances are as follows
+(X X ) X x X ...(3) N N
+(Y Y) Y or and
+y Y N N
+The standard deviations of X and ...(4) Y, respectively, are the positive square
+roots of their variances. Covariance of X and Y is defined as
+Let us now discuss the properties of the (X X)(Y Y) xy Cov(X,Y)
+correlation coefficient N N •
+r has no unit. It is a pure number.
+It means units of measurement are Where x X X
+and y Y Y
+are the not part of r. r between height in feet deviations of the i th value of X and Y and weight in kilograms, for from their mean values respectively. instance, could be say 0.7. The sign of covariance between X •
+A negative value of r indicates an and Y determines the sign of the inverse relation. A change in one correlation coefficient. The standard variable is associated with change deviations are always positive. If the in the other variable in the covariance is zero, the correlation opposite direction. When price of coefficient is always zero. The product a commodity rises, its demand moment correlation or the Karl falls. When the rate of interest Pearson’s measure of correlation is rises the demand for funds also given by falls.  It is because now funds have
+become costlier.
+•
+If  r is positive the two variables
+...(1) move in the same direction. When or the price of coffee, a substitute of
+tea, rises the demand for tea also
+rises. Improvement in irrigation ...(2) facilities is associated with higher
+yield. When temperature rises the
+or sale of ice-creams becomes brisk.•
+If r = 1 or r = –1  the  correlation is perfect and there is exact linear relation. •
+A high value of r  indicates strong linear relationship.  Its value is said to be high when it is close to +1 or –1. • indicates a weak linear relation. But there may be a non-linear relation. As you have read in Chapter 1, the statistical methods are no substitute for common sense. Here, is another
+example, which highlights the need for understanding the data properly before • The value of the correlation correlation is calculated and coefficient lies between  minus one interpreted. An epidemic spreads in and plus one, –1 ≤ r ≤1. If, in any some villages and the government exercise,  the value of r is outside sends a team of doctors to the affected this range it indicates error in villages. The correlation between the calculation. number of deaths and the number of •
+The magnitude of r is unaffected by doctors sent to the villages is found to the change of origin and change of be positive. Normally, the healthcare scale. Given two variables X and Y let us define two  new variables.
+facilities provided by the doctors are expected to reduce the number of U = X – A
+;V = Y – C deaths showing a negative correlation. B
+D This happened due to other reasons. The data relate to a specific time period. where A and C are assumed means Many of the reported deaths could be of X and Y respectively. B and D are common factors and of same sign.
+terminal cases where the doctors could
+Then
+do little. Moreover, the benefit of the presence of doctors becomes visible = ruv only after some time. It is also possible This. property is used  to calculate that the reported deaths are not due to correlation coefficient in a highly the epidemic. A tsunami suddenly hits simplified manner, as in  the step the state and death toll rises. deviation method. Let us illustrate the calculation of  r •
+If r = 0  the two variables are by examining the relationship between uncorrelated. There is no linear years of schooling of farmers and the relation between them. However annual yield per acre. other types of relation may be there.Substituting these values in formula (1)
+42 r 0.644 112 38 7 7 7 The same value can be obtained from formula (2) also.
+(X X) (Y Y) r ...(2) Formula 1 needs the value of (X X) (Y Y) Xy , ,
+From Table 6.1 we get,
+Thus, years of education of farmers and annual yield per acre are positively correlated. The value of r is also large. It implies that more the number of years farmers invest in education, higher  will be the yield per acre. It underlines the importance of farmers’ education. To use formula (3)taken care of by a good transport network transferring it to other markets.
+...(3)
+the value of the following expressions have to be calculated i.e.
+XY, X , Y . Now apply formula (3) to get the value of r.
+Let us know the interpretation of different values of r. The correlation coefficient between marks secured in When  the values of the variables English and Statistics is, say, 0.1. It are large, the burden of calculation means that though the marks secured can be considerably reduced by in the  two subjects are positively using a property of r. It is that r is correlated, the strength of the independent of change in origin and relationship is weak. Students with high marks in English may be getting
+scale. It is also known as step deviation relatively low marks in statistics. Had the method. It involves the  transformation value of r been, say, 0.9, students with of the variables X and Y as follows: high marks in English will invariably get high marks in Statistics.
+An example of negative correlation is the relation between arrival of vegetables in the local mandi and price of vegetables. If r is –0.9, vegetable supply in the local mandi will be accompanied by lower price of vegetables. Had it been –0.1, large vegetable supply will be accompanied by lower price, not as low as the  price, when r is –0.9. The extent of price fall depends on the absolute value of r. Had it been zero, there would have been no fall in price, even after large supplies in the market. This is also a possibility if the increase in supply isSV2 = 343; SUV = 378 X A Y C Substituting these values in formula (3) U ; V B D where A and B are assumed means, h and k are common factors and have
+r= same signs. Then rUV = rXY This can be illustrated with the exercise of analysing the correlation between price index and money supply.
+= 0.98
+The strong positive correlation between  price index and money The simplification, using step deviation method is illustrated below. supply is an important premise of Let A = 100; h = 10; B = 1700 and monetary policy. When the money k = 100 supply grows the price index also rises. The table of transformed variables is as follows:
+Calculation of r between price index and money supply using step deviation method
+Spearman’s rank correlation.
+Spearman’s rank correlation was developed by the British psychologist C.E. Spearman. It is used in the following situations: 1. Suppose we are trying to estimate the correlation between the heights and weights of students in a remote village where neither measuring SU = 41; SU = 35; SU2 = 423; rods nor weighing machines areavailable. In such a situation, we
+coefficient where individual values have cannot measure height or weight,
+been replaced by ranks. These ranks but we can certainly rank the
+are used for the calculation of students according to weight and
+correlation. This coefficient  provides a height. These ranks can then be
+measure of linear association between used to calculate Spearman’s rank
+ranks assigned to these units, not their correlation coefficient.
+values. The Spearman’s rank 2. Suppose we are dealing with things correlation formula is such as fairness, honesty or beauty. 6 D These cannot be measured in the r 1 ...(4) same way as we measure income, n n weight or height. At most, these where n is the number of observations things can be measured relatively, and  D the deviation of ranks assigned for example, we may be able to rank to  a variable from those assigned to people according to beauty (some people would argue that even this
+the other variable.
+is not possible because standards
+All the properties of the simple
+and criteria of beauty may differ
+correlation coefficient are applicable here. Like the Pearsonian Coefficient of from person to person and culture correlation  it lies between 1 and to culture). If we wish to find the relation between variables, at least
+–1. However, generally it is not as one of which is of this type, then
+accurate as the ordinary method. This Spearman’s rank correlation is due the fact that all the information coefficient is to be used. concerning the data is not utilised. 3. Spearman’s rank correlation The first difference is the difference coefficient can be used in some cases of consecutive values. The first where there is a relation whose differences of the values of items in the direction is clear but which is nonseries, arranged in order of magnitude, linear as shown when the scatter are almost never constant. Usually the diagrams are of the type shown in data cluster around the central values Figures 6.6 and 6.7. with smaller differences in the middle 4.  Spearman’s correlation coefficient is of the array. not affected by extreme values. In this If the first differences were constant, respect, it is better than Karl Pearson’s then r and rk would give identical correlation coefficient. Thus if the data results. In general rk  is less than or contains some extreme values, equal to r. Spearman’s correlation coefficient can be very useful. Rank correlation coefficient and
+Coefficient.
+simple correlation coefficient have the The calculation of rank correlation will same interpretation. Its formula has be illustrated under three situations. been derived from simple correlation1. The ranks are given.
+6 14 84 2. The ranks are not given. They have
+1 1 1 0 7 . 0 3 . 5 5 120 to be worked out from the data. The rank correlation between A and 3. Ranks are repeated.
+C is calculated as follows:
+Five persons are assessed  by three
+judges in a beauty contest. We have
+to find out which pair of judges has
+the  nearest approach to common
+perception of beauty.
+Substituting these values in
+formula (4) the rank correlation is 0.5.
+Similarly, the rank correlation between
+the rankings of judges B and C is 0.9.
+Thus,  the perceptions of judges A and
+C are the closest. Judges B and C have There are 3 pairs of judges very different tastes. necessitating calculation of rank
+correlation thrice. Formula (4) will be
+used.
+6 D r 1 ...(4) n n We are given the percentage of marks, The rank correlation between A and secured by 5 students in Economics B is calculated as follows: and Statistics. Then the  ranking has
+to be worked out and the rank
+correlation is to be calculated.
+Substituting these values in
+formula (4)
+6 D r 1 ...(4) n nOnce the ranking is complete formula (4)  is used to calculate rank correlation.
+The formula of Spearman’s rank correlation coefficient when the ranks The values X and Y are given as follows are repeated is as follows
+r 1 ( m m ) ( m m ) 6 D ... 12 12 n n ( 1 ) where m1, m2, ..., are the number of m m repetitions of ranks and ..., 12 their corresponding correction  factors. The necessary correction  for this data thus is In order to work out the rank correlation,  the ranks of the values are worked out.  Common ranks are given to the repeated items. The common rank is the mean of the ranks which
+Substituting the  values of these those items would have assumed if they expressions were slightly different from each other. The next item will be assigned the rank next to the rank already assumed.
+Here Y has the value 50  at the 9th, Thus, there is positive rank correlation 10th and 11th rank. Hence all three are between X and Y. Both X and Y move given the average rank i.e.10, in the same direction. However, therelationship cannot be described as strong.
+We have discussed  some techniques for studying the relationship  between two variables, particularly the linear relationship. The scatter diagram gives a visual presentation of the relationship and is not confined to linear relations. Karl Pearson’s coefficient of correlation and Spearman’s rank correlation measure linear relationship among variables. When the  variables cannot be measured precisely, rank correlation can be used. These measures however do not imply causation. The knowledge of correlation gives us an idea of the direction and intensity of change in a variable when the correlated variable changes.

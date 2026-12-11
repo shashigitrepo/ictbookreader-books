@@ -1,0 +1,24 @@
+In this chapter.
+As discussed in the previous chapter, Pandas is a well established Python Library used for manipulation, processing and analysis of data. We have already discussed the basic operations on Series and DataFrame like creating them and then accessing data from them. Pandas provides more powerful and useful functions for data analysis.
+In this chapter, we will be working with more advanced features of DataFrame like sorting data, answering analytical questions using the data, cleaning data and applying different useful functions on the data. Below is the example data on which we will be applying the advanced features of Pandas.(A)	 Pivot.
+The pivot function is used to reshape and create a new DataFrame from the original one. Consider the following example of sales and profit data of four stores: S1, S2, S3 and S4 for the years 2016, 2017 and 2018.Let us try to answer the following queries on the above data. 1)  What was the total sale of store S1 in all the years?
+Python statements to perform this task will be as follows:
+2)  What is the maximum sale value by store S3 in any year?
+3)  Which store had the maximum total sale in all the years?
+Notice that we have to slice the data corresponding to a particular store and then answer the query. Now, let us reshape the data using pivot and see the difference.Here, Index specifies the columns that will be acting as an index in the pivot table, columns specifies the new columns for the pivoted data and values specifies columns whose values will be displayed. In this particular case, store names will act as index, year will be the headers for columns and sales value will be displayed as values of the pivot table.
+As can be seen above, the value of Total_sales (Rs) for every row in the original table has been transferred to the new table: pivot1, where each row has data of a store and each column has data of a year. Those cells in the new pivot table which do not have a matching entry in the original one are filled with NaN. For instance, we did not have values corresponding to sales of Store S2 in 2016, thus the appropriate cell in pivot1 is filled with NaN.
+Now the python statements for the above queries will be as follows: 1)  What was the total sale of store S1 in all the years?
+2)  What is the maximum sale value by store S3 in any year?
+3)  Which store had the maximum total sale?
+(B)	 Pivoting by Multiple Columns.
+For pivoting by multiple columns, we need to specify multiple column names in the values parameter ofpivot() function. If we omit the values parameter, it will display the pivoting for all the numeric values.
+Let us consider another example, where suppose we have stock data corresponding to a store as:
+Now, let us assume, we have to reshape the above table with Item as the index and Color as the column. We will use pivot function as given below:
+But this statement results in an error: “ValueError: Index contains duplicate entries, cannot reshape”. This is because duplicate data can’t be reshaped using pivot function. Hence, before calling the pivot() function, we need to ensure that our data do not have rows with duplicate values for the specified columns. If we can’t ensure this, we may have to use pivot_table function instead.(C)	 Pivot Table.
+It works like a pivot function, but aggregates the values from rows with duplicate entries for the specified columns. In other words, we can use aggregate functions like min, max, mean etc, wherever we have duplicate entries. The default aggregate function is mean.
+Syntax.
+The parameter aggfunc can have values among sum, max, min, len, np.mean, np.median.
+We can apply index to multiple columns if we don't have any unique column to act as index.
+Please note that mean has been used as the default aggregate function. Price of the blue pen in the original data is 50 and 20. Mean has been used as aggregate and the price of the blue pen is 35 in df1.
+We can use multiple aggregate functions on the data. Below example shows the use of the sum, max and np.mean function.
+Pivoting can also be done on multiple columns. Further, different aggregate functions can be applied on different columns. The following example demonstrates pivoting on two columns - Price(Rs) and Units_in_stock. Also, the application of len() function on the columnPrice(Rs) and mean() function of column Units_in_

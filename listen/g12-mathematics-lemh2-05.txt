@@ -1,0 +1,41 @@
+v The moving power of mathematical invention is not.
+reasoning but imagination. – A.DEMORGAN v.
+In Class XI, while studying Analytical Geometry in two dimensions, and the introduction to three dimensional geometry, we confined to the Cartesian methods only. In the previous chapter of this book, we have studied some basic concepts of vectors. We will now use vector algebra to three dimensional geometry. The purpose of this approach to 3-dimensional geometry is that it makes the study simple and elegant*.
+In this chapter, we shall study the direction cosines and direction ratios of a line joining two points and also discuss about the equations of lines and planes in space under different conditions, angle between two lines, two planes, a line and a plane, shortest distance between two skew lines and distance of a point from a plane. Most of the above results are obtained in vector form. Nevertheless, we shall also translate these results in the Cartesian form which, at times, presents a more clear geometric and analytic picture of the situation.
+From Chapter 10, recall that if a directed line L passing through the origin makes angles α, β and γ with x, y and z-axes, respectively, called direction angles, then cosine of these angles, namely, cos α, cos β and cos γ are called direction cosines of the directed line L.
+If we reverse the direction of L, then the direction angles are replaced by their supplements, i.e.,
+, and . Thus, the signs of the direction cosines are reversed.Note that a given line in space can be extended in two opposite directions and so it has two sets of direction cosines. In order to have a unique set of direction cosines for a given line in space, we must take the given line as a directed line. These unique direction cosines are denoted by l, m and n. Remark If the given line in space does not pass through the origin, then, in order to find its direction cosines, we draw a line through the origin and parallel to the given line. Now take one of the directed lines from the origin and find its direction cosines as two parallel line have same set of direction cosines.
+Any three numbers which are proportional to the direction cosines of a line are called the direction ratios of the line. If l, m, n are direction cosines and a, b, c are direction ratios of a line, then a = λl, b=λm and c = λn, for any nonzero λ ∈ R. ANote   Some authors also call direction ratios as direction numbers.
+Let a, b, c be direction ratios of a line and let l, m and n be the direction cosines (d.c’s) of the line. Then
+(say), k being a constant.
+Therefore ... (1) But
+l2 + m2 + n2 = 1 Therefore
+k2 (a2 + b2 + c2) = 1
+1 orHence, from (1), the d.c.’s of the line are
+, ,
+where, depending on the desired sign of k, either a positive or a negative sign is to be taken for l, m and n.
+For any line, if a, b, c are direction ratios of a line, then ka, kb, kc; k ≠ 0 is also a set of direction ratios. So, any two sets of direction ratios of a line are also proportional. Also, for any line there are infinitely many sets of direction ratios.
+Since one and only one line passes through two given points, we can determine the direction cosines of a line passing through the given points P(x1, y1, z1) and Q(x2, y2, z2) as follows (Fig 11.2 (a)).
+Let l, m, n be the direction cosines of the line PQ and let it makes angles α, β and  γ with the x, y and z-axis, respectively.
+Draw perpendiculars from P and Q to XY-plane to meet at R and S. Draw a perpendicular from P to QS to meet at N. Now, in right angle triangle PNQ, ∠PQN= γ (Fig 11.2 (b).
+NQ Therefore,
+cosγ = PQ PQ
+and cos Similarly
+cosα = PQ PQ Hence, the direction cosines of the line segment joining the points P(x1, y1, z1) and Q(x2, y2, z2) are, , PQ
+PQ PQ
+where PQ = ( ) ( ) ANote   The direction ratios of the line segment joining P(x1, y1, z1) and Q(x2, y2, z2)
+may be taken as
+Example 1 If a line makes angle 90°, 60° and 30° with the positive direction of x, y and z-axis respectively, find its direction cosines. Solution Let the d.c.'s of the lines be l , m, n. Then l = cos 900 = 0, m = cos 600 = 1 2 ,
+3 . n = cos 300 = 2
+Example 2 If a line has direction ratios 2, – 1, – 2, determine its direction cosines.
+Solution Direction cosines are 2 1
+2 , , 2 ( )1 ( 2 ) 2 ( )1 ( 2 ) 2 1 ( 2 )
+2 1 2 or
+,
+, 3 3 3 Example 3 Find the direction cosines of the line passing through  the two points (– 2, 4, – 5) and (1, 2, 3). Solution We know the direction cosines of the line passing through  two points P(x1, y1, z1) and Q(x2, y2, z2) are given by
+,
+, PQ PQ PQ
+where PQ = ( ) ( )
+Here P is (– 2, 4, – 5) and Q is (1, 2, 3).
+So PQ = (1 ( 2)) (2 4) (3 ( 5))
+= 77 Thus, the direction cosines of the line joining two points is 3 2 8 , , 77 77 77

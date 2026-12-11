@@ -1,0 +1,48 @@
+In this chapter.
+Python libraries contain a collection of builtin modules that allow us to perform many actions without writing detailed programs for it. Each library in Python contains a large number of modules that one can import and use.
+NumPy, Pandas and Matplotlib are three well-established Python libraries for scientific and analytical use. These libraries allow us to manipulate, transform and visualise data easily and efficiently.
+NumPy, which stands for ‘Numerical Python’, is a library we discussed in class XI. Recall that, it is a package that can be used for numerical data analysis and(B)	 Creation of Series from NumPy Arrays.
+We can create a series from a one-dimensional (1D) NumPy array, as shown below:
+Output:The following example shows that we can use letters(B)	 Slicing.
+Sometimes, we may need to extract a part of a series. This can be done through slicing. This is similar to slicing used with NumPy arrays. We can define which part of the series is to be sliced by specifying the start and end parameters [start :end] with the series name. When we use positional indices for slicing, the value at the endindex position is excluded, i.e., only (end - start) number of data values of the series are extracted. Consider the following series seriesCapCntry:
+As we can see that in the above output, only data values  at indices 1 and 2 are displayed. If labelled indexes are used for slicing, then value at the end index label is also included in the output, for example:
+We can also get the series in reverse order, for example:(B)	 Subtraction of two Series.
+Again, it can be done in two different ways, as shown in(C)	 Multiplication of two Series.
+Again, it can be done in two different ways, as shown in the following examples:
+Let us now replace the missing values with 0 before
+(D)	 Division of two Series.
+Again, it can be done in two different ways, as shown in the following examples:Let us now replace the missing values with 0 before dividing seriesA by seriesB using explicit division method div().
+Sometimes we need to work on multiple columns at a time, i.e., we need to process the tabular data. For example, the result of a class, items in a restaurant’s menu, reservation chart of a train, etc. Pandas store such tabular data using a DataFrame. A DataFrame is a two-dimensional labelled data structure like a table of MySQL. It contains rows and columns, and therefore has both a row and column index. Each column can have a different type of value such as numeric, string, boolean, etc., as in tables of a database.
+2
+3
+There are a number of ways to create a DataFrame. Some of them are listed in this section.
+(A)	 Creation of an empty DataFrame.
+An empty DataFrame can be created as follows:(B)	 Creation of DataFrame from NumPy ndarrays.
+Consider the following three NumPy ndarrays. Let us create a simple DataFrame without any column labels, using a single ndarray:
+We can create a DataFrame using more than one ndarrays, as shown in the following example:
+(C)	 Creation of DataFrame from List of Dictionaries.
+We can create DataFrame from a list of Dictionaries, for example:
+Here, the dictionary keys are taken as column labels, and the values corresponding to each key are taken as rows. There will be as many rows as the number of dictionaries present in the list. In the above example there are two dictionaries in the list. So, the DataFrame consists of two rows. Number of columnsin a DataFrame is equal to the maximum number of keys in any dictionary of the list. Hence, there are three columns as the second dictionary has three elements. Also, note that NaN (Not a Number) is inserted if a corresponding value for a column is missing.
+(D)	 Creation of DataFrame from Dictionary of Lists.
+DataFrames can also be created from a dictionary of lists. Consider the following dictionary consisting of the keys ‘State’, ‘GArea’ (geographical area) and ‘VDF’ (very dense forest) and the corresponding values as list.
+Note that dictionary keys become column labels by default in a DataFrame, and the lists become the rows. Thus, a DataFrame can be thought of as a dictionary of lists or a dictionary of series.
+We can change the sequence of columns in a DataFrame. This can be done by assigning a particular sequence of the dictionary keys as columns parameter, for example:
+In the output, VDF is now displayed as the middle column instead of last.
+(E)	 Creation of DataFrame from Series.
+Consider the following three Series:(A)	 Adding a New Column to a DataFrame.
+We can easily add a new column to a DataFrame. Let us consider the DataFrame ResultDF defined earlier. In order to add a new column for another student ‘Preeti’, we can write the following statement:
+Assigning values to a new column label that does not exist will create a new column at the end. If the column already exists in the DataFrame then the assignment statement will update the values of the already existing column, for example:
+We can also change data of an entire column to a particular value in a DataFrame. For example, the following statement sets marks=90 for all subjects for the column name 'Arnab':
+(B)	 Adding a New Row to a DataFrame.
+We can add a new row to a DataFrame using the DataFrame.loc[ ] method. Consider the DataFrame ResultDF that has three rows for the three subjects – Maths, Science and Hindi. Suppose, we need to add the marks for English subject in ResultDF, we can use the following statement:We cannot use this method to add a row of data with already existing (duplicate) index value (label). In such case, a row with this index label will be updated, for example:
+DataFRame.loc[] method can also be used to change the data values of a row to a particular value. For example, the following statement sets marks in 'Maths' for all columns to 0:
+If we try to add a row with lesser values than the number of columns in the DataFrame, it results in a(C)	 Deleting Rows or Columns from a DataFrame.(E)	 Renaming Column Labels of a DataFrame.
+To alter the column names of ResultDF we can again use the rename() method, as shown below. The parameter axis='columns' implies we want to change the column labels:Note that the column Riya remains unchanged since we did not pass any new label.
+Indexing.
+Data elements in a DataFrame can be accessed using indexing.There are two ways of indexing Dataframes : Label based indexing and Boolean Indexing.
+(A)	 Label Based Indexing.
+There are several methods in Pandas to implement label based indexing. DataFrame.loc[ ] is an important method that is used for label based indexing with DataFrames. Let us continue to use the ResultDF created earlier. As shown in the following example, a single row label returns the row as a Series.
+Also, note that when the row label is passed as an integer value, it is interpreted as a label of the index and not as an integer position along the index, for example:
+When a single column label is passed, it returns the column as a Series.Filtering Rows in DataFrames.
+In DataFrames, Boolean values like True (1) and False (0) can be associated with indices. They can also be used to filter the records using the DataFrmae.loc[] method.
+In order to select or omit particular row(s), we can use a Boolean list specifying ‘True’ for the rows to be shown and ‘False’ for the ones to be omitted in the output. For example, in the following statement, row having index as Science is omitted:

@@ -1,0 +1,159 @@
+CHAPTER THREE.
+In the last chapter we developed the concepts of position, displacement, velocity and acceleration that are needed to describe the motion of an object along a straight line. We found that the directional aspect of these quantities can be taken care of by + and – signs, as in one dimension only two directions are possible. But in order to describe motion of an object in two dimensions (a plane) or three dimensions (space), we need to use vectors to describe the abovementioned physical quantities.  Therefore, it is first necessary to learn the language of vectors. What is a vector? How to add, subtract and multiply vectors ? What is the result of multiplying a vector by a real number ? We shall learn this to enable us to use vectors for defining velocity and acceleration in a plane. We then discuss motion of an object in a plane.  As a simple case of motion in a plane, we shall discuss motion with constant acceleration and treat in detail the projectile motion. Circular motion is a familiar class of motion that has a special significance in daily-life situations. We shall discuss uniform circular motion in some detail.
+The equations developed in this chapter for motion in a plane can be easily extended to the case of three dimensions.
+In physics, we can classify quantities as scalars or vectors.  Basically, the difference is that a direction is associated with a vector but not with a scalar.  A scalar quantity is a quantity with magnitude only. It is specified completely by a single number, along with the proper unit. Examples are : the distance between two points, mass of an object, the temperature of a body and the time at which a certain event happened.  The rules for combining scalars are the rules of ordinary algebra. Scalars can be added, subtracted, multiplied and dividedtriangle law of addition or equivalently the.
+parallelogram law of addition. So, a vector is.
+Therefore, the magnitude of displacement is.
+either less or equal to the path length of an.
+object between two points. This fact was.
+Equality of Vectors.
+Position and Displacement Vectors.The  factor λ by  which  a vector A is multiplied could be a scalar having its own physical dimension. Then, the dimension of λ A is the product of the dimensions of λ and A. For example, if we multiply a constant velocity vector by duration (of time), we get a displacement vector.
+VECTORS — GRAPHICAL METHOD.
+As mentioned in section 4.2, vectors, by definition, obey the triangle law or equivalently, the parallelogram law of addition.  We shall now describe this law of addition using the graphical as A = B. Note that in Fig. 3.2(b), vectors A′ and method. Let us consider two vectors A and B that B′ have the same magnitude but they are not lie in a plane as shown in Fig. 3.4(a).  The lengths equal because they have different directions. of the line segments representing these vectors Even if we shift B′ parallel to itself so that its tail are proportional to the magnitude of the vectors. Q′ coincides with the tail O′ of A′, the tip S′ of B′ To find the sum A + B, we place vector B so that does not coincide with the tip P′ of A′. its tail is at the head of the vector A, as in Fig. 3.4(b). Then, we join the tail of A to the head
+NUMBERS.
+of B. This line OQ represents a vector R, that is, Multiplying a vector A with a positive number λ
+the sum of the vectors A and B. Since, in this procedure of vector addition, vectors are gives a vector whose magnitude is changed by the factor λ but the direction is the same as that of A : λ A = λ A if λ > 0.
+For example, if A is multiplied by 2, the resultant vector 2A is in the same direction as A and has a magnitude twice of |A| as shown in Fig. 3.3(a).
+Multiplying a vector A by a negative number −λ gives another vector whose direction is opposite to the direction of A and whose magnitude is λ times |A|.
+Multiplying a given vector A by negative numbers, say –1 and –1.5, gives vectors as shown in Fig 3.3(b).arranged head to tail, this graphical method is What is the physical meaning of a zero vector?
+called the head-to-tail method. The two vectors Consider the position and displacement vectors
+and their resultant form three sides of a triangle, in a plane as shown in Fig. 3.1(a). Now suppose
+so this method is also known as triangle method
+that an object which is at P at time t, moves to
+P′ and then comes back to P. Then, what is its of vector addition. If we find the resultant of
+B + A as in Fig. 3.4(c), the same vector R is displacement? Since the initial and final
+obtained. Thus, vector addition is commutative: positions coincide, the displacement is a “null
+vector”.
+A + B = B + A.
+(3.1)
+Subtraction of vectors can be defined in terms The addition of vectors also obeys the associative of addition of vectors. We define the difference law as illustrated in Fig. 3.4(d). The result of of two vectors A and B as the sum of two vectors adding vectors A and B first and then adding A and –B : vector C is the same as the result of adding B
+and C first and then adding vector A :
+A – B = A + (–B) (3.5)
+(A + B) + C = A + (B + C) (3.2) It is shown in Fig 3.5. The vector –B is added to
+vector A to get R2 = (A – B). The vector R1 = A + B What is the result of adding two equal and is also shown in the same figure for comparison. opposite vectors ? Consider  two  vectors A and We can also use the parallelogram method to –A shown in Fig. 3.3(b). Their sum is A + (–A). find the sum of two vectors. Suppose we have Since the magnitudes of the two vectors are the two vectors A and B. To add these vectors, we same, but the directions are opposite, the
+bring their tails to a common origin O as resultant vector has zero magnitude and is
+shown in Fig. 3.6(a). Then we draw a line from represented by 0 called a null vector or a zero
+the head of A parallel to B and another line from
+vector .
+the head of B parallel to A to complete a A – A = 0         |0|= 0 (3.3) parallelogram OQSP.  Now we join the point of
+Since the magnitude of a null vector is zero, its the intersection of these two lines to the origin
+direction cannot be specified.
+O. The resultant vector R is directed from the
+common origin O along  the diagonal (OS) of the The null vector also results when we multiply
+parallelogram [Fig. 3.6(b)]. In Fig.3.6(c), the a vector A by the number zero. The main
+triangle law is used to obtain the resultant of A properties of 0 are :
+and B and we see that the two methods yield the
+A + 0 = A.
+λ 0 = 0.
+same result. Thus, the two methods are
+equivalent. 0 A = 0 (3.4)A = OP  = OQ + QP.
+12 tan 0.343 35and A2 is parallel to ɵj,  we have : respectively. Using this method one can resolve
+a given vector into two component vectors along
+A1= Ax ɵi ,  A2 = Ay ɵj.
+(3.11) a set of two vectors – all the three lie in the same
+plane. It is convenient to resolve a general vector where Ax  and  Ay are real numbers. along the axes of a rectangular coordinate Thus,    A = Ax  ɵi + Ay ɵj system using vectors of unit magnitude. These (3.12) are called unit vectors that we discuss now. A
+unit vector is a vector of unit magnitude and This is represented in Fig. 3.9(c). The quantities points in a particular direction. It has no Ax  and Ay  are called x-, and ycomponents of the dimension and unit. It is used to specify a vector A. Note that Ax is itself not a vector, but direction only. Unit vectors along the x-, yand Ax ɵi is a vector, and so is Ay ɵj. Using simple
+z-axes of a rectangular coordinate system are trigonometry, we can express Ax   and Ay in terms denoted by ɵi , ɵj and ˆk , respectively, as shown of the magnitude of A and the angle θ it makes
+in Fig. 3.9(a). with the x-axis : Since these are unit vectors, we have Ax  = A cos θ
+Ay = A sin θ (3.13) (3.9) As is clear from Eq. (3.13), a component of a These unit vectors are perpendicular to each vector can be positive, negative or zero other. In this text, they are printed in bold face depending on the value of θ. with a cap (^) to distinguish them from other Now, we have two ways to specify a vector A vectors. Since we are dealing with motion in two in a plane. It can be specified by : dimensions in this chapter, we require use of its magnitude A and the direction θ it makes (i) only two unit vectors. If we multiply a unit vector, with the x-axis; or say ˆn by a scalar, the result is a vector (ii) its components Ax and Ay
+λ = λ ˆn.  In general, a vector A can be written as
+If A and θ  are given,  Ax and Ay  can be obtained
+using Eq. (3.13). If Ax  and Ay   are given, A and θ A = |A| ˆn (3.10) can be obtained as follows :
+where ˆn is a unit vector along A.
+We can now resolve a vector A in terms = A2 of component vectors that lie along unit vectors iˆ and ɵj.  Consider a vector A that lies in x-y Or,
+(3.14)
+plane as shown in Fig. 3.9(b). We draw lines from
+the head of A perpendicular to the coordinate
+axes as in Fig. 3.9(b), and get vectors A1 and A2
+And (3.15)
+such that  A1 + A2 = A. Since A1 is parallel to  ɵiSo far we have considered a vector lying in an x-y plane. The same procedure can be used Let R be their sum. We have to resolve a general vector A into three components along x-, y-, and z-axes in three
+R = A + B.
+dimensions. If α, β, and γ are the angles* (3.19a) between A and the x-, y-, and z-axes, respectively [Fig. 3.9(d)], we have Since vectors obey the commutative and associative laws, we can arrange and regroup the vectors in Eq. (3.19a) as convenient to us :
+(3.19b)
+SinceR (3.20)
+we have, (3.21) Thus, each component of the resultant vector R is the sum of the corresponding components of A and B. In three dimensions, we have
+with
+(3.16a) (3.22) In general, we have (3.16b) This method can be extended to addition and The magnitude of vector A is
+subtraction of any number of vectors. For (3.16c)
+example, if vectors a, b and c are given as A position vector r can be expressed as (3.17) where x, y, and z are the components of r along x-, y-,  z-axes, respectively. (3.23a) then, a vector T = a + b – c has components :
+METHOD.
+Although the graphical method of adding vectors (3.23b) helps us in visualising the vectors and the . resultant vector, it is sometimes tedious and has limited accuracy. It is much easier to add vectors Example 3.2 Find the magnitude and by combining their respective components. direction of the resultant of two vectors A Consider two vectors A and B in x-y plane with and B in terms of their magnitudes and components Ax, Ay and Bx, By : angle θ between them. (3.18)R = A + B.
+25 10 2 25 10 -1/2 22 km/h
+sin tan cosSuppose a particle moves along the curve shown by the thick line and is at P at time t and P′ at The position vector r of a particle P located in a time t′ [Fig. 3.12(b)].  Then, the displacement is : plane with reference to the origin of an x-y
+∆r  = r′ – r.
+(3.25) reference frame (Fig. 3.12) is given by and is directed from P to P′.
+We can write Eq. (3.25) in a component form: where x and y are components of r along x-, and yaxes or simply they are the coordinates of y the object.
+where (3.26)
+Velocity.
+The average velocity ( ) v of an object is the ratio of the displacement and the corresponding time interval :
+(3.27)
+ˆ Or,
+Since v ∆t , the direction of the average velocity
+is the same as that of ∆r (Fig. 3.12).  The velocity (instantaneous velocity) is given by the limiting value of the average velocity as the time interval approaches zero :
+d (3.28) d The meaning of the limiting process can be easily understood with the help of Fig 3.13(a) to (d). In these figures, the thick line represents the path of an object, which is at P at time t.   P1, P2 and P3 represent the positions of the object  after times ∆t1,∆t2, and ∆t3. ∆r1,  ∆r2, and ∆r3 are the displacements of the object in times  ∆t1, ∆t2, andTherefore, the direction of velocity at any point.
+on the path of an object is tangential to the.
+path at that point and is in the direction of.
+motion.
+d d
+v =.
+d d d d , d d
+d
+d
+d d
+Acceleration.Note that in one dimension, the velocity and.
+the acceleration of an object are always along.
+= tan tan 53 with x-axis.
+the same straight line (either in the same.
+3
+direction or in the opposite direction).
+However, for motion in two or three.
+dimensions, velocity and acceleration vectors.
+may have any angle between 0° and 180°.
+between them.
+ACCELERATION.
+Suppose that an object is moving in x-y plane Example 3.4 The position of a particle is and its acceleration a is constant.  Over an given by interval of time, the average acceleration will ˆ ˆ 2 0 . 5 0 . equal this constant value. Now, let the velocity
+of the object be v0 at time t = 0 and v at time t. where t is in seconds and the
+coefficients have the proper units for r to
+Then, by definition
+be in metres. (a) Find v(t) and a(t) of the
+particle. (b) Find the magnitude and 0 direction of v(t) at t = 1.0 s. Or, (3.33a)
+Answer.
+In terms of components :
+(3.33b)
+Let us now find how the position r changes with
+time. We follow the method used in the one-
+dimensional case. Let ro and r be the position
+vectors of the particle at time 0 and t and let the a = 4.0 m s–2 along ydirection velocities at these instants be vo and v. Then, ˆ ˆ At  t = 1.0 s,
+v =.
+3.0
+i +.
+4.0 over this time interval t, the average velocity is
+(vo + v)/2. The displacement is the average - = 3 4 5.0 m s It’s magnitude is velocity multiplied by the time interval :
+and direction isˆ ˆ 5.0 1.5 1.0
+5.0 1.5 1 1.0 2
+1 2
+23. ɵ 0 12.0 d 26 m s− 23 12
+1 2 1 2
+a plane (two-dimensions) can be treated as two.
+separate simultaneous one-dimensional.
+motions with constant acceleration along two.
+perpendicular directions.  This is an important.
+world systems (1632).
+1 2 ˆ ˆ ˆ 5.0 3.0 2.0Time of maximum height.
+Maximum height of a projectile.
+tan o
+Equation of path of a projectile.
+Horizontal range of a projectile.
+tan 2 cos15 98 99 m s
+sin 28 sin 30 m 2 2 9.8
+14 14 10.0 m 2 9.8
+sin2 28 28 sin60 69 m 9.8
+uniform circular motion.  The word “uniform”.Let r and r′ be the position vectors and v and r′ be ∆θ.   Since the velocity vectors v and v′ are v′ the velocities of the object when it is at point P always perpendicular to the position vectors, the and P′ as shown in Fig. 3.18(a).  By definition, angle between them is also ∆θ . Therefore, the triangle CPP′ formed by the position vectors and velocity at a point is along the tangent at that point in the direction of motion. The velocity the triangle GHI formed by the velocity vectors vectors v and v′ are as shown in Fig. 3.18(a1). v, v′ and ∆v are similar (Fig. 3.18a).  Therefore, ∆v is obtained in Fig. 3.18 (a2) using the triangle the ratio of the base-length to side-length for law of vector addition. Since the path is circular, one of the triangles is equal to that of the other v is perpendicular to r and so is v′ to r′. triangle. That is : Therefore, ∆v is perpendicular to ∆r. Since
+average acceleration is along ∆v a , the
+average acceleration a is perpendicular to ∆r. If we place ∆v on the line that bisects the angle Or, between r and r′, we see that it is directed towards
+the centre of the circle. Figure 3.18(b) shows the Therefore, same quantities for smaller time interval. ∆v and
+hence a is again directed towards the centre. In Fig. 3.18(c), ∆tŽ 0 and the average If ∆t is small, ∆θ will also be small and then arc acceleration becomes the instantaneous PP′ can be approximately taken to be|∆r|: acceleration. It is directed towards the centre*.
+Thus, we find that the acceleration of an object in uniform circular motion is always directed towards the centre of the circle. Let us now find the magnitude of the acceleration.
+The magnitude of a is, by definition, given by Or,
+t 0
+Let the angle between position vectors r and Therefore, the centripetal acceleration ac is :

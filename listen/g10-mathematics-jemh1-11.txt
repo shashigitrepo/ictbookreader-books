@@ -1,0 +1,42 @@
+You have already come across the terms sector and segment of a circle in your earlier classes. Recall that the portion (or part) of the circular region enclosed by two radii and the corresponding arc is called a sector of the circle and the portion (or part) of the circular region enclosed between a chord and the corresponding arc is called a segment of the circle. Thus, in Fig. 11.1, shaded region OAPB is a sector of the circle with centre O. ∠ AOB is called the angle of the sector. Note that in this figure, unshaded region OAQB is also a sector of the circle. For obvious reasons, OAPB is called the minor sector and OAQB is called the major sector. You can also see that angle of the major sector is 360° – ∠ AOB.
+Now, look at Fig. 11.2 in which AB is a chord of the circle with centre O. So, shaded region APB is a segment of the circle. You can also note that unshaded region AQB is another segment of the circle formed by the chord AB. For obvious reasons, APB is called the minor segment and AQB is called the
+Remark : When we write ‘segment’ and ‘sector’ we will mean the ‘minor segment’ and the ‘minor sector’ respectively, unless stated otherwise.Area of the sector of angle q =.
+r .
+So, length of an arc of a sector of angle q =.Now let us take the case of the area of the segment APB of a circle with centre O and radius r (see Fig. 11.4). You can see that :
+Area of the segment APB = Area of the sector OAPB – Area of  OAB
+2 – area of =
+OAB 360 Note : From Fig. 11.3 and Fig. 11.4 respectively, you can observe that:
+Area of the major sector OAQB = r2 – Area of the minor sector OAPB and            Area of major segment AQB = r2 – Area of the minor segment APB Let us now take some examples to understand these concepts (or results).
+Example 1 : Find the area of the sector of a circle with radius 4 cm and of angle 30°. Also, find the area of the corresponding major sector (Use  = 3.14). Solution : Given sector is OAPB (see Fig. 11.5).
+Area of the sector = 360 30 =
+360  3.14 4 4 cm
+12.56 cm =
+4.19cm (approx.) 3 Area of the corresponding major sector = r2 – area of sector OAPB
+= (3.14 × 16 – 4.19) cm2 = 46.05 cm2 = 46.1 cm2(approx.)
+(360 – ) Alternatively, area of the major sector = 360
+360 30 3.14 16 cm = 360 330 360  3.14 16cm 46.05 cm = = 46.1 cm2 (approx.)Example 2 : Find the area of the segment AYB
+shown in Fig. 11.6, if radius of the circle is 21 cm and
+ AOB = 120°. (Use  = 22 7 )
+Solution : Area of the segment AYB
+= Area of sector OAYB – Area of  OAB (1)
+area of the sector OAYB = 120 22 Now, 21 21
+cm2 = 462 cm2 (2) 360 7
+For finding the area of  OAB, draw OM  AB as shown in Fig. 11.7.
+Note that OA = OB. Therefore, by RHS congruence,  AMO  BMO.
+So, M is the mid-point of AB and  AOM =  BOM = 1 2  120 60
+Let OM = x cm
+OM So, from  OMA, OA = cos 60°
+1 1 or,
+cos 60° = 21
+2 2
+x = 21 or, 2
+OM = 21 So, 2 cm
+AM 3 Also,
+OA = sin 60° = 2
+AM = 21 3 So, cm 2
+AB = 2 AM = 2 21 3 cm = 21 3cm Therefore, 2area of  OAB = 1 AB × OM 1 21 So, =
+21 3 cm 2 2 2
+441 3cm = (3) 4
+441 Therefore, area of the segment AYB =
+462 3 cm [From (1), (2) and (3)] 4
+21 (88 – 21 3)cm = 4

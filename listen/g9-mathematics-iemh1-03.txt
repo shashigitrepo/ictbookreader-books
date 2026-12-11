@@ -1,0 +1,69 @@
+Long before humanity built cities, formulated laws, or studied the stars, there existed a fundamental, practical necessity: the need to keep count. Mathematics did not begin in a classroom with equations on a board; it began in the dirt, on the bark of trees, and on bones.
+Imagine you are living thousands of years ago in a small agricultural settlement along the banks of the Saraswati river. You have a herd of cattle. Every morning, they go out into the dense forests to graze, and every evening, they return. How do you ensure that a calf has not wandered off? Without words for numbers, and without written symbols, early humans solved this through a concept called one-to-one
+correspondence.
+For every cow that left the settlement, the herder might place one pebble in a clay pot. In the evening, for every cow that returned, one pebble was removed. If the pot was empty at the end of the day, the herd was safe. If pebbles remained, cows were missing. This simple act of matching one object to another was the birth of the Natural Numbers ( = {1, 2, 3, 4, … }).
+While the decimal place-value system we use today was perfected in the Indian subcontinent, the earliest physical evidence of humanity recording natural numbers takes us deep into the heart of Africa. The first mathematicians did not use paper; they used tally marks carved into bone.
+The Lebombo Bone, discovered in the Lebombo Mountains between South Africa and Swaziland, dates back approximately 35,000 years. It is a bone featuring 29 distinct, deliberately-carved uniformly-sized notches. Anthropologists and mathematicians believe this was not just random scratching, but a tool used as a lunar phase counter or a menstrual calendar, indicating that early humans were tracking time through natural numbers.Even more fascinating is the Ishango bone, found near the headwaters of the Nile River in the Democratic Republic of Congo, dating to around 20,000 BCE. This bone contains three columns of asymmetrical notches. What makes the Ishango bone a mathematical marvel is the specific grouping of the tallies. One of the columns groups notches into 11, 13, 17, and 19 — the prime numbers between 10 and 20. Another column seems to demonstrate the concept of multiplication by 2 (doubling). These artefacts indicate that the abstract concept of a ‘number’ is indeed tens of thousands of years old.
+As civilisations advanced, so did the need for larger numbers. In the ancient urban centers of the Indus Valley Civilisation, such as Lothal and Harappa, standardised weights and measures were crucial for trade. A merchant trading terracotta pottery, lapis lazuli, or cotton with Mesopotamia needed a robust system of accounting.
+During Vedic times, Indian philosophers were fascinated by and deeply pondered large numbers. In the Vedas, which go back thousands of years, names were given to all powers of 10 up to 1012 (which was called parārdha). In the Lalitavistara in the 4th century BCE, Buddha describes names up to 1053, which is called tallakṣhaṇa.
+Expressing quantities in terms of powers of 10 was explicitly used in the Ṛigveda, thus setting the stage for the number system based on powers of 10 to be developed in India in the ensuing years, and which we now use around the world today. The development of the Indian numeral system in terms of place values and powers of 10 also helped pave the way for what is perhaps the most important mathematical invention in human history: the concept of zero.Absolute value of a rational number.
+The absolute value of a rational number x, written as |x|, represents its distance from 0 on the number line.
+3|is also equal to 5 3 and |0|= 0.
+Thus, the absolute value of a positive number is the number itself. The absolute value of a negative number is its positive value. Therefore, the absolute value of any rational number is always non-negative, that is, |x| ≥ 0.For two rational numbers a and b, the distance between them on the number line is given by |a – b|. Fig. 3.8 represents the distance between the integers –4 and 3.
+One of the most magical properties of rational numbers is that they are dense. Between any two integers, say 1 and 2, there is a rational number 3
+2 . Between 1 and 3
+2 , there is another rational number 5
+No matter how close two rational numbers are on the number line, you can always find another rational number between them by taking their average. For example, a rational number between 1 and 3 1 3 2
+= 5 2 can be found by taking their average:
+4. Try to explain why 2 the average of two rational numbers a and b, which equals (a + b) , is always a rational number between a and b.
+This means that there are infinitely many rational numbers between any two points. It feels as though the rational numbers must completely fill the number line, leaving no gaps whatsoever. But do they?Predicting the Type of Decimal Expansion.
+The interesting thing is that we can predict whether the decimal expansion of a rational number will terminate or go on forever without actually doing the long division process!
+For this, we resort to finding the prime factors of the denominator.
+Let q , q ≠ 0, be a rational number in its lowest terms (that is, p and q have no common factor other than 1).
+Consider the fraction  3 20. The prime factorisation of 20 is 22 × 5.
+Hence, 3 3
+3 5 15 . 0 15 20 2 5 2 5 5
+100
+We multiply the numerator and denominator by 5 to get 100 and arrive at 0.15 which is a terminating decimal.
+Converting Rational Decimals into the Form.
+Case 1: Terminating decimals.
+We have already seen in earlier grades how to convert terminating
+decimals into the formExample 4: Convert 0.35 into the form We know that 0.35 =  35 Now, let us understand how to convert non-terminating repeating decimals into the form
+Case 2: Pure repeating decimals.
+A pure repeating decimal is one in which a digit or a sequence of digits begins repeating immediately after the decimal point.
+Example 5: Convert 0.6 into the form Step 1: Let x = 0.6 Step 2: Since one-digit repeats, multiply both sides by 101 = 10, we get 10x = 6.6 Step 3: Subtract the first equation from the second: 10x – x = 6.6 – 0.6 = 6. 6 2 Step 4: Solve for x: 9x = 6. Thus, x . 9 3
+Example 6: Convert 0.45 into the form q . Let x = 0.45. Since two digits repeat, multiply by 102 = 100. We get 100x = 45.45. Subtracting the two equations, we get 99x = 45.
+So, x = 45
+Case 3: General repeating decimals.
+A general repeating decimal has some non-repeating digits just after the decimal point, followed by a repeating block.
+Example 7: Convert 0.16 into the form Step 1: Let x = 0.16. Step 2: First, shift the decimal to place the repeating part immediately after the decimal point.Since one digit is non-repeating, we multiply by 101 = 10 and obtain 10x = 1.6 Step 3: Now, to move one full repeating cycle (1 digit repeating), we multiply by 101 = 10 again and get 100x = 16.6.
+Step 4: Subtracting the first shifted equation from the second, we get, 15 1 100x – 10x = 16.6 – 1.6, or 90x = 15. Thus, x =
+. 90 6 Example 8: Convert 2.357 into the form Step 1: Let x = 2.357. Step 2: Here, ‘35’ is non-repeating (2 digits), ‘7’ repeats (1 digit). Firstly, we multiply by 102 = 100 to move the non-repeating digits before the decimal and we obtain 100x = 235.7.
+Step 3: Now, we multiply by 101 = 10 to move the full repeating cycle and get 1000x = 2357.7.
+Step 4: Subtracting, we obtain 1000x – 100x = 2357.7 – 235.7. 2122 1061 Hence, 900x = 2122 and x =
+. 900 450 Example 9: Convert 2.4537 into the form Step 1: Let x = 2.4537. Step 2: Here, ‘45’ is non-repeating (2 digits), ‘37’ repeats (2 digits). Firstly, we multiply by 102 = 100 to move the non-repeating digits before the decimal and we obtain 100x = 245.37.
+Step 3: Now, we multiply by 102 = 100 to move the full repeating cycle and get 10000x = 24537.37.
+Step 4: Subtracting, we obtain 10000x – 100x = 24537.37 – 245.37. 24292 6073 . Hence, 9900x = 24292 and x = 9900 2475End-of-Chapter Exercises.
+1.  Convert the following rational numbers in the form of a terminating decimal or non-terminating and repeating decimal, whichever the case may be, by the process of long division: (i)
+(ii) 2.  Prove that 5 is an irrational number. 3.  Convert the following decimal numbers in the form of (i) 12.6 (ii)   0.0120 (iii)  3.052 (iv)   1.235 (v) 0.23 (vi)  2.05 (vii)   2.125 (viii)  3.125 (ix)  2.1625 4.  Locate the following rational numbers on the number line. (i) 0.532 (ii)  1.155.  Find 6 rational numbers between 3 and 4.
+6.  Find 5 rational numbers between 2 5 and 3
+7.  Find 5 rational numbers between1 6 and 2
+8.  If x 16 , find the rational number x. 3 5 15 1 9.  Let a and b be two non-zero rational numbers such that a
+0 .
+Without assigning any numerical values, determine whether ab is positive or negative. Justify your answer.
+10.  A rational number has a terminating decimal expansion whose last non-zero digit occurs in the 4th decimal place. Show that such
+a number can be written in the form 104, where p is an integer not divisible by 10. Is it necessary that the denominator of this rational number, when written in the lowest form, is divisible by 24 or 54? Give reasons.
+11.  Without performing division, determine whether the decimal expansion of 125 is terminating or non-terminating. If it terminates, state the number of decimal places.
+12.  A rational number in its lowest form has denominator 23 × 5. How many decimal places will its decimal expansion have? Explain your answer.
+6. Express both a and b in the form k 1 and k *13.  Let a =  7
+12 and b = 5
+where k1, k2 and m are integers and k2 – k1 > 6. Using the same denominator m, write exactly five distinct rational numbers lying between a and b keeping an integer numerator. Explain why the condition k2 – k1 > n + 1 is necessary to find n such rational numbers between the two rational numbers a and b using this method.
+*14.  Three rational numbers x, y, z satisfy x + y + z = 0 and xy + yz + zx = 0. Show that all the rational numbers x, y, z must be simultaneously zero.*15.  Show that the rational number a lies between the rational 2 numbers a and b. 16.  Find the lengths of the hypotenuses of all the right triangles in Fig. 3.14 which is referred to as the square root spiral.
+In this chapter you have learnt the following concepts:
+•	 Natural.
+Numbers.
+() are the counting numbers {1, 2, 3, … } that emerged at least tens of thousands of years ago due to humanity’s need to count. •  The Concept of Zero (Śhūnya) was formalised in India by ­philosophers and then brought into mathematics formally by Brahmagupta (629 CE), who transformed the philosophical state of ‘nothingness’ (Śhūnyatā) into an actual number on which one could perform arithmetic operations. Brahmagupta also ­introduced the negative numbers, i.e., numbers less than zero. •  Integers (Z) extend the number line to the left of 1 to include zero as well as the negative numbers, which Brahmagupta historically categorised as ‘debts’ (ṛiṇa) in contrast with the positive number ‘fortunes’ (dhana).•  Brahmagupta’s Laws provided the first rigorous framework for arithmetic with signed numbers, establishing rules such as ‛the product of two debts is a fortune’ (– × – = +), as well as the rules for zero. •  Rational Numbers (Q) are defined as any number that can be expressed as a ratio  p q (where p and q are integers and q ≠ 0). Brahmagupta also gave the formal rules for addition, subtraction, multiplication, and division of rational numbers. •  Rational numbers are dense, meaning a rational number always exists between any two other rational numbers.
+•	 Irrational Numbers are values like.
+2 and π that cannot be written as fractions. Their existence proves that the ­number line contains gaps that rational ratios alone cannot fill. The first proof of the irrationality of a number was that of
+2, by Hippasus (c. 400 BCE). It was a proof by contradiction. A proof that π is irrational (as it was suspected to be by Āryabhaṭa in 499 CE) was given by the Swiss mathematician Johann Lambert in 1761. •  Real Numbers (R) represent the total union of all rational and ­irrational numbers, forming a perfectly continuous and ­ unbroken line where every real physical measurement has a corresponding point. •  Decimal expansions serve as a mathematical signature for ­rational vs. irrational: rational numbers always result in ­terminating or repeating decimals, while irrational numbers ­produce non-repeating decimals that continue infinitely. •  Cyclic Numbers, such as the digits found in the repeating block of 1 7 (i.e., 142857), reveal the elegant and symmetrical internal ­patterns hidden within the rational numbers. •  Imaginary Numbers are introduced as a final conceptual ­ frontier to handle operations like
+−1, which cannot be solved on the real number line and require a new dimension of mathematics.

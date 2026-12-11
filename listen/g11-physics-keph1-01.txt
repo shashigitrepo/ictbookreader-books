@@ -1,0 +1,171 @@
+CHAPTER ONE.
+Measurement of any physical quantity involves comparison with a certain basic, arbitrarily chosen, internationally accepted reference standard called unit. The result of a measurement of a physical quantity is expressed by a number (or numerical measure) accompanied by a unit. Although the number of physical quantities appears to be very large, we need only a limited number of units for expressing all the physical quantities, since they are interrelated with one another. The units for the fundamental or base quantities are called fundamental or base units. The units of all other physical quantities can be expressed as combinations of the base units. Such units obtained for the derived quantities are called derived units. A complete set of these units, both the base units and derived units, is
+known as the system of units.
+In earlier time scientists of different countries were using different systems of units for measurement. Three such systems, the CGS, the FPS (or British) system and the MKS system were in use extensively till recently.
+The base units for length, mass and time in these systems were as follows :
+In CGS system they were centimetre, gram and second respectively. In FPS system they were foot, pound and second respectively. In MKS system they were metre, kilogram and second respectively. The system of units which is at present internationally accepted for measurement is the Système International d’ Unités (French for International System of Units), abbreviated as SI. The SI, with standard scheme of symbols, units and abbreviations, developed by the Bureau International des poids et mesures (The International Bureau of Weights and Measures, BIPM) in 1971 were recently revised by the General Conference on Weights and Measures in November 2018. The scheme is now for international usagein scientific, technical, industrial and commercial work. Because SI units used decimal system, conversions within the system are quite simple and convenient. We shall follow the SI units in this book.
+In SI, there are seven base units as given in (a) Table 1.1. Besides the seven base units, there are two more units that are defined for (a) plane angle dq as the ratio of length of arc ds to the radius r and (b) solid angle dW as the ratio of the intercepted area dA of the spherical surface, described about the apex O as the centre, to the square of its radius r, as shown in Fig. 1.1(a) and (b) respectively.  The unit for plane angle (b) is radian with the symbol rad and the unit for the solid angle is steradian with the symbol sr. Both these are dimensionless quantities.Note that when mole is used, the elementary digits plus the first uncertain digit are known
+entities  must  be specified.  These  entities
+as significant digits or significant figures. If.
+may be atoms, molecules, ions, electrons, we say the period of oscillation of a simple
+other particles or specified groups of such pendulum is 1.62 s, the digits 1 and 6 are
+particles. reliable and certain, while the digit 2 is
+We employ units  for  some  physical uncertain. Thus, the measured value has three
+quantities  that can be derived from the seven significant figures. The length of an object
+base units (Appendix A 6). Some derived reported after measurement to be 287.5 cm has
+units in terms of the SI base units are given four significant figures, the digits 2, 8, 7 are
+in (Appendix A 6.1). Some SI derived units certain while the digit 5 is uncertain. Clearly,
+are given special names (Appendix A  6.2 ) reporting the result of measurement that
+and some derived SI units make use of these includes more digits than the significant digits
+units with special names and the seven base is superfluous and also misleading since it units  (Appendix A 6.3). These are given in would give a wrong idea about the precision of Appendix A 6.2 and A 6.3 for your ready measurement. reference. Other units retained for general The rules for determining the number of use are given in Table 1.2. significant figures can be understood from the Common SI prefixes and symbols for multiples following examples. Significant figures and sub-multiples are given in Appendix A2. indicate, as already mentioned, the precision General  guidelines for using symbols for physical of measurement which depends on the least quantities, chemical elements and nuclides are count of the measuring instrument. A choice given in Appendix A7 and those for SI units and
+of change of different units does not.
+some other units  are given in Appendix A8 for
+change the number of significant digits or.
+your guidance and ready reference.
+figures in a measurement. This important.
+SIGNIFICANT FIGURES.
+remark makes most of the following
+observations clear: Every measurement involves errors. Thus, the (1) For example, the length 2.308 cm has four result of measurement should be reported in a significant figures. But in different units, the way that indicates the precision of same value can be written as 0.02308 m or 23.08 measurement. Normally, the reported result of mm or 23080 mm. measurement is a number that includes all
+All these numbers have the same number of digits in the number that are known reliably
+significant figures (digits 2, 3, 0, 8), namely four. plus the first digit that is uncertain. The reliableAll the non-zero digits are significant.
+All the zeros between two non-zero digits.
+are significant, no matter where the.
+decimal point is, if at all.
+If the number is less than 1, the zero(s).
+on the right of decimal point but to the.
+left of the first non-zero digit are not.
+The terminal or trailing zero(s) in a.
+number without a decimal point are not.
+significant.
+The trailing zero(s) in a number with a.
+decimal point are significant.
+For a number greater than 1, without any.
+decimal, the trailing zero(s) are not.
+significant.
+For a number with a decimal, the trailing.
+zero(s) are significant.
+(3) To remove such ambiguities in.
+determining the number of significant.
+figures, the best way is to report every.
+measurement in scientific notation (in the.decimal place. The final result should, therefore, , n is or 2.0000 as required. Similarly, in be rounded offto 663.8 g.
+Similarly, the difference in length can be an exact number. expressed as :
+Rules for Arithmetic Operations with.
+0.307 m – 0.304 m = 0.003 m = 3 ×10–3 m.
+Significant Figures.
+Note that we should not use the rule (1) applicable
+The result of a calculation involving approximate for multiplication and division and write 664 g as measured values of quantities (i.e. values with the result in the example of addition and
+limited number of significant figures) must 3.00 × 10–3 m in the example of subtraction. They reflect the uncertainties in the original do not convey the precision of measurement measured values. It cannot be more accurate properly. For addition and subtraction, the rule than the original measured values themselves is in terms of decimal places. on which the result is based. In general, the
+final result should not have more significant
+figures than the original data from which it was The result of computation with approximate obtained. Thus, if mass of an object is measured numbers, which contain more than one to be, say, 4.237 g (four significant figures) and uncertain digit, should be rounded off.  The rules its volume is measured to be 2.51 cm3, then its for rounding offnumbers to the appropriate density, by mere arithmetic division, is significant figures are obvious in most cases.  A 1.68804780876 g/cm3 upto 11 decimal places. number 2.746 rounded offto three significant It would be clearly absurd and irrelevant to figures is 2.75, while the number 1.743 would record the calculated value of density to such a be 1.74.  The rule by convention is that the precision when the measurements on which the
+preceding digit is raised by 1 if the.
+value is based, have much less precision. The
+insignificant digit to be dropped (the.
+following rules for arithmetic operations with
+underlined digit in this case)  is more than.
+significant figures ensure that the final result
+of a calculation is shown with the precision that than 5.  But what if the number is 2.745 in is consistent with the precision of the input which the insignificant digit is 5.  Here, the measured values :
+convention is that if the preceding digit is.
+(1)  In multiplication or division, the final.
+even, the insignificant digit is simply.
+result should retain as many significant.
+dropped and, if it is odd, the preceding digit.
+figures as are there in the original number.
+is raised by 1. Then, the number 2.745 rounded
+with the least significant figures.
+offto three significant figures becomes 2.74. Thus, in the example above, density should be reported to three significant figures.
+On the other hand, the number 2.735 rounded
+offto three significant figures becomes 2.74
+since the preceding digit is odd.
+In any involved or complex multi-step
+Similarly,  if the speed of light is given as
+calculation, you should retain, in intermediate 3.00 × 108 m s-1 (three significant figure) and steps, one digit more than the significant digits one year (1y = 365.25 d) has 3.1557 × 107 s (five and round offto proper significant figures at the
+significant figures), the light year is 9.47 × 1015 m end of the calculation.  Similarly, a number (three significant figures). known to be within many significant figures, such as in 2.99792458  ´ 108 m/s for the speed
+(2) In addition or subtraction, the final result.
+of light in vacuum, is rounded offto an
+should retain as many decimal places as are.
+approximate value 3 ´ 108 m/s , which is often
+there in the number with the least.
+employed in computations.  Finally, remember
+decimal places.
+that exact numbers that appear in formulae like For example, the sum of the numbers
+436.32 g, 227.2 g and 0.301 g by mere arithmetic 2 p in T addition,  is 663.821 g. But the least precise
+, have a large (infinite) number
+measurement (227.2 g) is correct to only oneof significant figures. The value of π = = 16.2 cm ± 0.6 %.
+Similarly, the breadth b may be written as significant figures. You may take the  value as 3.142 or 3.14 for π, with limited number of b = 10.1  ± 0.1 cm
+significant figures as required in specific = 10.1 cm ± 1 % cases.
+Then, the error of the product of two (or more)
+Example 1.1  Each side of a cube is
+experimental values, using the combination of
+measured to be 7.203 m.  What are the
+errors rule, will be
+total surface area and the volume of the l b = 163.62 cm2 + 1.6% cube to appropriate significant figures?
+= 163.62 + 2.6 cm2
+Answer   The number of significant figures in This leads us to quote the final result as the measured length is 4.  The calculated area
+and the volume should therefore be rounded off
+l b = 164 + 3 cm2
+to 4 significant figures.
+Here 3 cm2 is the uncertainty or error in the Surface area of the cube = 6(7.203)2 m2 estimation of area of rectangular sheet.
+= 311.299254 m2
+(2) If a set of experimental data is specified.
+to n significant figures, a result obtained by.
+= 311.3 m2
+combining the data will also be valid to n.
+Volume of the cube
+= (7.203)3  m3
+significant figures.
+= 373.714754 m3 However, if data are subtracted, the number of = 373.7 m3 significant figures can be reduced.
+Example 1.2  5.74 g of a substance For example, 12.9 g – 7.06 g, both specified to occupies 1.2 cm3.  Express its density by three significant figures, cannot properly be keeping the significant figures in view. evaluated as 5.84 g but only as 5.8 g, as
+uncertainties in subtraction or addition combine Answer  There are 3 significant figures in the in a different fashion (smallest number of measured mass whereas there are only 2 decimal places rather than the number of significant figures in the measured  volume. significant figures in any of the number added Hence the density should be expressed to only or subtracted). 2 significant figures.
+(3) The relative error of a value of number.
+specified to significant figures depends not.
+only on n but also on the number itself.
+= 4.8 g cm--3 .
+For example,  the accuracy  in measurement of
+mass 1.02 g is ± 0.01 g  whereas another
+Rules for Determining the Uncertainty.
+measurement 9.89 g is also accurate to  ± 0.01 g.
+in the Results of Arithmetic.
+The relative error in 1.02 g is
+Calculations.
+= (± 0.01/1.02) × 100 %
+= ± 1% The rules for determining the uncertainty or Similarly, the relative error in 9.89 g  is error in the number/measured quantity in = (± 0.01/9.89) × 100 % arithmetic operations can be understood from = ± 0.1 % the following examples.
+Finally, remember that intermediate results in.
+(1) If the length and breadth of a thin
+a multi-step computation should be.
+rectangular sheet are measured, using a metre
+scale as 16.2 cm and, 10.1 cm respectively, there
+calculated to one more significant figure in.
+are three significant figures in each
+every measurement than the number of.
+measurement.  It means that the length l may
+digits in the least precise measurement.
+be written as These should be justified by the data and then
+l = 16.2 ± 0.1  cm the arithmetic operations may be carried out;FORMULAE.
+AND.
+DIMENSIONAL EQUATIONS.
+the dimensional equation of the physical.
+The dimensions of a physical quantity are the.
+powers (or exponents) to which the base.
+quantities are raised to represent that.
+DIMENSIONAL ANALYSIS AND ITS.
+APPLICATIONS.Checking.
+the.
+Dimensional.
+Consistency of Equations.
+homogeneity of dimensions in an equation is.
+mind that if an equation fails this consistency.
+test, it is proved wrong, but if it passes, it is.
+not proved right.  Thus, a dimensionally correct.
+equation need not be actually an exact.
+(correct) equation, but a dimensionally wrong.
+(incorrect) or inconsistent equation must be.
+wrong.The dimensions of RHS are string, that oscillates under the action of [M][L T–2]  [L] = [M][L2 T–2] the force of gravity. Suppose that the period = [M L2 T–2] of oscillation of the simple pendulum depends on its length  (l), mass of the bob The dimensions of LHS and RHS are the same and (m) and acceleration due to gravity (g). hence the equation is dimensionally correct.
+Derive the expression for its time period using method of dimensions. Example 1.4   The SI unit of energy is J =  kg m2 s–2; that of speed v is  m s–1 and Answer  The dependence of time period T on of acceleration a is   m s–2.  Which of the the  quantities l, g and m as a product may be formulae for kinetic energy (K) given below written as : can you rule out on the basis of dimensional arguments (m stands for the where k is dimensionless constant and x, y mass of the body) : and z are the exponents.
+By considering dimensions on both sides, we have
+= Lx+y T–2y  Mz
+On equating the dimensions on both sides, Answer   Every correct formula or equation must we have have the same dimensions on both sides of the equation.  Also, only quantities with the same
+x + y = 0; –2y = 1; and z = 0 physical dimensions can be added or subtracted.  The dimensions of the quantity on So that the right side are [M2 L3 T–3] for (a);  [M L2 T–2] for Then, T = k l½ g–½ (b) and (d); [M L T–2] for (c).  The quantity on the right side of (e) has no proper dimensions since two quantities of different dimensions have been or, T = added.  Since the kinetic energy K has the dimensions of [M L2 T–2], formulas (a), (c) and (e) Note that value of constant k can not be obtained are ruled out.  Note that dimensional arguments by the method of dimensions. Here it does not cannot tell which of the two, (b) or (d), is the matter if some number multiplies the right side correct formula.  For this, one must turn to the of this formula, because that does not affect its actual definition of kinetic energy (see dimensions. Chapter 5).  The correct formula for kinetic energy is given by (b).
+Actually, k = 2π so that T = 2
+Deducing Relation among the.
+Physical Quantities.
+The method of dimensions can sometimes be Dimensional analysis is very useful in deducing used to deduce relation among the physical relations among the interdependent physical quantities. For this we should know the quantities. However, dimensionless constants dependence of the physical quantity on other cannot be obtained by this method. The method quantities (upto three physical quantities or of dimensions can only test the dimensional linearly independent variables) and consider it validity, but not  the exact relationship between as a product type of the dependence. Let us take physical quantities in any equation. It does not an example. distinguish between the physical quantities having same dimensions. A number of exercises at the end of this Example 1.5 Consider a simple chapter will help you develop skill in pendulum, having a bob attached to a dimensional analysis.

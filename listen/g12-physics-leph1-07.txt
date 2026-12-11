@@ -1,0 +1,91 @@
+We have so far considered direct current (dc) sources and circuits with dc sources. These currents do not change direction with time. But voltages and currents that vary with time are very common. The electric mains supply in our homes and offices is a voltage that varies like a sine function with time. Such a voltage is called alternating voltage (ac voltage) and the current driven by it in a circuit is called the alternating current (ac current)*. Today, most of the electrical devices we use require ac voltage. This is mainly because most of the electrical energy sold by power companies is transmitted and distributed as alternating current. The main reason for preferring use of ac voltage over dc voltage is that ac voltages can be easily and efficiently converted from one voltage to the other by means of transformers. Further, electrical energy can also be transmitted economically over long distances. AC circuits exhibit characteristics which are exploited in many devices of daily use. For example, whenever we tune our radio to a favourite station, we are taking advantage of a special property of ac circuits – one of many that you will study in this chapter.sin
+ε( )t = sin sin sinnot mean that the average power consumed is zero and that there is no dissipation of electrical energy. As you know, Joule heating is given by i2R and depends on i2 (which is always positive whether i is positive or negative) and not on i. Thus, there is Joule heating and dissipation of electrical energy when an ac current passes through a resistor. The instantaneous power dissipated in the resistor is sin
+(7.4) The average value of p over a cycle is* sin
+[7.5(a)] where the bar over a letter (here, p) denotes its average
+inside the bracket. Since,  i2 m and R are constants, sin
+[7.5(b)] Using the trigonometric identity, sin2 wt =
+and since < cos2wt > = 0**, we have, 1 sin 2 Thus, 1 [7.5(c)] 2 To express ac power in the same form as dc power (P = I2R), a special value of current is defined and used.
+(Fig. 7.3) and is denoted by Irms or I.
+** <.It is defined by
+1 2 2 = 0.707 im (7.6) In terms of I, the average power, denoted by P is 1 (7.7) 2 Similarly, we define the rms voltage or effective voltage by
+= 0.707 vm (7.8) 2 From Eq. (7.3), we have
+or, 2 2 (7.9) Equation (7.9) gives the relation between ac current and ac voltage and is similar to that in the dc case. This shows the advantage of introducing the concept of rms values. In terms of rms values, the equation for power [Eq. (7.7)] and relation between current and voltage in ac circuits are essentially the same as those for the dc case. It is customary to measure and specify rms values for ac quantities. For example, the household line voltage of 220 V is an rms value with a peak voltage of vm = 2 V =  (1.414)(220 V) = 311 V In fact, the I or rms current is the equivalent dc current that would produce the same average power loss as the alternating current. Equation (7.7) can also be written as P = V2 / R = I V    (since V = I R)BY ROTATING VECTORS — PHASORS.
+In the previous section, we learnt that the current through  a resistor is in phase with the ac voltage. But this is not so in the case  of an inductor, a capacitor or a combination  of these circuit elements. In order to show phase relationship between voltage and current in an ac circuit, we use the notion of phasors. The analysis of an ac circuit is facilitated by the use of a phasor diagram. A phasor* is a vector which rotates about the origin with angular speed w, as shown in Fig. 7.4. The vertical components of phasors V and I represent the sinusoidally varying quantities v and i. The magnitudes of phasors V and I represent  the amplitudes or the peak values vm and im of these oscillating quantities. Figure 7.4(a) shows the voltage and current phasors and their relationship at time t1 for the case of an ac source connected to a resistor i.e., corresponding to the circuit shown in Fig. 7.1. The projection of voltage and current phasors on vertical axis, i.e., vm sinw t and im sinw t, respectively represent the value of voltage and current at that instant. As they rotate with frequency w, curves in Fig. 7.4(b) are generated. From Fig. 7.4(a) we see that phasors V and I for the case of a resistor are in the same direction. This is so for all times. This means that the phase angle between the voltage and the current is zero.
+Figure 7.5 shows an ac source connected to an inductor. Usually, inductors have appreciable resistance in their windings, but we shall assume that this inductor has negligible resistance. Thus, the circuit is a purely inductive ac circuit. Let the voltage across the source be v = vm sinw t. Using ε ( )t = the Kirchhoff’s loop rule,
+0 , and  since there is no resistor in the circuit, d 0 (7.10) d where the second term is the self-induced Faraday emf in the inductor; and L is the self-inductance ofthe inductor. The negative sign follows from Lenz’s law (Chapter 6). Combining Eqs. (7.1) and (7.10), we have d sin (7.11) d Equation (7.11) implies that the equation for i(t), the current as a function of time, must be such that its slope di/dt is a sinusoidally varying quantity, with the same phase as the source voltage and an amplitude given by vm/L. To obtain the current, we integrate di/dt with respect to time: d d d sin( )
+d
+and get,
+cos( ) constant
+The integration constant has the dimension of current and is timeindependent. Since the source has an emf which oscillates symmetrically about zero, the current it sustains also oscillates symmetrically about zero, so that no constant or time-independent component of the current exists. Therefore, the integration constant is zero.
+Using
+cos( ) sin , we have 2
+sin ω (7.12) 2
+where
+is the amplitude of the current. The quantity w L is
+analogous to the resistance and is called inductive reactance, denoted by XL: (7.13) The amplitude of the current is, then
+(7.14)
+The dimension of inductive reactance is the same as that of resistance and its SI unit is ohm (W). The inductive reactance limits the current in a purely inductive circuit in the same way as the resistance limits the current in a purely resistive circuit. The inductive reactance is directly proportional to the inductance and to the frequency of the current.
+A comparison of Eqs. (7.1) and (7.12) for the source voltage and the current in an inductor shows that the current lags the voltage by p/2 or one-quarter (1/4) cycle. Figure 7.6 (a) shows the voltage and the current phasors in the present case at instant t1. The current phasor I is p/2 behind the voltage phasor V. When rotated with frequency w counterclockwise, they generate the voltage and current given by Eqs. (7.1) and (7.12), respectively and as shown in Fig. 7.6(b).We see that the current reaches its maximum value later than the 2 voltage by one-fourth of a period . You have seen that an 4 inductor has reactance that limits current similar to resistance in a dc circuit. Does it also consume power like a resistance? Let us try to find out.
+The instantaneous power supplied to the inductor is
+sin 2 × sin
+cos sin
+sin 2 2 So, the average power over a complete cycle is
+sin 2 2
+sin 2 = 0, 2 since the average of sin (2wt) over a complete cycle is  zero.Figure 7.7 shows an ac source e generating ac voltage v = vm sin wt connected to a capacitor only, a purely capacitive ac circuit.
+When a capacitor is connected to a voltage source in a dc circuit, current will flow for the short time required to charge the capacitor. As charge accumulates on the capacitor plates, the voltage across them increases, opposing the current. That is, a capacitor in a dc circuit will limit or oppose the current as it charges. When the capacitor is fully charged, the current in the circuit falls to zero. When the capacitor is connected to an ac source, as in Fig. 7.7, it limits or regulates the current, but does not completely prevent the flow of charge. The capacitor is alternately charged and discharged as the current reverses each half cycle. Let q  be the charge on the capacitor at any time t. The instantaneous voltage v across the capacitor is
+(7.15)
+From the Kirchhoff’s loop rule, the voltage across the source and the capacitor are equal,
+sin
+To find the current, we use the relation
+sin cos( )
+Using the relation, cos( ) sin
+, we have 2
+sin ω (7.16) 2 where the amplitude of the oscillating current is im = w Cvm. We can rewrite it as
+(1/ ) Comparing it to  im= vm/R for a purely resistive circuit, we find that (1/wC)  plays the role of resistance. It is called capacitive reactance and is denoted by Xc, Xc= 1/wC (7.17) so that the amplitude of the current is
+(7.18)sin(2 ) 2
+sin(2 ) sin(2 ) 0 2 2Figure 7.10 shows a series LCR circuit connected to an ac source e. As usual, we take the voltage of the source to be v = vm sin wt.
+If q is the charge on the capacitor and i the current, at time t, we have, from Kirchhoff’s loop rule:
+(7.20)
+We want to determine the instantaneous current i and its phase relationship to the applied alternating voltage v. We shall solve this problem by two methods. First, we use the technique of phasors and in the second method, we solve Eq. (7.20) analytically to obtain the time– dependence of i.From the circuit shown in Fig. 7.10, we see that the resistor, inductor and capacitor are in series. Therefore, the ac current in each element is the same at any time, having the same amplitude and phase. Let it be (7.21) where f is the phase difference between the voltage across the source and the current in the circuit. On the basis of what we have learnt in the previous sections, we shall construct a phasor diagram for the present case.
+Let I be the phasor representing the current in the circuit as given by Eq. (7.21). Further, let VL, VR, VC, and V represent the voltage across the inductor, resistor, capacitor and the source, respectively. From previous section, we know that VR is parallel to I, VC is p/2 behind I and VL is  p/2 ahead of I. VL, VR, VC and I are shown in Fig. 7.11(a) with apppropriate phaserelations.
+The length of these phasors or the amplitude of VR, VC and VL are: (7.22) The voltage Equation (7.20) for the circuit can be written as (7.23) The phasor relation whose vertical component gives the above equation is
+VL + VR + VC = V.
+(7.24) This relation is represented in Fig. 7.11(b). Since VC  and VL are always along the same line and in opposite directions, they can be combined into a single phasor (VC + VL) which has a magnitude ½vCm – vLm½. Since V is represented as the hypotenuse of a right-triangle whose sides are VR and (VC + VL), the pythagorean theorem gives:
+Substituting the values of vRm, vCm, and vLm from Eq. (7.22) into the above equation, we have ( ) ( )
+( )
+or, [7.25(a)] ( ) By analogy to the resistance in a circuit, we introduce the impedance Z in an ac circuit:
+[7.25(b)]
+where ( )
+(7.26)Since phasor I is always parallel to phasor VR, the phase angle f is the angle between VR and V and can be determined from Fig. 7.12:
+tan
+Using Eq. (7.22), we have
+tan (7.27)
+Equations (7.26) and (7.27) are graphically shown in Fig. (7.12). This is called Impedance diagram which is a right-triangle with Z as its hypotenuse. Equation 7.25(a) gives the amplitude of the current and Eq. (7.27) gives the phase angle. With these, Eq. (7.21) is completely specified.
+If XC > XL, f is positive and the circuit is predominantly capacitive. Consequently, the current in the circuit leads the source voltage. If XC < XL, f is negative and the circuit is predominantly inductive. Consequently, the current in the circuit lags  the source voltage.
+Figure 7.13 shows the phasor diagram and variation of v and i with w t for the case XC > XL.
+Thus, we have obtained the amplitude and phase of current for an LCR series circuit using the technique of phasors. But this method of analysing ac circuits suffers from certain disadvantages. First, the phasor diagram say nothing about the initial condition. One can take any arbitrary value of t (say, t1, as done throughout this chapter) and draw different phasors which show the relative angle between different phasors. The solution so obtained is called the steady-state solution. This is not a general solution. Additionally, we do have a transient solution which exists even for v = 0. The general solution is the sum of the transient solution and the steady-state solution. After a sufficiently long time, the effects of the transient solution die out and the behaviour of the circuit is described by the steady-state solution.
+An interesting characteristic of the series RLC circuit is the phenomenon of resonance. The phenomenon of resonance is common among systems that have a tendency to oscillate at a particular frequency. This frequency is called the system’s natural frequency. If such a system is driven by an energy source at a frequency that is near the natural frequency, the amplitude of oscillation is found to be large. A familiar example of this phenomenon is a child on a swing. The swing has a natural frequency for swinging back and forth like a pendulum. If the child pulls on the( )
+0
+1= 220 V
+We have seen that a voltage v = vm sinwt applied to a series RLC circuit drives a current in the circuit given by i = im sin(wt + f) where and φ = tan 1 Therefore, the instantaneous power p supplied by the source issin sin( )
+cos cos(2 ) 2
+cos
+cos 2 2 2
+cos
+cosFor many purposes, it is necessary to change (or transform) an alternating voltage from one to another of greater or smaller value. This is done with a device called transformer using the principle of mutual induction.
+A transformer consists of two sets of coils, insulated from each other. They are wound on a soft-iron core, either one on top of the other as in Fig. 7.16(a) or on separate limbs of the core as in Fig. 7.16(b). One of the coils called the primary coil has Np turns. The other coil is called the secondary coil; it has Ns turns. Often the primary coil is the input coil and the secondary coil is the output coil of the transformer.
+When an alternating voltage is applied to the  primary, the resulting current produces an alternating magnetic flux which links the secondary and induces an emf in it. The value of this emf depends on the number of turns in the secondary. We consider an ideal transformer in which the primary has negligible resistance and all the flux in the core links both primary and secondary windings. Let f be the flux in each turn in the core at time t due to current in the primary when a voltage vp is applied to it.
+Then the induced emf or voltage es, in the secondary with Ns turns is d (7.31) d The alternating flux f also induces an emf, called back emf in the primary. This is d (7.32) d But ep = vp. If this were not so, the primary current would be infinite since the  primary has zero resistance (as assumed). If the secondary is an open circuit or the current taken from it is small, then to a good approximationwhere  vs is the voltage across the secondary. Therefore, Eqs. (7.31) and (7.32) can be written as
+[7.31(a)]
+[7.32(a)]
+From Eqs. [7.31 (a)] and [7.32 (a)], we have
+(7.33)
+Note that the above relation has been obtained using three assumptions: (i) the primary resistance and current are small; (ii) the same flux links both the primary and the secondary as very little flux escapes from the core, and (iii) the secondary current is small.
+If the transformer is assumed to be 100% efficient (no energy losses), the power input is equal to the power output, and since p = i v, (7.34) Although some energy is always lost, this is a good approximation, since a well designed transformer may have an efficiency of more than 95%. Combining Eqs. (7.33) and (7.34), we have
+(7.35)
+Since i and v both oscillate with the same frequency as the ac source, Eq. (7.35) also gives the ratio of the amplitudes or rms values of corresponding quantities.
+Now, we can see how a transformer affects the voltage and current. We have:
+and  I (7.36)
+That is, if the secondary coil has a greater number of turns than the primary (Ns > Np), the voltage is stepped up (Vs > Vp). This type of arrangement is called a step-up transformer. However, in this arrangement, there is less current in the secondary than in the primary (Np/Ns < 1 and Is < Ip). For example, if the primary coil of a transformer has 100 turns and the secondary has 200 turns,  Ns/Np = 2 and Np/Ns=1/2. Thus, a 220V input at 10A will step-up to 440 V output at 5.0 A.
+If the secondary coil has less turns than the primary (Ns < Np), we have a step-down transformer. In this case, Vs < Vp and Is > Ip. That is, the voltage is stepped down, or reduced, and the current is increased.
+The equations obtained above apply to ideal transformers (without any energy losses). But in actual transformers, small energy losses do occur due to the following reasons: (i) Flux Leakage: There is always some flux leakage; that is, not all of the flux due to primary passes through the secondary due to poordesign of the core or the air gaps in the core. It can be reduced by winding the primary and secondary coils one over the other. (ii) Resistance of the windings: The wire used for the windings has some resistance and so, energy is lost due to heat produced in the wire (I 2R). In high current, low voltage windings, these are minimised by using thick wire. (iii) Eddy currents: The alternating magnetic flux induces eddy currents in the iron core and causes heating. The effect is reduced by using a laminated core. (iv) Hysteresis: The magnetisation of the core is repeatedly reversed by the alternating magnetic field. The resulting expenditure of energy in the core appears as heat and is kept to a minimum by using a magnetic material which has a low hysteresis loss. The large scale transmission and distribution of electrical energy over long distances is done with the use of transformers. The voltage output of the generator is stepped-up (so that current is reduced and consequently, the I 2R loss is cut down). It is then transmitted over long distances to an area sub-station near the consumers. There the voltage is stepped down. It is further stepped down at distributing sub-stations and utility poles before a power supply of 240 V reaches our homes.

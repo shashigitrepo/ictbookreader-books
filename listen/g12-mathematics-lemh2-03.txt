@@ -1,0 +1,40 @@
+vHe who seeks for methods without having a definite problem in mind.
+seeks for the most part in vain. – D. HILBERT v.
+In Class XI and in Chapter 5 of the present book, we discussed how to differentiate a given function f with respect to an independent variable, i.e., how to find f ′(x) for a given function f at each x in its domain of definition. Further, in the chapter on Integral Calculus, we discussed  how to find a function f whose derivative is the function g, which may also be formulated as follows:
+For a given function g, find a function f such that
+dx = g(x), where y = f(x)                   ... (1)
+An equation of the form (1) is known as a differential equation. A formal definition will be given later.
+These equations arise in a variety of applications, may it be in Physics, Chemistry, Biology, Anthropology, Geology,  Economics etc. Hence, an indepth study of differential equations has assumed prime importance in all modern scientific investigations.
+In this chapter, we will study some basic concepts related to differential equation, general and particular solutions of a differential equation, formation of differential equations, some methods to solve a first order - first degree differential equation and some applications of differential equations in different areas.
+We are already familiar with the equations of the type: x2 – 3x + 3 = 0 ... (1) sin x + cos x = 0 ... (2) x + y = 7 ... (3)Let us consider the equation:
+= 0 ... (4) We see that equations (1), (2) and (3) involve independent and/or dependent variable (variables) only but equation (4) involves variables as well as derivative of the dependent variable y with respect to the independent variable x. Such an equation is called a
+In general, an equation involving  derivative (derivatives) of the dependent variable with respect to independent variable (variables) is called a differential equation.
+A differential equation involving derivatives of the dependent variable with respect to only one independent variable is called an ordinary differential equation, e.g.,
+= 0  is an ordinary differential equation
+Of course, there are differential equations involving derivatives with respect to more than one independent variables, called partial differential equations but at this stage we shall confine ourselves to the study of ordinary differential equations only. Now onward, we will use the term ‘differential equation’ for ‘ordinary differential equation’.
+ANote.
+1. We shall prefer to use the following notations for derivatives:
+, ,
+2. For derivatives of higher order, it will be inconvenient  to use so many dashes
+as supersuffix therefore, we use the notation yn for nth order derivative .
+Order of a differential equation is defined as the order of the highest order derivative of the dependent variable with respect to the independent variable involved in the given differential equation.
+Consider the following differential equations:
+... (6)= 0 ... (7)
+= 0 ... (8)
+The equations (6), (7) and (8) involve the highest derivative of first, second and third order respectively. Therefore, the order of these equations are 1, 2 and 3 respectively.
+To study the degree of a differential equation, the key point is that the differential equation must be a polynomial equation in derivatives, i.e., y′, y″, y″′ etc. Consider the following differential equations:
+2 = 0 ... (9)
+sin = 0 ... (10)
+sin  = 0 ... (11)
+We observe that equation (9) is a polynomial equation in y″′,  y″ and y′, equation (10) is a polynomial equation in y′ (not a polynomial in y though). Degree of such differential equations can be defined. But equation (11) is not a polynomial equation in y′ and degree of such a differential equation can not be defined.
+By the degree of a differential equation, when it is a polynomial equation in derivatives, we mean the highest power (positive integral index) of the highest order derivative involved in the given differential equation.
+In view of the above definition, one may observe that differential equations (6), (7), (8) and (9) each are of degree one, equation (10) is of degree two while the degree of differential equation (11) is not defined. ANote   Order and degree (if defined) of a differential equation are always
+positive integers.Example 1 Find the order and degree, if defined, of each of the following differential equations: (i)
+cos 0 (ii)
+0 (iii) 0
+The highest order derivative present in the differential equation is dy (i)
+dx , so its order is one. It is a polynomial equation in y′ and the highest power raised to dy
+is one, so its degree is one. (ii) The highest order derivative present in the given differential equation is , so
+and dy its order is two. It is a polynomial equation in dx and the highest
+power raised to
+is one, so its degree is one. The highest order derivative present in the differential equation is y′′′, so its (iii) order is three. The given differential equation is not a polynomial equation in its derivatives and so its degree is not defined.

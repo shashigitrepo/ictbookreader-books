@@ -1,0 +1,16 @@
+In this Chapter.
+We have learnt about Relational Database Management Systems (RDBMS) and its purpose in the previous chapter. There are many RDBMS such as MySQL, Microsoft SQL Server, PostgreSQL, Oracle, etc. that allow us to create a database consisting of relations. These RDBMS also allow us to store, retrieve and manipulate data on that database through queries. In this chapter, we will learn how to create, populate and query databases using MySQL.
+One has to write application programs to access data in case of a file system. However, for database management systems there are special kinds of languages called query language that can be used to access and manipulate data from the database. The Structured Query Language (SQL) is the most popular query language used by major relationaldatabase management systems such as MySQL, ORACLE, SQL Server, etc.
+SQL is easy to learn as the statements comprise of(A)	 Add primary key to a relation.
+Let us now alter the tables created in Activity 9.4. The following MySQL statement adds a primary key to the GUARDIAN relation:
+Now let us add the primary key to the ATTENDANCE relation. The primary key of this relation is a composite key made up of two attributes - AttendanceDate and RollNumber.
+(B)	 Add foreign key to a relation.
+Once primary keys are added, the next step is to add foreign keys to the relation (if any). Following points need to be observed while adding foreign key to a relation: •  The referenced relation must be already created. •  The referenced attribute(s) must be part of the primary key of the referenced relation. •  Data types and size of referenced and referencing attributes must be the same.
+Let us now add foreign key to the table STUDENT. Table 9.3 shows that attribute GUID (the referencing attribute) is a foreign key and it refers to attribute GUID (the referenced attribute) of table GUARDIAN. Hence, STUDENT is the referencing table and GUARDIAN is the referenced table as shown in Figure 8.4 in the previous chapter.
+(C)	 Add constraint UNIQUE to an existing attribute.
+In GUARDIAN table, the attribute GPhone has a constraint UNIQUE which means no two values in that column should be the same.(A)	 Retrieve selected columns.
+The following query selects employee numbers of all the employees:(G)	 Handling NULL Values.
+SQL supports a special value called NULL to represent a missing or unknown value. For example, the Gphone column in the GUARDIAN table can have missing value for certain records. Hence, NULL is used to represent such unknown values. It is important to note that NULL(B)	 String Functions.
+String functions can perform various operations on alphanumeric data which are stored in a table. They can be used to change the case (uppercase to lowercase or vice-versa), extract a substring, calculate the length of a string and so on. String functions and their usage are shown in Table 9.14.(C)	 Date and Time Functions.
+There are various functions that are used to perform operations on date and time data. Some of the operationsinclude displaying the current date, extracting each element of a date (day, month and year), displaying day of the week and so on. Table 9.15 explains various date and time functions.
+a)  Select the day, month number and year of joining of all employees.
