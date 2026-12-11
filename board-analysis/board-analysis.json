@@ -16204,6 +16204,578 @@
      ]
     }
    ]
+  },
+  {
+   "id": "g12-hindi-lhar1",
+   "grade": 12,
+   "subject": "Hindi Core – Aroh",
+   "subject_hi": "हिंदी (केंद्रिक) – आरोह",
+   "total_marks": 30,
+   "sections": [
+    {
+     "name": "Textbook questions from Aroh (poems and prose)",
+     "name_hi": "आरोह पर आधारित प्रश्न",
+     "questions": 6,
+     "marks": 30
+    }
+   ],
+   "years": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "note": "Based on the textbook-based questions of the 2023–2026 CBSE Class 12 Hindi Core papers (set 1). Reading, writing and grammar sections are not counted. Where three questions were offered and two had to be answered, the marks are shared equally between the three.",
+   "note_hi": "2023–2026 के CBSE कक्षा 12 हिंदी (केंद्रिक) प्रश्नपत्रों (सेट 1) के पाठ्यपुस्तक आधारित प्रश्नों पर आधारित। अपठित, लेखन और व्याकरण खंड नहीं गिने गए। जहाँ तीन में से दो प्रश्न करने थे, वहाँ अंक तीनों में बराबर बाँटे गए हैं।",
+   "chapters": [
+    {
+     "number": 1,
+     "name": "आत्मपरिचय, एक गीत",
+     "name_hi": "आत्मपरिचय, एक गीत",
+     "marks": {
+      "2023": 2,
+      "2024": 2,
+      "2025": 2
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 1,
+      "2025": 1
+     },
+     "topics": [
+      {
+       "name": "Ek geet",
+       "years": [
+        2023,
+        2024
+       ]
+      },
+      {
+       "name": "Aatmaparichay",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "name": "पतंग",
+     "name_hi": "पतंग",
+     "marks": {
+      "2023": 5,
+      "2024": 2,
+      "2025": 2,
+      "2026": 2
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 1,
+      "2025": 1,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Patang",
+       "years": [
+        2024,
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Patang (extract)",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "name": "कविता के बहाने, बात सीधी थी पर",
+     "name_hi": "कविता के बहाने, बात सीधी थी पर",
+     "marks": {
+      "2023": 2,
+      "2024": 7,
+      "2025": 2,
+      "2026": 3
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 2,
+      "2025": 1,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Baat seedhi thi par",
+       "years": [
+        2024,
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Kavita ke bahane",
+       "years": [
+        2023,
+        2026
+       ]
+      },
+      {
+       "name": "Kavita ke bahane (extract)",
+       "years": [
+        2024
+       ]
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "name": "कैमरे में बंद अपाहिज",
+     "name_hi": "कैमरे में बंद अपाहिज",
+     "marks": {
+      "2023": 1,
+      "2025": 2,
+      "2026": 2
+     },
+     "questions": {
+      "2023": 1,
+      "2025": 1,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Camere mein band apahij",
+       "years": [
+        2023,
+        2025,
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 5,
+     "name": "उषा",
+     "name_hi": "उषा",
+     "marks": {
+      "2023": 2,
+      "2024": 2,
+      "2025": 2,
+      "2026": 5
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 1,
+      "2025": 1,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Usha",
+       "years": [
+        2023,
+        2024,
+        2025
+       ]
+      },
+      {
+       "name": "Usha (extract)",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 6,
+     "name": "बादल राग",
+     "name_hi": "बादल राग",
+     "marks": {
+      "2023": 2,
+      "2025": 1,
+      "2026": 2
+     },
+     "questions": {
+      "2023": 1,
+      "2025": 1,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Badal raag",
+       "years": [
+        2023,
+        2025,
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 7,
+     "name": "कवितावली (उत्तर कांड से), लक्ष्मण-मूर्च्छा और राम का विलाप",
+     "name_hi": "कवितावली (उत्तर कांड से), लक्ष्मण-मूर्च्छा और राम का विलाप",
+     "marks": {
+      "2023": 2,
+      "2024": 1,
+      "2025": 5,
+      "2026": 2
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 1,
+      "2025": 1,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Kavitavali",
+       "years": [
+        2024,
+        2026
+       ]
+      },
+      {
+       "name": "Kavitavali (extract)",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Lakshman-murchha aur Ram ka vilap",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 8,
+     "name": "रुबाइयाँ",
+     "name_hi": "रुबाइयाँ",
+     "marks": {
+      "2024": 2
+     },
+     "questions": {
+      "2024": 1
+     },
+     "topics": [
+      {
+       "name": "Rubaiyan",
+       "years": [
+        2024
+       ]
+      }
+     ]
+    },
+    {
+     "number": 9,
+     "name": "छोटा मेरा खेत, बगुलों के पंख",
+     "name_hi": "छोटा मेरा खेत, बगुलों के पंख",
+     "marks": {},
+     "questions": {},
+     "topics": []
+    },
+    {
+     "number": 10,
+     "name": "भक्तिन",
+     "name_hi": "भक्तिन",
+     "marks": {
+      "2023": 3,
+      "2024": 2,
+      "2025": 5,
+      "2026": 2
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 1,
+      "2025": 1,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Bhaktin",
+       "years": [
+        2023,
+        2024,
+        2026
+       ]
+      },
+      {
+       "name": "Bhaktin (extract)",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 11,
+     "name": "बाज़ार दर्शन",
+     "name_hi": "बाज़ार दर्शन",
+     "marks": {
+      "2023": 2,
+      "2024": 1,
+      "2025": 3,
+      "2026": 1
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 1,
+      "2025": 2,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Bazaar darshan",
+       "years": [
+        2023,
+        2024,
+        2025,
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 12,
+     "name": "काले मेघा पानी दे",
+     "name_hi": "काले मेघा पानी दे",
+     "marks": {
+      "2023": 5,
+      "2024": 6,
+      "2025": 2,
+      "2026": 2
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 2,
+      "2025": 1,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Kale megha pani de",
+       "years": [
+        2024,
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Kale megha pani de (extract)",
+       "years": [
+        2023,
+        2024
+       ]
+      }
+     ]
+    },
+    {
+     "number": 13,
+     "name": "पहलवान की ढोलक",
+     "name_hi": "पहलवान की ढोलक",
+     "marks": {
+      "2023": 2,
+      "2024": 2,
+      "2026": 5
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 1,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Pahalwan ki dholak",
+       "years": [
+        2023,
+        2024
+       ]
+      },
+      {
+       "name": "Pahalwan ki dholak (extract)",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 14,
+     "name": "शिरीष के फूल",
+     "name_hi": "शिरीष के फूल",
+     "marks": {
+      "2023": 1,
+      "2024": 2,
+      "2025": 3,
+      "2026": 1
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 1,
+      "2025": 2,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Shirish ke phool",
+       "years": [
+        2023,
+        2024,
+        2025,
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 15,
+     "name": "श्रम विभाजन और जाति-प्रथा, मेरी कल्पना का आदर्श-समाज",
+     "name_hi": "श्रम विभाजन और जाति-प्रथा, मेरी कल्पना का आदर्श-समाज",
+     "marks": {
+      "2023": 1,
+      "2024": 1,
+      "2025": 1,
+      "2026": 3
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 1,
+      "2025": 1,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Shram vibhajan aur jati-pratha",
+       "years": [
+        2023,
+        2024,
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Meri kalpana ka adarsh samaj",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g12-hindi-lhvt1",
+   "grade": 12,
+   "subject": "Hindi Core – Vitan",
+   "subject_hi": "हिंदी (केंद्रिक) – वितान",
+   "total_marks": 10,
+   "sections": [
+    {
+     "name": "Textbook questions from Vitan (poems and prose)",
+     "name_hi": "वितान पर आधारित प्रश्न",
+     "questions": 1,
+     "marks": 10
+    }
+   ],
+   "years": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "note": "Based on the textbook-based questions of the 2023–2026 CBSE Class 12 Hindi Core papers (set 1). Reading, writing and grammar sections are not counted. Where three questions were offered and two had to be answered, the marks are shared equally between the three. In 2024 an extra 4-mark Vitan question was left out so that every year adds up to 10.",
+   "note_hi": "2023–2026 के CBSE कक्षा 12 हिंदी (केंद्रिक) प्रश्नपत्रों (सेट 1) के पाठ्यपुस्तक आधारित प्रश्नों पर आधारित। अपठित, लेखन और व्याकरण खंड नहीं गिने गए। जहाँ तीन में से दो प्रश्न करने थे, वहाँ अंक तीनों में बराबर बाँटे गए हैं। 2024 का अतिरिक्त 4 अंक का वितान प्रश्न छोड़ा गया है ताकि हर वर्ष का योग 10 रहे।",
+   "chapters": [
+    {
+     "number": 1,
+     "name": "सिल्वर वैडिंग",
+     "name_hi": "सिल्वर वैडिंग",
+     "marks": {
+      "2023": 3,
+      "2024": 4,
+      "2025": 4,
+      "2026": 4
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 4,
+      "2025": 1,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Silver Wedding",
+       "years": [
+        2023,
+        2024,
+        2025,
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "name": "जूझ",
+     "name_hi": "जूझ",
+     "marks": {
+      "2023": 4,
+      "2024": 3,
+      "2025": 3,
+      "2026": 3
+     },
+     "questions": {
+      "2023": 4,
+      "2024": 3,
+      "2025": 1,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Jhooj",
+       "years": [
+        2023,
+        2024,
+        2025,
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "name": "अतीत में दबे पाँव",
+     "name_hi": "अतीत में दबे पाँव",
+     "marks": {
+      "2023": 3,
+      "2024": 3,
+      "2025": 3,
+      "2026": 3
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 3,
+      "2025": 1,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Ateet mein dabe paon",
+       "years": [
+        2023,
+        2024,
+        2025,
+        2026
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }
