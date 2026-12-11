@@ -15708,6 +15708,502 @@
      ]
     }
    ]
+  },
+  {
+   "id": "g12-economics-leec1",
+   "grade": 12,
+   "subject": "Economics – Macroeconomics",
+   "subject_hi": "अर्थशास्त्र – समष्टि अर्थशास्त्र",
+   "total_marks": 40,
+   "sections": [
+    {
+     "name": "Part A – Macroeconomics (all question types)",
+     "name_hi": "भाग क – समष्टि अर्थशास्त्र (सभी प्रकार के प्रश्न)",
+     "questions": 17,
+     "marks": 40
+    }
+   ],
+   "years": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "note": "Based on Part A (Macroeconomics, 40 marks) of the 2023–2026 CBSE Class 12 Economics papers (set 1). Part B of those papers (Indian Economic Development) is not in the current textbooks, and microeconomics was not asked, so neither is counted. Questions with a choice are counted once. Some questions were placed by best judgement.",
+   "note_hi": "2023–2026 के CBSE कक्षा 12 अर्थशास्त्र प्रश्नपत्रों (सेट 1) के भाग क (समष्टि अर्थशास्त्र, 40 अंक) पर आधारित। भाग ख (भारतीय आर्थिक विकास) वर्तमान पाठ्यपुस्तकों में नहीं है और व्यष्टि अर्थशास्त्र नहीं पूछा गया, इसलिए दोनों नहीं गिने गए। विकल्प वाले प्रश्न एक बार गिने गए हैं। कुछ प्रश्न सर्वोत्तम अनुमान से रखे गए हैं।",
+   "chapters": [
+    {
+     "number": 1,
+     "name": "Introduction",
+     "name_hi": "परिचय",
+     "marks": {},
+     "questions": {},
+     "topics": []
+    },
+    {
+     "number": 2,
+     "name": "National Income Accounting",
+     "name_hi": "राष्ट्रीय आय का लेखांकन",
+     "marks": {
+      "2023": 11,
+      "2024": 10,
+      "2025": 9,
+      "2026": 10
+     },
+     "questions": {
+      "2023": 4,
+      "2024": 3,
+      "2025": 2,
+      "2026": 5
+     },
+     "topics": [
+      {
+       "name": "Circular flow of income",
+       "years": [
+        2024,
+        2026
+       ]
+      },
+      {
+       "name": "National income identities",
+       "years": [
+        2023,
+        2024
+       ]
+      },
+      {
+       "name": "Domestic sales and factor income",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Estimating national income",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Final goods",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Measuring GDP",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "National income at market price and factor cost",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Net domestic product at factor cost or externalities",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Net value added at factor cost, NFIA",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Real and nominal GDP or treatment of items in national income",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Under-estimation of GDP",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Value added by a firm",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "name": "Money and Banking",
+     "name_hi": "मुद्रा और बैंकिंग",
+     "marks": {
+      "2023": 7,
+      "2024": 10,
+      "2025": 11,
+      "2026": 10
+     },
+     "questions": {
+      "2023": 4,
+      "2024": 4,
+      "2025": 3,
+      "2026": 5
+     },
+     "topics": [
+      {
+       "name": "Bank rate",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Central bank measures against inflation or deficient demand",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Commercial banks",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Credit creation",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Functions of money",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Functions of money and the central bank",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Functions of the Reserve Bank of India",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Functions of the central bank",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Monetary policy (news)",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Money creation by banks",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Money supply",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Money supply M1",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Price control measures (source)",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Primary and secondary deposits",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Repo rate (source)",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Statutory Liquidity Ratio",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "name": "Determination of Income and Employment",
+     "name_hi": "आय और रोजगार के निर्धारण",
+     "marks": {
+      "2023": 11,
+      "2024": 8,
+      "2025": 7,
+      "2026": 8
+     },
+     "questions": {
+      "2023": 5,
+      "2024": 5,
+      "2025": 4,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Average propensity to consume",
+       "years": [
+        2023,
+        2025
+       ]
+      },
+      {
+       "name": "Consumption and saving",
+       "years": [
+        2023,
+        2025
+       ]
+      },
+      {
+       "name": "Investment multiplier",
+       "years": [
+        2024,
+        2025
+       ]
+      },
+      {
+       "name": "APC, APS and the consumption function",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Adjustment when ex-ante saving is less than investment",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Break-even level of income",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Components of consumption expenditure",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Consumption function or ex-ante supply and demand",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Deflationary gap",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Equilibrium income and adjustment mechanism",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Full employment",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "MPC and MPS",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Saving function and investment multiplier",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Types of unemployment",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 5,
+     "name": "Government Budget and the Economy",
+     "name_hi": "सरकारी बजट एवं अर्थव्यवस्था",
+     "marks": {
+      "2023": 6,
+      "2024": 6,
+      "2025": 7,
+      "2026": 6
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 1,
+      "2025": 4,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Direct and indirect taxes (passage)",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Government budget",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Loans and government borrowing",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Primary deficit and budget categories",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Public goods and the free-rider problem",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Receipts and deficits of the government budget",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Transfer payments",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 6,
+     "name": "Open Economy Macroeconomics",
+     "name_hi": "खुली अर्थव्यवस्था",
+     "marks": {
+      "2023": 5,
+      "2024": 6,
+      "2025": 6,
+      "2026": 6
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 4,
+      "2025": 4,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Balance of trade",
+       "years": [
+        2023,
+        2024,
+        2025
+       ]
+      },
+      {
+       "name": "Exchange rate systems",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Autonomous transactions in the balance of payments",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Balance of payments",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Balance of payments accounts",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Current account of the balance of payments",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Exchange rate",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Fixed and flexible exchange rate systems",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Foreign institutional investors in the balance of payments",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Impact of tourism on foreign exchange",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Surplus in the balance of payments",
+       "years": [
+        2024
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }
