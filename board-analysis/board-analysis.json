@@ -4552,6 +4552,743 @@
      ]
     }
    ]
+  },
+  {
+   "id": "g10-sanskrit",
+   "grade": 10,
+   "subject": "Sanskrit (122)",
+   "subject_hi": "संस्कृतम् (122)",
+   "total_marks": 80,
+   "sections": [
+    {
+     "name": "3-mark short answers",
+     "name_hi": "3 अंक के लघु उत्तरीय प्रश्न",
+     "questions": 4,
+     "marks": 12
+    },
+    {
+     "name": "4-mark case-based questions",
+     "name_hi": "4 अंक के केस आधारित प्रश्न",
+     "questions": 7,
+     "marks": 28
+    },
+    {
+     "name": "5-mark long answers",
+     "name_hi": "5 अंक के दीर्घ उत्तरीय प्रश्न",
+     "questions": 6,
+     "marks": 30
+    },
+    {
+     "name": "10.0-mark questions",
+     "name_hi": "10.0 अंक के प्रश्न",
+     "questions": 1,
+     "marks": 10
+    }
+   ],
+   "years": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "note": "Sanskrit (code 122) main-exam papers; the blueprint is the same every year. Chapters 1-10 are the Shemushi lessons (lesson 9 is not examined), 11-17 grammar, 18-21 writing and translation. Questions that draw sentences from several lessons (question making, meaning in context) are counted in the lesson of their first sentences. Where a question offers a choice, the marks are shared among the choices offered. Sanskrit Communicative (119) is a different course and is not included.",
+   "note_hi": "संस्कृतम् (कोड 122) की मुख्य परीक्षा के प्रश्न-पत्र; प्रारूप हर वर्ष समान रहता है। अध्याय 1-10 शेमुषी के पाठ हैं (पाठ 9 परीक्षा में नहीं), 11-17 व्याकरण, 18-21 लेखन और अनुवाद। कई पाठों से वाक्य लेने वाले प्रश्न (प्रश्ननिर्माण, प्रसंगानुसार अर्थ) पहले वाक्यों के पाठ में गिने गए हैं। जहाँ विकल्प दिया हो, वहाँ अंक दिए गए विकल्पों में बाँटे गए हैं। संस्कृत संप्रेषणात्मक (119) अलग पाठ्यक्रम है, इसलिए शामिल नहीं।",
+   "chapters": [
+    {
+     "number": 1,
+     "name": "शुचिपर्यावरणम्",
+     "name_hi": "शुचिपर्यावरणम्",
+     "marks": {
+      "2023": 5,
+      "2024": 3,
+      "2026": 2
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 2,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Question making",
+       "years": [
+        2024,
+        2026
+       ]
+      },
+      {
+       "name": "Meaning in context",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Śuciparyāvaraṇam (verse)",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Śuciparyāvaraṇam – anvay",
+       "years": [
+        2024
+       ]
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "name": "बुद्धिर्बलवती सदा",
+     "name_hi": "बुद्धिर्बलवती सदा",
+     "marks": {
+      "2023": 5,
+      "2024": 1,
+      "2025": 8,
+      "2026": 5
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 1,
+      "2025": 3,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Question making",
+       "years": [
+        2023,
+        2024,
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Story order",
+       "years": [
+        2023,
+        2026
+       ]
+      },
+      {
+       "name": "Buddhimatī (prose)",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Buddhirbalavatī sadā – anvay",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "name": "शिशुलालनम्",
+     "name_hi": "शिशुलालनम्",
+     "marks": {
+      "2023": 1,
+      "2024": 5,
+      "2026": 5
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 1,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Śiśulālanam (drama)",
+       "years": [
+        2024,
+        2026
+       ]
+      },
+      {
+       "name": "Question making",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "name": "जननी तुल्यवत्सला",
+     "name_hi": "जननी तुल्यवत्सला",
+     "marks": {
+      "2023": 2,
+      "2024": 1,
+      "2025": 6,
+      "2026": 7
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 2,
+      "2025": 3,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Meaning in context",
+       "years": [
+        2023,
+        2024,
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Question making",
+       "years": [
+        2023,
+        2024,
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Jananī tulyavatsalā (dialogue)",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Jananī tulyavatsalā (prose)",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 5,
+     "name": "सुभाषितानि",
+     "name_hi": "सुभाषितानि",
+     "marks": {
+      "2023": 2,
+      "2024": 1,
+      "2025": 3,
+      "2026": 8
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 1,
+      "2025": 3,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Meaning in context",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Subhāṣitāni – anvay",
+       "years": [
+        2023,
+        2026
+       ]
+      },
+      {
+       "name": "Question making",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Subhāṣitāni (verse)",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Subhāṣitāni – bhāvārtha",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 6,
+     "name": "सौहार्दं प्रकृतेः शोभा",
+     "name_hi": "सौहार्दं प्रकृतेः शोभा",
+     "marks": {
+      "2023": 5,
+      "2024": 1,
+      "2025": 6,
+      "2026": 1
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 1,
+      "2025": 3,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Question making",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Meaning in context",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Sauhārdaṃ prakṛteḥ śobhā (drama)",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Story order",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 7,
+     "name": "विचित्रः साक्षी",
+     "name_hi": "विचित्रः साक्षी",
+     "marks": {
+      "2023": 5,
+      "2024": 10
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 3
+     },
+     "topics": [
+      {
+       "name": "Vicitraḥ sākṣī (prose)",
+       "years": [
+        2023,
+        2024
+       ]
+      },
+      {
+       "name": "Meaning in context",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Story order",
+       "years": [
+        2024
+       ]
+      }
+     ]
+    },
+    {
+     "number": 8,
+     "name": "सूक्तयः",
+     "name_hi": "सूक्तयः",
+     "marks": {
+      "2023": 4,
+      "2024": 6,
+      "2025": 2,
+      "2026": 2
+     },
+     "questions": {
+      "2023": 4,
+      "2024": 2,
+      "2025": 2,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Question making",
+       "years": [
+        2023,
+        2024,
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Meaning in context",
+       "years": [
+        2023,
+        2025
+       ]
+      },
+      {
+       "name": "Sūktayaḥ – bhāvārtha",
+       "years": [
+        2023,
+        2026
+       ]
+      },
+      {
+       "name": "Sūktayaḥ (verse)",
+       "years": [
+        2024
+       ]
+      }
+     ]
+    },
+    {
+     "number": 10,
+     "name": "अन्योक्तयः",
+     "name_hi": "अन्योक्तयः",
+     "marks": {
+      "2023": 1,
+      "2024": 2,
+      "2025": 5
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 2,
+      "2025": 1
+     },
+     "topics": [
+      {
+       "name": "Anyoktayaḥ (verse)",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Anyoktayaḥ – bhāvārtha",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Meaning in context",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Question making",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 11,
+     "name": "सन्धिः",
+     "name_hi": "सन्धिः",
+     "marks": {
+      "2023": 4,
+      "2024": 4,
+      "2025": 4,
+      "2026": 4
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 1,
+      "2025": 1,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Sandhi",
+       "years": [
+        2023,
+        2024,
+        2025,
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 12,
+     "name": "समासः",
+     "name_hi": "समासः",
+     "marks": {
+      "2023": 4,
+      "2024": 4,
+      "2025": 4,
+      "2026": 4
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 1,
+      "2025": 1,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Samasa",
+       "years": [
+        2023,
+        2024,
+        2025,
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 13,
+     "name": "प्रत्ययाः",
+     "name_hi": "प्रत्ययाः",
+     "marks": {
+      "2023": 4,
+      "2024": 4,
+      "2025": 4,
+      "2026": 4
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 1,
+      "2025": 1,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Pratyaya",
+       "years": [
+        2023,
+        2024,
+        2025,
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 14,
+     "name": "वाच्यपरिवर्तनम्",
+     "name_hi": "वाच्यपरिवर्तनम्",
+     "marks": {
+      "2023": 3,
+      "2024": 3,
+      "2025": 3,
+      "2026": 3
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 1,
+      "2025": 1,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Vachya change",
+       "years": [
+        2023,
+        2024,
+        2025,
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 15,
+     "name": "समयलेखनम्",
+     "name_hi": "समयलेखनम्",
+     "marks": {
+      "2023": 4,
+      "2024": 4,
+      "2025": 4,
+      "2026": 4
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 1,
+      "2025": 1,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Time (samay)",
+       "years": [
+        2023,
+        2024,
+        2025,
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 16,
+     "name": "अव्ययपदानि",
+     "name_hi": "अव्ययपदानि",
+     "marks": {
+      "2023": 3,
+      "2024": 3,
+      "2025": 3,
+      "2026": 3
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 1,
+      "2025": 1,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Avyaya",
+       "years": [
+        2023,
+        2024,
+        2025,
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 17,
+     "name": "अशुद्धि-संशोधनम्",
+     "name_hi": "अशुद्धि-संशोधनम्",
+     "marks": {
+      "2023": 3,
+      "2024": 3,
+      "2025": 3,
+      "2026": 3
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 1,
+      "2025": 1,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Correcting errors",
+       "years": [
+        2023,
+        2024,
+        2025,
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 18,
+     "name": "पत्रलेखनम्",
+     "name_hi": "पत्रलेखनम्",
+     "marks": {
+      "2023": 5,
+      "2024": 5,
+      "2025": 5,
+      "2026": 5
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 1,
+      "2025": 1,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Informal letter",
+       "years": [
+        2023,
+        2024,
+        2025,
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 19,
+     "name": "अपठितावबोधनम्",
+     "name_hi": "अपठितावबोधनम्",
+     "marks": {
+      "2023": 10,
+      "2024": 10,
+      "2025": 10,
+      "2026": 10
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 1,
+      "2025": 1,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Unseen passage",
+       "years": [
+        2023,
+        2024,
+        2025,
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 20,
+     "name": "चित्रवर्णनम् / अनुच्छेदलेखनम्",
+     "name_hi": "चित्रवर्णनम् / अनुच्छेदलेखनम्",
+     "marks": {
+      "2023": 5,
+      "2024": 5,
+      "2025": 5,
+      "2026": 5
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 1,
+      "2025": 1,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Picture / paragraph writing",
+       "years": [
+        2023,
+        2024,
+        2025,
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 21,
+     "name": "अनुवादः",
+     "name_hi": "अनुवादः",
+     "marks": {
+      "2023": 5,
+      "2024": 5,
+      "2025": 5,
+      "2026": 5
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 1,
+      "2025": 1,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Translation into Sanskrit",
+       "years": [
+        2023,
+        2024,
+        2025,
+        2026
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }
