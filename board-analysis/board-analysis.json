@@ -12582,6 +12582,1081 @@
      ]
     }
    ]
+  },
+  {
+   "id": "g12-history",
+   "grade": 12,
+   "subject": "History",
+   "subject_hi": "इतिहास",
+   "total_marks": 80,
+   "sections": [
+    {
+     "name": "Section A – 1-mark multiple choice questions",
+     "name_hi": "खंड क – 1 अंक के बहुविकल्पीय प्रश्न",
+     "questions": 21,
+     "marks": 21
+    },
+    {
+     "name": "Section B – 3-mark short answers",
+     "name_hi": "खंड ख – 3 अंक के लघु उत्तरीय प्रश्न",
+     "questions": 6,
+     "marks": 18
+    },
+    {
+     "name": "Section C – 8-mark long answers",
+     "name_hi": "खंड ग – 8 अंक के दीर्घ उत्तरीय प्रश्न",
+     "questions": 3,
+     "marks": 24
+    },
+    {
+     "name": "Section D – 4-mark source-based questions",
+     "name_hi": "खंड घ – 4 अंक के स्रोत आधारित प्रश्न",
+     "questions": 3,
+     "marks": 12
+    },
+    {
+     "name": "Section E – 5-mark map question",
+     "name_hi": "खंड ङ – 5 अंक का मानचित्र प्रश्न",
+     "questions": 1,
+     "marks": 5
+    }
+   ],
+   "years": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "note": "Based on 2023–2026 CBSE Class 12 papers (set 1). Questions with a choice are counted once, in the chapter of the first option. Map questions are placed by the site or event asked. A few questions in the 2023 and 2024 papers were placed by best judgement.",
+   "note_hi": "2023–2026 के CBSE कक्षा 12 प्रश्नपत्रों (सेट 1) पर आधारित। विकल्प वाले प्रश्न पहले विकल्प के अध्याय में गिने गए हैं। मानचित्र प्रश्न पूछे गए स्थान या घटना के अध्याय में रखे गए हैं। 2023 और 2024 के कुछ प्रश्न सर्वोत्तम अनुमान से रखे गए हैं।",
+   "chapters": [
+    {
+     "number": 1,
+     "name": "Bricks, Beads and Bones: The Harappan Civilisation",
+     "name_hi": "ईंटें, मनके तथा अस्थियाँ: हड़प्पा सभ्यता",
+     "marks": {
+      "2023": 6,
+      "2024": 10,
+      "2025": 7,
+      "2026": 6
+     },
+     "questions": {
+      "2023": 4,
+      "2024": 3,
+      "2025": 4,
+      "2026": 4
+     },
+     "topics": [
+      {
+       "name": "Map: Harappan site",
+       "years": [
+        2024,
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Harappan sites",
+       "years": [
+        2023,
+        2026
+       ]
+      },
+      {
+       "name": "Ages of prehistory",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Archaeologists",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Discovery of Harappa",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Harappan civilisation or archaeologists",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Harappan drainage (source)",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Harappan drainage or seals",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Harappan script",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Harappan trade",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "John Marshall and the ASI",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Terracotta plough models",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "name": "Kings, Farmers and Towns: Early States and Economies",
+     "name_hi": "राजा, किसान और नगर: आरंभिक राज्य और अर्थव्यवस्थाएँ",
+     "marks": {
+      "2023": 7,
+      "2024": 5,
+      "2025": 4,
+      "2026": 11
+     },
+     "questions": {
+      "2023": 4,
+      "2024": 3,
+      "2025": 2,
+      "2026": 4
+     },
+     "topics": [
+      {
+       "name": "Arthashastra (source)",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Ashoka",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Ashoka's inscriptions",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Ashokan inscriptions or Mauryan sources",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Epigraphy or sources for the Mauryan empire",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Mahajanapadas",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Map: Ashokan inscription site",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Map: capital of Magadha",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Map: early state",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Panini and Sanskrit grammar",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Pataliputra",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Sciences of ancient India",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Sources for the Mauryan empire",
+       "years": [
+        2024
+       ]
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "name": "Kinship, Caste and Class: Early Societies",
+     "name_hi": "बंधुत्व, जाति तथा वर्ग: आरंभिक समाज",
+     "marks": {
+      "2023": 5,
+      "2024": 4,
+      "2025": 9,
+      "2026": 5
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 2,
+      "2025": 2,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Mahabharata as a dynamic text",
+       "years": [
+        2023,
+        2024
+       ]
+      },
+      {
+       "name": "Prabhavati Gupta",
+       "years": [
+        2024,
+        2025
+       ]
+      },
+      {
+       "name": "Ancient dynasties",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Characters of the Mahabharata",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Family in the Mahabharata or kingship",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Mahabharata, Gandhari's advice (source)",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Satavahana rulers and metronymics",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "name": "Thinkers, Beliefs and Buildings: Cultural Developments",
+     "name_hi": "विचारक, विश्वास और इमारतें: सांस्कृतिक विकास",
+     "marks": {
+      "2023": 10,
+      "2024": 7,
+      "2025": 7,
+      "2026": 5
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 4,
+      "2025": 5,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Jainism",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Amaravati stupa or Pauranic Hinduism",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Buddha's teachings (source)",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Buddhist symbols",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Gupta temples",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Map: Amaravati stupa",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Map: Buddhist site",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Mid-first millennium BCE",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Puranic Hinduism or Buddhism",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Rise of Buddhism",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Rock-cut temple",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Sanchi stupa",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Schools of art",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Structure of a stupa",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 5,
+     "name": "Through the Eyes of Travellers: Perceptions of Society",
+     "name_hi": "यात्रियों के नज़रिए: समाज के बारे में उनकी समझ",
+     "marks": {
+      "2023": 3,
+      "2024": 6,
+      "2025": 6,
+      "2026": 5
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 3,
+      "2025": 3,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Ibn Battuta",
+       "years": [
+        2023,
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Al-Biruni",
+       "years": [
+        2024,
+        2025
+       ]
+      },
+      {
+       "name": "Bernier",
+       "years": [
+        2024,
+        2026
+       ]
+      },
+      {
+       "name": "Abdur Razzaq (source)",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Assertion and reason on travellers",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Bernier on Mughal India (source)",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Foreign travellers",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Ibn Battuta and the postal system",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 6,
+     "name": "Bhakti-Sufi Traditions: Changes in Religious Beliefs and Devotional Texts",
+     "name_hi": "भक्ति-सूफ़ी परंपराएँ: धार्मिक विश्वासों में बदलाव और श्रद्धा ग्रंथ",
+     "marks": {
+      "2023": 7,
+      "2024": 9,
+      "2025": 9,
+      "2026": 6
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 2,
+      "2025": 2,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Amir Khusrau",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Assertion and reason on bhakti and Sufi traditions",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Chishti traditions",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Guru Nanak and Nirguna bhakti",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Guru Nanak or Chishti teachings",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Kabir",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Kabir or Guru Nanak",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Sufi dargahs",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Sufi saints and royal gifts (source)",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Women devotees in the Alvar and Nayanar traditions",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 7,
+     "name": "An Imperial Capital: Vijayanagara",
+     "name_hi": "एक साम्राज्य की राजधानी: विजयनगर",
+     "marks": {
+      "2023": 10,
+      "2024": 6,
+      "2025": 5,
+      "2026": 5
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 4,
+      "2025": 3,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Battle of Talikota",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Colin Mackenzie and Hampi",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Decline of Vijayanagara",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Dynasties of Vijayanagara",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Foreign travellers in Vijayanagara",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Map: Vijayanagara site",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Ruin of Vijayanagara or Amaranayaka system",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Temples",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Temples of Vijayanagara",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Temples of south India",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Vijayanagara empire",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Water resources of Vijayanagara",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Water sources or Domingo Paes on Vijayanagara",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 8,
+     "name": "Peasants, Zamindars and the State: Agrarian Society and the Mughal Empire",
+     "name_hi": "किसान, ज़मींदार और राज्य: कृषि समाज और मुगल साम्राज्य",
+     "marks": {
+      "2023": 5,
+      "2024": 6,
+      "2025": 6,
+      "2026": 10
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 4,
+      "2025": 4,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Agriculture or women in the Mughal agrarian society",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Ain-i-Akbari",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Akbarnama and Abul Fazl",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Land classification under Akbar",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Land revenue in the Ain-i-Akbari (source)",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Land revenue under the Mughals",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Map: Mughal or medieval town",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Map: Mughal territory",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Map: Mughal territory or medieval town",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Panchayat in Mughal villages",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Rural society under the Mughals",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Sources for agrarian history",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Zamindars",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 9,
+     "name": "Colonialism and the Countryside: Exploring Official Archives",
+     "name_hi": "उपनिवेशवाद और देहात: सरकारी अभिलेखों का अध्ययन",
+     "marks": {
+      "2023": 5,
+      "2024": 5,
+      "2025": 6,
+      "2026": 6
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 3,
+      "2025": 3,
+      "2026": 4
+     },
+     "topics": [
+      {
+       "name": "Permanent Settlement",
+       "years": [
+        2024,
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "American Civil War and the ryots",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "American War of Independence and cotton",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Bombay-Deccan agrarian conditions",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Buchanan on cultivation (source)",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Colonial revenue settlements",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Colonialism in the countryside",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Deccan riots",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Paharias and the colonial state",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Permanent Settlement laws",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Santhal rebellion",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 10,
+     "name": "Rebels and the Raj: The Revolt of 1857 and Its Representations",
+     "name_hi": "विद्रोही और राज: 1857 का आंदोलन और उसके व्याख्यान",
+     "marks": {
+      "2023": 6,
+      "2024": 5,
+      "2025": 7,
+      "2026": 6
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 3,
+      "2025": 4,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Leaders of the revolt of 1857",
+       "years": [
+        2023,
+        2025
+       ]
+      },
+      {
+       "name": "Map: centres of the revolt of 1857",
+       "years": [
+        2023,
+        2025
+       ]
+      },
+      {
+       "name": "Revolt of 1857",
+       "years": [
+        2023,
+        2026
+       ]
+      },
+      {
+       "name": "British governors-general",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Hindu-Muslim unity in 1857",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Local leaders of 1857",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Rebels of 1857",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Revolt of 1857 in Awadh",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Subsidiary Alliance",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Taluqdars in the revolt (source)",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 11,
+     "name": "Mahatma Gandhi and the Nationalist Movement: Civil Disobedience and Beyond",
+     "name_hi": "महात्मा गाँधी और राष्ट्रीय आंदोलन: सविनय अवज्ञा और उससे आगे",
+     "marks": {
+      "2023": 10,
+      "2024": 11,
+      "2025": 9,
+      "2026": 10
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 3,
+      "2025": 2,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Map: centres of the national movement",
+       "years": [
+        2024,
+        2026
+       ]
+      },
+      {
+       "name": "Chronology of events",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Chronology of the national movement",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Gandhi and the national movement",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Gandhian movements",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "National movement 1915-1931 or Gandhiji after independence",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Non-Cooperation Movement or Salt March",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Non-Cooperation and Khilafat",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Salt Satyagraha or Quit India Movement",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 12,
+     "name": "Framing the Constitution: The Beginning of a New Era",
+     "name_hi": "संविधान का निर्माण: एक नए युग की शुरुआत",
+     "marks": {
+      "2023": 6,
+      "2024": 6,
+      "2025": 5,
+      "2026": 5
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 3,
+      "2025": 3,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Government of India Act 1935",
+       "years": [
+        2024,
+        2026
+       ]
+      },
+      {
+       "name": "Members of the Constituent Assembly",
+       "years": [
+        2023,
+        2024
+       ]
+      },
+      {
+       "name": "Committees of the Constituent Assembly",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Constituent Assembly",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Constituent Assembly debates",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Dr Ambedkar in the Constituent Assembly",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Govind Ballabh Pant in the Constituent Assembly (source)",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "President of the Constituent Assembly",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Separate electorates (source)",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Women members of the Constituent Assembly",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }
