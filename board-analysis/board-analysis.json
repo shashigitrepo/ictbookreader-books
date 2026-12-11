@@ -12236,6 +12236,352 @@
      "topics": []
     }
    ]
+  },
+  {
+   "id": "g12-artificial-intelligence",
+   "grade": 12,
+   "subject": "Artificial Intelligence",
+   "subject_hi": "कृत्रिम बुद्धिमत्ता",
+   "total_marks": 50,
+   "sections": [
+    {
+     "name": "Section A – objective questions (choose from groups of six)",
+     "name_hi": "खंड क – वस्तुनिष्ठ प्रश्न (छह में से चुनें)",
+     "questions": 5,
+     "marks": 24
+    },
+    {
+     "name": "Section B – subjective questions (with choice)",
+     "name_hi": "खंड ख – विषयपरक प्रश्न (विकल्प सहित)",
+     "questions": 16,
+     "marks": 26
+    }
+   ],
+   "years": [
+    2026
+   ],
+   "note": "Based on the 2026 CBSE Class 12 paper only, because the syllabus changed in 2026 and earlier papers cover topics that are no longer taught. Groups of questions with a choice are shared out evenly.",
+   "note_hi": "केवल 2026 के CBSE कक्षा 12 प्रश्नपत्र पर आधारित, क्योंकि 2026 में पाठ्यक्रम बदला है और पिछले प्रश्नपत्रों के विषय अब नहीं पढ़ाए जाते। विकल्प वाले प्रश्न-समूहों के अंक बराबर बाँटे गए हैं।",
+   "chapters": [
+    {
+     "number": 1,
+     "name": "Employability skills",
+     "name_hi": "रोज़गार कौशल",
+     "marks": {
+      "2026": 10
+     },
+     "questions": {
+      "2026": 6
+     },
+     "topics": [
+      {
+       "name": "Communication skills",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Employability skills (communication, self-management, ICT, entrepreneurship, green skills)",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Entrepreneurship",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Green skills",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "ICT presentation software",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Self-management",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "name": "Data analytics and data science",
+     "name_hi": "डेटा विश्लेषण और डेटा विज्ञान",
+     "marks": {
+      "2026": 17
+     },
+     "questions": {
+      "2026": 13
+     },
+     "topics": [
+      {
+       "name": "Batch and stream processing",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Big data analytics process",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Big data challenges",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Big data volume and velocity",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Clustering and recommendation",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Data science methodology, data collection",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Data storytelling",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Data visualisation charts",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Data visualisation: heat map and candlestick chart",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Root-cause and descriptive analytics",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Types of analytics",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Types of data",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "name": "Computer vision",
+     "name_hi": "कंप्यूटर विज़न",
+     "marks": {
+      "2026": 5
+     },
+     "questions": {
+      "2026": 6
+     },
+     "topics": [
+      {
+       "name": "Image acquisition and preprocessing",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Image noise reduction",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Image preprocessing in computer vision",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Image segmentation",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Images and pixels",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Pixel values",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "name": "Neural networks and deep learning",
+     "name_hi": "न्यूरल नेटवर्क और डीप लर्निंग",
+     "marks": {
+      "2026": 9
+     },
+     "questions": {
+      "2026": 8
+     },
+     "topics": [
+      {
+       "name": "Activation function",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Assertion and reason on neural networks",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Back propagation and deep learning",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Bias in a neural network",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Deep neural networks",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Forward propagation",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Recurrent and feed forward networks",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Structure of an artificial neural network",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 5,
+     "name": "Generative AI and large language models",
+     "name_hi": "जनरेटिव AI और बड़े भाषा मॉडल",
+     "marks": {
+      "2026": 5
+     },
+     "questions": {
+      "2026": 4
+     },
+     "topics": [
+      {
+       "name": "Generative adversarial networks",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Generative and discriminative AI",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Large language models",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Risks of large language models",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 6,
+     "name": "Model evaluation and responsible AI",
+     "name_hi": "मॉडल मूल्यांकन और ज़िम्मेदार AI",
+     "marks": {
+      "2026": 4
+     },
+     "questions": {
+      "2026": 4
+     },
+     "topics": [
+      {
+       "name": "Classification and model types",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Evaluation metrics for classification",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Responsible AI, accuracy and transparency",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Training and test data, evaluating a model",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }
