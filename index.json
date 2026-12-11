@@ -8251,6 +8251,70 @@
       ]
     },
     {
+      "id": "g12-mathematics-solutions",
+      "gradeId": "g12",
+      "subjectId": "g12-mathematics",
+      "title": "Mathematics – NCERT Solutions",
+      "order": 50,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g12-mathematics-solutions-01",
+          "title": "Relations and Functions",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/01-relations-and-functions.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g12-mathematics-solutions-02",
+          "title": "Inverse Trigonometric Functions",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/02-inverse-trigonometric-functions.pdf"
+          },
+          "number": 2
+        }
+      ]
+    },
+    {
+      "id": "g12-mathematics-solutions-hindi-medium",
+      "gradeId": "g12",
+      "subjectId": "g12-mathematics",
+      "title": "गणित – NCERT समाधान",
+      "order": 51,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g12-mathematics-solutions-hindi-medium-01",
+          "title": "संबंध एवं फलन",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/hindi-medium/01-relations-and-functions.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g12-mathematics-solutions-hindi-medium-02",
+          "title": "प्रतिलोम त्रिकोणमितीय फलन",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/hindi-medium/02-inverse-trigonometric-functions.pdf"
+          },
+          "number": 2
+        }
+      ]
+    },
+    {
       "id": "g12-physics-solutions",
       "gradeId": "g12",
       "subjectId": "g12-physics",
