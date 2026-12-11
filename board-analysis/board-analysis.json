@@ -13668,7 +13668,7 @@
     {
      "name": "Questions from this book (all sections)",
      "name_hi": "इस पुस्तक के प्रश्न (सभी खंड)",
-     "questions": 0,
+     "questions": 17,
      "marks": 35
     }
    ],
@@ -14160,7 +14160,7 @@
     {
      "name": "Questions from this book (all sections)",
      "name_hi": "इस पुस्तक के प्रश्न (सभी खंड)",
-     "questions": 0,
+     "questions": 13,
      "marks": 35
     }
    ],
@@ -14657,6 +14657,1052 @@
        "name": "Swachh Bharat Mission",
        "years": [
         2025
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g12-political-science-leps1",
+   "grade": 12,
+   "subject": "Political Science – Contemporary World Politics",
+   "subject_hi": "राजनीति विज्ञान – समकालीन विश्व राजनीति",
+   "total_marks": 40,
+   "sections": [
+    {
+     "name": "Questions from this book (all sections)",
+     "name_hi": "इस पुस्तक के प्रश्न (सभी खंड)",
+     "questions": 15,
+     "marks": 40
+    }
+   ],
+   "years": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "note": "Based on 2023–2026 CBSE Class 12 Political Science papers (set 1). The paper has two parts, one for each textbook, of 40 marks each. Questions with a choice are counted once. Topics no longer in the textbook are placed in the nearest chapter. A few questions were placed by best judgement.",
+   "note_hi": "2023–2026 के CBSE कक्षा 12 राजनीति विज्ञान प्रश्नपत्रों (सेट 1) पर आधारित। प्रश्नपत्र के दो भाग हैं, प्रत्येक पाठ्यपुस्तक के 40 अंक। विकल्प वाले प्रश्न एक बार गिने गए हैं। जो विषय अब पुस्तक में नहीं हैं, वे निकटतम अध्याय में रखे गए हैं। कुछ प्रश्न सर्वोत्तम अनुमान से रखे गए हैं।",
+   "chapters": [
+    {
+     "number": 1,
+     "name": "The End of Bipolarity",
+     "name_hi": "दो ध्रुवीयता का अंत",
+     "marks": {
+      "2023": 7,
+      "2024": 7,
+      "2025": 4,
+      "2026": 6
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 3,
+      "2025": 1,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Cold War era and Soviet disintegration",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Economic stagnation in the Soviet Union",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Gorbachev",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Shock therapy",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Soviet disintegration",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Soviet disintegration and shock therapy",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Soviet disintegration or Arab Spring",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "name": "Contemporary Centres of Power",
+     "name_hi": "सत्ता के समकालीन केंद्र",
+     "marks": {
+      "2023": 7,
+      "2024": 5,
+      "2025": 7,
+      "2026": 6
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 2,
+      "2025": 2,
+      "2026": 4
+     },
+     "topics": [
+      {
+       "name": "ASEAN founder members",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "ASEAN security community",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "ASEAN way",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Arab Spring",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "China's economic crisis",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "China's economic reforms",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "China-India issues and ASEAN community",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "European Union",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "European Union or democracy in South Asia",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Formation of regional organisations",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "name": "Contemporary South Asia",
+     "name_hi": "समकालीन दक्षिण एशिया",
+     "marks": {
+      "2023": 6,
+      "2024": 6,
+      "2025": 6,
+      "2026": 6
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 4,
+      "2025": 3,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Building democracy in South Asia",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Constitution of Bangladesh",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Nepal and democracy",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Regional organisations in South Asia (cartoon)",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Rulers of Pakistan",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "SAARC",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "SAARC (passage)",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "South Asia",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "South Asia in world focus",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "South Asia's insularity",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "South Asian countries",
+       "years": [
+        2024
+       ]
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "name": "International Organisations",
+     "name_hi": "अंतर्राष्ट्रीय संगठन",
+     "marks": {
+      "2023": 3,
+      "2024": 6,
+      "2025": 7,
+      "2026": 6
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 2,
+      "2025": 3,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "International organisations",
+       "years": [
+        2023,
+        2025
+       ]
+      },
+      {
+       "name": "Advantages of the United Nations",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Reform of the UN Security Council",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Strengths of the United Nations",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "United Nations (cartoon)",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "United Nations and human rights",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "United Nations organs and agencies",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 5,
+     "name": "Security in the Contemporary World",
+     "name_hi": "समकालीन विश्व में सुरक्षा",
+     "marks": {
+      "2023": 7,
+      "2024": 6,
+      "2025": 7,
+      "2026": 6
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 3,
+      "2025": 2,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Alliances",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Assertion and reason on security",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Human security",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "New sources of threat",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Nuclear non-proliferation treaty",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Security",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Security and human rights",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Security concepts",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Threats to global security",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Traditional and non-traditional security",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Traditional security measures",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 6,
+     "name": "Environment and Natural Resources",
+     "name_hi": "पर्यावरण और प्राकृतिक संसाधन",
+     "marks": {
+      "2023": 5,
+      "2024": 6,
+      "2025": 6,
+      "2026": 6
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 1,
+      "2025": 2,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Conservation of natural resources",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Environment and resources",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Environment in global politics",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Environmental awareness initiatives",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Environmental degradation",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Global commons",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Global environmental concerns",
+       "years": [
+        2024
+       ]
+      }
+     ]
+    },
+    {
+     "number": 7,
+     "name": "Globalisation",
+     "name_hi": "वैश्वीकरण",
+     "marks": {
+      "2023": 5,
+      "2024": 4,
+      "2025": 3,
+      "2026": 4
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 1,
+      "2025": 2,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Causes of globalisation",
+       "years": [
+        2023,
+        2025
+       ]
+      },
+      {
+       "name": "Concept of globalisation",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Dimensions of globalisation",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Dimensions of globalisation (passage)",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Effects of globalisation",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Safeguards against globalisation",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Welfare state and globalisation",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g12-political-science-leps2",
+   "grade": 12,
+   "subject": "Political Science – Politics in India since Independence",
+   "subject_hi": "राजनीति विज्ञान – स्वतंत्रता के बाद भारत में राजनीति",
+   "total_marks": 40,
+   "sections": [
+    {
+     "name": "Questions from this book (all sections)",
+     "name_hi": "इस पुस्तक के प्रश्न (सभी खंड)",
+     "questions": 15,
+     "marks": 40
+    }
+   ],
+   "years": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "note": "Based on 2023–2026 CBSE Class 12 Political Science papers (set 1). The paper has two parts, one for each textbook, of 40 marks each. Questions with a choice are counted once. Topics no longer in the textbook are placed in the nearest chapter. A few questions were placed by best judgement.",
+   "note_hi": "2023–2026 के CBSE कक्षा 12 राजनीति विज्ञान प्रश्नपत्रों (सेट 1) पर आधारित। प्रश्नपत्र के दो भाग हैं, प्रत्येक पाठ्यपुस्तक के 40 अंक। विकल्प वाले प्रश्न एक बार गिने गए हैं। जो विषय अब पुस्तक में नहीं हैं, वे निकटतम अध्याय में रखे गए हैं। कुछ प्रश्न सर्वोत्तम अनुमान से रखे गए हैं।",
+   "chapters": [
+    {
+     "number": 1,
+     "name": "Challenges of Nation Building",
+     "name_hi": "राष्ट्र-निर्माण की चुनौतियाँ",
+     "marks": {
+      "2023": 7,
+      "2024": 10,
+      "2025": 2,
+      "2026": 6
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 2,
+      "2025": 1,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Challenges after independence",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Challenges after independence and partition",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Events after independence",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Formation of Andhra state",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Goals of the national movement",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Path chosen by national leaders",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Princely states",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Princely states (cartoon)",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "name": "Era of One-Party Dominance",
+     "name_hi": "एक दल के प्रभुत्व का दौर",
+     "marks": {
+      "2023": 6,
+      "2024": 2,
+      "2025": 4,
+      "2026": 4
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 1,
+      "2025": 1,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Dominance of one party",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Dominance of the Congress party",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "One-party dominance",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Socialist and Communist parties",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "name": "Politics of Planned Development",
+     "name_hi": "नियोजित विकास की राजनीति",
+     "marks": {
+      "2023": 1,
+      "2024": 2,
+      "2025": 2,
+      "2026": 2
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 1,
+      "2025": 2,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Five Year Plans",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "NITI Aayog",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Planning Commission",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Planning in India",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Second Five Year Plan",
+       "years": [
+        2024
+       ]
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "name": "India's External Relations",
+     "name_hi": "भारत के विदेश संबंध",
+     "marks": {
+      "2023": 4,
+      "2024": 7,
+      "2025": 6,
+      "2026": 6
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 4,
+      "2025": 1,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "India's foreign policy",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "India-Israel relations",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Indo-US relations in the 1950s",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Lal Bahadur Shastri",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Nehru and foreign policy",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Nehru's foreign policy",
+       "years": [
+        2024
+       ]
+      }
+     ]
+    },
+    {
+     "number": 5,
+     "name": "Challenges to and Restoration of the Congress System",
+     "name_hi": "कांग्रेस प्रणाली : चुनौतियाँ और पुनर्स्थापना",
+     "marks": {
+      "2023": 4,
+      "2024": 1,
+      "2025": 8,
+      "2026": 8
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 1,
+      "2025": 4,
+      "2026": 4
+     },
+     "topics": [
+      {
+       "name": "Map: states and politics",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Challenges during Lal Bahadur Shastri's term",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Defections, Aaya Ram Gaya Ram",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Economic crisis before the fourth general elections",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Events of the Congress system",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Indira Gandhi and poverty",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Privy Purse",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Problems before the 1967 elections",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Split in the Congress in 1969",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 6,
+     "name": "The Crisis of Democratic Order",
+     "name_hi": "लोकतांत्रिक व्यवस्था का संकट",
+     "marks": {
+      "2023": 2,
+      "2024": 4,
+      "2025": 4
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 1,
+      "2025": 1
+     },
+     "topics": [
+      {
+       "name": "Janata Party government and the Shah Commission",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Jayaprakash Narayan and the Janata Party",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Map: Emergency and 1977 elections",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Railway strike of 1974",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 7,
+     "name": "Regional Aspirations",
+     "name_hi": "क्षेत्रीय आकांक्षाएँ",
+     "marks": {
+      "2023": 5,
+      "2024": 6,
+      "2025": 6,
+      "2026": 6
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 1,
+      "2025": 2,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Assam accord",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Movement against outsiders in Assam",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "North-East (passage)",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Regional aspirations",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Regional aspirations and diversity (passage)",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Regional aspirations and national integrity",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Regionalism and communalism",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "States of the North-East",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 8,
+     "name": "Recent Developments in Indian Politics",
+     "name_hi": "भारतीय राजनीति : नए बदलाव",
+     "marks": {
+      "2023": 11,
+      "2024": 8,
+      "2025": 8,
+      "2026": 8
+     },
+     "questions": {
+      "2023": 5,
+      "2024": 4,
+      "2025": 3,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Coalition governments",
+       "years": [
+        2024,
+        2026
+       ]
+      },
+      {
+       "name": "BJP-led alliance of 2019",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Central government after 1999",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Changes in Indian politics after 2014",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Coalition governments (cartoon)",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Developments in Indian politics and the Mandal Commission",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Economic reforms",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Events in chronological order",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "First coalition government",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Mandal Commission",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Map: Mandal Commission and politics",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Political parties in Lok Sabha",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Prime Ministers of India in order",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Regional parties in government",
+       "years": [
+        2023
        ]
       }
      ]
