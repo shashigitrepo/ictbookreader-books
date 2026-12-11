@@ -689,6 +689,150 @@
       ]
     },
     {
+      "id": "g10-artificial-intelligence-notes",
+      "gradeId": "g10",
+      "subjectId": "g10-artificial-intelligence",
+      "title": "Artificial Intelligence – Chapter Notes",
+      "order": 102,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g10-artificial-intelligence-notes-01",
+          "title": "Unit 1 – Revisiting AI Project Cycle & Ethical Frameworks for AI",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/artificial-intelligence/01-revisiting-ai-project-cycle-and-ethical-frameworks.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g10-artificial-intelligence-notes-02",
+          "title": "Unit 2 – Advanced Concepts of Modeling in AI",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/artificial-intelligence/02-advanced-concepts-of-modeling-in-ai.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g10-artificial-intelligence-notes-03",
+          "title": "Unit 3 – Evaluating Models",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/artificial-intelligence/03-evaluating-models.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g10-artificial-intelligence-notes-04",
+          "title": "Unit 4 – Statistical Data",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/artificial-intelligence/04-statistical-data.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g10-artificial-intelligence-notes-05",
+          "title": "Unit 5 – Computer Vision",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/artificial-intelligence/05-computer-vision.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g10-artificial-intelligence-notes-06",
+          "title": "Unit 6 – Natural Language Processing",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/artificial-intelligence/06-natural-language-processing.pdf"
+          },
+          "number": 6
+        }
+      ]
+    },
+    {
+      "id": "g10-artificial-intelligence-notes-hindi-medium",
+      "gradeId": "g10",
+      "subjectId": "g10-artificial-intelligence",
+      "title": "आर्टिफ़िशियल इंटेलिजेंस – अध्याय नोट्स",
+      "order": 103,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g10-artificial-intelligence-notes-hindi-medium-01",
+          "title": "इकाई 1 – AI प्रोजेक्ट चक्र और AI के लिए नैतिक फ़्रेमवर्क",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/artificial-intelligence/hindi-medium/01-revisiting-ai-project-cycle-and-ethical-frameworks.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g10-artificial-intelligence-notes-hindi-medium-02",
+          "title": "इकाई 2 – AI में मॉडलिंग की उन्नत अवधारणाएँ",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/artificial-intelligence/hindi-medium/02-advanced-concepts-of-modeling-in-ai.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g10-artificial-intelligence-notes-hindi-medium-03",
+          "title": "इकाई 3 – मॉडलों का मूल्यांकन",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/artificial-intelligence/hindi-medium/03-evaluating-models.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g10-artificial-intelligence-notes-hindi-medium-04",
+          "title": "इकाई 4 – सांख्यिकीय डेटा",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/artificial-intelligence/hindi-medium/04-statistical-data.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g10-artificial-intelligence-notes-hindi-medium-05",
+          "title": "इकाई 5 – कंप्यूटर विज़न",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/artificial-intelligence/hindi-medium/05-computer-vision.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g10-artificial-intelligence-notes-hindi-medium-06",
+          "title": "इकाई 6 – नेचुरल लैंग्वेज प्रोसेसिंग",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/artificial-intelligence/hindi-medium/06-natural-language-processing.pdf"
+          },
+          "number": 6
+        }
+      ]
+    },
+    {
       "id": "g10-mathematics-notes",
       "gradeId": "g10",
       "subjectId": "g10-mathematics",
@@ -5079,7 +5223,7 @@
       "gradeId": "g10",
       "subjectId": "g10-artificial-intelligence",
       "title": "Artificial Intelligence (417) – Textbook Solutions",
-      "order": 52,
+      "order": 54,
       "publisher": "Padhaku",
       "medium": "en",
       "type": "solutions",
