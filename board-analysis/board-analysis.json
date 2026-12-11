@@ -13657,6 +13657,1011 @@
      ]
     }
    ]
+  },
+  {
+   "id": "g12-geography-legy1",
+   "grade": 12,
+   "subject": "Geography – Fundamentals of Human Geography",
+   "subject_hi": "भूगोल – मानव भूगोल के मूल सिद्धांत",
+   "total_marks": 35,
+   "sections": [
+    {
+     "name": "Questions from this book (all sections)",
+     "name_hi": "इस पुस्तक के प्रश्न (सभी खंड)",
+     "questions": 0,
+     "marks": 35
+    }
+   ],
+   "years": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "note": "Based on 2023–2026 CBSE Class 12 Geography papers (set 1). The paper has two parts, one for each textbook, of 35 marks each. Questions with a choice are counted once. Many 2023 and 2024 questions were placed by best judgement, so treat those years as approximate.",
+   "note_hi": "2023–2026 के CBSE कक्षा 12 भूगोल प्रश्नपत्रों (सेट 1) पर आधारित। प्रश्नपत्र के दो भाग हैं, प्रत्येक पाठ्यपुस्तक के 35 अंक। विकल्प वाले प्रश्न एक बार गिने गए हैं। 2023 और 2024 के कई प्रश्न सर्वोत्तम अनुमान से रखे गए हैं, इसलिए उन वर्षों को अनुमानित मानें।",
+   "chapters": [
+    {
+     "number": 1,
+     "name": "Human Geography: Nature and Scope",
+     "name_hi": "मानव भूगोल: प्रकृति एवं विषय क्षेत्र",
+     "marks": {
+      "2025": 3,
+      "2026": 3
+     },
+     "questions": {
+      "2025": 1,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Human geography, man and nature",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Nature and human beings",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "name": "The World Population: Distribution, Density and Growth",
+     "name_hi": "विश्व जनसंख्या: वितरण, घनत्व और वृद्धि",
+     "marks": {
+      "2023": 3,
+      "2024": 3,
+      "2025": 6,
+      "2026": 3
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 3,
+      "2025": 2,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Demographic consequences of migration",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Demographic transition",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Factors affecting population distribution",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Immigration and emigration",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Most populous countries",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Population change",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Push factors of migration",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "World urban population",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "name": "Human Development",
+     "name_hi": "मानव विकास",
+     "marks": {
+      "2023": 5,
+      "2024": 4,
+      "2025": 3,
+      "2026": 5
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 2,
+      "2025": 3,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Human development",
+       "years": [
+        2023,
+        2024,
+        2025
+       ]
+      },
+      {
+       "name": "Approaches to development",
+       "years": [
+        2023,
+        2026
+       ]
+      },
+      {
+       "name": "Concept of development",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Human Development Index ranking",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Human development index scores",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Skill development and human development",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Sustainability and human development",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "name": "Primary Activities",
+     "name_hi": "प्राथमिक क्रियाएँ",
+     "marks": {
+      "2023": 6,
+      "2024": 8,
+      "2025": 2,
+      "2026": 6
+     },
+     "questions": {
+      "2023": 4,
+      "2024": 2,
+      "2025": 2,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Primary activities",
+       "years": [
+        2023,
+        2024,
+        2025
+       ]
+      },
+      {
+       "name": "Extensive commercial grain cultivation",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Extensive commercial grain farming (map source)",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Fodder crops and mixed farming",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Fruit and grain production",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Map: primary activities",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Mining",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Resources and agriculture",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Subsistence gathering",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 5,
+     "name": "Secondary Activities",
+     "name_hi": "द्वितीयक क्रियाएँ",
+     "marks": {
+      "2023": 12,
+      "2024": 2,
+      "2025": 6,
+      "2026": 5
+     },
+     "questions": {
+      "2023": 4,
+      "2024": 2,
+      "2025": 2,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Classification of industries",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Industrial pollution",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Industries",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Location of industries",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Manufacturing industries",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Raw materials and manufacturing",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Transport costs and industries",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 6,
+     "name": "Tertiary and Quaternary Activities",
+     "name_hi": "तृतीयक और चतुर्थ क्रियाकलाप",
+     "marks": {
+      "2023": 4,
+      "2024": 4,
+      "2025": 2,
+      "2026": 3
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 2,
+      "2025": 2,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Services",
+       "years": [
+        2023,
+        2025
+       ]
+      },
+      {
+       "name": "Services (source)",
+       "years": [
+        2023,
+        2024
+       ]
+      },
+      {
+       "name": "Medical tourism",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Quaternary activities",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Retail and wholesale trade",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Tertiary activities",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Types of workers",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 7,
+     "name": "Transport and Communication",
+     "name_hi": "परिवहन एवं संचार",
+     "marks": {
+      "2023": 5,
+      "2024": 13,
+      "2025": 9,
+      "2026": 9
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 3,
+      "2025": 3,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Map: world features",
+       "years": [
+        2023,
+        2024
+       ]
+      },
+      {
+       "name": "Airports of Asia",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Australian Trans-Continental Railway (map source)",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Diagram source on transport",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Map: transport, ports and canals",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Map: transport, ports, farming types",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Oil tanker ports",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Railways and roads",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Rhine waterways and transport",
+       "years": [
+        2024
+       ]
+      }
+     ]
+    },
+    {
+     "number": 8,
+     "name": "International Trade",
+     "name_hi": "अंतर्राष्ट्रीय व्यापार",
+     "marks": {
+      "2024": 1,
+      "2025": 4,
+      "2026": 1
+     },
+     "questions": {
+      "2024": 1,
+      "2025": 2,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "World Trade Organization",
+       "years": [
+        2024,
+        2026
+       ]
+      },
+      {
+       "name": "Free trade (source)",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Ports and trade",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g12-geography-legy2",
+   "grade": 12,
+   "subject": "Geography – India: People and Economy",
+   "subject_hi": "भूगोल – भारत: लोग और अर्थव्यवस्था",
+   "total_marks": 35,
+   "sections": [
+    {
+     "name": "Questions from this book (all sections)",
+     "name_hi": "इस पुस्तक के प्रश्न (सभी खंड)",
+     "questions": 0,
+     "marks": 35
+    }
+   ],
+   "years": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "note": "Based on 2023–2026 CBSE Class 12 Geography papers (set 1). The paper has two parts, one for each textbook, of 35 marks each. Questions with a choice are counted once. Many 2023 and 2024 questions were placed by best judgement, so treat those years as approximate.",
+   "note_hi": "2023–2026 के CBSE कक्षा 12 भूगोल प्रश्नपत्रों (सेट 1) पर आधारित। प्रश्नपत्र के दो भाग हैं, प्रत्येक पाठ्यपुस्तक के 35 अंक। विकल्प वाले प्रश्न एक बार गिने गए हैं। 2023 और 2024 के कई प्रश्न सर्वोत्तम अनुमान से रखे गए हैं, इसलिए उन वर्षों को अनुमानित मानें।",
+   "chapters": [
+    {
+     "number": 1,
+     "name": "Population: Distribution, Density, Growth and Composition",
+     "name_hi": "जनसंख्या: वितरण, घनत्व, वृद्धि और संघटन",
+     "marks": {
+      "2023": 11,
+      "2024": 4,
+      "2025": 5,
+      "2026": 6
+     },
+     "questions": {
+      "2023": 7,
+      "2024": 2,
+      "2025": 1,
+      "2026": 4
+     },
+     "topics": [
+      {
+       "name": "Language groups",
+       "years": [
+        2024,
+        2026
+       ]
+      },
+      {
+       "name": "Family planning",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Languages",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Map: population density",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Map: population density and minerals",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Phase II of population growth",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Phase III of population growth",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Phases of population growth",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Population growth rate by state",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Population table (source)",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Remittances",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Rural-urban migration",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Workforce composition",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "name": "Human Settlements",
+     "name_hi": "मानव बस्तियाँ",
+     "marks": {
+      "2023": 3,
+      "2024": 6,
+      "2025": 3,
+      "2026": 3
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 4,
+      "2025": 1,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Clustered settlements",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Mining towns",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Problems of slums",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Satellite towns",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Settlements",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Urban settlements and towns",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Urbanisation trends",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "name": "Land Resources and Agriculture",
+     "name_hi": "भू संसाधन तथा कृषि",
+     "marks": {
+      "2023": 10,
+      "2024": 6,
+      "2025": 5,
+      "2026": 7
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 2,
+      "2025": 3,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Map: India",
+       "years": [
+        2023,
+        2024
+       ]
+      },
+      {
+       "name": "Agricultural land use",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Agricultural regions",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Land degradation",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Land resources and agriculture",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Land use and agricultural problems",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Map: tea production",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Rainfed farming",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Wastelands",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "name": "Water Resources",
+     "name_hi": "जल-संसाधन",
+     "marks": {
+      "2024": 1,
+      "2025": 1,
+      "2026": 3
+     },
+     "questions": {
+      "2024": 1,
+      "2025": 1,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Namami Gange Programme",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Rajasthan canal",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Water pollution (source)",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 5,
+     "name": "Mineral and Energy Resources",
+     "name_hi": "खनिज तथा ऊर्जा संसाधन",
+     "marks": {
+      "2023": 5,
+      "2024": 5,
+      "2025": 4,
+      "2026": 7
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 1,
+      "2025": 2,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Non-conventional energy",
+       "years": [
+        2024,
+        2025
+       ]
+      },
+      {
+       "name": "Energy resources",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Gas Authority of India Limited",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Map: minerals and refinery",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Petroleum and iron ore",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 6,
+     "name": "Planning and Sustainable Development in Indian Context",
+     "name_hi": "भारत के संदर्भ में नियोजन और सततपोषणीय विकास",
+     "marks": {
+      "2024": 6,
+      "2025": 5
+     },
+     "questions": {
+      "2024": 2,
+      "2025": 1
+     },
+     "topics": [
+      {
+       "name": "Planning in India",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Target area planning",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Target area planning or regional planning",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 7,
+     "name": "Transport and Communication",
+     "name_hi": "परिवहन तथा संचार",
+     "marks": {
+      "2023": 5,
+      "2024": 2,
+      "2025": 5,
+      "2026": 3
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 2,
+      "2025": 1,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Golden Quadrilateral",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Indian Railways",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Largest government undertaking",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Map: seaport or airport",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "National Waterways",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Railway zones",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Transport",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 8,
+     "name": "International Trade",
+     "name_hi": "अंतर्राष्ट्रीय व्यापार",
+     "marks": {
+      "2023": 1,
+      "2024": 5,
+      "2025": 1,
+      "2026": 5
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 1,
+      "2025": 1,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Indian sea ports",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Ports",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Seaports and international trade",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Water transport and trade",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 9,
+     "name": "Geographical Perspective on Selected Issues and Problems",
+     "name_hi": "भौगोलिक परिप्रेक्ष्य में चयनित कुछ मुद्दे एवं समस्याएँ",
+     "marks": {
+      "2025": 6,
+      "2026": 1
+     },
+     "questions": {
+      "2025": 2,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "National Youth Policy",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Noise pollution",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Swachh Bharat Mission",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }
