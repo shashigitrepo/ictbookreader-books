@@ -10652,7 +10652,7 @@
     {
      "number": 1,
      "name": "Exception Handling in Python",
-     "name_hi": "",
+     "name_hi": "पायथन में अपवाद प्रबंधन",
      "marks": {
       "2024": 1,
       "2026": 1
@@ -10674,7 +10674,7 @@
     {
      "number": 2,
      "name": "File Handling in Python",
-     "name_hi": "",
+     "name_hi": "पायथन में फ़ाइल हैंडलिंग",
      "marks": {
       "2023": 14,
       "2024": 10,
@@ -10756,7 +10756,7 @@
     {
      "number": 3,
      "name": "Stack",
-     "name_hi": "",
+     "name_hi": "स्टैक",
      "marks": {
       "2023": 4,
       "2024": 3,
@@ -10790,7 +10790,7 @@
     {
      "number": 4,
      "name": "Queue",
-     "name_hi": "",
+     "name_hi": "क्यू",
      "marks": {},
      "questions": {},
      "topics": []
@@ -10798,7 +10798,7 @@
     {
      "number": 5,
      "name": "Sorting",
-     "name_hi": "",
+     "name_hi": "सॉर्टिंग",
      "marks": {},
      "questions": {},
      "topics": []
@@ -10806,7 +10806,7 @@
     {
      "number": 6,
      "name": "Searching",
-     "name_hi": "",
+     "name_hi": "सर्चिंग",
      "marks": {},
      "questions": {},
      "topics": []
@@ -10814,7 +10814,7 @@
     {
      "number": 7,
      "name": "Understanding Data",
-     "name_hi": "",
+     "name_hi": "डेटा को समझना",
      "marks": {},
      "questions": {},
      "topics": []
@@ -10822,7 +10822,7 @@
     {
      "number": 8,
      "name": "Database Concepts",
-     "name_hi": "",
+     "name_hi": "डेटाबेस अवधारणाएँ",
      "marks": {
       "2023": 3,
       "2025": 1,
@@ -10875,7 +10875,7 @@
     {
      "number": 9,
      "name": "Structured Query Language (SQL)",
-     "name_hi": "",
+     "name_hi": "संरचित क्वेरी भाषा (SQL)",
      "marks": {
       "2023": 17,
       "2024": 24,
@@ -11043,7 +11043,7 @@
     {
      "number": 10,
      "name": "Computer Networks",
-     "name_hi": "",
+     "name_hi": "कंप्यूटर नेटवर्क",
      "marks": {
       "2023": 7,
       "2024": 6,
@@ -11120,7 +11120,7 @@
     {
      "number": 11,
      "name": "Data Communication",
-     "name_hi": "",
+     "name_hi": "डेटा संचार",
      "marks": {
       "2023": 3,
       "2024": 4,
@@ -11168,7 +11168,7 @@
     {
      "number": 12,
      "name": "Security Aspects",
-     "name_hi": "",
+     "name_hi": "सुरक्षा संबंधी पहलू",
      "marks": {},
      "questions": {},
      "topics": []
@@ -11176,7 +11176,7 @@
     {
      "number": 13,
      "name": "Project Based Learning",
-     "name_hi": "",
+     "name_hi": "परियोजना आधारित अधिगम",
      "marks": {},
      "questions": {},
      "topics": []
@@ -11454,6 +11454,786 @@
        ]
       }
      ]
+    }
+   ]
+  },
+  {
+   "id": "g12-informatics-practices",
+   "grade": 12,
+   "subject": "Informatics Practices",
+   "subject_hi": "सूचना विज्ञान",
+   "total_marks": 70,
+   "sections": [
+    {
+     "name": "Section A – objective questions",
+     "name_hi": "खंड क – वस्तुनिष्ठ प्रश्न",
+     "questions": 21,
+     "marks": 21
+    },
+    {
+     "name": "Section B – 2-mark questions",
+     "name_hi": "खंड ख – 2 अंक के प्रश्न",
+     "questions": 7,
+     "marks": 14
+    },
+    {
+     "name": "Section C – 3-mark questions",
+     "name_hi": "खंड ग – 3 अंक के प्रश्न",
+     "questions": 4,
+     "marks": 12
+    },
+    {
+     "name": "Section D – 4-mark questions",
+     "name_hi": "खंड घ – 4 अंक के प्रश्न",
+     "questions": 2,
+     "marks": 8
+    },
+    {
+     "name": "Section E – 5-mark questions",
+     "name_hi": "खंड ङ – 5 अंक के प्रश्न",
+     "questions": 3,
+     "marks": 15
+    }
+   ],
+   "years": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "note": "Based on 2023–2026 CBSE Class 12 papers (set 1). Older papers had a slightly different layout. A few one-mark questions were placed by best judgement.",
+   "note_hi": "2023–2026 के CBSE कक्षा 12 प्रश्नपत्रों (सेट 1) पर आधारित। पुराने प्रश्नपत्रों का ढाँचा थोड़ा अलग था। कुछ एक अंक के प्रश्न सर्वोत्तम अनुमान से रखे गए हैं।",
+   "chapters": [
+    {
+     "number": 1,
+     "name": "Querying and SQL Functions",
+     "name_hi": "क्वेरी और SQL फ़ंक्शन",
+     "marks": {
+      "2023": 32,
+      "2024": 25,
+      "2025": 25,
+      "2026": 23
+     },
+     "questions": {
+      "2023": 13,
+      "2024": 12,
+      "2025": 12,
+      "2026": 10
+     },
+     "topics": [
+      {
+       "name": "SQL queries",
+       "years": [
+        2023,
+        2024,
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Aggregate functions",
+       "years": [
+        2023,
+        2024,
+        2025
+       ]
+      },
+      {
+       "name": "SQL command output",
+       "years": [
+        2023,
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "CREATE TABLE and DML",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Joins and SQL functions",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "SQL commands",
+       "years": [
+        2023,
+        2024
+       ]
+      },
+      {
+       "name": "SQL functions",
+       "years": [
+        2023,
+        2025
+       ]
+      },
+      {
+       "name": "String functions",
+       "years": [
+        2023,
+        2024
+       ]
+      },
+      {
+       "name": "COUNT and NULL values",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "DBMS",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "DML",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "INSTR function",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Matching SQL functions",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "RDBMS terms",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "ROUND function",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "SELECT clauses",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "SQL ORDER BY and GROUP BY",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "SQL basics",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "SQL commands on a table",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "SQL queries on a table",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "SQL query output",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "SQL string functions",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "UPDATE and ALTER TABLE",
+       "years": [
+        2024
+       ]
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "name": "Data Handling Using Pandas - I",
+     "name_hi": "पांडास द्वारा डेटा प्रबंधन – I",
+     "marks": {
+      "2023": 9,
+      "2024": 13,
+      "2025": 9,
+      "2026": 9
+     },
+     "questions": {
+      "2023": 6,
+      "2024": 7,
+      "2025": 6,
+      "2026": 6
+     },
+     "topics": [
+      {
+       "name": "Creating a Series",
+       "years": [
+        2023,
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Python code output",
+       "years": [
+        2023,
+        2024
+       ]
+      },
+      {
+       "name": "Series",
+       "years": [
+        2023,
+        2024
+       ]
+      },
+      {
+       "name": "Series from a dictionary",
+       "years": [
+        2024,
+        2026
+       ]
+      },
+      {
+       "name": "Adding Series",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Default index of a Series",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Finding errors in code",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "NumPy ndarray",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "One-dimensional data structure",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Pandas characteristics and Boolean indexing",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Series and DataFrame",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Series and DataFrame, slicing",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Series and data handling",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Series basics",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Series from NumPy array",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Series from scalar values",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Series slicing",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "name": "Data Handling Using Pandas - II",
+     "name_hi": "पांडास द्वारा डेटा प्रबंधन – II",
+     "marks": {
+      "2023": 8,
+      "2024": 10,
+      "2025": 10,
+      "2026": 12
+     },
+     "questions": {
+      "2023": 3,
+      "2024": 4,
+      "2025": 6,
+      "2026": 8
+     },
+     "topics": [
+      {
+       "name": "DataFrame operations",
+       "years": [
+        2023,
+        2024,
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "CSV files",
+       "years": [
+        2024,
+        2026
+       ]
+      },
+      {
+       "name": "Accessing rows with loc",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Adding rows to a DataFrame",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Changing a column label",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "DataFrame",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "DataFrame basics",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "DataFrame code",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "DataFrame data types",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "DataFrame from a dictionary of Series",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Deleting rows and columns",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Label indexing",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Pandas drop method",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Reading CSV files",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Selecting data from a DataFrame",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "name": "Plotting Data Using Matplotlib",
+     "name_hi": "मैटप्लॉटलिब से डेटा आलेखन",
+     "marks": {
+      "2023": 1,
+      "2024": 2,
+      "2025": 6,
+      "2026": 5
+     },
+     "questions": {
+      "2023": 1,
+      "2024": 1,
+      "2025": 3,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Choosing a chart type",
+       "years": [
+        2023,
+        2026
+       ]
+      },
+      {
+       "name": "Line chart",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Line plot",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Plotting basics",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Plotting data",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Saving a plot",
+       "years": [
+        2025
+       ]
+      }
+     ]
+    },
+    {
+     "number": 5,
+     "name": "Internet and Web",
+     "name_hi": "इंटरनेट और वेब",
+     "marks": {
+      "2023": 10,
+      "2024": 10,
+      "2025": 9,
+      "2026": 11
+     },
+     "questions": {
+      "2023": 5,
+      "2024": 4,
+      "2025": 4,
+      "2026": 6
+     },
+     "topics": [
+      {
+       "name": "Network design",
+       "years": [
+        2023,
+        2024,
+        2025
+       ]
+      },
+      {
+       "name": "Network topology",
+       "years": [
+        2023,
+        2024,
+        2026
+       ]
+      },
+      {
+       "name": "Static web page",
+       "years": [
+        2023,
+        2026
+       ]
+      },
+      {
+       "name": "Gateway",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Network design and case study",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Network devices and add-ons",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Static and dynamic web pages, router",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "URL",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "URL and star topology",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Video call protocol",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "VoIP",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Web and internet basics",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Web browsers",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Web server and web browser",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 6,
+     "name": "Societal Impacts",
+     "name_hi": "सामाजिक प्रभाव",
+     "marks": {
+      "2023": 10,
+      "2024": 10,
+      "2025": 11,
+      "2026": 10
+     },
+     "questions": {
+      "2023": 7,
+      "2024": 8,
+      "2025": 7,
+      "2026": 6
+     },
+     "topics": [
+      {
+       "name": "Cybercrime",
+       "years": [
+        2023,
+        2024,
+        2026
+       ]
+      },
+      {
+       "name": "Digital footprint",
+       "years": [
+        2023,
+        2024
+       ]
+      },
+      {
+       "name": "E-waste",
+       "years": [
+        2023,
+        2026
+       ]
+      },
+      {
+       "name": "Free and open source software",
+       "years": [
+        2024,
+        2026
+       ]
+      },
+      {
+       "name": "Intellectual property rights",
+       "years": [
+        2024,
+        2026
+       ]
+      },
+      {
+       "name": "Cookies and digital footprint",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Copyright and patents",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Cyber bullying",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Data privacy",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Data protection",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "E-waste impacts",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Hacking",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "IT Act",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Net etiquette",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Netiquette and cybercrime",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Open source software",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Phishing",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Phishing and cybercrime",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Plagiarism",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Screen time and health",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Software licence and piracy",
+       "years": [
+        2024
+       ]
+      }
+     ]
+    },
+    {
+     "number": 7,
+     "name": "Project Based Learning",
+     "name_hi": "परियोजना आधारित अधिगम",
+     "marks": {},
+     "questions": {},
+     "topics": []
     }
    ]
   }
