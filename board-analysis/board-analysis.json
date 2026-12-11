@@ -4561,28 +4561,28 @@
    "total_marks": 80,
    "sections": [
     {
-     "name": "3-mark short answers",
-     "name_hi": "3 अंक के लघु उत्तरीय प्रश्न",
+     "name": "Writing and unseen passage (Q1–4)",
+     "name_hi": "लेखन एवं अपठित अवबोधन (प्र. 1–4)",
      "questions": 4,
-     "marks": 12
+     "marks": 25
     },
     {
-     "name": "4-mark case-based questions",
-     "name_hi": "4 अंक के केस आधारित प्रश्न",
+     "name": "Grammar (Q5–11)",
+     "name_hi": "व्याकरण (प्र. 5–11)",
      "questions": 7,
-     "marks": 28
+     "marks": 25
     },
     {
-     "name": "5-mark long answers",
-     "name_hi": "5 अंक के दीर्घ उत्तरीय प्रश्न",
-     "questions": 6,
-     "marks": 30
+     "name": "Prescribed lessons (Q12–14)",
+     "name_hi": "पठित-अवबोधन (प्र. 12–14)",
+     "questions": 3,
+     "marks": 15
     },
     {
-     "name": "10.0-mark questions",
-     "name_hi": "10.0 अंक के प्रश्न",
-     "questions": 1,
-     "marks": 10
+     "name": "Question making, anvay, story order, meaning (Q15–18)",
+     "name_hi": "प्रश्ननिर्माण, अन्वय, घटनाक्रम, शब्दार्थ (प्र. 15–18)",
+     "questions": 4,
+     "marks": 15
     }
    ],
    "years": [
@@ -5298,34 +5298,28 @@
    "total_marks": 80,
    "sections": [
     {
-     "name": "4-mark case-based questions",
-     "name_hi": "4 अंक के केस आधारित प्रश्न",
-     "questions": 5,
-     "marks": 20
-    },
-    {
-     "name": "5-mark long answers",
-     "name_hi": "5 अंक के दीर्घ उत्तरीय प्रश्न",
-     "questions": 4,
-     "marks": 20
-    },
-    {
-     "name": "6-mark long answers",
-     "name_hi": "6 अंक के दीर्घ उत्तरीय प्रश्न",
-     "questions": 3,
-     "marks": 18
-    },
-    {
-     "name": "7.0-mark questions",
-     "name_hi": "7.0 अंक के प्रश्न",
+     "name": "Section A – unseen reading (Q1–2)",
+     "name_hi": "खंड क – अपठित बोध (प्र. 1–2)",
      "questions": 2,
      "marks": 14
     },
     {
-     "name": "8.0-mark questions",
-     "name_hi": "8.0 अंक के प्रश्न",
-     "questions": 1,
-     "marks": 8
+     "name": "Section B – grammar (Q3–6)",
+     "name_hi": "खंड ख – व्याकरण (प्र. 3–6)",
+     "questions": 4,
+     "marks": 16
+    },
+    {
+     "name": "Section C – textbook (Q7–11)",
+     "name_hi": "खंड ग – पाठ्यपुस्तक (प्र. 7–11)",
+     "questions": 5,
+     "marks": 30
+    },
+    {
+     "name": "Section D – creative writing (Q12–15)",
+     "name_hi": "खंड घ – रचनात्मक लेखन (प्र. 12–15)",
+     "questions": 4,
+     "marks": 20
     }
    ],
    "years": [
