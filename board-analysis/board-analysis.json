@@ -10601,6 +10601,861 @@
      ]
     }
    ]
+  },
+  {
+   "id": "g12-computer-science",
+   "grade": 12,
+   "subject": "Computer Science",
+   "subject_hi": "कंप्यूटर विज्ञान",
+   "total_marks": 70,
+   "sections": [
+    {
+     "name": "Section A – objective questions",
+     "name_hi": "खंड क – वस्तुनिष्ठ प्रश्न",
+     "questions": 21,
+     "marks": 21
+    },
+    {
+     "name": "Section B – 2-mark questions",
+     "name_hi": "खंड ख – 2 अंक के प्रश्न",
+     "questions": 7,
+     "marks": 14
+    },
+    {
+     "name": "Section C – 3-mark questions",
+     "name_hi": "खंड ग – 3 अंक के प्रश्न",
+     "questions": 3,
+     "marks": 9
+    },
+    {
+     "name": "Section D – 4-mark questions",
+     "name_hi": "खंड घ – 4 अंक के प्रश्न",
+     "questions": 4,
+     "marks": 16
+    },
+    {
+     "name": "Section E – 5-mark questions",
+     "name_hi": "खंड ङ – 5 अंक के प्रश्न",
+     "questions": 2,
+     "marks": 10
+    }
+   ],
+   "years": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "note": "Based on 2023–2026 CBSE Class 12 papers (set 1). Python programming revision, which every paper tests, is shown as its own row. Python–MySQL connectivity is counted under SQL. Older papers had a slightly different layout.",
+   "note_hi": "2023–2026 के CBSE कक्षा 12 प्रश्नपत्रों (सेट 1) पर आधारित। हर प्रश्नपत्र में आने वाला पायथन प्रोग्रामिंग पुनरावृत्ति अलग पंक्ति में दिखाया गया है। पायथन–MySQL कनेक्टिविटी SQL में गिनी गई है। पुराने प्रश्नपत्रों का ढाँचा थोड़ा अलग था।",
+   "chapters": [
+    {
+     "number": 1,
+     "name": "Exception Handling in Python",
+     "name_hi": "",
+     "marks": {
+      "2024": 1,
+      "2026": 1
+     },
+     "questions": {
+      "2024": 1,
+      "2026": 1
+     },
+     "topics": [
+      {
+       "name": "Exception handling",
+       "years": [
+        2024,
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "name": "File Handling in Python",
+     "name_hi": "",
+     "marks": {
+      "2023": 14,
+      "2024": 10,
+      "2025": 13,
+      "2026": 14
+     },
+     "questions": {
+      "2023": 5,
+      "2024": 4,
+      "2025": 5,
+      "2026": 6
+     },
+     "topics": [
+      {
+       "name": "Binary file processing",
+       "years": [
+        2023,
+        2024,
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Text file processing",
+       "years": [
+        2023,
+        2024,
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "CSV file processing",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "File modes",
+       "years": [
+        2023,
+        2026
+       ]
+      },
+      {
+       "name": "File seek",
+       "years": [
+        2023,
+        2024
+       ]
+      },
+      {
+       "name": "Binary file modes",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "CSV and file processing",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "CSV files",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "File handling",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "name": "Stack",
+     "name_hi": "",
+     "marks": {
+      "2023": 4,
+      "2024": 3,
+      "2025": 5,
+      "2026": 3
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 1,
+      "2025": 3,
+      "2026": 2
+     },
+     "topics": [
+      {
+       "name": "Stack operations",
+       "years": [
+        2023,
+        2024,
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Stack LIFO",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "name": "Queue",
+     "name_hi": "",
+     "marks": {},
+     "questions": {},
+     "topics": []
+    },
+    {
+     "number": 5,
+     "name": "Sorting",
+     "name_hi": "",
+     "marks": {},
+     "questions": {},
+     "topics": []
+    },
+    {
+     "number": 6,
+     "name": "Searching",
+     "name_hi": "",
+     "marks": {},
+     "questions": {},
+     "topics": []
+    },
+    {
+     "number": 7,
+     "name": "Understanding Data",
+     "name_hi": "",
+     "marks": {},
+     "questions": {},
+     "topics": []
+    },
+    {
+     "number": 8,
+     "name": "Database Concepts",
+     "name_hi": "",
+     "marks": {
+      "2023": 3,
+      "2025": 1,
+      "2026": 3
+     },
+     "questions": {
+      "2023": 2,
+      "2025": 1,
+      "2026": 3
+     },
+     "topics": [
+      {
+       "name": "Alternate key",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Candidate keys and primary key",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Cardinality",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Constraints",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Degree and cardinality",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Primary key constraint",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 9,
+     "name": "Structured Query Language (SQL)",
+     "name_hi": "",
+     "marks": {
+      "2023": 17,
+      "2024": 24,
+      "2025": 18,
+      "2026": 17
+     },
+     "questions": {
+      "2023": 7,
+      "2024": 9,
+      "2025": 8,
+      "2026": 7
+     },
+     "topics": [
+      {
+       "name": "Python and MySQL connectivity",
+       "years": [
+        2023,
+        2024,
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Aggregate functions",
+       "years": [
+        2024,
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "ALTER TABLE",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "ALTER TABLE and INSERT",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "CHAR and VARCHAR, DDL and DML",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "CREATE TABLE and ALTER TABLE",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Cartesian product and SQL queries",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Constraints and DDL",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "DDL commands",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "DISTINCT clause",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "DML commands",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Data types in MySQL",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Keys, ALTER TABLE and DROP TABLE",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "ORDER BY clause",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "SELECT with WHERE",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "SQL aggregate queries",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "SQL assertion and reason",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "SQL commands on a table",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "SQL join and ORDER BY queries",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "SQL queries",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "SQL queries on two tables",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "SQL queries with GROUP BY",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "SQL queries with GROUP BY and joins",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "SQL queries with joins and ORDER BY",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 10,
+     "name": "Computer Networks",
+     "name_hi": "",
+     "marks": {
+      "2023": 7,
+      "2024": 6,
+      "2025": 9,
+      "2026": 10
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 2,
+      "2025": 4,
+      "2026": 5
+     },
+     "topics": [
+      {
+       "name": "Network design",
+       "years": [
+        2023,
+        2024,
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Network devices",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "ARPANET",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Bus topology and protocols",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Email protocols",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Full forms and protocols",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Network connectors",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "URL and PPP",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "XML",
+       "years": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "number": 11,
+     "name": "Data Communication",
+     "name_hi": "",
+     "marks": {
+      "2023": 3,
+      "2024": 4,
+      "2025": 1
+     },
+     "questions": {
+      "2023": 2,
+      "2024": 3,
+      "2025": 1
+     },
+     "topics": [
+      {
+       "name": "Protocols",
+       "years": [
+        2024,
+        2025
+       ]
+      },
+      {
+       "name": "Bandwidth",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Switching and web hosting",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Transmission media",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Wired and wireless transmission",
+       "years": [
+        2023
+       ]
+      }
+     ]
+    },
+    {
+     "number": 12,
+     "name": "Security Aspects",
+     "name_hi": "",
+     "marks": {},
+     "questions": {},
+     "topics": []
+    },
+    {
+     "number": 13,
+     "name": "Project Based Learning",
+     "name_hi": "",
+     "marks": {},
+     "questions": {},
+     "topics": []
+    },
+    {
+     "number": 14,
+     "name": "Python programming revision (functions, strings, lists, dictionaries)",
+     "name_hi": "पायथन प्रोग्रामिंग पुनरावृत्ति (फ़ंक्शन, स्ट्रिंग, सूची, डिक्शनरी)",
+     "marks": {
+      "2023": 22,
+      "2024": 22,
+      "2025": 23,
+      "2026": 22
+     },
+     "questions": {
+      "2023": 16,
+      "2024": 15,
+      "2025": 18,
+      "2026": 15
+     },
+     "topics": [
+      {
+       "name": "Output of code",
+       "years": [
+        2023,
+        2024,
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Random module output",
+       "years": [
+        2023,
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Arithmetic expressions",
+       "years": [
+        2023,
+        2024
+       ]
+      },
+      {
+       "name": "Dictionaries",
+       "years": [
+        2023,
+        2026
+       ]
+      },
+      {
+       "name": "Dictionary operations",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Finding errors in a function",
+       "years": [
+        2025,
+        2026
+       ]
+      },
+      {
+       "name": "Finding errors in code",
+       "years": [
+        2023,
+        2024
+       ]
+      },
+      {
+       "name": "Identifiers",
+       "years": [
+        2023,
+        2025
+       ]
+      },
+      {
+       "name": "String methods",
+       "years": [
+        2024,
+        2026
+       ]
+      },
+      {
+       "name": "String partition",
+       "years": [
+        2023,
+        2026
+       ]
+      },
+      {
+       "name": "String slicing",
+       "years": [
+        2024,
+        2026
+       ]
+      },
+      {
+       "name": "Tuples",
+       "years": [
+        2023,
+        2026
+       ]
+      },
+      {
+       "name": "Data types",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Default and positional parameters",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Dictionaries and tuples",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Dictionary methods",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Errors and type conversion",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Expressions and operators",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Function scope",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Functions and return values",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Functions, default parameters",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Keywords",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "List and tuple output",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "List functions",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "List methods",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Lists and strings",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Logical expressions",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Logical operators",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Modules",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Operators",
+       "years": [
+        2023
+       ]
+      },
+      {
+       "name": "Python basics",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "Python statements for strings and lists",
+       "years": [
+        2026
+       ]
+      },
+      {
+       "name": "Random module",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "Return statement",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "String and tuple operations",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "String operators",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "String output",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "String split",
+       "years": [
+        2024
+       ]
+      },
+      {
+       "name": "True or false on Python",
+       "years": [
+        2025
+       ]
+      },
+      {
+       "name": "User defined functions",
+       "years": [
+        2024
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }
