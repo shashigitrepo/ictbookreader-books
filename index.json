@@ -1195,6 +1195,86 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/05-life-processes.pdf"
           },
           "number": 5
+        },
+        {
+          "id": "g10-science-notes-06",
+          "title": "Control and Coordination",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/06-control-and-coordination.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g10-science-notes-07",
+          "title": "How do Organisms Reproduce?",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/07-how-do-organisms-reproduce.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g10-science-notes-08",
+          "title": "Heredity",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/08-heredity.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g10-science-notes-09",
+          "title": "Light – Reflection and Refraction",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/09-light-reflection-and-refraction.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g10-science-notes-10",
+          "title": "The Human Eye and the Colourful World",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/10-the-human-eye-and-the-colourful-world.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g10-science-notes-11",
+          "title": "Electricity",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/11-electricity.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g10-science-notes-12",
+          "title": "Magnetic Effects of Electric Current",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/12-magnetic-effects-of-electric-current.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g10-science-notes-13",
+          "title": "Our Environment",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/13-our-environment.pdf"
+          },
+          "number": 13
         }
       ]
     },
@@ -1257,6 +1337,370 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/hindi-medium/05-life-processes.pdf"
           },
           "number": 5
+        },
+        {
+          "id": "g10-science-notes-hindi-medium-06",
+          "title": "नियंत्रण एवं समन्वय",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/hindi-medium/06-control-and-coordination.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g10-science-notes-hindi-medium-07",
+          "title": "जीव जनन कैसे करते हैं?",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/hindi-medium/07-how-do-organisms-reproduce.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g10-science-notes-hindi-medium-08",
+          "title": "आनुवंशिकता",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/hindi-medium/08-heredity.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g10-science-notes-hindi-medium-09",
+          "title": "प्रकाश – परावर्तन तथा अपवर्तन",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/hindi-medium/09-light-reflection-and-refraction.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g10-science-notes-hindi-medium-10",
+          "title": "मानव नेत्र तथा रंगबिरंगा संसार",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/hindi-medium/10-the-human-eye-and-the-colourful-world.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g10-science-notes-hindi-medium-11",
+          "title": "विद्युत",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/hindi-medium/11-electricity.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g10-science-notes-hindi-medium-12",
+          "title": "विद्युत धारा के चुंबकीय प्रभाव",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/hindi-medium/12-magnetic-effects-of-electric-current.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g10-science-notes-hindi-medium-13",
+          "title": "हमारा पर्यावरण",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/hindi-medium/13-our-environment.pdf"
+          },
+          "number": 13
+        }
+      ]
+    },
+    {
+      "id": "g10-social-science-notes",
+      "gradeId": "g10",
+      "subjectId": "g10-social-science",
+      "title": "Social Science – Chapter Notes",
+      "order": 100,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g10-social-science-notes-01",
+          "title": "The Rise of Nationalism in Europe",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/01-the-rise-of-nationalism-in-europe.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g10-social-science-notes-02",
+          "title": "Nationalism in India",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/02-nationalism-in-india.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g10-social-science-notes-03",
+          "title": "The Making of a Global World",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/03-the-making-of-a-global-world.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g10-social-science-notes-04",
+          "title": "The Age of Industrialisation",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/04-the-age-of-industrialisation.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g10-social-science-notes-05",
+          "title": "Print Culture and the Modern World",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/05-print-culture-and-the-modern-world.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g10-social-science-notes-06",
+          "title": "Resources and Development",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/06-resources-and-development.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g10-social-science-notes-07",
+          "title": "Forest and Wildlife Resources",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/07-forest-and-wildlife-resources.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g10-social-science-notes-08",
+          "title": "Water Resources",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/08-water-resources.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g10-social-science-notes-09",
+          "title": "Agriculture",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/09-agriculture.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g10-social-science-notes-10",
+          "title": "Minerals and Energy Resources",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/10-minerals-and-energy-resources.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g10-social-science-notes-11",
+          "title": "Manufacturing Industries",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/11-manufacturing-industries.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g10-social-science-notes-12",
+          "title": "Lifelines of National Economy",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/12-lifelines-of-national-economy.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g10-social-science-notes-13",
+          "title": "Power-sharing",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/13-power-sharing.pdf"
+          },
+          "number": 13
+        }
+      ]
+    },
+    {
+      "id": "g10-social-science-notes-hindi-medium",
+      "gradeId": "g10",
+      "subjectId": "g10-social-science",
+      "title": "सामाजिक विज्ञान – अध्यायवार नोट्स",
+      "order": 101,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g10-social-science-notes-hindi-medium-01",
+          "title": "यूरोप में राष्ट्रवाद का उदय",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/01-the-rise-of-nationalism-in-europe.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-02",
+          "title": "भारत में राष्ट्रवाद",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/02-nationalism-in-india.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-03",
+          "title": "भूमंडलीकृत विश्व का बनना",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/03-the-making-of-a-global-world.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-04",
+          "title": "औद्योगीकरण का युग",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/04-the-age-of-industrialisation.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-05",
+          "title": "मुद्रण संस्कृति और आधुनिक दुनिया",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/05-print-culture-and-the-modern-world.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-06",
+          "title": "संसाधन एवं विकास",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/06-resources-and-development.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-07",
+          "title": "वन और वन्य जीव संसाधन",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/07-forest-and-wildlife-resources.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-08",
+          "title": "जल संसाधन",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/08-water-resources.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-09",
+          "title": "कृषि",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/09-agriculture.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-10",
+          "title": "खनिज तथा ऊर्जा संसाधन",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/10-minerals-and-energy-resources.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-11",
+          "title": "विनिर्माण उद्योग",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/11-manufacturing-industries.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-12",
+          "title": "राष्ट्रीय अर्थव्यवस्था की जीवन रेखाएँ",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/12-lifelines-of-national-economy.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-13",
+          "title": "सत्ता की साझेदारी",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/13-power-sharing.pdf"
+          },
+          "number": 13
         }
       ]
     },
