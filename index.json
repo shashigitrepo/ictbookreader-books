@@ -1165,6 +1165,36 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/02-acids-bases-and-salts.pdf"
           },
           "number": 2
+        },
+        {
+          "id": "g10-science-notes-03",
+          "title": "Metals and Non-metals",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/03-metals-and-non-metals.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g10-science-notes-04",
+          "title": "Carbon and its Compounds",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/04-carbon-and-its-compounds.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g10-science-notes-05",
+          "title": "Life Processes",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/05-life-processes.pdf"
+          },
+          "number": 5
         }
       ]
     },
@@ -1197,6 +1227,36 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/hindi-medium/02-acids-bases-and-salts.pdf"
           },
           "number": 2
+        },
+        {
+          "id": "g10-science-notes-hindi-medium-03",
+          "title": "धातु एवं अधातु",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/hindi-medium/03-metals-and-non-metals.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g10-science-notes-hindi-medium-04",
+          "title": "कार्बन एवं उसके यौगिक",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/hindi-medium/04-carbon-and-its-compounds.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g10-science-notes-hindi-medium-05",
+          "title": "जैव प्रक्रम",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/hindi-medium/05-life-processes.pdf"
+          },
+          "number": 5
         }
       ]
     },
