@@ -833,6 +833,50 @@
       ]
     },
     {
+      "id": "g10-information-technology-notes",
+      "gradeId": "g10",
+      "subjectId": "g10-information-technology",
+      "title": "Information Technology (402) – Chapter Notes",
+      "order": 101,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g10-information-technology-notes-01",
+          "title": "Introduction to Styles",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/01-introduction-to-styles.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "g10-information-technology-notes-hindi-medium",
+      "gradeId": "g10",
+      "subjectId": "g10-information-technology",
+      "title": "सूचना प्रौद्योगिकी (402) – अध्याय नोट्स",
+      "order": 102,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g10-information-technology-notes-hindi-medium-01",
+          "title": "स्टाइल का परिचय",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/hindi-medium/01-introduction-to-styles.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
       "id": "g10-mathematics-notes",
       "gradeId": "g10",
       "subjectId": "g10-mathematics",
@@ -1559,6 +1603,86 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/13-power-sharing.pdf"
           },
           "number": 13
+        },
+        {
+          "id": "g10-social-science-notes-14",
+          "title": "Federalism",
+          "order": 14,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/14-federalism.pdf"
+          },
+          "number": 14
+        },
+        {
+          "id": "g10-social-science-notes-15",
+          "title": "Gender, Religion and Caste",
+          "order": 15,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/15-gender-religion-and-caste.pdf"
+          },
+          "number": 15
+        },
+        {
+          "id": "g10-social-science-notes-16",
+          "title": "Political Parties",
+          "order": 16,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/16-political-parties.pdf"
+          },
+          "number": 16
+        },
+        {
+          "id": "g10-social-science-notes-17",
+          "title": "Outcomes of Democracy",
+          "order": 17,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/17-outcomes-of-democracy.pdf"
+          },
+          "number": 17
+        },
+        {
+          "id": "g10-social-science-notes-18",
+          "title": "Development",
+          "order": 18,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/18-development.pdf"
+          },
+          "number": 18
+        },
+        {
+          "id": "g10-social-science-notes-19",
+          "title": "Sectors of the Indian Economy",
+          "order": 19,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/19-sectors-of-the-indian-economy.pdf"
+          },
+          "number": 19
+        },
+        {
+          "id": "g10-social-science-notes-20",
+          "title": "Money and Credit",
+          "order": 20,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/20-money-and-credit.pdf"
+          },
+          "number": 20
+        },
+        {
+          "id": "g10-social-science-notes-21",
+          "title": "Globalisation and the Indian Economy",
+          "order": 21,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/21-globalisation-and-the-indian-economy.pdf"
+          },
+          "number": 21
         }
       ]
     },
@@ -1701,6 +1825,86 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/13-power-sharing.pdf"
           },
           "number": 13
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-14",
+          "title": "संघवाद",
+          "order": 14,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/14-federalism.pdf"
+          },
+          "number": 14
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-15",
+          "title": "लिंग, धर्म और जाति",
+          "order": 15,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/15-gender-religion-and-caste.pdf"
+          },
+          "number": 15
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-16",
+          "title": "राजनीतिक दल",
+          "order": 16,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/16-political-parties.pdf"
+          },
+          "number": 16
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-17",
+          "title": "लोकतंत्र के परिणाम",
+          "order": 17,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/17-outcomes-of-democracy.pdf"
+          },
+          "number": 17
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-18",
+          "title": "विकास",
+          "order": 18,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/18-development.pdf"
+          },
+          "number": 18
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-19",
+          "title": "भारतीय अर्थव्यवस्था के क्षेत्रक",
+          "order": 19,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/19-sectors-of-the-indian-economy.pdf"
+          },
+          "number": 19
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-20",
+          "title": "मुद्रा और साख",
+          "order": 20,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/20-money-and-credit.pdf"
+          },
+          "number": 20
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-21",
+          "title": "वैश्वीकरण और भारतीय अर्थव्यवस्था",
+          "order": 21,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/21-globalisation-and-the-indian-economy.pdf"
+          },
+          "number": 21
         }
       ]
     },
@@ -6473,7 +6677,7 @@
       "gradeId": "g10",
       "subjectId": "g10-information-technology",
       "title": "Information Technology (402) – Textbook Solutions",
-      "order": 51,
+      "order": 53,
       "publisher": "Padhaku",
       "medium": "en",
       "type": "solutions",
