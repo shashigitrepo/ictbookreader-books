@@ -2,6 +2,20 @@
   "title": "सूचना प्रौद्योगिकी (402) – अध्याय नोट्स",
   "medium": "hi",
   "chapters": {
-    "01-introduction-to-styles.pdf": "स्टाइल का परिचय"
+    "01-introduction-to-styles.pdf": "स्टाइल का परिचय",
+    "02-working-with-images.pdf": "चित्रों के साथ कार्य",
+    "03-advanced-features-of-writer.pdf": "Writer की उन्नत सुविधाएँ",
+    "04-analyse-data-using-scenarios-and-goal-seek.pdf": "परिदृश्यों और Goal Seek से डेटा विश्लेषण",
+    "05-using-macros-in-spreadsheet.pdf": "स्प्रेडशीट में मैक्रो का उपयोग",
+    "06-linking-spreadsheet-data.pdf": "स्प्रेडशीट डेटा को जोड़ना",
+    "07-share-and-review-a-spreadsheet.pdf": "स्प्रेडशीट साझा करना और समीक्षा",
+    "08-introduction-to-database-management-system.pdf": "डेटाबेस प्रबंधन प्रणाली का परिचय",
+    "09-starting-with-libreoffice-base.pdf": "LibreOffice Base से शुरुआत",
+    "10-working-with-multiple-tables.pdf": "एकाधिक तालिकाओं के साथ कार्य",
+    "11-queries-in-base.pdf": "Base में क्वेरी",
+    "12-forms-and-reports.pdf": "फ़ॉर्म और रिपोर्ट",
+    "13-health-safety-and-security-at-workplace.pdf": "कार्यस्थल पर स्वास्थ्य, सुरक्षा और संरक्षा",
+    "14-workplace-quality-measures.pdf": "कार्यस्थल गुणवत्ता उपाय",
+    "15-prevent-accidents-and-emergencies.pdf": "दुर्घटनाओं और आपात स्थितियों की रोकथाम"
   }
 }
