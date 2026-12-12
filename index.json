@@ -851,6 +851,146 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/01-introduction-to-styles.pdf"
           },
           "number": 1
+        },
+        {
+          "id": "g10-information-technology-notes-02",
+          "title": "Working with Images",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/02-working-with-images.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g10-information-technology-notes-03",
+          "title": "Advanced Features of Writer",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/03-advanced-features-of-writer.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g10-information-technology-notes-04",
+          "title": "Analyse Data using Scenarios and Goal Seek",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/04-analyse-data-using-scenarios-and-goal-seek.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g10-information-technology-notes-05",
+          "title": "Using Macros in Spreadsheet",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/05-using-macros-in-spreadsheet.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g10-information-technology-notes-06",
+          "title": "Linking Spreadsheet Data",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/06-linking-spreadsheet-data.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g10-information-technology-notes-07",
+          "title": "Share and Review a Spreadsheet",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/07-share-and-review-a-spreadsheet.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g10-information-technology-notes-08",
+          "title": "Introduction to Database Management System",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/08-introduction-to-database-management-system.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g10-information-technology-notes-09",
+          "title": "Starting with LibreOffice Base",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/09-starting-with-libreoffice-base.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g10-information-technology-notes-10",
+          "title": "Working with Multiple Tables",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/10-working-with-multiple-tables.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g10-information-technology-notes-11",
+          "title": "Queries in Base",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/11-queries-in-base.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g10-information-technology-notes-12",
+          "title": "Forms and Reports",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/12-forms-and-reports.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g10-information-technology-notes-13",
+          "title": "Health, Safety and Security at Workplace",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/13-health-safety-and-security-at-workplace.pdf"
+          },
+          "number": 13
+        },
+        {
+          "id": "g10-information-technology-notes-14",
+          "title": "Workplace Quality Measures",
+          "order": 14,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/14-workplace-quality-measures.pdf"
+          },
+          "number": 14
+        },
+        {
+          "id": "g10-information-technology-notes-15",
+          "title": "Prevent Accidents and Emergencies",
+          "order": 15,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/15-prevent-accidents-and-emergencies.pdf"
+          },
+          "number": 15
         }
       ]
     },
@@ -873,6 +1013,146 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/hindi-medium/01-introduction-to-styles.pdf"
           },
           "number": 1
+        },
+        {
+          "id": "g10-information-technology-notes-hindi-medium-02",
+          "title": "चित्रों के साथ कार्य",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/hindi-medium/02-working-with-images.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g10-information-technology-notes-hindi-medium-03",
+          "title": "Writer की उन्नत सुविधाएँ",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/hindi-medium/03-advanced-features-of-writer.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g10-information-technology-notes-hindi-medium-04",
+          "title": "परिदृश्यों और Goal Seek से डेटा विश्लेषण",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/hindi-medium/04-analyse-data-using-scenarios-and-goal-seek.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g10-information-technology-notes-hindi-medium-05",
+          "title": "स्प्रेडशीट में मैक्रो का उपयोग",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/hindi-medium/05-using-macros-in-spreadsheet.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g10-information-technology-notes-hindi-medium-06",
+          "title": "स्प्रेडशीट डेटा को जोड़ना",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/hindi-medium/06-linking-spreadsheet-data.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g10-information-technology-notes-hindi-medium-07",
+          "title": "स्प्रेडशीट साझा करना और समीक्षा",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/hindi-medium/07-share-and-review-a-spreadsheet.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g10-information-technology-notes-hindi-medium-08",
+          "title": "डेटाबेस प्रबंधन प्रणाली का परिचय",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/hindi-medium/08-introduction-to-database-management-system.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g10-information-technology-notes-hindi-medium-09",
+          "title": "LibreOffice Base से शुरुआत",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/hindi-medium/09-starting-with-libreoffice-base.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g10-information-technology-notes-hindi-medium-10",
+          "title": "एकाधिक तालिकाओं के साथ कार्य",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/hindi-medium/10-working-with-multiple-tables.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g10-information-technology-notes-hindi-medium-11",
+          "title": "Base में क्वेरी",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/hindi-medium/11-queries-in-base.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g10-information-technology-notes-hindi-medium-12",
+          "title": "फ़ॉर्म और रिपोर्ट",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/hindi-medium/12-forms-and-reports.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g10-information-technology-notes-hindi-medium-13",
+          "title": "कार्यस्थल पर स्वास्थ्य, सुरक्षा और संरक्षा",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/hindi-medium/13-health-safety-and-security-at-workplace.pdf"
+          },
+          "number": 13
+        },
+        {
+          "id": "g10-information-technology-notes-hindi-medium-14",
+          "title": "कार्यस्थल गुणवत्ता उपाय",
+          "order": 14,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/hindi-medium/14-workplace-quality-measures.pdf"
+          },
+          "number": 14
+        },
+        {
+          "id": "g10-information-technology-notes-hindi-medium-15",
+          "title": "दुर्घटनाओं और आपात स्थितियों की रोकथाम",
+          "order": 15,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/hindi-medium/15-prevent-accidents-and-emergencies.pdf"
+          },
+          "number": 15
         }
       ]
     },
