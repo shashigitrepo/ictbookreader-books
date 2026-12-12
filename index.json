@@ -1155,6 +1155,16 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/01-chemical-reactions-and-equations.pdf"
           },
           "number": 1
+        },
+        {
+          "id": "g10-science-notes-02",
+          "title": "Acids, Bases and Salts",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/02-acids-bases-and-salts.pdf"
+          },
+          "number": 2
         }
       ]
     },
@@ -1177,6 +1187,16 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/hindi-medium/01-chemical-reactions-and-equations.pdf"
           },
           "number": 1
+        },
+        {
+          "id": "g10-science-notes-hindi-medium-02",
+          "title": "अम्ल, क्षारक एवं लवण",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/hindi-medium/02-acids-bases-and-salts.pdf"
+          },
+          "number": 2
         }
       ]
     },
@@ -8279,6 +8299,16 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/02-inverse-trigonometric-functions.pdf"
           },
           "number": 2
+        },
+        {
+          "id": "g12-mathematics-solutions-03",
+          "title": "Matrices",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/03-matrices.pdf"
+          },
+          "number": 3
         }
       ]
     },
@@ -8311,6 +8341,16 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/hindi-medium/02-inverse-trigonometric-functions.pdf"
           },
           "number": 2
+        },
+        {
+          "id": "g12-mathematics-solutions-hindi-medium-03",
+          "title": "आव्यूह",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/hindi-medium/03-matrices.pdf"
+          },
+          "number": 3
         }
       ]
     },
