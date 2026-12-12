@@ -663,6 +663,126 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/01-exploration-entering-the-world-of-secondary-science.pdf"
           },
           "number": 1
+        },
+        {
+          "id": "g9-science-notes-02",
+          "title": "Cell: The Building Block of Life",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/02-cell-the-building-block-of-life.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g9-science-notes-03",
+          "title": "Tissues in Action",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/03-tissues-in-action.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g9-science-notes-04",
+          "title": "Describing Motion Around Us",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/04-describing-motion-around-us.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g9-science-notes-05",
+          "title": "Exploring Mixtures and Their Separation",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/05-exploring-mixtures-and-their-separation.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g9-science-notes-06",
+          "title": "How Forces Affect Motion",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/06-how-forces-affect-motion.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g9-science-notes-07",
+          "title": "Work, Energy and Simple Machines",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/07-work-energy-and-simple-machines.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g9-science-notes-08",
+          "title": "Journey Inside the Atom",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/08-journey-inside-the-atom.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g9-science-notes-09",
+          "title": "Atomic Foundations of Matter",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/09-atomic-foundations-of-matter.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g9-science-notes-10",
+          "title": "Sound Waves: Characteristics and Applications",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/10-sound-waves-characteristics-and-applications.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g9-science-notes-11",
+          "title": "Reproduction: How Life Continues",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/11-reproduction-how-life-continues.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g9-science-notes-12",
+          "title": "Patterns in Life: Diversity and Classification",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/12-patterns-in-life-diversity-and-classification.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g9-science-notes-13",
+          "title": "Earth as a System: Energy, Matter and Life",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/13-earth-as-a-system-energy-matter-and-life.pdf"
+          },
+          "number": 13
         }
       ]
     },
@@ -685,6 +805,126 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/hindi-medium/01-exploration-entering-the-world-of-secondary-science.pdf"
           },
           "number": 1
+        },
+        {
+          "id": "g9-science-notes-hindi-medium-02",
+          "title": "कोशिका: जीवन की निर्माण इकाई",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/hindi-medium/02-cell-the-building-block-of-life.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g9-science-notes-hindi-medium-03",
+          "title": "क्रियाशील ऊतक",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/hindi-medium/03-tissues-in-action.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g9-science-notes-hindi-medium-04",
+          "title": "हमारे आसपास की गति का वर्णन",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/hindi-medium/04-describing-motion-around-us.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g9-science-notes-hindi-medium-05",
+          "title": "मिश्रणों की खोज और उनका पृथक्करण",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/hindi-medium/05-exploring-mixtures-and-their-separation.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g9-science-notes-hindi-medium-06",
+          "title": "बल गति को कैसे प्रभावित करते हैं",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/hindi-medium/06-how-forces-affect-motion.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g9-science-notes-hindi-medium-07",
+          "title": "कार्य, ऊर्जा और सरल मशीनें",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/hindi-medium/07-work-energy-and-simple-machines.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g9-science-notes-hindi-medium-08",
+          "title": "परमाणु के भीतर की यात्रा",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/hindi-medium/08-journey-inside-the-atom.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g9-science-notes-hindi-medium-09",
+          "title": "पदार्थ की परमाणुक नींव",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/hindi-medium/09-atomic-foundations-of-matter.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g9-science-notes-hindi-medium-10",
+          "title": "ध्वनि तरंगें: विशेषताएँ और अनुप्रयोग",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/hindi-medium/10-sound-waves-characteristics-and-applications.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g9-science-notes-hindi-medium-11",
+          "title": "जनन: जीवन कैसे चलता रहता है",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/hindi-medium/11-reproduction-how-life-continues.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g9-science-notes-hindi-medium-12",
+          "title": "जीवन के पैटर्न: विविधता और वर्गीकरण",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/hindi-medium/12-patterns-in-life-diversity-and-classification.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g9-science-notes-hindi-medium-13",
+          "title": "एक तंत्र के रूप में पृथ्वी: ऊर्जा, पदार्थ और जीवन",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/hindi-medium/13-earth-as-a-system-energy-matter-and-life.pdf"
+          },
+          "number": 13
         }
       ]
     },
