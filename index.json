@@ -645,6 +645,534 @@
       ]
     },
     {
+      "id": "g9-english-notes",
+      "gradeId": "g9",
+      "subjectId": "g9-english",
+      "title": "English – Chapter Notes",
+      "order": 100,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g9-english-notes-01",
+          "title": "How I Taught My Grandmother to Read; Bharat Our Land",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/english/01-how-i-taught-my-grandmother-to-read.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g9-english-notes-02",
+          "title": "The Pot Maker; Gifts of Grace: Honouring Our Vocations",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/english/02-the-pot-maker.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g9-english-notes-03",
+          "title": "Winds of Change; Canvas of Soil",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/english/03-winds-of-change.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g9-english-notes-04",
+          "title": "Vitamin-M; I Cannot Remember My Mother",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/english/04-vitamin-m.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g9-english-notes-05",
+          "title": "The World of Limitless Possibilities; Nine Gold Medals",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/english/05-the-world-of-limitless-possibilities.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g9-english-notes-06",
+          "title": "Twin Melodies; A Friend Found in Music",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/english/06-twin-melodies.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g9-english-notes-07",
+          "title": "Carrier of Words; Words",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/english/07-carrier-of-words.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g9-english-notes-08",
+          "title": "Follow That Dream; Believe in Yourself",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/english/08-follow-that-dream.pdf"
+          },
+          "number": 8
+        }
+      ]
+    },
+    {
+      "id": "g9-hindi-notes",
+      "gradeId": "g9",
+      "subjectId": "g9-hindi",
+      "title": "हिंदी – अध्याय नोट्स",
+      "order": 100,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g9-hindi-notes-01",
+          "title": "दो बैलों की कथा",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/hindi/01-do-bailon-ki-katha.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g9-hindi-notes-02",
+          "title": "क्या लिखूँ?",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/hindi/02-kya-likhun.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g9-hindi-notes-03",
+          "title": "संवादहीन",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/hindi/03-samvadheen.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g9-hindi-notes-04",
+          "title": "ऐसी भी बातें होती हैं",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/hindi/04-aisi-bhi-baaten-hoti-hain.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g9-hindi-notes-05",
+          "title": "आखिरी चट्टान तक",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/hindi/05-aakhiri-chattan-tak.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g9-hindi-notes-06",
+          "title": "रीढ़ की हड्डी",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/hindi/06-reedh-ki-haddi.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g9-hindi-notes-07",
+          "title": "मैं और मेरा देश",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/hindi/07-main-aur-mera-desh.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g9-hindi-notes-08",
+          "title": "पद (रैदास)",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/hindi/08-pad-raidas.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g9-hindi-notes-09",
+          "title": "राम-लक्ष्मण-परशुराम संवाद",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/hindi/09-ram-lakshman-parshuram-samvad.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g9-hindi-notes-10",
+          "title": "भारति, जय, विजयकरे!",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/hindi/10-bharati-jay-vijayakare.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g9-hindi-notes-11",
+          "title": "झाँसी की रानी",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/hindi/11-jhansi-ki-rani.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g9-hindi-notes-12",
+          "title": "घर की याद",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/hindi/12-ghar-ki-yaad.pdf"
+          },
+          "number": 12
+        }
+      ]
+    },
+    {
+      "id": "g9-mathematics-notes",
+      "gradeId": "g9",
+      "subjectId": "g9-mathematics",
+      "title": "Mathematics – Chapter Notes",
+      "order": 100,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g9-mathematics-notes-01",
+          "title": "Orienting Yourself: The Use of Coordinates",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/mathematics/01-orienting-yourself-the-use-of-coordinates.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g9-mathematics-notes-02",
+          "title": "Introduction to Linear Polynomials",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/mathematics/02-introduction-to-linear-polynomials.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g9-mathematics-notes-03",
+          "title": "The World of Numbers",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/mathematics/03-the-world-of-numbers.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g9-mathematics-notes-04",
+          "title": "Exploring Algebraic Identities",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/mathematics/04-exploring-algebraic-identities.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g9-mathematics-notes-05",
+          "title": "I'm Up and Down, and Round and Round (Circles)",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/mathematics/05-i-m-up-and-down-and-round-and-round.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g9-mathematics-notes-06",
+          "title": "Measuring Space: Perimeter and Area",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/mathematics/06-measuring-space-perimeter-and-area.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g9-mathematics-notes-07",
+          "title": "The Mathematics of Maybe: Introduction to Probability",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/mathematics/07-the-mathematics-of-maybe-introduction-to-probability.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g9-mathematics-notes-08",
+          "title": "Predicting What Comes Next: Sequences and Progressions",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/mathematics/08-predicting-what-comes-next-exploring-sequences-and-progressi.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g9-mathematics-notes-09",
+          "title": "Propositions and their Converses",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/mathematics/09-propositions-and-their-converses.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g9-mathematics-notes-10",
+          "title": "How Quantities Combine: Understanding Data",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/mathematics/10-how-quantities-combine-understanding-data.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g9-mathematics-notes-11",
+          "title": "The World of Algorithms",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/mathematics/11-the-world-of-algorithms.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g9-mathematics-notes-12",
+          "title": "Quadrilaterals",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/mathematics/12-quadrilaterals.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g9-mathematics-notes-13",
+          "title": "Two Variables, One Line",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/mathematics/13-two-variables-one-line.pdf"
+          },
+          "number": 13
+        },
+        {
+          "id": "g9-mathematics-notes-14",
+          "title": "Math of Space: Surface Area and Volume",
+          "order": 14,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/mathematics/14-math-of-space-surface-area-and-volume.pdf"
+          },
+          "number": 14
+        }
+      ]
+    },
+    {
+      "id": "g9-mathematics-notes-hindi-medium",
+      "gradeId": "g9",
+      "subjectId": "g9-mathematics",
+      "title": "गणित – अध्याय नोट्स",
+      "order": 101,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g9-mathematics-notes-hindi-medium-01",
+          "title": "स्वयं को दिशा देना: निर्देशांकों का उपयोग",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/mathematics/hindi-medium/01-orienting-yourself-the-use-of-coordinates.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g9-mathematics-notes-hindi-medium-02",
+          "title": "रैखिक बहुपदों का परिचय",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/mathematics/hindi-medium/02-introduction-to-linear-polynomials.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g9-mathematics-notes-hindi-medium-03",
+          "title": "संख्याओं की दुनिया",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/mathematics/hindi-medium/03-the-world-of-numbers.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g9-mathematics-notes-hindi-medium-04",
+          "title": "बीजीय सर्वसमिकाओं की खोज",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/mathematics/hindi-medium/04-exploring-algebraic-identities.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g9-mathematics-notes-hindi-medium-05",
+          "title": "मैं ऊपर-नीचे और गोल-गोल हूँ (वृत्त)",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/mathematics/hindi-medium/05-i-m-up-and-down-and-round-and-round.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g9-mathematics-notes-hindi-medium-06",
+          "title": "स्थान की माप: परिमाप और क्षेत्रफल",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/mathematics/hindi-medium/06-measuring-space-perimeter-and-area.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g9-mathematics-notes-hindi-medium-07",
+          "title": "शायद का गणित: प्रायिकता का परिचय",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/mathematics/hindi-medium/07-the-mathematics-of-maybe-introduction-to-probability.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g9-mathematics-notes-hindi-medium-08",
+          "title": "आगे क्या आएगा का अनुमान: अनुक्रम और श्रेणियाँ",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/mathematics/hindi-medium/08-predicting-what-comes-next-exploring-sequences-and-progressi.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g9-mathematics-notes-hindi-medium-09",
+          "title": "कथन और उनके विलोम",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/mathematics/hindi-medium/09-propositions-and-their-converses.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g9-mathematics-notes-hindi-medium-10",
+          "title": "राशियाँ कैसे मिलती हैं: आँकड़ों को समझना",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/mathematics/hindi-medium/10-how-quantities-combine-understanding-data.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g9-mathematics-notes-hindi-medium-11",
+          "title": "एल्गोरिदम की दुनिया",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/mathematics/hindi-medium/11-the-world-of-algorithms.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g9-mathematics-notes-hindi-medium-12",
+          "title": "चतुर्भुज",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/mathematics/hindi-medium/12-quadrilaterals.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g9-mathematics-notes-hindi-medium-13",
+          "title": "दो चर, एक रेखा",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/mathematics/hindi-medium/13-two-variables-one-line.pdf"
+          },
+          "number": 13
+        },
+        {
+          "id": "g9-mathematics-notes-hindi-medium-14",
+          "title": "अंतरिक्ष का गणित: पृष्ठीय क्षेत्रफल और आयतन",
+          "order": 14,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/mathematics/hindi-medium/14-math-of-space-surface-area-and-volume.pdf"
+          },
+          "number": 14
+        }
+      ]
+    },
+    {
       "id": "g9-science-notes",
       "gradeId": "g9",
       "subjectId": "g9-science",
@@ -663,6 +1191,126 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/01-exploration-entering-the-world-of-secondary-science.pdf"
           },
           "number": 1
+        },
+        {
+          "id": "g9-science-notes-02",
+          "title": "Cell: The Building Block of Life",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/02-cell-the-building-block-of-life.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g9-science-notes-03",
+          "title": "Tissues in Action",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/03-tissues-in-action.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g9-science-notes-04",
+          "title": "Describing Motion Around Us",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/04-describing-motion-around-us.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g9-science-notes-05",
+          "title": "Exploring Mixtures and Their Separation",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/05-exploring-mixtures-and-their-separation.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g9-science-notes-06",
+          "title": "How Forces Affect Motion",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/06-how-forces-affect-motion.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g9-science-notes-07",
+          "title": "Work, Energy and Simple Machines",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/07-work-energy-and-simple-machines.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g9-science-notes-08",
+          "title": "Journey Inside the Atom",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/08-journey-inside-the-atom.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g9-science-notes-09",
+          "title": "Atomic Foundations of Matter",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/09-atomic-foundations-of-matter.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g9-science-notes-10",
+          "title": "Sound Waves: Characteristics and Applications",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/10-sound-waves-characteristics-and-applications.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g9-science-notes-11",
+          "title": "Reproduction: How Life Continues",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/11-reproduction-how-life-continues.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g9-science-notes-12",
+          "title": "Patterns in Life: Diversity and Classification",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/12-patterns-in-life-diversity-and-classification.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g9-science-notes-13",
+          "title": "Earth as a System: Energy, Matter and Life",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/13-earth-as-a-system-energy-matter-and-life.pdf"
+          },
+          "number": 13
         }
       ]
     },
@@ -685,6 +1333,918 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/hindi-medium/01-exploration-entering-the-world-of-secondary-science.pdf"
           },
           "number": 1
+        },
+        {
+          "id": "g9-science-notes-hindi-medium-02",
+          "title": "कोशिका: जीवन की निर्माण इकाई",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/hindi-medium/02-cell-the-building-block-of-life.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g9-science-notes-hindi-medium-03",
+          "title": "क्रियाशील ऊतक",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/hindi-medium/03-tissues-in-action.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g9-science-notes-hindi-medium-04",
+          "title": "हमारे आसपास की गति का वर्णन",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/hindi-medium/04-describing-motion-around-us.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g9-science-notes-hindi-medium-05",
+          "title": "मिश्रणों की खोज और उनका पृथक्करण",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/hindi-medium/05-exploring-mixtures-and-their-separation.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g9-science-notes-hindi-medium-06",
+          "title": "बल गति को कैसे प्रभावित करते हैं",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/hindi-medium/06-how-forces-affect-motion.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g9-science-notes-hindi-medium-07",
+          "title": "कार्य, ऊर्जा और सरल मशीनें",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/hindi-medium/07-work-energy-and-simple-machines.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g9-science-notes-hindi-medium-08",
+          "title": "परमाणु के भीतर की यात्रा",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/hindi-medium/08-journey-inside-the-atom.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g9-science-notes-hindi-medium-09",
+          "title": "पदार्थ की परमाणुक नींव",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/hindi-medium/09-atomic-foundations-of-matter.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g9-science-notes-hindi-medium-10",
+          "title": "ध्वनि तरंगें: विशेषताएँ और अनुप्रयोग",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/hindi-medium/10-sound-waves-characteristics-and-applications.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g9-science-notes-hindi-medium-11",
+          "title": "जनन: जीवन कैसे चलता रहता है",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/hindi-medium/11-reproduction-how-life-continues.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g9-science-notes-hindi-medium-12",
+          "title": "जीवन के पैटर्न: विविधता और वर्गीकरण",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/hindi-medium/12-patterns-in-life-diversity-and-classification.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g9-science-notes-hindi-medium-13",
+          "title": "एक तंत्र के रूप में पृथ्वी: ऊर्जा, पदार्थ और जीवन",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/science/hindi-medium/13-earth-as-a-system-energy-matter-and-life.pdf"
+          },
+          "number": 13
+        }
+      ]
+    },
+    {
+      "id": "g9-social-science-notes",
+      "gradeId": "g9",
+      "subjectId": "g9-social-science",
+      "title": "Social Science – Chapter Notes",
+      "order": 100,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g9-social-science-notes-01",
+          "title": "Understanding Social Science",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/social-science/01-understanding-social-science.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g9-social-science-notes-02",
+          "title": "Shaping of the Earth's Surface",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/social-science/02-shaping-of-the-earth-s-surface.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g9-social-science-notes-03",
+          "title": "Atmosphere and Climate",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/social-science/03-atmosphere-and-climate.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g9-social-science-notes-04",
+          "title": "Early Humans and Beginning of Civilisation",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/social-science/04-early-humans-and-beginning-of-civilisation.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g9-social-science-notes-05",
+          "title": "State and Society up to 1000 CE",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/social-science/05-state-and-society-up-to-1000-ce.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g9-social-science-notes-06",
+          "title": "Democracy",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/social-science/06-democracy.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g9-social-science-notes-07",
+          "title": "Elections",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/social-science/07-elections.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g9-social-science-notes-08",
+          "title": "Building Blocks in Economics: The Problem of Choice",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/social-science/08-building-blocks-in-economics-the-problem-of-choice.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g9-social-science-notes-09",
+          "title": "The Price Puzzle: What Drives the Market",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/social-science/09-the-price-puzzle-what-drives-the-market.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g9-social-science-notes-10",
+          "title": "Oceans and Life",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/social-science/10-oceans-and-life.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g9-social-science-notes-11",
+          "title": "Life on Earth",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/social-science/11-life-on-earth.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g9-social-science-notes-12",
+          "title": "Resistance and Resilience (1000–1700 CE)",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/social-science/12-resistance-and-resilience-1000-1700-ce.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g9-social-science-notes-13",
+          "title": "Governance and Public Policy",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/social-science/13-governance-and-public-policy.pdf"
+          },
+          "number": 13
+        },
+        {
+          "id": "g9-social-science-notes-14",
+          "title": "Managing Your Personal Finances",
+          "order": 14,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/social-science/14-managing-your-personal-finances.pdf"
+          },
+          "number": 14
+        },
+        {
+          "id": "g9-social-science-notes-15",
+          "title": "From Ideas to Startups",
+          "order": 15,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/social-science/15-from-ideas-to-startups.pdf"
+          },
+          "number": 15
+        }
+      ]
+    },
+    {
+      "id": "g9-social-science-notes-hindi-medium",
+      "gradeId": "g9",
+      "subjectId": "g9-social-science",
+      "title": "सामाजिक विज्ञान – अध्याय नोट्स",
+      "order": 101,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g9-social-science-notes-hindi-medium-01",
+          "title": "सामाजिक विज्ञान को समझना",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/social-science/hindi-medium/01-understanding-social-science.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g9-social-science-notes-hindi-medium-02",
+          "title": "पृथ्वी की सतह को आकार देना",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/social-science/hindi-medium/02-shaping-of-the-earth-s-surface.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g9-social-science-notes-hindi-medium-03",
+          "title": "वायुमंडल और जलवायु",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/social-science/hindi-medium/03-atmosphere-and-climate.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g9-social-science-notes-hindi-medium-04",
+          "title": "आदिमानव और सभ्यता का आरंभ",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/social-science/hindi-medium/04-early-humans-and-beginning-of-civilisation.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g9-social-science-notes-hindi-medium-05",
+          "title": "1000 ई. तक राज्य और समाज",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/social-science/hindi-medium/05-state-and-society-up-to-1000-ce.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g9-social-science-notes-hindi-medium-06",
+          "title": "लोकतंत्र",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/social-science/hindi-medium/06-democracy.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g9-social-science-notes-hindi-medium-07",
+          "title": "चुनाव",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/social-science/hindi-medium/07-elections.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g9-social-science-notes-hindi-medium-08",
+          "title": "अर्थशास्त्र के आधार: चयन की समस्या",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/social-science/hindi-medium/08-building-blocks-in-economics-the-problem-of-choice.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g9-social-science-notes-hindi-medium-09",
+          "title": "कीमत की पहेली: बाज़ार को क्या चलाता है",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/social-science/hindi-medium/09-the-price-puzzle-what-drives-the-market.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g9-social-science-notes-hindi-medium-10",
+          "title": "महासागर और जीवन",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/social-science/hindi-medium/10-oceans-and-life.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g9-social-science-notes-hindi-medium-11",
+          "title": "पृथ्वी पर जीवन",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/social-science/hindi-medium/11-life-on-earth.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g9-social-science-notes-hindi-medium-12",
+          "title": "प्रतिरोध और सहनशीलता (1000–1700 ई.)",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/social-science/hindi-medium/12-resistance-and-resilience-1000-1700-ce.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g9-social-science-notes-hindi-medium-13",
+          "title": "शासन और लोक नीति",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/social-science/hindi-medium/13-governance-and-public-policy.pdf"
+          },
+          "number": 13
+        },
+        {
+          "id": "g9-social-science-notes-hindi-medium-14",
+          "title": "अपने व्यक्तिगत वित्त का प्रबंधन",
+          "order": 14,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/social-science/hindi-medium/14-managing-your-personal-finances.pdf"
+          },
+          "number": 14
+        },
+        {
+          "id": "g9-social-science-notes-hindi-medium-15",
+          "title": "विचारों से स्टार्टअप तक",
+          "order": 15,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/social-science/hindi-medium/15-from-ideas-to-startups.pdf"
+          },
+          "number": 15
+        }
+      ]
+    },
+    {
+      "id": "g10-artificial-intelligence-notes",
+      "gradeId": "g10",
+      "subjectId": "g10-artificial-intelligence",
+      "title": "Artificial Intelligence – Chapter Notes",
+      "order": 102,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g10-artificial-intelligence-notes-01",
+          "title": "Unit 1 – Revisiting AI Project Cycle & Ethical Frameworks for AI",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/artificial-intelligence/01-revisiting-ai-project-cycle-and-ethical-frameworks.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g10-artificial-intelligence-notes-02",
+          "title": "Unit 2 – Advanced Concepts of Modeling in AI",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/artificial-intelligence/02-advanced-concepts-of-modeling-in-ai.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g10-artificial-intelligence-notes-03",
+          "title": "Unit 3 – Evaluating Models",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/artificial-intelligence/03-evaluating-models.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g10-artificial-intelligence-notes-04",
+          "title": "Unit 4 – Statistical Data",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/artificial-intelligence/04-statistical-data.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g10-artificial-intelligence-notes-05",
+          "title": "Unit 5 – Computer Vision",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/artificial-intelligence/05-computer-vision.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g10-artificial-intelligence-notes-06",
+          "title": "Unit 6 – Natural Language Processing",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/artificial-intelligence/06-natural-language-processing.pdf"
+          },
+          "number": 6
+        }
+      ]
+    },
+    {
+      "id": "g10-artificial-intelligence-notes-hindi-medium",
+      "gradeId": "g10",
+      "subjectId": "g10-artificial-intelligence",
+      "title": "आर्टिफ़िशियल इंटेलिजेंस – अध्याय नोट्स",
+      "order": 103,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g10-artificial-intelligence-notes-hindi-medium-01",
+          "title": "इकाई 1 – AI प्रोजेक्ट चक्र और AI के लिए नैतिक फ़्रेमवर्क",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/artificial-intelligence/hindi-medium/01-revisiting-ai-project-cycle-and-ethical-frameworks.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g10-artificial-intelligence-notes-hindi-medium-02",
+          "title": "इकाई 2 – AI में मॉडलिंग की उन्नत अवधारणाएँ",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/artificial-intelligence/hindi-medium/02-advanced-concepts-of-modeling-in-ai.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g10-artificial-intelligence-notes-hindi-medium-03",
+          "title": "इकाई 3 – मॉडलों का मूल्यांकन",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/artificial-intelligence/hindi-medium/03-evaluating-models.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g10-artificial-intelligence-notes-hindi-medium-04",
+          "title": "इकाई 4 – सांख्यिकीय डेटा",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/artificial-intelligence/hindi-medium/04-statistical-data.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g10-artificial-intelligence-notes-hindi-medium-05",
+          "title": "इकाई 5 – कंप्यूटर विज़न",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/artificial-intelligence/hindi-medium/05-computer-vision.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g10-artificial-intelligence-notes-hindi-medium-06",
+          "title": "इकाई 6 – नेचुरल लैंग्वेज प्रोसेसिंग",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/artificial-intelligence/hindi-medium/06-natural-language-processing.pdf"
+          },
+          "number": 6
+        }
+      ]
+    },
+    {
+      "id": "g10-information-technology-notes",
+      "gradeId": "g10",
+      "subjectId": "g10-information-technology",
+      "title": "Information Technology (402) – Chapter Notes",
+      "order": 101,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g10-information-technology-notes-01",
+          "title": "Introduction to Styles",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/01-introduction-to-styles.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g10-information-technology-notes-02",
+          "title": "Working with Images",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/02-working-with-images.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g10-information-technology-notes-03",
+          "title": "Advanced Features of Writer",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/03-advanced-features-of-writer.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g10-information-technology-notes-04",
+          "title": "Analyse Data using Scenarios and Goal Seek",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/04-analyse-data-using-scenarios-and-goal-seek.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g10-information-technology-notes-05",
+          "title": "Using Macros in Spreadsheet",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/05-using-macros-in-spreadsheet.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g10-information-technology-notes-06",
+          "title": "Linking Spreadsheet Data",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/06-linking-spreadsheet-data.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g10-information-technology-notes-07",
+          "title": "Share and Review a Spreadsheet",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/07-share-and-review-a-spreadsheet.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g10-information-technology-notes-08",
+          "title": "Introduction to Database Management System",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/08-introduction-to-database-management-system.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g10-information-technology-notes-09",
+          "title": "Starting with LibreOffice Base",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/09-starting-with-libreoffice-base.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g10-information-technology-notes-10",
+          "title": "Working with Multiple Tables",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/10-working-with-multiple-tables.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g10-information-technology-notes-11",
+          "title": "Queries in Base",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/11-queries-in-base.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g10-information-technology-notes-12",
+          "title": "Forms and Reports",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/12-forms-and-reports.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g10-information-technology-notes-13",
+          "title": "Health, Safety and Security at Workplace",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/13-health-safety-and-security-at-workplace.pdf"
+          },
+          "number": 13
+        },
+        {
+          "id": "g10-information-technology-notes-14",
+          "title": "Workplace Quality Measures",
+          "order": 14,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/14-workplace-quality-measures.pdf"
+          },
+          "number": 14
+        },
+        {
+          "id": "g10-information-technology-notes-15",
+          "title": "Prevent Accidents and Emergencies",
+          "order": 15,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/15-prevent-accidents-and-emergencies.pdf"
+          },
+          "number": 15
+        }
+      ]
+    },
+    {
+      "id": "g10-information-technology-notes-hindi-medium",
+      "gradeId": "g10",
+      "subjectId": "g10-information-technology",
+      "title": "सूचना प्रौद्योगिकी (402) – अध्याय नोट्स",
+      "order": 102,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g10-information-technology-notes-hindi-medium-01",
+          "title": "स्टाइल का परिचय",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/hindi-medium/01-introduction-to-styles.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g10-information-technology-notes-hindi-medium-02",
+          "title": "चित्रों के साथ कार्य",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/hindi-medium/02-working-with-images.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g10-information-technology-notes-hindi-medium-03",
+          "title": "Writer की उन्नत सुविधाएँ",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/hindi-medium/03-advanced-features-of-writer.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g10-information-technology-notes-hindi-medium-04",
+          "title": "परिदृश्यों और Goal Seek से डेटा विश्लेषण",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/hindi-medium/04-analyse-data-using-scenarios-and-goal-seek.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g10-information-technology-notes-hindi-medium-05",
+          "title": "स्प्रेडशीट में मैक्रो का उपयोग",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/hindi-medium/05-using-macros-in-spreadsheet.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g10-information-technology-notes-hindi-medium-06",
+          "title": "स्प्रेडशीट डेटा को जोड़ना",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/hindi-medium/06-linking-spreadsheet-data.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g10-information-technology-notes-hindi-medium-07",
+          "title": "स्प्रेडशीट साझा करना और समीक्षा",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/hindi-medium/07-share-and-review-a-spreadsheet.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g10-information-technology-notes-hindi-medium-08",
+          "title": "डेटाबेस प्रबंधन प्रणाली का परिचय",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/hindi-medium/08-introduction-to-database-management-system.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g10-information-technology-notes-hindi-medium-09",
+          "title": "LibreOffice Base से शुरुआत",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/hindi-medium/09-starting-with-libreoffice-base.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g10-information-technology-notes-hindi-medium-10",
+          "title": "एकाधिक तालिकाओं के साथ कार्य",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/hindi-medium/10-working-with-multiple-tables.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g10-information-technology-notes-hindi-medium-11",
+          "title": "Base में क्वेरी",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/hindi-medium/11-queries-in-base.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g10-information-technology-notes-hindi-medium-12",
+          "title": "फ़ॉर्म और रिपोर्ट",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/hindi-medium/12-forms-and-reports.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g10-information-technology-notes-hindi-medium-13",
+          "title": "कार्यस्थल पर स्वास्थ्य, सुरक्षा और संरक्षा",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/hindi-medium/13-health-safety-and-security-at-workplace.pdf"
+          },
+          "number": 13
+        },
+        {
+          "id": "g10-information-technology-notes-hindi-medium-14",
+          "title": "कार्यस्थल गुणवत्ता उपाय",
+          "order": 14,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/hindi-medium/14-workplace-quality-measures.pdf"
+          },
+          "number": 14
+        },
+        {
+          "id": "g10-information-technology-notes-hindi-medium-15",
+          "title": "दुर्घटनाओं और आपात स्थितियों की रोकथाम",
+          "order": 15,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/information-technology/hindi-medium/15-prevent-accidents-and-emergencies.pdf"
+          },
+          "number": 15
         }
       ]
     },
@@ -1011,6 +2571,126 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/01-chemical-reactions-and-equations.pdf"
           },
           "number": 1
+        },
+        {
+          "id": "g10-science-notes-02",
+          "title": "Acids, Bases and Salts",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/02-acids-bases-and-salts.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g10-science-notes-03",
+          "title": "Metals and Non-metals",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/03-metals-and-non-metals.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g10-science-notes-04",
+          "title": "Carbon and its Compounds",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/04-carbon-and-its-compounds.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g10-science-notes-05",
+          "title": "Life Processes",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/05-life-processes.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g10-science-notes-06",
+          "title": "Control and Coordination",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/06-control-and-coordination.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g10-science-notes-07",
+          "title": "How do Organisms Reproduce?",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/07-how-do-organisms-reproduce.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g10-science-notes-08",
+          "title": "Heredity",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/08-heredity.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g10-science-notes-09",
+          "title": "Light – Reflection and Refraction",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/09-light-reflection-and-refraction.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g10-science-notes-10",
+          "title": "The Human Eye and the Colourful World",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/10-the-human-eye-and-the-colourful-world.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g10-science-notes-11",
+          "title": "Electricity",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/11-electricity.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g10-science-notes-12",
+          "title": "Magnetic Effects of Electric Current",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/12-magnetic-effects-of-electric-current.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g10-science-notes-13",
+          "title": "Our Environment",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/13-our-environment.pdf"
+          },
+          "number": 13
         }
       ]
     },
@@ -1033,6 +2713,570 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/hindi-medium/01-chemical-reactions-and-equations.pdf"
           },
           "number": 1
+        },
+        {
+          "id": "g10-science-notes-hindi-medium-02",
+          "title": "अम्ल, क्षारक एवं लवण",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/hindi-medium/02-acids-bases-and-salts.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g10-science-notes-hindi-medium-03",
+          "title": "धातु एवं अधातु",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/hindi-medium/03-metals-and-non-metals.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g10-science-notes-hindi-medium-04",
+          "title": "कार्बन एवं उसके यौगिक",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/hindi-medium/04-carbon-and-its-compounds.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g10-science-notes-hindi-medium-05",
+          "title": "जैव प्रक्रम",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/hindi-medium/05-life-processes.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g10-science-notes-hindi-medium-06",
+          "title": "नियंत्रण एवं समन्वय",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/hindi-medium/06-control-and-coordination.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g10-science-notes-hindi-medium-07",
+          "title": "जीव जनन कैसे करते हैं?",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/hindi-medium/07-how-do-organisms-reproduce.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g10-science-notes-hindi-medium-08",
+          "title": "आनुवंशिकता",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/hindi-medium/08-heredity.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g10-science-notes-hindi-medium-09",
+          "title": "प्रकाश – परावर्तन तथा अपवर्तन",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/hindi-medium/09-light-reflection-and-refraction.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g10-science-notes-hindi-medium-10",
+          "title": "मानव नेत्र तथा रंगबिरंगा संसार",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/hindi-medium/10-the-human-eye-and-the-colourful-world.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g10-science-notes-hindi-medium-11",
+          "title": "विद्युत",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/hindi-medium/11-electricity.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g10-science-notes-hindi-medium-12",
+          "title": "विद्युत धारा के चुंबकीय प्रभाव",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/hindi-medium/12-magnetic-effects-of-electric-current.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g10-science-notes-hindi-medium-13",
+          "title": "हमारा पर्यावरण",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/science/hindi-medium/13-our-environment.pdf"
+          },
+          "number": 13
+        }
+      ]
+    },
+    {
+      "id": "g10-social-science-notes",
+      "gradeId": "g10",
+      "subjectId": "g10-social-science",
+      "title": "Social Science – Chapter Notes",
+      "order": 100,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g10-social-science-notes-01",
+          "title": "The Rise of Nationalism in Europe",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/01-the-rise-of-nationalism-in-europe.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g10-social-science-notes-02",
+          "title": "Nationalism in India",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/02-nationalism-in-india.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g10-social-science-notes-03",
+          "title": "The Making of a Global World",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/03-the-making-of-a-global-world.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g10-social-science-notes-04",
+          "title": "The Age of Industrialisation",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/04-the-age-of-industrialisation.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g10-social-science-notes-05",
+          "title": "Print Culture and the Modern World",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/05-print-culture-and-the-modern-world.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g10-social-science-notes-06",
+          "title": "Resources and Development",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/06-resources-and-development.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g10-social-science-notes-07",
+          "title": "Forest and Wildlife Resources",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/07-forest-and-wildlife-resources.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g10-social-science-notes-08",
+          "title": "Water Resources",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/08-water-resources.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g10-social-science-notes-09",
+          "title": "Agriculture",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/09-agriculture.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g10-social-science-notes-10",
+          "title": "Minerals and Energy Resources",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/10-minerals-and-energy-resources.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g10-social-science-notes-11",
+          "title": "Manufacturing Industries",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/11-manufacturing-industries.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g10-social-science-notes-12",
+          "title": "Lifelines of National Economy",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/12-lifelines-of-national-economy.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g10-social-science-notes-13",
+          "title": "Power-sharing",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/13-power-sharing.pdf"
+          },
+          "number": 13
+        },
+        {
+          "id": "g10-social-science-notes-14",
+          "title": "Federalism",
+          "order": 14,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/14-federalism.pdf"
+          },
+          "number": 14
+        },
+        {
+          "id": "g10-social-science-notes-15",
+          "title": "Gender, Religion and Caste",
+          "order": 15,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/15-gender-religion-and-caste.pdf"
+          },
+          "number": 15
+        },
+        {
+          "id": "g10-social-science-notes-16",
+          "title": "Political Parties",
+          "order": 16,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/16-political-parties.pdf"
+          },
+          "number": 16
+        },
+        {
+          "id": "g10-social-science-notes-17",
+          "title": "Outcomes of Democracy",
+          "order": 17,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/17-outcomes-of-democracy.pdf"
+          },
+          "number": 17
+        },
+        {
+          "id": "g10-social-science-notes-18",
+          "title": "Development",
+          "order": 18,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/18-development.pdf"
+          },
+          "number": 18
+        },
+        {
+          "id": "g10-social-science-notes-19",
+          "title": "Sectors of the Indian Economy",
+          "order": 19,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/19-sectors-of-the-indian-economy.pdf"
+          },
+          "number": 19
+        },
+        {
+          "id": "g10-social-science-notes-20",
+          "title": "Money and Credit",
+          "order": 20,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/20-money-and-credit.pdf"
+          },
+          "number": 20
+        },
+        {
+          "id": "g10-social-science-notes-21",
+          "title": "Globalisation and the Indian Economy",
+          "order": 21,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/21-globalisation-and-the-indian-economy.pdf"
+          },
+          "number": 21
+        }
+      ]
+    },
+    {
+      "id": "g10-social-science-notes-hindi-medium",
+      "gradeId": "g10",
+      "subjectId": "g10-social-science",
+      "title": "सामाजिक विज्ञान – अध्यायवार नोट्स",
+      "order": 101,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g10-social-science-notes-hindi-medium-01",
+          "title": "यूरोप में राष्ट्रवाद का उदय",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/01-the-rise-of-nationalism-in-europe.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-02",
+          "title": "भारत में राष्ट्रवाद",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/02-nationalism-in-india.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-03",
+          "title": "भूमंडलीकृत विश्व का बनना",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/03-the-making-of-a-global-world.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-04",
+          "title": "औद्योगीकरण का युग",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/04-the-age-of-industrialisation.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-05",
+          "title": "मुद्रण संस्कृति और आधुनिक दुनिया",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/05-print-culture-and-the-modern-world.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-06",
+          "title": "संसाधन एवं विकास",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/06-resources-and-development.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-07",
+          "title": "वन और वन्य जीव संसाधन",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/07-forest-and-wildlife-resources.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-08",
+          "title": "जल संसाधन",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/08-water-resources.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-09",
+          "title": "कृषि",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/09-agriculture.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-10",
+          "title": "खनिज तथा ऊर्जा संसाधन",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/10-minerals-and-energy-resources.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-11",
+          "title": "विनिर्माण उद्योग",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/11-manufacturing-industries.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-12",
+          "title": "राष्ट्रीय अर्थव्यवस्था की जीवन रेखाएँ",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/12-lifelines-of-national-economy.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-13",
+          "title": "सत्ता की साझेदारी",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/13-power-sharing.pdf"
+          },
+          "number": 13
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-14",
+          "title": "संघवाद",
+          "order": 14,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/14-federalism.pdf"
+          },
+          "number": 14
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-15",
+          "title": "लिंग, धर्म और जाति",
+          "order": 15,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/15-gender-religion-and-caste.pdf"
+          },
+          "number": 15
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-16",
+          "title": "राजनीतिक दल",
+          "order": 16,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/16-political-parties.pdf"
+          },
+          "number": 16
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-17",
+          "title": "लोकतंत्र के परिणाम",
+          "order": 17,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/17-outcomes-of-democracy.pdf"
+          },
+          "number": 17
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-18",
+          "title": "विकास",
+          "order": 18,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/18-development.pdf"
+          },
+          "number": 18
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-19",
+          "title": "भारतीय अर्थव्यवस्था के क्षेत्रक",
+          "order": 19,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/19-sectors-of-the-indian-economy.pdf"
+          },
+          "number": 19
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-20",
+          "title": "मुद्रा और साख",
+          "order": 20,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/20-money-and-credit.pdf"
+          },
+          "number": 20
+        },
+        {
+          "id": "g10-social-science-notes-hindi-medium-21",
+          "title": "वैश्वीकरण और भारतीय अर्थव्यवस्था",
+          "order": 21,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-10/social-science/hindi-medium/21-globalisation-and-the-indian-economy.pdf"
+          },
+          "number": 21
         }
       ]
     },
@@ -1119,6 +3363,50 @@
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-11/chemistry/hindi-medium/01-some-basic-concepts-of-chemistry.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "g11-mathematics-notes",
+      "gradeId": "g11",
+      "subjectId": "g11-mathematics",
+      "title": "Mathematics – Chapter Notes",
+      "order": 100,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g11-mathematics-notes-01",
+          "title": "Sets",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-11/mathematics/01-sets.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "g11-mathematics-notes-hindi-medium",
+      "gradeId": "g11",
+      "subjectId": "g11-mathematics",
+      "title": "गणित – अध्याय नोट्स",
+      "order": 101,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g11-mathematics-notes-hindi-medium-01",
+          "title": "समुच्चय",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-11/mathematics/hindi-medium/01-sets.pdf"
           },
           "number": 1
         }
@@ -1352,6 +3640,48 @@
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-11-chemistry-hindi/01-some-basic-concepts-of-chemistry.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "teacher-resources-chapter-worksheets-class-11-mathematics",
+      "gradeId": "teacher-resources",
+      "subjectId": "teacher-resources-chapter-worksheets",
+      "title": "Class 11 Mathematics – Worksheets",
+      "order": 11,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "chapters": [
+        {
+          "id": "teacher-resources-chapter-worksheets-class-11-mathematics-01",
+          "title": "Ch 1 Sets",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-11-mathematics/01-sets.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "teacher-resources-chapter-worksheets-class-11-mathematics-hindi",
+      "gradeId": "teacher-resources",
+      "subjectId": "teacher-resources-chapter-worksheets",
+      "title": "कक्षा 11 गणित – कार्यपत्रक",
+      "order": 12,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "chapters": [
+        {
+          "id": "teacher-resources-chapter-worksheets-class-11-mathematics-hindi-01",
+          "title": "अध्याय 1 समुच्चय",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-11-mathematics-hindi/01-sets.pdf"
           },
           "number": 1
         }
@@ -3513,6 +5843,148 @@
       ]
     },
     {
+      "id": "g8-sanskrit-solutions-deepakam",
+      "gradeId": "g8",
+      "subjectId": "g8-sanskrit",
+      "title": "दीपकम् (संस्कृत) – NCERT समाधान",
+      "order": 51,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g8-sanskrit-solutions-deepakam-01",
+          "title": "संगच्छध्वं संवदध्वम्",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/sanskrit/deepakam/01-sangachchhadhvam-samvadadhvam.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g8-sanskrit-solutions-deepakam-02",
+          "title": "अल्पानामपि वस्तूनां संहतिः कार्यसाधिका",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/sanskrit/deepakam/02-alpanamapi-vastunam-samhatih.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g8-sanskrit-solutions-deepakam-03",
+          "title": "सुभाषितरसं पीत्वा जीवनं सफलं कुरु",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/sanskrit/deepakam/03-subhashitarasam-pitva.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g8-sanskrit-solutions-deepakam-04",
+          "title": "प्रणम्यो देशभक्तोऽयं गोपबन्धुर्महामनाः",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/sanskrit/deepakam/04-pranamyo-deshabhaktoyam-gopabandhuh.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g8-sanskrit-solutions-deepakam-05",
+          "title": "गीता सुगीता कर्तव्या",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/sanskrit/deepakam/05-gita-sugita-kartavya.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g8-sanskrit-solutions-deepakam-06",
+          "title": "डिजिभारतम् – युगपरिवर्तनम्",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/sanskrit/deepakam/06-digibharatam-yugaparivartanam.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g8-sanskrit-solutions-deepakam-07",
+          "title": "मञ्जुलमञ्जूषा सुन्दरसुरभाषा",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/sanskrit/deepakam/07-manjulamanjusha-sundarasurabhasha.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g8-sanskrit-solutions-deepakam-08",
+          "title": "पश्यत कोणमैशान्यं भारतस्य मनोहरम्",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/sanskrit/deepakam/08-pashyata-konamaishanyam.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g8-sanskrit-solutions-deepakam-09",
+          "title": "कोऽरुक् ? कोऽरुक् ? कोऽरुक् ?",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/sanskrit/deepakam/09-korukkorukkoruk.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g8-sanskrit-solutions-deepakam-10",
+          "title": "सन्निमित्ते वरं त्यागः (क-भागः)",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/sanskrit/deepakam/10-sannimitte-varam-tyagah-ka.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g8-sanskrit-solutions-deepakam-11",
+          "title": "सन्निमित्ते वरं त्यागः (ख-भागः)",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/sanskrit/deepakam/11-sannimitte-varam-tyagah-kha.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g8-sanskrit-solutions-deepakam-12",
+          "title": "सम्यग्वर्णप्रयोगेण ब्रह्मलोके महीयते",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/sanskrit/deepakam/12-samyagvarnaprayogena.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g8-sanskrit-solutions-deepakam-13",
+          "title": "वर्णोच्चारण-शिक्षा १",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-8/sanskrit/deepakam/13-varnochcharana-shiksha-1.pdf"
+          },
+          "number": 13
+        }
+      ]
+    },
+    {
       "id": "g8-science-solutions",
       "gradeId": "g8",
       "subjectId": "g8-science",
@@ -4057,7 +6529,7 @@
       "gradeId": "g9",
       "subjectId": "g9-english",
       "title": "English – NCERT Solutions",
-      "order": 50,
+      "order": 51,
       "publisher": "Padhaku",
       "medium": "en",
       "type": "solutions",
@@ -4149,7 +6621,7 @@
       "gradeId": "g9",
       "subjectId": "g9-mathematics",
       "title": "Mathematics – NCERT Solutions",
-      "order": 50,
+      "order": 52,
       "publisher": "Padhaku",
       "medium": "en",
       "type": "solutions",
@@ -4301,7 +6773,7 @@
       "gradeId": "g9",
       "subjectId": "g9-mathematics",
       "title": "गणित – NCERT समाधान",
-      "order": 51,
+      "order": 53,
       "publisher": "Padhaku",
       "medium": "hi",
       "type": "solutions",
@@ -4851,7 +7323,7 @@
       "gradeId": "g10",
       "subjectId": "g10-artificial-intelligence",
       "title": "Artificial Intelligence (417) – Textbook Solutions",
-      "order": 52,
+      "order": 54,
       "publisher": "Padhaku",
       "medium": "en",
       "type": "solutions",
@@ -5577,7 +8049,7 @@
       "gradeId": "g10",
       "subjectId": "g10-information-technology",
       "title": "Information Technology (402) – Textbook Solutions",
-      "order": 51,
+      "order": 53,
       "publisher": "Padhaku",
       "medium": "en",
       "type": "solutions",
@@ -7343,6 +9815,50 @@
       ]
     },
     {
+      "id": "g11-mathematics-solutions",
+      "gradeId": "g11",
+      "subjectId": "g11-mathematics",
+      "title": "Mathematics – NCERT Solutions",
+      "order": 52,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g11-mathematics-solutions-01",
+          "title": "Sets",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-11/mathematics/01-sets.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "g11-mathematics-solutions-hindi-medium",
+      "gradeId": "g11",
+      "subjectId": "g11-mathematics",
+      "title": "गणित – NCERT समाधान",
+      "order": 53,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g11-mathematics-solutions-hindi-medium-01",
+          "title": "समुच्चय",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-11/mathematics/hindi-medium/01-sets.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
       "id": "g11-physics-solutions",
       "gradeId": "g11",
       "subjectId": "g11-physics",
@@ -7383,6 +9899,230 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-11/physics/hindi-medium/01-units-and-measurement.pdf"
           },
           "number": 1
+        }
+      ]
+    },
+    {
+      "id": "g12-chemistry-solutions",
+      "gradeId": "g12",
+      "subjectId": "g12-chemistry",
+      "title": "Chemistry – NCERT Solutions",
+      "order": 50,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g12-chemistry-solutions-01",
+          "title": "Solutions",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/01-solutions.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g12-chemistry-solutions-02",
+          "title": "Electrochemistry",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/02-electrochemistry.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g12-chemistry-solutions-03",
+          "title": "Chemical Kinetics",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/03-chemical-kinetics.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g12-chemistry-solutions-04",
+          "title": "The d- and f-Block Elements",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/04-the-d-and-f-block-elements.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g12-chemistry-solutions-05",
+          "title": "Coordination Compounds",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/05-coordination-compounds.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g12-chemistry-solutions-06",
+          "title": "Haloalkanes and Haloarenes",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/06-haloalkanes-and-haloarenes.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g12-chemistry-solutions-07",
+          "title": "Alcohols, Phenols and Ethers",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/07-alcohols-phenols-and-ethers.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g12-chemistry-solutions-08",
+          "title": "Aldehydes, Ketones and Carboxylic Acids",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/08-aldehydes-ketones-and-carboxylic-acids.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g12-chemistry-solutions-09",
+          "title": "Amines",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/09-amines.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g12-chemistry-solutions-10",
+          "title": "Biomolecules",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/10-biomolecules.pdf"
+          },
+          "number": 10
+        }
+      ]
+    },
+    {
+      "id": "g12-chemistry-solutions-hindi-medium",
+      "gradeId": "g12",
+      "subjectId": "g12-chemistry",
+      "title": "रसायन विज्ञान – NCERT समाधान",
+      "order": 51,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g12-chemistry-solutions-hindi-medium-01",
+          "title": "विलयन",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/hindi-medium/01-solutions.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g12-chemistry-solutions-hindi-medium-02",
+          "title": "वैद्युत रसायन",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/hindi-medium/02-electrochemistry.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g12-chemistry-solutions-hindi-medium-03",
+          "title": "रासायनिक बलगतिकी",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/hindi-medium/03-chemical-kinetics.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g12-chemistry-solutions-hindi-medium-04",
+          "title": "d- एवं f-ब्लॉक के तत्व",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/hindi-medium/04-the-d-and-f-block-elements.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g12-chemistry-solutions-hindi-medium-05",
+          "title": "उपसहसंयोजन यौगिक",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/hindi-medium/05-coordination-compounds.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g12-chemistry-solutions-hindi-medium-06",
+          "title": "हैलोऐल्केन तथा हैलोऐरीन",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/hindi-medium/06-haloalkanes-and-haloarenes.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g12-chemistry-solutions-hindi-medium-07",
+          "title": "ऐल्कोहॉल, फ़ीनॉल एवं ईथर",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/hindi-medium/07-alcohols-phenols-and-ethers.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g12-chemistry-solutions-hindi-medium-08",
+          "title": "ऐल्डिहाइड, कीटोन एवं कार्बोक्सिलिक अम्ल",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/hindi-medium/08-aldehydes-ketones-and-carboxylic-acids.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g12-chemistry-solutions-hindi-medium-09",
+          "title": "ऐमीन",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/hindi-medium/09-amines.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g12-chemistry-solutions-hindi-medium-10",
+          "title": "जैव-अणु",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/chemistry/hindi-medium/10-biomolecules.pdf"
+          },
+          "number": 10
         }
       ]
     },
@@ -7611,6 +10351,394 @@
       ]
     },
     {
+      "id": "g12-mathematics-solutions",
+      "gradeId": "g12",
+      "subjectId": "g12-mathematics",
+      "title": "Mathematics – NCERT Solutions",
+      "order": 50,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g12-mathematics-solutions-01",
+          "title": "Relations and Functions",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/01-relations-and-functions.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g12-mathematics-solutions-02",
+          "title": "Inverse Trigonometric Functions",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/02-inverse-trigonometric-functions.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g12-mathematics-solutions-03",
+          "title": "Matrices",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/03-matrices.pdf"
+          },
+          "number": 3
+        }
+      ]
+    },
+    {
+      "id": "g12-mathematics-solutions-hindi-medium",
+      "gradeId": "g12",
+      "subjectId": "g12-mathematics",
+      "title": "गणित – NCERT समाधान",
+      "order": 51,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g12-mathematics-solutions-hindi-medium-01",
+          "title": "संबंध एवं फलन",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/hindi-medium/01-relations-and-functions.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g12-mathematics-solutions-hindi-medium-02",
+          "title": "प्रतिलोम त्रिकोणमितीय फलन",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/hindi-medium/02-inverse-trigonometric-functions.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g12-mathematics-solutions-hindi-medium-03",
+          "title": "आव्यूह",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/hindi-medium/03-matrices.pdf"
+          },
+          "number": 3
+        }
+      ]
+    },
+    {
+      "id": "g12-physics-solutions",
+      "gradeId": "g12",
+      "subjectId": "g12-physics",
+      "title": "Physics – NCERT Solutions",
+      "order": 50,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g12-physics-solutions-01",
+          "title": "Electric Charges and Fields",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/01-electric-charges-and-fields.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g12-physics-solutions-02",
+          "title": "Electrostatic Potential and Capacitance",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/02-electrostatic-potential-and-capacitance.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g12-physics-solutions-03",
+          "title": "Current Electricity",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/03-current-electricity.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g12-physics-solutions-04",
+          "title": "Moving Charges and Magnetism",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/04-moving-charges-and-magnetism.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g12-physics-solutions-05",
+          "title": "Magnetism and Matter",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/05-magnetism-and-matter.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g12-physics-solutions-06",
+          "title": "Electromagnetic Induction",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/06-electromagnetic-induction.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g12-physics-solutions-07",
+          "title": "Alternating Current",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/07-alternating-current.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g12-physics-solutions-08",
+          "title": "Electromagnetic Waves",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/08-electromagnetic-waves.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g12-physics-solutions-09",
+          "title": "Ray Optics and Optical Instruments",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/09-ray-optics-and-optical-instruments.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g12-physics-solutions-10",
+          "title": "Wave Optics",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/10-wave-optics.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g12-physics-solutions-11",
+          "title": "Dual Nature of Radiation and Matter",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/11-dual-nature-of-radiation-and-matter.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g12-physics-solutions-12",
+          "title": "Atoms",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/12-atoms.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g12-physics-solutions-13",
+          "title": "Nuclei",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/13-nuclei.pdf"
+          },
+          "number": 13
+        },
+        {
+          "id": "g12-physics-solutions-14",
+          "title": "Semiconductor Electronics: Materials, Devices and Simple Circuits",
+          "order": 14,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/14-semiconductor-electronics-materials-devices-and-simple-circu.pdf"
+          },
+          "number": 14
+        }
+      ]
+    },
+    {
+      "id": "g12-physics-solutions-hindi-medium",
+      "gradeId": "g12",
+      "subjectId": "g12-physics",
+      "title": "भौतिकी – NCERT समाधान",
+      "order": 51,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g12-physics-solutions-hindi-medium-01",
+          "title": "वैद्युत आवेश तथा क्षेत्र",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/hindi-medium/01-electric-charges-and-fields.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g12-physics-solutions-hindi-medium-02",
+          "title": "स्थिरवैद्युत विभव तथा धारिता",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/hindi-medium/02-electrostatic-potential-and-capacitance.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g12-physics-solutions-hindi-medium-03",
+          "title": "विद्युत धारा",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/hindi-medium/03-current-electricity.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g12-physics-solutions-hindi-medium-04",
+          "title": "गतिमान आवेश और चुंबकत्व",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/hindi-medium/04-moving-charges-and-magnetism.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g12-physics-solutions-hindi-medium-05",
+          "title": "चुंबकत्व एवं द्रव्य",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/hindi-medium/05-magnetism-and-matter.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g12-physics-solutions-hindi-medium-06",
+          "title": "वैद्युतचुंबकीय प्रेरण",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/hindi-medium/06-electromagnetic-induction.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g12-physics-solutions-hindi-medium-07",
+          "title": "प्रत्यावर्ती धारा",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/hindi-medium/07-alternating-current.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g12-physics-solutions-hindi-medium-08",
+          "title": "वैद्युतचुंबकीय तरंगें",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/hindi-medium/08-electromagnetic-waves.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g12-physics-solutions-hindi-medium-09",
+          "title": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/hindi-medium/09-ray-optics-and-optical-instruments.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g12-physics-solutions-hindi-medium-10",
+          "title": "तरंग-प्रकाशिकी",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/hindi-medium/10-wave-optics.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g12-physics-solutions-hindi-medium-11",
+          "title": "विकिरण तथा द्रव्य की द्वैत प्रकृति",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/hindi-medium/11-dual-nature-of-radiation-and-matter.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g12-physics-solutions-hindi-medium-12",
+          "title": "परमाणु",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/hindi-medium/12-atoms.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g12-physics-solutions-hindi-medium-13",
+          "title": "नाभिक",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/hindi-medium/13-nuclei.pdf"
+          },
+          "number": 13
+        },
+        {
+          "id": "g12-physics-solutions-hindi-medium-14",
+          "title": "अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ",
+          "order": 14,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/physics/hindi-medium/14-semiconductor-electronics-materials-devices-and-simple-circu.pdf"
+          },
+          "number": 14
+        }
+      ]
+    },
+    {
       "id": "papers-g10-pyq-2025-maths-basic",
       "gradeId": "papers",
       "subjectId": "papers-g10",
@@ -7718,6 +10846,34 @@
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-10/pyq-2026-hindi-b/01-set-4-1-1.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "papers-g10-pyq-2026-information-technology",
+      "gradeId": "papers",
+      "subjectId": "papers-g10",
+      "title": "Information Technology (402) Board Paper 2026 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "pyq",
+        "grade": 10,
+        "year": 2026,
+        "exam": "main",
+        "subject": "Information Technology"
+      },
+      "chapters": [
+        {
+          "id": "papers-g10-pyq-2026-information-technology-01",
+          "title": "Class 10 Information Technology (402) board paper 2026 (Q.P. Code 89) – full solution with CBSE marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-10/pyq-2026-information-technology/01-qp-code-89.pdf"
           }
         }
       ]
@@ -7892,6 +11048,33 @@
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-10/sqp-2026-27-hindi-b/01-sample-paper.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "papers-g10-sqp-2026-27-information-technology",
+      "gradeId": "papers",
+      "subjectId": "papers-g10",
+      "title": "Information Technology (402) Sample Paper 2026-27 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "sqp",
+        "grade": 10,
+        "session": "2026-27",
+        "subject": "Information Technology (402)"
+      },
+      "chapters": [
+        {
+          "id": "papers-g10-sqp-2026-27-information-technology-01",
+          "title": "Class 10 Information Technology (402) Sample Paper 2026-27 – full solution with CBSE marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-10/sqp-2026-27-information-technology/01-sample-paper.pdf"
           }
         }
       ]
