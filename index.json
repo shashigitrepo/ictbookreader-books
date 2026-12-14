@@ -845,6 +845,26 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/hindi/10-bharati-jay-vijayakare.pdf"
           },
           "number": 10
+        },
+        {
+          "id": "g9-hindi-notes-11",
+          "title": "झाँसी की रानी",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/hindi/11-jhansi-ki-rani.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g9-hindi-notes-12",
+          "title": "घर की याद",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/hindi/12-ghar-ki-yaad.pdf"
+          },
+          "number": 12
         }
       ]
     },
