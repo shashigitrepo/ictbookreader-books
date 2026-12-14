@@ -10767,6 +10767,34 @@
       ]
     },
     {
+      "id": "papers-g10-pyq-2026-artificial-intelligence",
+      "gradeId": "papers",
+      "subjectId": "papers-g10",
+      "title": "Artificial Intelligence (417) Board Paper 2026 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "pyq",
+        "grade": 10,
+        "year": 2026,
+        "exam": "main",
+        "subject": "Artificial Intelligence"
+      },
+      "chapters": [
+        {
+          "id": "papers-g10-pyq-2026-artificial-intelligence-01",
+          "title": "Class 10 Artificial Intelligence (417) board paper 2026 (Q.P. Code 104) – full solution with CBSE marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-10/pyq-2026-artificial-intelligence/01-qp-code-104.pdf"
+          }
+        }
+      ]
+    },
+    {
       "id": "papers-g10-pyq-2026-english",
       "gradeId": "papers",
       "subjectId": "papers-g10",
@@ -10967,6 +10995,33 @@
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-10/pyq-2026-social-science/01-set-32-1-1.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "papers-g10-sqp-2026-27-artificial-intelligence",
+      "gradeId": "papers",
+      "subjectId": "papers-g10",
+      "title": "Artificial Intelligence (417) Sample Paper 2026-27 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "sqp",
+        "grade": 10,
+        "session": "2026-27",
+        "subject": "Artificial Intelligence (417)"
+      },
+      "chapters": [
+        {
+          "id": "papers-g10-sqp-2026-27-artificial-intelligence-01",
+          "title": "Class 10 Artificial Intelligence (417) Sample Paper 2026-27 – full solution with CBSE marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-10/sqp-2026-27-artificial-intelligence/01-sample-paper.pdf"
           }
         }
       ]
