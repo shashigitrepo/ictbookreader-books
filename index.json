@@ -10767,6 +10767,34 @@
       ]
     },
     {
+      "id": "papers-g10-pyq-2026-artificial-intelligence",
+      "gradeId": "papers",
+      "subjectId": "papers-g10",
+      "title": "Artificial Intelligence (417) Board Paper 2026 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "pyq",
+        "grade": 10,
+        "year": 2026,
+        "exam": "main",
+        "subject": "Artificial Intelligence"
+      },
+      "chapters": [
+        {
+          "id": "papers-g10-pyq-2026-artificial-intelligence-01",
+          "title": "Class 10 Artificial Intelligence (417) board paper 2026 (Q.P. Code 104) – full solution with CBSE marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-10/pyq-2026-artificial-intelligence/01-qp-code-104.pdf"
+          }
+        }
+      ]
+    },
+    {
       "id": "papers-g10-pyq-2026-english",
       "gradeId": "papers",
       "subjectId": "papers-g10",
@@ -10846,6 +10874,34 @@
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-10/pyq-2026-hindi-b/01-set-4-1-1.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "papers-g10-pyq-2026-information-technology",
+      "gradeId": "papers",
+      "subjectId": "papers-g10",
+      "title": "Information Technology (402) Board Paper 2026 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "pyq",
+        "grade": 10,
+        "year": 2026,
+        "exam": "main",
+        "subject": "Information Technology"
+      },
+      "chapters": [
+        {
+          "id": "papers-g10-pyq-2026-information-technology-01",
+          "title": "Class 10 Information Technology (402) board paper 2026 (Q.P. Code 89) – full solution with CBSE marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-10/pyq-2026-information-technology/01-qp-code-89.pdf"
           }
         }
       ]
@@ -10944,6 +11000,33 @@
       ]
     },
     {
+      "id": "papers-g10-sqp-2026-27-artificial-intelligence",
+      "gradeId": "papers",
+      "subjectId": "papers-g10",
+      "title": "Artificial Intelligence (417) Sample Paper 2026-27 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "sqp",
+        "grade": 10,
+        "session": "2026-27",
+        "subject": "Artificial Intelligence (417)"
+      },
+      "chapters": [
+        {
+          "id": "papers-g10-sqp-2026-27-artificial-intelligence-01",
+          "title": "Class 10 Artificial Intelligence (417) Sample Paper 2026-27 – full solution with CBSE marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-10/sqp-2026-27-artificial-intelligence/01-sample-paper.pdf"
+          }
+        }
+      ]
+    },
+    {
       "id": "papers-g10-sqp-2026-27-english",
       "gradeId": "papers",
       "subjectId": "papers-g10",
@@ -11020,6 +11103,33 @@
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-10/sqp-2026-27-hindi-b/01-sample-paper.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "papers-g10-sqp-2026-27-information-technology",
+      "gradeId": "papers",
+      "subjectId": "papers-g10",
+      "title": "Information Technology (402) Sample Paper 2026-27 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "sqp",
+        "grade": 10,
+        "session": "2026-27",
+        "subject": "Information Technology (402)"
+      },
+      "chapters": [
+        {
+          "id": "papers-g10-sqp-2026-27-information-technology-01",
+          "title": "Class 10 Information Technology (402) Sample Paper 2026-27 – full solution with CBSE marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-10/sqp-2026-27-information-technology/01-sample-paper.pdf"
           }
         }
       ]
