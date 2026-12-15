@@ -7301,6 +7301,138 @@
       ]
     },
     {
+      "id": "g9-hindi-solutions-ganga",
+      "gradeId": "g9",
+      "subjectId": "g9-hindi",
+      "title": "गंगा – NCERT समाधान",
+      "order": 51,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g9-hindi-solutions-ganga-01",
+          "title": "दो बैलों की कथा",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-9/hindi/ganga/01-do-bailon-ki-katha.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g9-hindi-solutions-ganga-02",
+          "title": "क्या लिखूँ?",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-9/hindi/ganga/02-kya-likhun.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g9-hindi-solutions-ganga-03",
+          "title": "संवादहीन",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-9/hindi/ganga/03-samvadheen.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g9-hindi-solutions-ganga-04",
+          "title": "ऐसी भी बातें होती हैं",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-9/hindi/ganga/04-aisi-bhi-baaten-hoti-hain.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g9-hindi-solutions-ganga-05",
+          "title": "आखिरी चट्टान तक",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-9/hindi/ganga/05-aakhiri-chattan-tak.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g9-hindi-solutions-ganga-06",
+          "title": "रीढ़ की हड्डी",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-9/hindi/ganga/06-reedh-ki-haddi.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g9-hindi-solutions-ganga-07",
+          "title": "मैं और मेरा देश",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-9/hindi/ganga/07-main-aur-mera-desh.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g9-hindi-solutions-ganga-08",
+          "title": "पद",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-9/hindi/ganga/08-pad.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g9-hindi-solutions-ganga-09",
+          "title": "राम-लक्ष्मण-परशुराम संवाद",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-9/hindi/ganga/09-ram-lakshman-parshuram-samvad.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g9-hindi-solutions-ganga-10",
+          "title": "भारति, जय, विजयकरे!",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-9/hindi/ganga/10-bharati-jay-vijaykare.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g9-hindi-solutions-ganga-11",
+          "title": "झाँसी की रानी",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-9/hindi/ganga/11-jhansi-ki-rani.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g9-hindi-solutions-ganga-12",
+          "title": "घर की याद",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-9/hindi/ganga/12-ghar-ki-yaad.pdf"
+          },
+          "number": 12
+        }
+      ]
+    },
+    {
       "id": "g9-mathematics-solutions",
       "gradeId": "g9",
       "subjectId": "g9-mathematics",
