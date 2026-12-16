@@ -20,7 +20,7 @@ det (A) = |A| = ∆ =
 2 4 2 . –1
 2 4 2 = 2(2) – 4(–1) = 4 + 4 = 8. –1
 1 – 1
-1 = x (x) – (x + 1) (x – 1)  = x2 – (x2 – 1) = x2 – x2 + 1 = 1 – 1
+1 = x (x) – (x + 1) (x – 1)  = x squared – (x squared – 1) = x squared – x squared + 1 = 1 – 1
 Determinant of a matrix of order three can be determined by expressing it in terms of second order determinants. This is known as expansion of a determinant along a row (or a column). There are six ways of expanding a determinant of order3 corresponding to each of three rows (R1, R2 and R3) and three columns (C1, C2 and C3) giving the same value as shown below.
 Consider the determinant of square matrix A = [aij]3 × 3
 i.e., | A | =
@@ -47,11 +47,11 @@ Remarks.
 While expanding, instead of multiplying by (–1)i + j, we can multiply by +1 or –1 according as (i + j) is even or odd.
 Let A = 2 2
 1 1 (iii)
-and B = . Then, it is easy to verify that A = 2B. Also 2 0 4 0 |A| = 0 – 8 = – 8 and |B| = 0 – 2 = – 2. Observe that, |A| = 4(– 2) = 22|B| or |A| = 2n|B|, where n = 2 is the order of square matrices A and B.
-In general, if A = kB where A and B are square matrices of order n, then | A| = kn | B |, where n = 1, 2, 3 1 2 4 Example 3 Evaluate the determinant  ∆ = –1 3 0 . 4 1 0
+and B = . Then, it is easy to verify that A = 2B. Also 2 0 4 0 |A| = 0 – 8 = – 8 and |B| = 0 – 2 = – 2. Observe that, |A| = 4(– 2) = 2 squared|B| or |A| = 2 to the power n|B|, where n = 2 is the order of square matrices A and B.
+In general, if A = kB where A and B are square matrices of order n, then | A| = k to the power n | B |, where n = 1, 2, 3 1 2 4 Example 3 Evaluate the determinant  ∆ = –1 3 0 . 4 1 0
 Solution Note that in the third column, two entries are zero. So expanding along third column (C3), we get
 –1 3 1 2 1 2 4 – 0 0 4 1 4 1 –1 3 = 4 (–1 – 12) – 0 + 0  = – 52
 0 sin –cos –sin 0 sin . cos –sin 0Solution Expanding along R1, we get 0 sin –sin sin –sin 0 0 – sin – cos –sin 0 cos 0 cos –sin = 0 – sin α (0 – sin β cos α) – cos α (sin α sin β – 0) = sin α sin β cos α – cos α sin α sin β = 0 Example 5 Find values of x for which 3 3 2 . 1 4 1 3 2 1 4 1 i.e.
-3 – x2 = 3 – 8 i.e.
-x2 = 8 Hence
+3 – x squared = 3 – 8 i.e.
+x squared = 8 Hence
 2 2

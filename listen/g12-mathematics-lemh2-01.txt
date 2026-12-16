@@ -7,10 +7,10 @@ In this Chapter, we shall confine ourselves to the study of indefinite and defin
 Integration is the inverse process of differentiation. Instead of differentiating a function, we are given the derivative of a function and asked to find its primitive, i.e., the original function. Such a process is called integration or anti differentiation. Let us consider the following examples:
 We know that
 (sin ) = cos x ... (1)
-( ) = x2 ... (2) 3
+( ) = x squared ... (2) 3
 and
 ( ) = ex ... (3)
-We observe that in (1), the function cos x is the derived function of sin x. We say x and that sin x is an anti derivative (or an integral) of cos x. Similarly, in (2) and (3), 3 ex are the anti derivatives (or integrals) of x2 and ex, respectively. Again, we note that for any real number C, treated as constant function, its derivative is zero and hence, we can write (1), (2) and (3) as follows :
+We observe that in (1), the function cos x is the derived function of sin x. We say x and that sin x is an anti derivative (or an integral) of cos x. Similarly, in (2) and (3), 3 ex are the anti derivatives (or integrals) of x squared and ex, respectively. Again, we note that for any real number C, treated as constant function, its derivative is zero and hence, we can write (1), (2) and (3) as follows :
 + C) = (sin + C) cos
 , ( + C)
 and
@@ -120,7 +120,7 @@ Therefore, using the Property (II), we have
 ( ) ( ) ( ) . To find an anti derivative of a given function, we search intuitively for a function whose derivative is the given function. The search for the requisite function for finding an anti derivative is known as integration by the method of inspection. We illustrate it through some examples. Example 1 Write an anti derivative for each of the following functions using the method of inspection:
 1 (i)
 cos 2x (ii)
-3x2 + 4x3 (iii)
+3x squared + 4x cubed (iii)
 (i)
 We look for a function whose derivative is cos 2x. Recall that
 dx sin 2x = 2 cos 2x
@@ -128,14 +128,14 @@ cos 2x = 1
 1 sin 2 or
 dx (sin 2x) = 2
 2 Therefore, an anti derivative of cos 2x is 1 sin 2 2 (ii)
-We look for a function whose derivative is 3x2 + 4x3. Note that
-= 3x2 + 4x3.
-Therefore, an anti derivative of 3x2 + 4x3  is  x3 + x4.1 1 (iii) We have
+We look for a function whose derivative is 3x squared + 4x cubed. Note that
+= 3x squared + 4x cubed.
+Therefore, an anti derivative of 3x squared + 4x cubed  is  x cubed + x to the power 4.1 1 (iii) We have
 ( 2 ) 2
 2 – log + C = 3 1 2 2 =
 2 – log + C 5 Example 3 Find the following integrals: (sin cos ) (ii) cosec (cosec cot ) (i) 1 sin (iii) cos
 (i) We have (sin cos ) sin cos = – cos sin C (ii) We have (cosec (cosec + cot ) cosec cosec cot = – cot cosec C (iii) We have 1 sin 1 sin cos cos cos =
-sec tan sec = tan sec C Example 4 Find the anti derivative F of  f defined by f (x) = 4x3 – 6, where F (0) = 3 Solution One anti derivative of f (x) is x4 – 6x since ( 6 ) = 4x3 – 6 Therefore, the anti derivative F is given by F(x) = x4 – 6x + C, where C is constant.Given that F(0) = 3, which gives, 3 = 0 – 6 × 0 + C    or    C = 3 Hence, the required anti derivative is the unique function F defined by F(x) = x4 – 6x + 3.
+sec tan sec = tan sec C Example 4 Find the anti derivative F of  f defined by f (x) = 4x cubed – 6, where F (0) = 3 Solution One anti derivative of f (x) is x to the power 4 – 6x since ( 6 ) = 4x cubed – 6 Therefore, the anti derivative F is given by F(x) = x to the power 4 – 6x + C, where C is constant.Given that F(0) = 3, which gives, 3 = 0 – 6 × 0 + C    or    C = 3 Hence, the required anti derivative is the unique function F defined by F(x) = x to the power 4 – 6x + 3.
 Remarks.
 (i)
 We see that if F is an anti derivative of f, then so is F + C, where C is any constant. Thus, if we know one anti derivative F of a function f, we can write down an infinite number of anti derivatives of f by adding any constant to F expressed by F(x)  + C, C ∈ R. In applications, it is often necessary to satisfy an additional condition which then determines a specific value of C giving unique anti derivative of the given function. (ii) Sometimes, F is not expressible in terms of elementary functions viz., polynomial, logarithmic, exponential, trigonometric functions and their inverses etc. We are therefore blocked for finding

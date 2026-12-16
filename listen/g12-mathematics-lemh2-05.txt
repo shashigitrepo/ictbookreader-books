@@ -9,8 +9,8 @@ Any three numbers which are proportional to the direction cosines of a line are 
 Let a, b, c be direction ratios of a line and let l, m and n be the direction cosines (d.c’s) of the line. Then
 (say), k being a constant.
 Therefore ... (1) But
-l2 + m2 + n2 = 1 Therefore
-k2 (a2 + b2 + c2) = 1
+l squared + m squared + n squared = 1 Therefore
+k squared (a squared + b squared + c squared) = 1
 1 orHence, from (1), the d.c.’s of the line are
 , ,
 where, depending on the desired sign of k, either a positive or a negative sign is to be taken for l, m and n.
@@ -25,8 +25,8 @@ cosα = PQ PQ Hence, the direction cosines of the line segment joining the point
 PQ PQ
 where PQ = ( ) ( ) ANote   The direction ratios of the line segment joining P(x1, y1, z1) and Q(x2, y2, z2)
 may be taken as
-Example 1 If a line makes angle 90°, 60° and 30° with the positive direction of x, y and z-axis respectively, find its direction cosines. Solution Let the d.c.'s of the lines be l , m, n. Then l = cos 900 = 0, m = cos 600 = 1 2 ,
-3 . n = cos 300 = 2
+Example 1 If a line makes angle 90°, 60° and 30° with the positive direction of x, y and z-axis respectively, find its direction cosines. Solution Let the d.c.'s of the lines be l , m, n. Then l = cos 90 to the power 0 = 0, m = cos 60 to the power 0 = 1 2 ,
+3 . n = cos 30 to the power 0 = 2
 Example 2 If a line has direction ratios 2, – 1, – 2, determine its direction cosines.
 Solution Direction cosines are 2 1
 2 , , 2 ( )1 ( 2 ) 2 ( )1 ( 2 ) 2 1 ( 2 )

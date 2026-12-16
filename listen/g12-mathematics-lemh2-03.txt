@@ -6,7 +6,7 @@ dx = g(x), where y = f(x)                   ... (1)
 An equation of the form (1) is known as a differential equation. A formal definition will be given later.
 These equations arise in a variety of applications, may it be in Physics, Chemistry, Biology, Anthropology, Geology,  Economics etc. Hence, an indepth study of differential equations has assumed prime importance in all modern scientific investigations.
 In this chapter, we will study some basic concepts related to differential equation, general and particular solutions of a differential equation, formation of differential equations, some methods to solve a first order - first degree differential equation and some applications of differential equations in different areas.
-We are already familiar with the equations of the type: x2 – 3x + 3 = 0 ... (1) sin x + cos x = 0 ... (2) x + y = 7 ... (3)Let us consider the equation:
+We are already familiar with the equations of the type: x squared – 3x + 3 = 0 ... (1) sin x + cos x = 0 ... (2) x + y = 7 ... (3)Let us consider the equation:
 = 0 ... (4) We see that equations (1), (2) and (3) involve independent and/or dependent variable (variables) only but equation (4) involves variables as well as derivative of the dependent variable y with respect to the independent variable x. Such an equation is called a
 In general, an equation involving  derivative (derivatives) of the dependent variable with respect to independent variable (variables) is called a differential equation.
 A differential equation involving derivatives of the dependent variable with respect to only one independent variable is called an ordinary differential equation, e.g.,

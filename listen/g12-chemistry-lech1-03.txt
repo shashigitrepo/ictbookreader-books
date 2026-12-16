@@ -7,12 +7,12 @@ R ® P One mole of the reactant R produces one mole of the product P. If [R]1  a
 Decrease in concentration of R R = (3.1) Time takenRate of appearance of P Increase in concentration of P P = (3.2) Time taken Since, D[R] is a negative quantity (as concentration of reactants is decreasing), it is multiplied with –1 to make the rate of the reaction a positive quantity. Equations (3.1) and (3.2) given above represent the average rate of
 a reaction, rav.
 Average rate depends upon the change in concentration of reactants or products and the time taken for that change to occur (Fig. 3.1).
-From equations (3.1) and (3.2), it is clear that units of rate are concentration time–1. For example, if concentration is in  mol L–1  and time is in seconds then the units will be mol L-1s–1. However, in gaseous reactions, when the concentration of gases is expressed in terms of their partial pressures, then the units of the rate equation will be atm s–1.
+From equations (3.1) and (3.2), it is clear that units of rate are concentration time–1. For example, if concentration is in  mol L–1  and time is in seconds then the units will be mol L to the power minus 1 s–1. However, in gaseous reactions, when the concentration of gases is expressed in terms of their partial pressures, then the units of the rate equation will be atm s–1.
 From the concentrations of C4H9Cl (butyl chloride) at different times given below, calculate the average rate of the reaction:
 C4H9Cl  +  H2O  ®  C4H9OH + HCl
 during different intervals of time. t/s 0 50 100 150 200
 300 400 700 800 [C4H9Cl]/mol L–1 0.100 0.0905 0.0820 0.0741 0.0671 0.0549 0.0439 0.0210 0.017
-We can determine the difference in concentration over different intervals of time and thus determine the average rate by dividing D[R] by Dt (Table 3.1).It can be seen (Table 3.1) that the average rate falls from 1.90 × 0-4 mol L-1s-1 to 0.4 × 10-4 mol L-1s-1. However, average rate cannot be used to predict the rate of a reaction at a particular instant as it would be constant for the time interval for which it is calculated. So, to express the rate at a particular moment of time we determine the instantaneous rate. It is obtained when we consider the average rate at the smallest time interval say dt ( i.e. when Dt approaches zero). Hence, mathematically for an infinitesimally small dt instantaneous rate is given by R P (3.3)
+We can determine the difference in concentration over different intervals of time and thus determine the average rate by dividing D[R] by Dt (Table 3.1).It can be seen (Table 3.1) that the average rate falls from 1.90 × 0 to the power minus 4 mol L to the power minus 1 s to the power minus 1 to 0.4 × 10 to the power minus 4 mol L to the power minus 1 s to the power minus 1. However, average rate cannot be used to predict the rate of a reaction at a particular instant as it would be constant for the time interval for which it is calculated. So, to express the rate at a particular moment of time we determine the instantaneous rate. It is obtained when we consider the average rate at the smallest time interval say dt ( i.e. when Dt approaches zero). Hence, mathematically for an infinitesimally small dt instantaneous rate is given by R P (3.3)
 d R
 d P As  Dt ® 0 or d dIt can be determined graphically by drawing a tangent at time t on either of the curves for concentration of R and P vs time t and calculating its slope (Fig. 3.1). So in problem 3.1, rinst at 600s for example, can be calculated by plotting concentration of butyl chloride as a function of time. A tangent is drawn that touches the curve at t = 600 s (Fig. 3.2).
 The slope of this tangent gives the instantaneous rate.
@@ -57,7 +57,7 @@ coefficient of the reacting species in a balanced chemical.
 equation. For example:
 2NO(g) + O2(g) ® 2NO2 (g) We can measure the rate of this reaction as a function of initial concentrations either by keeping the concentration of one of the reactants constant and changing the concentration of the other reactant or by changing the concentration of both the reactants. The following results are obtained (Table 3.2).
 It is obvious, after looking at the results, that when the concentration of NO is doubled and that of O2 is kept constant then the initial rate increases by a factor of four from 0.096 to 0.384 mol L–1s–1. This indicates that the rate depends upon the square of the concentration of NO.  When concentration of NO is kept constant and concentration of O2 is doubled the rate also gets doubled indicating that rate depends on concentration of O2 to the first power.  Hence, the rate equation for this reaction will be 2[O2] Rate = k [NO]The differential form of this rate expression is given as d R O NO d Now, we observe that for this reaction in the rate equation derived from the experimental data, the exponents of the concentration terms are the same as their stoichiometric coefficients in the balanced chemical equation.
-Some other examples are given below: Reaction Experimental rate expression 1. CHCl3 + Cl2 ®  CCl4 + HCl Rate = k [CHCl3 ]  [Cl2]1/2 2. CH3COOC2H5 + H2O ®  CH3COOH + C2H5OH Rate = k [CH3COOC2H5]1 [H2O]0
+Some other examples are given below: Reaction Experimental rate expression 1. CHCl3 + Cl2 ®  CCl4 + HCl Rate = k [CHCl3 ]  [Cl2]1/2 2. CH3COOC2H5 + H2O ®  CH3COOH + C2H5OH Rate = k [CH3COOC2H5] to the power 1 [H2O] to the power 0
 In these reactions, the exponents of the concentration terms are not the same as their stoichiometric coefficients. Thus, we can say that:
 In the rate equation (3.4)
 Reaction.
@@ -85,7 +85,7 @@ The reaction can be unimolecular when one reacting species is involved, for exam
 It is, therefore, evident that complex reactions involving more than three molecules in the stoichiometric equation must take place in more than one step.
 KClO3 + 6FeSO4 + 3H2SO4 ® KCl + 3Fe2(SO4)3 + 3H2O This reaction which apparently seems to be of tenth order is actually a second order reaction. This shows that this reaction takes place in several steps. Which step controls the rate of the overall reaction? The question can be answered if we go through the mechanism of reaction, for example, chances to win the relay race competition by a team depend upon the slowest person in the team.  Similarly, the overall rate of the reaction is controlled by the slowest step in a reaction called the rate determining step. Consider the decomposition of hydrogen peroxide which is catalysed by iodide ion in an alkaline medium.
 2H2O2 The rate equation for this reaction is found to be d H O Rate H O I d This reaction is first order with respect to both H2O2 and I–.  Evidences suggest that this reaction takes place in two steps (1) H2O2 + I– ® H2O + IO– (2) H2O2 + IO– ® H2O + I– + O2 Both the steps are bimolecular elementary reactions. Species IOis called as an intermediate since it is formed during the course of the reaction but not in the overall balanced equation. The first step, being slow, is the rate determining step.  Thus, the rate of formation of intermediate will determine the rate of this reaction. Thus, from the discussion, till now, we conclude the following: (i) Order of a reaction is an experimental quantity. It can be zero and even a fraction but molecularity cannot be zero or a non integer. (ii) Order is applicable to elementary as well as complex reactions whereas molecularity is applicable only for elementary reactions. For complex reaction molecularity has no meaning.(iii) For complex reaction, order is given by the slowest step and molecularity of the slowest step is same as the order of the overall reaction.
-3.3 For a reaction, A + B ®  Product; the rate law is given by,  r  = k [ A]1/2 [B]2.
+3.3 For a reaction, A + B ®  Product; the rate law is given by,  r  = k [ A]1/2 [B] squared.
 What is the order of the reaction? 3.4 The conversion of molecules X to Y follows second order kinetics. If concentration of X is increased to three times how will it affect the rate of formation of Y ?
 We have already noted that the concentration dependence of rate is called differential rate equation. It is not always convenient to determine the instantaneous rate, as it is measured by determination of slope of the tangent at point ‘t’ in concentration vs time plot (Fig. 3.1).  This makes it difficult to determine the rate law and hence the order of the reaction. In order to avoid this difficulty, we can integrate the differential rate equation to give a relation between directly measured experimental data, i.e., concentrations at different times and rate constant. The integrated rate equations are different for the reactions of different reaction orders.  We shall determine these equations only for zero and first order chemical reactions.
 Zero order reaction means that the rate of the reaction is proportional
@@ -97,7 +97,7 @@ to zero power of the concentration of reactants. Consider the reaction, R ® P d
 R R (3.7)
 Zero order reactions are relatively uncommon but they occur under special conditions. Some enzyme catalysed reactions and reactions which occur on metal surfaces are a few examples of zero order 0 reactions.  The decomposition of gaseous ammonia on a hot platinum surface is a zero order reaction at high pressure.
 2NH g N g +3H g
-Rate = k [NH3]0 = k
+Rate = k [NH3] to the power 0 = k
 In this reaction, platinum metal acts as a catalyst. At high pressure, the metal surface gets saturated with gas molecules. So, a further change in reaction conditions is unable to alter the amount of ammonia on the surface of the catalyst making rate of the reaction independent of its concentration. The thermal decomposition of HI on gold surface is another example of zero order reaction.
 In this class of reactions, the rate of the reaction is proportional to the first power of the concentration of the reactant R. For example, R ® P
 d R Rate R d
@@ -115,7 +115,7 @@ For a first order reaction
 R log = R 2.303 2.303 log R = 
 2.303
 1.24 10 mol L log =  60 min 0 min 0.20 10 mol L
-2.303 log 6.2 min = 60 = 0.0304 min-1
+2.303 log 6.2 min = 60 = 0.0304 min
 Let us consider a typical first order gas phase reaction A(g) ® B(g) + C(g) Let pi be the initial pressure of A and pt the total pressure at time ‘t’. Integrated rate equation for such a reaction can be derived  as Total pressure pt = pA + pB + pC (pressure units)pA, pB and pC are the partial pressures of A, B and C, respectively. If x atm be the decrease in pressure of A at time t and one mole each of B and C is being formed, the increase in pressure of B and C will also be x atm each. A(g)      ®      B(g)       +         C(g) At  t = 0 pi atm 0 atm 0 atm At time t (pi–x) atm x atm x atm where, pi is the initial pressure at time t = 0. pt = (pi – x) + x + x = pi + x x = (pt - pi) where,  pA = pi – x = pi – (pt – pi) = 2pi – pt
 2.303
 log p (3.16)
@@ -152,8 +152,8 @@ R (3.16) R 2 So, the above equation becomes
 0.693 (3.17)It can be seen that for a first order reaction, half-life period is constant, i.e., it is independent of initial concentration  of the reacting species. The half-life of a first order equation is readily calculated from the rate constant and vice versa.
 For zero order reaction t1/2 µ [R]0. For first order reaction.
 t1/2 is independent of [R]0.
-A first order reaction is found to have a rate constant, k = 5.5 × 10-14 s-1. Find the half-life of the reaction. Half-life for a first order reaction is 0.693 =
-0.693 = 1.26 × 1013s = 5.5×10 s
+A first order reaction is found to have a rate constant, k = 5.5 × 10 to the power minus 1 4 s to the power minus 1. Find the half-life of the reaction. Half-life for a first order reaction is 0.693 =
+0.693 = 1.26 × 10 to the power 1 3 s = 5.5×10 s
 Show that in a first order reaction, time required for completion of 99.9% is 10 times of half-life (t1/2) of the reaction.
 When reaction is completed 99.9%, [R]n = [R]0 – 0.999[R]0
 2.303 R log = R
@@ -165,7 +165,7 @@ CH3COOC2H5  + H2O
 Such reactions are called pseudo first order reactions.
 Inversion of cane sugar is another pseudo first order reaction. C12H22O11   +   H2O
 →   C6H12O6   +   C6H12O6 Cane sugar Glucose       Fructose Rate = k  [C12H22O11]
-A first order reaction has a rate constant 1.15 × 10-3 s-1. How long will 5 g of this reactant take to reduce to 3 g? Time required to decompose  SO2Cl2 to half of its initial amount is 60 minutes. If the decomposition is a first order reaction, calculate the rate constant of the reaction.
+A first order reaction has a rate constant 1.15 × 10 to the power minus 3 s to the power minus 1. How long will 5 g of this reactant take to reduce to 3 g? Time required to decompose  SO2Cl2 to half of its initial amount is 60 minutes. If the decomposition is a first order reaction, calculate the rate constant of the reaction.
 Most of the chemical reactions are accelerated by increase in temperature. For example, in decomposition of N2O5, the time taken for half of the original amount of material to decompose is 12 min at 50oC, 5 h at 25oC and 10 days at 0oC.  You also know that in a mixture of potassium permanganate (KMnO4) and oxalic acid (H2C2O4), potassium permanganate gets decolourised faster at a higher temperature than that at a lower temperature.
 It has been found that for a chemical reaction with rise in.
 temperature by 10°, the rate constant is nearly doubled.
@@ -198,7 +198,7 @@ ln k
 log 2 303 . R
 The rate constants of a reaction at 500K and 700K are 0.02s–1 and 0.07s–1 respectively. Calculate the values of Ea and A.
 log k = 2.303
-700 500 0.07 log = 2.303 8.314 J mol 700 500 0.02 0.544 = Ea × 5.714 × 10-4/19.15 Ea = 0.544 × 19.15/5.714 × 10–4 = 18230.8 J
+700 500 0.07 log = 2.303 8.314 J mol 700 500 0.02 0.544 = Ea × 5.714 × 10 to the power minus 4/19.15 Ea = 0.544 × 19.15/5.714 × 10–4 = 18230.8 J
 Since
 A = 0.02/0.012 = 1.61
 The first order rate constant for the decomposition of ethyl iodide by the reaction C2H5I(g) ® C2H4 (g) + HI(g)
