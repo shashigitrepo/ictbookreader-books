@@ -7,7 +7,7 @@ What do you think these numbers mean? The children now rearrange themselves, and
 A child says ‘1’ if there is only one taller child standing next to them. A child says ‘2’ if both the children standing next to them are taller. A child says ‘0’, if neither of the children standing next to them are taller. That is each person says the number of taller neighbours they have.Observe the numbers written in the table below. Why are some numbers coloured? Discuss.
 43 79 75 63 10 29 28 34
 577 200 626 345 790 694 109 198
-A cell is coloured if the number in it is larger than its adjacent cells. The number 626 is coloured as it is larger than 577 and 345, whereas 200 is not coloured as it is smaller than 577. The number 198 is coloured as it has only one adjacent cell with 109 in it, and 198 is larger than 109.Figure it Out.We start writing numbers from 1, 2, 3 … and so on. There are nine 1-digit numbers.
+A cell is coloured if the number in it is larger than its adjacent cells. The number 626 is coloured as it is larger than 577 and 345, whereas 200 is not coloured as it is smaller than 577. The number 198 is coloured as it has only one adjacent cell with 109 in it, and 198 is larger than 109.Figure it Out.We start writing numbers from 1, 2, 3 … and so on. There are nine 1-digit numbers.
 Find out how many numbers have two digits, three digits, four digits, and five digits. 1-digit 2-digit 3-digit 4-digit 5-digit numbers numbers numbers numbers numbers From 1–9
 9
 Digit sums of numbers.

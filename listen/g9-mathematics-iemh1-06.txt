@@ -63,16 +63,16 @@ HP HK BH 2 2 2 2 . 4 4 2 2
 Therefore square HPQS has the same area as rectangle ABCD.The Familiar Formula in Use Today.
 The ancient Greeks also knew that A r2 is some constant — but did not
 know what that constant was. Two different civilisations approximated it to be 256
-Finally, in c. 250 BCE, Archimedes showed that the constant is exactly π (i.e., the same constant that occurs in the formula for perimeter of a circle!); so, A = πr2. He expressed the formula this way: “The area of a circle is equal to the area of a right angle triangle with sides equal to the radius and the circumference of the circle”. That is,
+Finally, in c. 250 BCE, Archimedes showed that the constant is exactly π (i.e., the same constant that occurs in the formula for perimeter of a circle!); so, A = πr squared. He expressed the formula this way: “The area of a circle is equal to the area of a right angle triangle with sides equal to the radius and the circumference of the circle”. That is,
 1 1 Areaofcircle circumference radius 2 2 2
-The proof given by Archimedes is very clever. It is based on a property shared by all regular polygons: The area enclosed by a regular polygon is equal to half the perimeter × the radius of the circle that fits tightly within the polygon (Fig. 6.36). (The proof of this formula is an extension of the proof of the formula of the area of a triangle in terms of the radius of its incircle.)Archimedes did a ‘thought experiment’; he asked himself what happens if the number of sides of the regular polygon gets larger and larger. Working out the details, he arrived at the result A = πr2.
-Here perhaps is the most visual and easy-to-understand explanation for why the area of a circle of radius r has area πr2. This beautiful visual explanation for the area of the circle was first discovered by Nīlakaṇṭha Somayājī (c. 1500) in his commentary on the
+The proof given by Archimedes is very clever. It is based on a property shared by all regular polygons: The area enclosed by a regular polygon is equal to half the perimeter × the radius of the circle that fits tightly within the polygon (Fig. 6.36). (The proof of this formula is an extension of the proof of the formula of the area of a triangle in terms of the radius of its incircle.)Archimedes did a ‘thought experiment’; he asked himself what happens if the number of sides of the regular polygon gets larger and larger. Working out the details, he arrived at the result A = πr squared.
+Here perhaps is the most visual and easy-to-understand explanation for why the area of a circle of radius r has area πr squared. This beautiful visual explanation for the area of the circle was first discovered by Nīlakaṇṭha Somayājī (c. 1500) in his commentary on the
 As the slices become smaller and smaller, the arcs in Fig. 6.37B become more and more closer to a line. This makes the figure more and more closer to a parallelogram with base = half the circumference (why?) = πr, height = radius r. This gives a way to argue that the area of the circle is equal to the area of a parallelogram!
-Area of the circle = Area of the parallelogram = base × height = πr2.
+Area of the circle = Area of the parallelogram = base × height = πr squared.
 A sector of a circle is the region bounded by an arc and the two radii containing the endpoints of the arc.
-The area within a sector of a circle may be found the same way that we found the length of a circular arc. Examine Fig. 6.39 and Fig. 6.40.By symmetry, we see that the area of a semicircular disc is 180 1 of the area 360 2 of the circle, i.e., 1 2 πr2. We could use the reflection symmetry of the circle to understand this result.
+The area within a sector of a circle may be found the same way that we found the length of a circular arc. Examine Fig. 6.39 and Fig. 6.40.By symmetry, we see that the area of a semicircular disc is 180 1 of the area 360 2 of the circle, i.e., 1 2 πr squared. We could use the reflection symmetry of the circle to understand this result.
 By symmetry, we see that the area of a
-quarter circular disc is of the area of the circle, i.e., 1 4 πr2.
+quarter circular disc is of the area of the circle, i.e., 1 4 πr squared.
 We could also use the quarter-turn symmetry of the circle to understand this result.
 Examining the above, we immediately obtain the desired formula for a general sector:
 Formula for the area of a sector of a disc in terms of the angle it.

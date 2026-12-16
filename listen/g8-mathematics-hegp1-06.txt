@@ -2,9 +2,9 @@ We have seen how algebra makes use of letter symbols to write general statements
 Distributivity is a property relating multiplication and addition that is captured concisely using algebra. In this chapter, we explore different types of multiplication patterns and show how they can be described in the language of algebra by making use of distributivity.
 Increments in Products.
 Consider the multiplication of two numbers, say, 23 × 27.
-1. By how much does the product increase if the first number (23) is increased by 1?
-2. What if the second number (27) is increased by 1?
-3. How about when both numbers are increased by 1?
+1. By how much does the product increase if the first number (23) is increased by 1?
+2. What if the second number (27) is increased by 1?
+3. How about when both numbers are increased by 1?
 Do you see a pattern that could help generalise our observations to the product of any two numbers?
 Let us first consider a simpler problem — find the increase in the product when 27 is increased by 1. From the definition of multiplication (and the commutative property), it is clear that the product increases by 23. This can be seen from the distributive property of multiplication as well. If a, b and c are three numbers, then —This is called the distributive property of multiplication over addition. Using the identity a (b + c) = ab + ac with a = 23, b = 27, and c = 1, we have
 23 ( 27 + 1) = 23 × 27 + 23
@@ -45,12 +45,12 @@ Expand (i) (a – u) (b + v), (ii) (a – u) (b – v).
 We get (a – u) (b + v) = ab – ub + av – uv, and (a – u) (b – v) = ab – ub – av + uv. The distributive property is not restricted to two terms within a bracket.
 2 (a – b + 1 5). 2 (a – b + 1 5) = (3a 2 × a) – (3a 2 × b) + (3a 5 ). The terms can be simplified as follows — 2 × (a × a).Using exponent notation, we can write 3 2 × (a × a) = 3 2 × (a × b) = 3 5 = (3 So we get 2 (a – b + 1 5) = 3
 Can any two terms be added to get a single term?
-For example, can 3 2 a2 and 3 10 a be added to get a single term? We see that no two terms have exactly the same letter-numbers, which would have allowed them to be simplified into a single term. So, a further simplification of the expression is not possible. Recall that we call terms having the same letter-numbers like terms. Example 2: Expand (a + b) (a + b).
+For example, can 3 2 a squared and 3 10 a be added to get a single term? We see that no two terms have exactly the same letter-numbers, which would have allowed them to be simplified into a single term. So, a further simplification of the expression is not possible. Recall that we call terms having the same letter-numbers like terms. Example 2: Expand (a + b) (a + b).
 Since ba = ab, we have two terms having the same letter-numbers ab (or, that are like terms), and so can be added —
-So we get (a + b) (a + b) = a2 + 2ab + b2.
-Example 3: Expand (a + b) (a2 + 2ab + b2). (a + b) (a2 + 2ab + b2) = (a + b)a2 + (a + b) × 2ab + (a + b)b2 = (a × a2) + ba2 + (a × 2ab) + (b × 2ab) + ab2 + (b × b2) The terms can be simplified as follows — a × a2 = a3 (why?)
-a × 2ab = 2 × a × a × b = 2a2b b × 2ab = 2 × a × b × b = 2ab2
-So, (a + b)(a2 + 2ab + b2) = a3 + a2b + 2a2b + 2ab2 + ab2 + b3. We see that a2b and 2a2b have the same letter-numbers (or, are like terms) and so can be added —a2b + 2a2b = (1 + 2) a2 b = 3a2 b. Similarly, ab2 and 2ab2 are like terms and so can be added — ab2 + 2ab2 = (1 + 2)ab2 = 3ab2. Thus, we have (a + b) × (a2 + 2ab +b2 ) = a3 + 3a2b + 3ab2 + b3.
+So we get (a + b) (a + b) = a squared + 2ab + b squared.
+Example 3: Expand (a + b) (a squared + 2ab + b squared). (a + b) (a squared + 2ab + b squared) = (a + b)a squared + (a + b) × 2ab + (a + b)b squared = (a × a squared) + ba squared + (a × 2ab) + (b × 2ab) + ab squared + (b × b squared) The terms can be simplified as follows — a × a squared = a cubed (why?)
+a × 2ab = 2 × a × a × b = 2a squared b b × 2ab = 2 × a × b × b = 2ab squared
+So, (a + b)(a squared + 2ab + b squared) = a cubed + a squared b + 2a squared b + 2ab squared + ab squared + b cubed. We see that a squared b and 2a squared b have the same letter-numbers (or, are like terms) and so can be added —a squared b + 2a squared b = (1 + 2) a squared b = 3a squared b. Similarly, ab squared and 2ab squared are like terms and so can be added — ab squared + 2ab squared = (1 + 2)ab squared = 3ab squared. Thus, we have (a + b) × (a squared + 2ab +b squared ) = a cubed + 3a squared b + 3ab squared + b cubed.
 A Pinch of History.
 The distributive property of multiplication over addition was implicit in the calculations of mathematicians in many ancient civilisations, particularly in ancient Egypt, Mesopotamia, Greece, China, and India. For example, the mathematicians Euclid (in geometric form) and Āryabhaṭa (in algebraic form) used the distributive law in an implicit manner extensively in their mathematical and scientific works.  The first explicit statement of the distributive property was given by Brahmagupta in his work Brahmasphuṭasiddhānta (Verse 12.55), who referred to the use of the property for multiplication as khaṇḍa-guṇanam (multiplication by parts). His verse states, “The multiplier is broken up into two or more parts whose sum is equal to it; the multiplicand is then multiplied by each of these and the results added”. That is, if there are two parts, then using letter symbols this is equivalent to the identity (a + b) c = ac + bc. In the next verse (Verse 12.56), Brahmagupta further describes a method for doing fast multiplication using this distributive property, which we explore further in the next section.Fast Multiplications Using the Distributive Property.
 The distributive property can be used to come up with quick methods of multiplication when certain types of numbers are multiplied.
@@ -72,50 +72,50 @@ What could be a general rule to multiply a number by 101 and write the product i
 Use this to find (i) 89 × 101, (ii) 949 × 101, (iii) 265831 × 1001, (iv) 1111 × 1001, (v) 9734 × 99 and (vi) 23478 × 999.
 Such methods of applying the distributive property to easily multiply two numbers were discussed extensively in the ancient mathematical works of Brahmagupta (628 CE), Sridharacharya (750 CE) and Bhaskaracharya (Lilavati, 1150 CE). In his work Brahmasphuṭasiddhānta (Verse 12.56), Brahmagupta refers to such methods for fast multiplication using the distributive property as
 ista-gunana.Square of the Sum/Difference of Two Numbers.
-The area of a square of sidelength 60 units is 3600 sq. units (602) and that of a square of sidelength 5 units is 25 sq. units (52). Can we use this to find the area of a square of sidelength 65 units?
-A square of sidelength 65 can be split into 4 regions as shown in the figure — a square of sidelength 60, a square of sidelength 5, and two rectangles of sidelengths 60 and 5. The area of the square of sidelength 65 is the sum of the areas of all its constituent parts. Can you find the areas of the four parts in the figure above? We get 652 = (60 + 5)2 = 602 + 52 + 2 × (60 × 5). = 3600 + 25 + 600 = 4225 sq. units. Let us multiply (60 + 5) × (60 + 5) using the distributive property. (60 + 5) × (60 + 5) = 60 × 60 + 5 × 60 + 60 × 5 + 5 × 5
-= 602 + 2 × (60 × 5) + 52.
-What if we write 652 as (30 + 35)2 or (52 + 13)2? Draw the figures and check the area that you get.
-Let us look at the general expression for the square of sum of two numbers, (a + b)2.
-Using the distributive property, (a+b)2 can be expanded as
+The area of a square of sidelength 60 units is 3600 sq. units (60 squared) and that of a square of sidelength 5 units is 25 sq. units (5 squared). Can we use this to find the area of a square of sidelength 65 units?
+A square of sidelength 65 can be split into 4 regions as shown in the figure — a square of sidelength 60, a square of sidelength 5, and two rectangles of sidelengths 60 and 5. The area of the square of sidelength 65 is the sum of the areas of all its constituent parts. Can you find the areas of the four parts in the figure above? We get 65 squared = (60 + 5) squared = 60 squared + 5 squared + 2 × (60 × 5). = 3600 + 25 + 600 = 4225 sq. units. Let us multiply (60 + 5) × (60 + 5) using the distributive property. (60 + 5) × (60 + 5) = 60 × 60 + 5 × 60 + 60 × 5 + 5 × 5
+= 60 squared + 2 × (60 × 5) + 5 squared.
+What if we write 65 squared as (30 + 35) squared or (52 + 13) squared? Draw the figures and check the area that you get.
+Let us look at the general expression for the square of sum of two numbers, (a + b) squared.
+Using the distributive property, (a+b) squared can be expanded as
 (a+b) × (a+b) = a×a + a×b + b×a + b×b
 as we had already seen in Example 2.
 Identity 1A.
-If a and b are any two integers, is (a + b)2 always greater than a2 + b2? If not, when is it greater?
-Use Identity 1A to find the values of 1042, 372. (Hint: Decompose 104 and 37 into sums or differences of numbers whose squares are easy to compute.)Use Identity 1A to write the expressions for the following.
-(i)  (m + 3)2 (ii)  (6 + p)2
-Expand (6x + 5)2.
+If a and b are any two integers, is (a + b) squared always greater than a squared + b squared? If not, when is it greater?
+Use Identity 1A to find the values of 104 squared, 37 squared. (Hint: Decompose 104 and 37 into sums or differences of numbers whose squares are easy to compute.)Use Identity 1A to write the expressions for the following.
+(i)  (m + 3) squared (ii)  (6 + p) squared
+Expand (6x + 5) squared.
 Using the Distributive Property.
 Using the Identity.
 If you have difficulty remembering or using the general rule, you can just apply the distributive property to multiply and get the desired result.
-Expand (3j + 2k)2 using both the identity and by applying the distributive property.
-Can we use 602 (=3600) and 52 (=25) to find the value of (60 – 5)2 or 552? Let us approach this through geometry by drawing a square of side length 55 sitting inside a square of sidelength 60.
-Area of a square of sidelength 55 is (60 – 5)2 = 552. We can get the area of the square of sidelength 55 by taking the area of the square of sidelength 60 and removing the areas of the two rectangles of sidelengths 60 and 5, i.e., 602 – (60 × 5) – (5 × 60). By doing this, we remove the area of the small square of sidelength 5 twice. What can we do with this expression to get the actual area? We can add back the area of the square of sidelength 5 to this expression. That way, we are only subtracting this area once.So, (60 – 5)2 = 602 – (60 × 5) – (5 × 60) + 52 = 3600 – 300 – 300 + 25 = 3025. The area of the square of sidelength 55 is 3025 sq. units.
-We have seen what (a + b)2 gives when expanded. What is the expansion of (a – b)2?
-Using the distributive property, (a – b)2 = (a – b) × (a – b) = (a)2 – ba – ab + (b) = a2 – 2ab + b2. We can also use the expansion of (a + b)2 to find the expansion of (a – b)2. Think how. Hint: (a – b)2 = (a + (–b))2. We can now directly use the expansion of (a + b)2. (a + (–b)2  = (a)2  + (–b)2 + 2 × (a) × (–b)
-Identity 1B     (a – b)2 = a2 + b2 – 2ab.
-Find the general expansion of (a – b)2 using geometry, as we did for 552. Use the identity (a – b)2 to find the values of (a) 992 and (b) 582.
-Expand the following using both Identity 1B and by applying the distributive property (iii) (7y – 3 (i) (b – 6)2 (ii) (–2a + 3)2
+Expand (3j + 2k) squared using both the identity and by applying the distributive property.
+Can we use 60 squared (=3600) and 5 squared (=25) to find the value of (60 – 5) squared or 55 squared? Let us approach this through geometry by drawing a square of side length 55 sitting inside a square of sidelength 60.
+Area of a square of sidelength 55 is (60 – 5) squared = 55 squared. We can get the area of the square of sidelength 55 by taking the area of the square of sidelength 60 and removing the areas of the two rectangles of sidelengths 60 and 5, i.e., 60 squared – (60 × 5) – (5 × 60). By doing this, we remove the area of the small square of sidelength 5 twice. What can we do with this expression to get the actual area? We can add back the area of the square of sidelength 5 to this expression. That way, we are only subtracting this area once.So, (60 – 5) squared = 60 squared – (60 × 5) – (5 × 60) + 5 squared = 3600 – 300 – 300 + 25 = 3025. The area of the square of sidelength 55 is 3025 sq. units.
+We have seen what (a + b) squared gives when expanded. What is the expansion of (a – b) squared?
+Using the distributive property, (a – b) squared = (a – b) × (a – b) = (a) squared – ba – ab + (b) = a squared – 2ab + b squared. We can also use the expansion of (a + b) squared to find the expansion of (a – b) squared. Think how. Hint: (a – b) squared = (a + (–b)) squared. We can now directly use the expansion of (a + b) squared. (a + (–b) squared  = (a) squared  + (–b) squared + 2 × (a) × (–b)
+Identity 1B     (a – b) squared = a squared + b squared – 2ab.
+Find the general expansion of (a – b) squared using geometry, as we did for 55 squared. Use the identity (a – b) squared to find the values of (a) 99 squared and (b) 58 squared.
+Expand the following using both Identity 1B and by applying the distributive property (iii) (7y – 3 (i) (b – 6) squared (ii) (–2a + 3) squared
 Investigating Patterns.
 Pattern 1.
 Look at the following pattern.
-2 (22 + 12) = 32 + 12 2 (32 + 12) = 42 + 22 2 (62 + 52) = 112 + 12 2 (52 + 32) =  82 + 22.Take a pair of natural numbers. Calculate the sum of their squares. Can you write twice this sum as a sum of two  squares? Try this with other pairs of numbers. Have you figured out a pattern? Notice that 2 (52 + 62) =  (6 + 5)2 + (6 – 5)2. Do the identities below help in explaining the observed pattern? (a + b)2 = a2 + 2ab + b2 (a – b)2 = a2 – 2ab + b2 (a + b)2 + (a – b)2 = (a2 + 2ab + b2) + (a2 – 2ab + b2) Adding the like terms a2 + a2  = 2a2 , b2 + b2 = 2b2 and 2ab – 2ab = 0, we get 2 (a2 + b2) = (a + b)2 + (a – b)2.
+2 (2 squared + 1 squared) = 3 squared + 1 squared 2 (3 squared + 1 squared) = 4 squared + 2 squared 2 (6 squared + 5 squared) = 11 squared + 1 squared 2 (5 squared + 3 squared) =  8 squared + 2 squared.Take a pair of natural numbers. Calculate the sum of their squares. Can you write twice this sum as a sum of two  squares? Try this with other pairs of numbers. Have you figured out a pattern? Notice that 2 (5 squared + 6 squared) =  (6 + 5) squared + (6 – 5) squared. Do the identities below help in explaining the observed pattern? (a + b) squared = a squared + 2ab + b squared (a – b) squared = a squared – 2ab + b squared (a + b) squared + (a – b) squared = (a squared + 2ab + b squared) + (a squared – 2ab + b squared) Adding the like terms a squared + a squared  = 2a squared , b squared + b squared = 2b squared and 2ab – 2ab = 0, we get 2 (a squared + b squared) = (a + b) squared + (a – b) squared.
 Pattern 2.
 Here is a related pattern. Try to describe the pattern using algebra to determine if the pattern always holds.
-9 × 9 – 1 × 1= 10 × 8 8 × 8 – 6 × 6 = 14 × 2 7 × 7 – 2 × 2 = 9 × 5 10 × 10 – 4 × 4 = 14 × 6 The pattern here appears to be a2 – b2 = (a + b) × (a – b).
-Is this a true identity? Using the distributive property, we get (a + b) × (a – b) = a2 – ab + ba – a2. Adding the like terms, ab + (–ab) = 0, we see that indeed
-Identity 1C      (a + b) × (a – b) = a2 – b2.
-You had seen this identity earlier in Figure it Out 5 (i). Use Identity 1C to calculate 98 × 102, and 45 × 55. Show that (a + b) × (a – b) = a2 – b2 geometrically.Hint.
-Sridharacharya (750 CE) gave an interesting method to quickly compute the squares of numbers using Identity 1C! Consider the following modified form of this identity — a2 = (a + b) (a – b) + b2 Why is this identity true? Now, for example, 312 can be found by taking a = 31 and b = 1.
-312  = (31 + 1) (31 – 1) + 12 = 32 × 30 + 1 = 961. 1972 can be found by taking a = 197, and b = 3.
-1972  = (197 + 3) (197 – 3) + 32 = 200 × 194 + 9 = 38809.Method 1.
+9 × 9 – 1 × 1= 10 × 8 8 × 8 – 6 × 6 = 14 × 2 7 × 7 – 2 × 2 = 9 × 5 10 × 10 – 4 × 4 = 14 × 6 The pattern here appears to be a squared – b squared = (a + b) × (a – b).
+Is this a true identity? Using the distributive property, we get (a + b) × (a – b) = a squared – ab + ba – a squared. Adding the like terms, ab + (–ab) = 0, we see that indeed
+Identity 1C      (a + b) × (a – b) = a squared – b squared.
+You had seen this identity earlier in Figure it Out 5 (i). Use Identity 1C to calculate 98 × 102, and 45 × 55. Show that (a + b) × (a – b) = a squared – b squared geometrically.Hint.
+Sridharacharya (750 CE) gave an interesting method to quickly compute the squares of numbers using Identity 1C! Consider the following modified form of this identity — a squared = (a + b) (a – b) + b squared Why is this identity true? Now, for example, 31 squared can be found by taking a = 31 and b = 1.
+31 squared  = (31 + 1) (31 – 1) + 1 squared = 32 × 30 + 1 = 961. 197 squared can be found by taking a = 197, and b = 3.
+197 squared  = (197 + 3) (197 – 3) + 3 squared = 200 × 194 + 9 = 38809.Method 1.
 . . .
 . . .
 Method 2.
 Method 3.Method 4.
 Does your method match any of these, or is it different? Each expression that we have identified appears different, but are they really different? Since they describe the same pattern, they should all be the same. Let us simplify each expression and find out.
-(k + 1)2 – 1 k2 + 2 × k k × (k + 1) + k k × (k + 2) = k2 + 1 + 2k – 1 = k2 + 2k = k2 + k + k = k2 + 2k = k2 + 2k = k2 + 2k
-When carried out correctly, all methods lead to the same answer; k2 + 2k. The expression k2 + 2k gives the number of circles at Step k of this pattern.
+(k + 1) squared – 1 k squared + 2 × k k × (k + 1) + k k × (k + 2) = k squared + 1 + 2k – 1 = k squared + 2k = k squared + k + k = k squared + 2k = k squared + 2k = k squared + 2k
+When carried out correctly, all methods lead to the same answer; k squared + 2k. The expression k squared + 2k gives the number of circles at Step k of this pattern.
 In Mathematics, there are often multiple ways of looking at a pattern, and different ways of approaching and solving the same problem. Finding such ways often requires a great deal of creativity and imagination! While one or two of the ways might be your favourite(s), it can be amusing and enriching to explore other ways as well.
 Use this formula to find the number of circles in Step 15.
 Consider the pattern made of square tiles in the picture below.How many square tiles are there in each figure?
@@ -123,14 +123,14 @@ How many are there in Step 4 of the sequence? What about Step 10?
 Write an algebraic expression for the number of tiles in Step n. Share your methods with the class. Can you find more than one method to arrive at the answer?
 Find the area of the (interior) shaded region in the figure below. All four rectangles have the same dimensions.
 Tadang’s method.
-The total region is a square of side (m + n) with an area (m + n)2.
-Subtracting the area of four rectangles from the total area will give the area of the interior shaded region. That is, (m + n)2 – 4mn .
+The total region is a square of side (m + n) with an area (m + n) squared.
+Subtracting the area of four rectangles from the total area will give the area of the interior shaded region. That is, (m + n) squared – 4mn .
 Yusuf’s method.
-The shaded region is a square with sidelength (n – m). So, its area is (n – m)2.
+The shaded region is a square with sidelength (n – m). So, its area is (n – m) squared.
 By expanding both expressions,
 Find out the area of the region with slanting lines in the figure. All three rectangles have the same dimensions (Fig. 1).
 Anusha’s method.
-Required area = Area (ABCD) – Area (EFGH) Area of ABCD = x2. Area of EFGH = xy. Required area = x2 – xy.
+Required area = Area (ABCD) – Area (EFGH) Area of ABCD = x squared. Area of EFGH = xy. Required area = x squared – xy.
 Vaishnavi’s method.
 QS = y + x + y = x + 2y. Area of PQSR = x (x + 2y) Required area = Area of PQSR – (area of the three rectangles) = x (x + 2y) – 3xy.Aditya’s method.
 The required area is 2 times the area of JKLM.
@@ -140,10 +140,10 @@ Required area = 2 × Area of JKML = 2x (
 = x (x – y). By expanding the expressions, verify that all three expressions are equivalent. If x = 8 and y = 3, find the area of the shaded region.
 Write an expression for the area of the dashed region in the figure below. Use more than one method to arrive at the answer. Substitute p = 6, r = 3.5, and s = 9, and calculate the area.February.
 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28
-Find products of numbers lying along each diagonal — 4 × 12 = 48, 5 × 11 = 55. Do this for the other 2 by 2 squares. What do you observe about the diagonal products? Explain why this happens. Hint: Label the numbers in each 2 by 2 square as (a + 1) (a + 8) 5.  Verify which of the following statements are true. (i)  (k + 1) (k + 2) – (k + 3) is always 2. (ii)  (2q + 1) (2q – 3) is a multiple of 4. (iii)  Squares of even numbers are multiples of 4, and squares of odd numbers are 1 more than multiples of 8. (iv)  (6n + 2)2 – (4n + 3)2 is 5 less than a square number. 6.  A number leaves a remainder of 3 when divided by 7, and another number leaves a remainder of 5 when divided by 7. What is the remainder when their sum, difference, and product are divided by 7? 7.  Choose three consecutive numbers, square the middle one, and subtract the product of the other two. Repeat the same with othersets of numbers. What pattern do you notice? How do we write this as an algebraic equation? Expand both sides of the equation to check that it is a true identity. 8.  What is the algebraic expression describing the following steps — add any two numbers. Multiply this by half of the sum of the two numbers? Prove that this result will be half of the square of the sum of the two numbers. 9.  Which is larger? Find out without fully computing the product. (i)  14 × 26 or 16 × 24 (ii)  25 × 75 or 26 × 74 10.  A tiny park is coming up in Dhauli.
-The plan is shown in the figure. The two square plots,   each of area g2 sq. ft., will have a green cover. All the remaining area is a walking path w ft. wide that needs to be tiled. Write an expression for the area that needs to be tiled. 11.  For each pattern shown below, (i)  Draw the next figure in the sequence. (ii)  How many basic units are there in Step 10? (iii)  Write an expression to describe the number of basic units in Step y.  We extended the distributive property to find the product of two expressions each of which has two terms. The general form for the same is (a + b) × (c + d) = ac + ad + bc + bd.
+Find products of numbers lying along each diagonal — 4 × 12 = 48, 5 × 11 = 55. Do this for the other 2 by 2 squares. What do you observe about the diagonal products? Explain why this happens. Hint: Label the numbers in each 2 by 2 square as (a + 1) (a + 8) 5.  Verify which of the following statements are true. (i)  (k + 1) (k + 2) – (k + 3) is always 2. (ii)  (2q + 1) (2q – 3) is a multiple of 4. (iii)  Squares of even numbers are multiples of 4, and squares of odd numbers are 1 more than multiples of 8. (iv)  (6n + 2) squared – (4n + 3) squared is 5 less than a square number. 6.  A number leaves a remainder of 3 when divided by 7, and another number leaves a remainder of 5 when divided by 7. What is the remainder when their sum, difference, and product are divided by 7? 7.  Choose three consecutive numbers, square the middle one, and subtract the product of the other two. Repeat the same with othersets of numbers. What pattern do you notice? How do we write this as an algebraic equation? Expand both sides of the equation to check that it is a true identity. 8.  What is the algebraic expression describing the following steps — add any two numbers. Multiply this by half of the sum of the two numbers? Prove that this result will be half of the square of the sum of the two numbers. 9.  Which is larger? Find out without fully computing the product. (i)  14 × 26 or 16 × 24 (ii)  25 × 75 or 26 × 74 10.  A tiny park is coming up in Dhauli.
+The plan is shown in the figure. The two square plots,   each of area g squared sq. ft., will have a green cover. All the remaining area is a walking path w ft. wide that needs to be tiled. Write an expression for the area that needs to be tiled. 11.  For each pattern shown below, (i)  Draw the next figure in the sequence. (ii)  How many basic units are there in Step 10? (iii)  Write an expression to describe the number of basic units in Step y.  We extended the distributive property to find the product of two expressions each of which has two terms. The general form for the same is (a + b) × (c + d) = ac + ad + bc + bd.
   We saw some special cases of this identity.
-y (a + b)2 = a2 + 2ab + b2 y (a – b)2 = a2  – 2ab + b2 y (a + b) (a – b) = a2 – b2.   We considered different patterns, and explored how to understand them using algebra. We saw that, often, there are multiple ways to solve a problem and arrive at the same correct answer. Finding different methods to approach and solve the same problem is a creative process.Coin Conjoin.
+y (a + b) squared = a squared + 2ab + b squared y (a – b) squared = a squared  – 2ab + b squared y (a + b) (a – b) = a squared – b squared.   We considered different patterns, and explored how to understand them using algebra. We saw that, often, there are multiple ways to solve a problem and arrive at the same correct answer. Finding different methods to approach and solve the same problem is a creative process.Coin Conjoin.
 Arrange 10 coins in a triangle as shown in the figure below on the left. The task is to turn the triangle upside down by moving one coin at a time. How many moves are needed? What is the minimum number of moves?
 A triangle of 3 coins can be inverted (turned upside down) with a single move, and a triangle of 6 coins can be inverted by moving 2 coins.
 The 10-coin triangle can be flipped with just 3 moves; did you figure out how? Find out the minimum possible moves needed to flip the next bigger triangle having 15 coins. Try the same for bigger triangular numbers.

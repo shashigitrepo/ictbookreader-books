@@ -22,7 +22,7 @@ value of velocity at an instant either
 the velocity, the meaning of the limiting.
 graphically or numerically. Suppose that we.
 process becomes clear. For the graph shown.
-want to obtain graphically the value of in Fig. 2.1, x = 0.08 t3.  Table 2.1 gives the velocity at time  t = 4 s  (point P) for the motion
+want to obtain graphically the value of in Fig. 2.1, x = 0.08 t cubed.  Table 2.1 gives the velocity at time  t = 4 s  (point P) for the motion
 value of Dx/Dt calculated for Dt equal to 2.0 s, of the car represented in Fig.2.1 calculation.
 1.0 s, 0.5 s, 0.1 s and 0.01 s centred at t = Let us take Dt = 2 s centred at t = 4 s. Then, 4.0 s. The second and third columns give the by the definition of the average velocity, the slope of line P1P2  ( Fig. 2.1) gives the value of
 value of t1=  t and t and the average velocity over the interval   3 s to 5 s. fourth and the fifth columns give the
@@ -34,7 +34,7 @@ average velocity corresponding to the value
 the same as the average velocity at all.
 of ∆t listed in the first column.
 instants.
-We see from Table 2.1 that as we decrease Instantaneous speed or simply speed is the the value of ∆t from 2.0 s to 0.010 s, the value of magnitude of velocity. For example, a velocity of the average velocity approaches the limiting + 24.0 m s–1 and a velocity of – 24.0 m s–1 — value 3.84 m s–1 which is the value of velocity at both have an associated speed of 24.0 m s-1.  It should be noted that though average speed over t = 4.0 s, i.e. the value of  dx dt at t = 4.0 s. In this
+We see from Table 2.1 that as we decrease Instantaneous speed or simply speed is the the value of ∆t from 2.0 s to 0.010 s, the value of magnitude of velocity. For example, a velocity of the average velocity approaches the limiting + 24.0 m s–1 and a velocity of – 24.0 m s–1 — value 3.84 m s–1 which is the value of velocity at both have an associated speed of 24.0 m s to the power minus 1.  It should be noted that though average speed over t = 4.0 s, i.e. the value of  dx dt at t = 4.0 s. In this
 a finite interval of time is greater or equal to the magnitude of the average velocity, manner, we can calculate velocity at each instantaneous speed at an instant is equal to instant for motion of the car. the magnitude of the instantaneous velocity at The graphical method for the determination that instant. Why so ? of the instantaneous velocity is always not a convenient method.  For this, we must carefully plot the position–time graph and calculate the The velocity of an object, in general, changes value of average velocity as ∆t becomes smaller during its course of motion. How to describe and smaller.  It is easier to calculate the value
 this change? Should it be described as the rate of velocity at different instants if we have data
 of change in velocity with distance or with of positions at different instants or exact
@@ -42,7 +42,7 @@ time ?   This was a problem even in Galileo’s expression for the position as a
 time. It was first thought that this change could Then, we calculate ∆x/∆t from the data for be described by the rate of change of velocity decreasing the value of ∆t and find the limiting with distance. But, through his studies of value as we have done in Table 2.1 or use
 motion of freely falling objects and motion of objects on an inclined plane, Galileo concluded differential calculus for the given expression and that the rate of change of velocity with time is calculate dx a constant of motion for all objects in free fall. dt at different instants as done in On the other hand, the change in velocity with the following example. distance is not constant – it decreases with the increasing distance of fall. This led to the concept of acceleration as the rate of change of velocity with time. The average acceleration a over a time interval is defined as the change of velocity divided by the time interval :
 (2.2) Answer  In notation of differential calculus, the velocity is
-where v2 and v1 are the instantaneous velocities or simply velocities at time  t2 and t1 . It is the average change of velocity per unit time. The SI At   t = 0 s,      v = 0 m s–1   and at   t = 2.0 s, unit of acceleration is m s–2 . v = 10 m s-1 .
+where v2 and v1 are the instantaneous velocities or simply velocities at time  t2 and t1 . It is the average change of velocity per unit time. The SI At   t = 0 s,      v = 0 m s–1   and at   t = 2.0 s, unit of acceleration is m s–2 . v = 10 m s to the power minus 1 .
 On a plot of velocity versus time, the average acceleration is the slope of the straight line connecting the points corresponding to (v2, t2) and (v1, t1).(c) An object is moving in negative direction same way as the instantaneous velocity : with a negative acceleration. (d) An object is moving in positive direction till time t1, and then turns back with the (2.3) same negative acceleration. The acceleration at an instant is the slope An interesting feature of a velocity-time of the tangent to the v–t curve at that graph for any moving object is that the area instant.
 under.
 the.

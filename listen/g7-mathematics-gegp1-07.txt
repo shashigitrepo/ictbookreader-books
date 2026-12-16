@@ -16,7 +16,7 @@ Choose one of the given lengths to be the base of the triangle: say 4 cm. Draw t
 Like we did in the case of equilateral triangles, let us first get all the points that are at a 5 cm distance from A. These points lie on the circle whose centre is A and has radius 5 cm. The point C must lie somewhere on this circle. How do we find it?
 We will make use of the fact that the point C is 6 cm away from B. Construct an arc of radius 6 cm from B.The required point C is one of the points of intersection of the two circles.
 The reason why the point of intersection is the third vertex is the same as for equilateral triangles. This point lies on both the circles. Hence its distance from A is the radius of the circle centred at A (5 cm) and its distance from B is the same as the radius of the circle centred at B (6 cm).
-Let us summarise the steps of construction, noting that constructing full circles is not necessary to get the third vertex (see Fig. 7.2 and 7.3). Step 1: Construct the base AB with one of the side lengths. Let us choose AB = 4 cm (see Fig. 7.1). Step 2: From A, construct a sufficiently long arc of radius 5 cm (see Fig. 7.2). Step 3: From B, construct an arc of radius 6 cm such that it intersects the first arc (see Fig. 7.3). Step 4: The point where both the arcs meet is the required third vertex C. Join AC and BC to get ∆ABC.
+Let us summarise the steps of construction, noting that constructing full circles is not necessary to get the third vertex (see Fig. 7.2 and 7.3). Step 1: Construct the base AB with one of the side lengths. Let us choose AB = 4 cm (see Fig. 7.1). Step 2: From A, construct a sufficiently long arc of radius 5 cm (see Fig. 7.2). Step 3: From B, construct an arc of radius 6 cm such that it intersects the first arc (see Fig. 7.3). Step 4: The point where both the arcs meet is the required third vertex C. Join AC and BC to get ∆ABC.
 Construct.
 Construct triangles having the following sidelengths (all the units are in cm):
 (a)   4, 4, 6 (b)   3, 4, 5 (c)   1, 5, 5 (d)   4, 6, 8 (e)   3.5, 3.5, 3.5
@@ -36,8 +36,8 @@ Can this understanding be used to tell something about the existence of a triang
 Let us suppose that there is a triangle for this set of lengths. RememberDoes everything look right with this triangle?
 If this triangle were possible, then the direct path between any two vertices should be shorter than the roundabout path via the third vertex. Is this true for our rough diagram?
 Let us consider the paths between B and C. Direct path length = BC = 10 cm What is the length of the roundabout path via the vertex A? It is the sum of the lengths of line segments BA and AC.
-Roundabout path length = BA + AC = 15 cm + 30 cm = 45 cm Is the direct path length shorter than the roundabout path length? Yes.
-Let us now consider the paths between A and B. Direct path length = AB = 15 cm Finding the length of the roundabout path via the vertex C, we get Roundabout path length = AC + CB = 30 cm + 10 cm = 40 cm Is the direct path length shorter than the roundabout path length? Yes. Finally, consider paths between C and A.
+Roundabout path length = BA + AC = 15 cm + 30 cm = 45 cm Is the direct path length shorter than the roundabout path length? Yes.
+Let us now consider the paths between A and B. Direct path length = AB = 15 cm Finding the length of the roundabout path via the vertex C, we get Roundabout path length = AC + CB = 30 cm + 10 cm = 40 cm Is the direct path length shorter than the roundabout path length? Yes. Finally, consider paths between C and A.
 Direct path length = CA = 30 cm Roundabout path length = CB + BA = 10 cm + 15 cm = 25 cm Is the direct path length shorter than the roundabout path length? In this case, the direct path is longer, which is absurd. Can such a triangle exist? No.
 Therefore, a triangle having sidelengths 10 cm, 15 cm and 30 cm cannot exist.
 We are thus able to see without construction why a triangle for the set of lengths 10 cm, 15 cm and 30 cm cannot exist. We have been able to figure this out through spatial intuition and reasoning.
@@ -79,11 +79,11 @@ Two Sides and the Included Angle.
 How do we construct a triangle if two sides and the angle included between them are given? Here are some examples of measurements showing the included angle.
 Construct a triangle ABC with AB = 5 cm, AC = 4 cm and ∠A= 45°.
 Let us take one of the given sides, AB, as the base of the triangle.
-Step 1: Construct a side AB of length 5 cm. Step 2: Construct ∠A = 45° by drawing the other arm of the angle. Step 3: Mark the point C on the other arm such that AC = 4 cm. Step 4: Join BC to get the required triangle.Two Angles and the Included Side.
+Step 1: Construct a side AB of length 5 cm. Step 2: Construct ∠A = 45° by drawing the other arm of the angle. Step 3: Mark the point C on the other arm such that AC = 4 cm. Step 4: Join BC to get the required triangle.Two Angles and the Included Side.
 In this case, we are given two angles and the side that is a part of both angles, which we call the included side. Here are some examples of such measurements:
 Construct a triangle ABC where AB = 5 cm, ∠A = 45° and ∠B = 80°.
 Let us take the given side as the base.
-Step 1: Draw the base AB of length 5 cm. Step 2: Draw ∠A and ∠B of measures 45°, and 80° respectively. Step 3: The point of intersection of the two new line segments is the third vertex C.Do triangles always exist?.
+Step 1: Draw the base AB of length 5 cm. Step 2: Draw ∠A and ∠B of measures 45°, and 80° respectively. Step 3: The point of intersection of the two new line segments is the third vertex C.Do triangles always exist?.
 Do triangles exist for every combination of two angles and their included side? Explore.
 As in the case when we are given all three sides, it turns out that there is not always a triangle for every combination of two angles and the included side.
 Find examples of measurements of two angles with the included side where a triangle is not possible.

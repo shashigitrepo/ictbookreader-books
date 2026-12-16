@@ -11,7 +11,7 @@ Sum of one-tenths, Expanding the Fraction one-hundredths, Decimals Numerator one
 173 100
 23 1000
 Can you give a simple rule to divide any number by a number of the form 1 followed by zeroes — 10, 100, 1000, etc.? For example, 123 , 10 24 or 678 ? Look for a pattern in the previous problems. 100 1000
-Here is one such rule. Let us consider the example 123 ÷ 10. Step 1: Write the dividend as it is and place a decimal point at the end.
+Here is one such rule. Let us consider the example 123 ÷ 10. Step 1: Write the dividend as it is and place a decimal point at the end.
 123. Step 2: Count the number of zeroes in the divisor.
 10 1 zero Step 3: Move the decimal point from Step 1 left by the same number of places as the count from Step 2. Add zeroes in front if needed.
 12.3Examples.
@@ -146,7 +146,7 @@ When the divisor is a decimal, we convert the divisor into a fraction. 126 ÷ 25
 What do you notice in these cases?
 When the divisor is a decimal, we can convert it into a counting number by suitably multiplying it by 10, 100, 1000, and so on. We must also multiply the dividend by the same number. Thus, 4.68 0.13  = 4.68 × 100 0.13 × 100 = 468 13 . Once we convert the divisor into a counting number, we can then follow the division using place value procedure to find the quotient.
 Does This Ever End?.
-Can you calculate 10 ÷ 3? Try dividing using long division. 10 1 Tens + 0 Ones. Step 1: Regroup 1 Tens into 10 Ones. 10 Ones ÷ 3 3 Ones, and 1 Ones remain. Step 2: Regroup 1 Ones as 10 Tenths. 10 Tenths ÷ 3 3 Tenths, and 1 Tenths remain.Step 3: Regroup 1 Tenths as 10 Hundredths. 10 Hundredths ÷ 3 3 Hundredths , and 1 Hundredths remain. Step 4: Regroup 1 Hundredths as 10 Thousandths.
+Can you calculate 10 ÷ 3? Try dividing using long division. 10 1 Tens + 0 Ones. Step 1: Regroup 1 Tens into 10 Ones. 10 Ones ÷ 3 3 Ones, and 1 Ones remain. Step 2: Regroup 1 Ones as 10 Tenths. 10 Tenths ÷ 3 3 Tenths, and 1 Tenths remain.Step 3: Regroup 1 Tenths as 10 Hundredths. 10 Hundredths ÷ 3 3 Hundredths , and 1 Hundredths remain. Step 4: Regroup 1 Hundredths as 10 Thousandths.
 10 Thousandths ÷ 3 3 Thousandths, and 1 Thousandths remain. Regroup 1 Thousandths as 10 TenThousandths. This never seems to end! Each time we divide by 3, there is a remainder of 1. Will this process end?
 In long division, we see that at each step we get a remainder of 1. So, the process will never end!
 So, 10 ÷ 3 cannot be expressed using a finite number of digits in the decimal form.

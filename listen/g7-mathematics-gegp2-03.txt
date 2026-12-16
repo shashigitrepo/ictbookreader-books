@@ -63,7 +63,7 @@ We have seen that every factor of a number is formed by taking a subpart of its 
 We begin by comparing the prime factorisations of a number and a multiple of that number. For example, let us take 36 and its multiple 648 (=36 × 18).We get, 36 = 2 × 2 × 3 × 3, 648 = 36 × 18 = (2 × 2 × 3 × 3) × (2 × 3 × 3). What do you observe? We can see that the prime factors of the multiple contain the prime factors of the number along with some more prime factors. Will this happen with every multiple?
 Can this be used to find the LCM?
 Example 6: Find the LCM of 14 and 35.
-We get, 14 = 2 × 7 35 = 5 × 7. Common multiples should contain each prime factor as a subpart: 2 × 7 as a subpart and 5 × 7 as a subpart. For example, 2 × 7 × 5 × 7 × 3 is a common multiple of 14 and 35. 2 × 2 × 5 × 7 × 7 × 11 is another common multiple.
+We get, 14 = 2 × 7 35 = 5 × 7. Common multiples should contain each prime factor as a subpart: 2 × 7 as a subpart and 5 × 7 as a subpart. For example, 2 × 7 × 5 × 7 × 3 is a common multiple of 14 and 35. 2 × 2 × 5 × 7 × 7 × 11 is another common multiple.
 Is 2 × 3 × 5 × 7 also a common multiple?
 What is the lowest among all the common multiples of 14 and 35?
 It is 2 × 5 × 7 = 70 because 2 × 5 × 7 contains 14 = 2 × 7 as well as 35 = 5 × 7, and removing any number from 2 × 5 × 7 will give a number that is not a common multiple of 14 and 35.

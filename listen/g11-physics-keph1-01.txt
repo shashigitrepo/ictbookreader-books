@@ -56,7 +56,7 @@ Note that we should not use the rule (1) applicable
 The result of a calculation involving approximate for multiplication and division and write 664 g as measured values of quantities (i.e. values with the result in the example of addition and
 limited number of significant figures) must 3.00 × 10–3 m in the example of subtraction. They reflect the uncertainties in the original do not convey the precision of measurement measured values. It cannot be more accurate properly. For addition and subtraction, the rule than the original measured values themselves is in terms of decimal places. on which the result is based. In general, the
 final result should not have more significant
-figures than the original data from which it was The result of computation with approximate obtained. Thus, if mass of an object is measured numbers, which contain more than one to be, say, 4.237 g (four significant figures) and uncertain digit, should be rounded off.  The rules its volume is measured to be 2.51 cm3, then its for rounding offnumbers to the appropriate density, by mere arithmetic division, is significant figures are obvious in most cases.  A 1.68804780876 g/cm3 upto 11 decimal places. number 2.746 rounded offto three significant It would be clearly absurd and irrelevant to figures is 2.75, while the number 1.743 would record the calculated value of density to such a be 1.74.  The rule by convention is that the precision when the measurements on which the
+figures than the original data from which it was The result of computation with approximate obtained. Thus, if mass of an object is measured numbers, which contain more than one to be, say, 4.237 g (four significant figures) and uncertain digit, should be rounded off.  The rules its volume is measured to be 2.51 cm cubed, then its for rounding offnumbers to the appropriate density, by mere arithmetic division, is significant figures are obvious in most cases.  A 1.68804780876 g/cm cubed upto 11 decimal places. number 2.746 rounded offto three significant It would be clearly absurd and irrelevant to figures is 2.75, while the number 1.743 would record the calculated value of density to such a be 1.74.  The rule by convention is that the precision when the measurements on which the
 preceding digit is raised by 1 if the.
 value is based, have much less precision. The
 insignificant digit to be dropped (the.
@@ -78,12 +78,12 @@ offto three significant figures becomes 2.74
 since the preceding digit is odd.
 In any involved or complex multi-step
 Similarly,  if the speed of light is given as
-calculation, you should retain, in intermediate 3.00 × 108 m s-1 (three significant figure) and steps, one digit more than the significant digits one year (1y = 365.25 d) has 3.1557 × 107 s (five and round offto proper significant figures at the
-significant figures), the light year is 9.47 × 1015 m end of the calculation.  Similarly, a number (three significant figures). known to be within many significant figures, such as in 2.99792458  ´ 108 m/s for the speed
+calculation, you should retain, in intermediate 3.00 × 10 to the power 8 m s to the power minus 1 (three significant figure) and steps, one digit more than the significant digits one year (1y = 365.25 d) has 3.1557 × 10 to the power 7 s (five and round offto proper significant figures at the
+significant figures), the light year is 9.47 × 10 to the power 1 5 m end of the calculation.  Similarly, a number (three significant figures). known to be within many significant figures, such as in 2.99792458  ´ 10 to the power 8 m/s for the speed
 (2) In addition or subtraction, the final result.
 of light in vacuum, is rounded offto an
 should retain as many decimal places as are.
-approximate value 3 ´ 108 m/s , which is often
+approximate value 3 ´ 10 to the power 8 m/s , which is often
 there in the number with the least.
 employed in computations.  Finally, remember
 decimal places.
@@ -98,23 +98,23 @@ Example 1.1  Each side of a cube is
 experimental values, using the combination of
 measured to be 7.203 m.  What are the
 errors rule, will be
-total surface area and the volume of the l b = 163.62 cm2 + 1.6% cube to appropriate significant figures?
-= 163.62 + 2.6 cm2
+total surface area and the volume of the l b = 163.62 cm squared + 1.6% cube to appropriate significant figures?
+= 163.62 + 2.6 cm squared
 Answer   The number of significant figures in This leads us to quote the final result as the measured length is 4.  The calculated area
 and the volume should therefore be rounded off
-l b = 164 + 3 cm2
+l b = 164 + 3 cm squared
 to 4 significant figures.
-Here 3 cm2 is the uncertainty or error in the Surface area of the cube = 6(7.203)2 m2 estimation of area of rectangular sheet.
-= 311.299254 m2
+Here 3 cm squared is the uncertainty or error in the Surface area of the cube = 6(7.203) squared m squared estimation of area of rectangular sheet.
+= 311.299254 m squared
 (2) If a set of experimental data is specified.
 to n significant figures, a result obtained by.
-= 311.3 m2
+= 311.3 m squared
 combining the data will also be valid to n.
 Volume of the cube
-= (7.203)3  m3
+= (7.203) cubed  m cubed
 significant figures.
-= 373.714754 m3 However, if data are subtracted, the number of = 373.7 m3 significant figures can be reduced.
-Example 1.2  5.74 g of a substance For example, 12.9 g – 7.06 g, both specified to occupies 1.2 cm3.  Express its density by three significant figures, cannot properly be keeping the significant figures in view. evaluated as 5.84 g but only as 5.8 g, as
+= 373.714754 m cubed However, if data are subtracted, the number of = 373.7 m cubed significant figures can be reduced.
+Example 1.2  5.74 g of a substance For example, 12.9 g – 7.06 g, both specified to occupies 1.2 cm cubed.  Express its density by three significant figures, cannot properly be keeping the significant figures in view. evaluated as 5.84 g but only as 5.8 g, as
 uncertainties in subtraction or addition combine Answer  There are 3 significant figures in the in a different fashion (smallest number of measured mass whereas there are only 2 decimal places rather than the number of significant figures in the measured  volume. significant figures in any of the number added Hence the density should be expressed to only or subtracted). 2 significant figures.
 (3) The relative error of a value of number.
 specified to significant figures depends not.
@@ -159,12 +159,12 @@ not proved right.  Thus, a dimensionally correct.
 equation need not be actually an exact.
 (correct) equation, but a dimensionally wrong.
 (incorrect) or inconsistent equation must be.
-wrong.The dimensions of RHS are string, that oscillates under the action of [M][L T–2]  [L] = [M][L2 T–2] the force of gravity. Suppose that the period = [M L2 T–2] of oscillation of the simple pendulum depends on its length  (l), mass of the bob The dimensions of LHS and RHS are the same and (m) and acceleration due to gravity (g). hence the equation is dimensionally correct.
-Derive the expression for its time period using method of dimensions. Example 1.4   The SI unit of energy is J =  kg m2 s–2; that of speed v is  m s–1 and Answer  The dependence of time period T on of acceleration a is   m s–2.  Which of the the  quantities l, g and m as a product may be formulae for kinetic energy (K) given below written as : can you rule out on the basis of dimensional arguments (m stands for the where k is dimensionless constant and x, y mass of the body) : and z are the exponents.
+wrong.The dimensions of RHS are string, that oscillates under the action of [M][L T–2]  [L] = [M][L squared T–2] the force of gravity. Suppose that the period = [M L squared T–2] of oscillation of the simple pendulum depends on its length  (l), mass of the bob The dimensions of LHS and RHS are the same and (m) and acceleration due to gravity (g). hence the equation is dimensionally correct.
+Derive the expression for its time period using method of dimensions. Example 1.4   The SI unit of energy is J =  kg m squared s–2; that of speed v is  m s–1 and Answer  The dependence of time period T on of acceleration a is   m s–2.  Which of the the  quantities l, g and m as a product may be formulae for kinetic energy (K) given below written as : can you rule out on the basis of dimensional arguments (m stands for the where k is dimensionless constant and x, y mass of the body) : and z are the exponents.
 By considering dimensions on both sides, we have
 = Lx+y T–2y  Mz
 On equating the dimensions on both sides, Answer   Every correct formula or equation must we have have the same dimensions on both sides of the equation.  Also, only quantities with the same
-x + y = 0; –2y = 1; and z = 0 physical dimensions can be added or subtracted.  The dimensions of the quantity on So that the right side are [M2 L3 T–3] for (a);  [M L2 T–2] for Then, T = k l½ g–½ (b) and (d); [M L T–2] for (c).  The quantity on the right side of (e) has no proper dimensions since two quantities of different dimensions have been or, T = added.  Since the kinetic energy K has the dimensions of [M L2 T–2], formulas (a), (c) and (e) Note that value of constant k can not be obtained are ruled out.  Note that dimensional arguments by the method of dimensions. Here it does not cannot tell which of the two, (b) or (d), is the matter if some number multiplies the right side correct formula.  For this, one must turn to the of this formula, because that does not affect its actual definition of kinetic energy (see dimensions. Chapter 5).  The correct formula for kinetic energy is given by (b).
+x + y = 0; –2y = 1; and z = 0 physical dimensions can be added or subtracted.  The dimensions of the quantity on So that the right side are [M squared L cubed T–3] for (a);  [M L squared T–2] for Then, T = k l½ g–½ (b) and (d); [M L T–2] for (c).  The quantity on the right side of (e) has no proper dimensions since two quantities of different dimensions have been or, T = added.  Since the kinetic energy K has the dimensions of [M L squared T–2], formulas (a), (c) and (e) Note that value of constant k can not be obtained are ruled out.  Note that dimensional arguments by the method of dimensions. Here it does not cannot tell which of the two, (b) or (d), is the matter if some number multiplies the right side correct formula.  For this, one must turn to the of this formula, because that does not affect its actual definition of kinetic energy (see dimensions. Chapter 5).  The correct formula for kinetic energy is given by (b).
 Actually, k = 2π so that T = 2
 Deducing Relation among the.
 Physical Quantities.
