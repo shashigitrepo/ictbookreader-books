@@ -2150,7 +2150,7 @@
         },
         {
           "id": "g10-hindi-notes-kritika-02",
-          "title": "साना-साना हाथ जोड़ि",
+          "title": "साना-साना हाथ जोड़ि…",
           "order": 2,
           "source": {
             "type": "remote",
@@ -12243,6 +12243,13 @@
       "chapter": 2,
       "title": "Diffusion & Osmosis Explained (Hindi + English)",
       "url": "https://youtu.be/LBvUH1AC-Nw"
+    },
+    {
+      "gradeId": "g10",
+      "subjectId": "g10-science",
+      "chapter": 5,
+      "title": "Life Processes NCERT और CBSE",
+      "url": "https://youtu.be/YgLNYuMqrpY"
     }
   ]
 }
