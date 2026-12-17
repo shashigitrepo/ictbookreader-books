@@ -1,5 +1,5 @@
 {
- "version": 10,
+ "version": 11,
  "decks": [
   {
    "id": "g9-science-ch1",
@@ -3986,6 +3986,2522 @@
      "back_hi": "जैव निम्नीकरणीय कचरा सूक्ष्मजीव तोड़ देते हैं; अजैव निम्नीकरणीय नहीं टूटता और लंबे समय तक रहता है।",
      "example": "Peels and leaves vs plastic and glass.",
      "example_hi": "छिलके और पत्तियाँ बनाम प्लास्टिक और काँच।"
+    }
+   ]
+  },
+  {
+   "id": "g10-social-science-jess1-ch1",
+   "class": 10,
+   "subject": "g10-social-science-jess1",
+   "chapter": 1,
+   "title": "Social Science · Geography Ch 1 Resources and Development",
+   "title_hi": "सामाजिक विज्ञान · भूगोल अध्याय 1 संसाधन एवं विकास",
+   "cards": [
+    {
+     "front": "Resource",
+     "front_hi": "संसाधन",
+     "back": "Anything in our environment that can satisfy our needs, is technologically accessible, economically feasible and culturally acceptable.",
+     "back_hi": "पर्यावरण में उपलब्ध हर वस्तु जो हमारी आवश्यकताएँ पूरी कर सके, तकनीकी रूप से सुलभ, आर्थिक रूप से संभव और सांस्कृतिक रूप से मान्य हो।",
+     "example": "Water, soil, forests, minerals.",
+     "example_hi": "जल, मृदा, वन, खनिज।"
+    },
+    {
+     "front": "Renewable and non-renewable resources",
+     "front_hi": "नवीकरण योग्य और अनवीकरण योग्य संसाधन",
+     "back": "Renewable can be renewed or reproduced; non-renewable take millions of years to form.",
+     "back_hi": "नवीकरण योग्य फिर बन सकते हैं; अनवीकरण योग्य बनने में लाखों वर्ष लगते हैं।",
+     "example": "Solar energy vs coal.",
+     "example_hi": "सौर ऊर्जा बनाम कोयला।"
+    },
+    {
+     "front": "Potential resources",
+     "front_hi": "संभावी संसाधन",
+     "back": "Resources found in a region but not yet used.",
+     "back_hi": "किसी क्षेत्र में मौजूद पर अभी तक उपयोग न किए गए संसाधन।",
+     "example": "Wind and solar energy in Rajasthan and Gujarat.",
+     "example_hi": "राजस्थान और गुजरात में पवन और सौर ऊर्जा।"
+    },
+    {
+     "front": "Stock and reserves",
+     "front_hi": "भंडार और संचित कोष",
+     "back": "Stock: resources we lack the technology to use; reserves: part of stock usable with present technology but kept for the future.",
+     "back_hi": "भंडार: जिनके उपयोग की तकनीक नहीं; संचित कोष: भंडार का वह भाग जो वर्तमान तकनीक से उपयोगी है पर भविष्य के लिए रखा है।",
+     "example": "Hydrogen in water is a stock; water in dams is a reserve.",
+     "example_hi": "जल में हाइड्रोजन भंडार है; बाँधों का जल संचित कोष।"
+    },
+    {
+     "front": "Sustainable development",
+     "front_hi": "सतत पोषणीय विकास",
+     "back": "Development that does not damage the environment and does not compromise the needs of future generations.",
+     "back_hi": "ऐसा विकास जो पर्यावरण को नुक़सान न पहुँचाए और भावी पीढ़ियों की ज़रूरतों से समझौता न करे।",
+     "example": "Use water carefully so it lasts.",
+     "example_hi": "पानी का सावधानी से उपयोग ताकि वह बचा रहे।"
+    },
+    {
+     "front": "Agenda 21",
+     "front_hi": "एजेंडा 21",
+     "back": "Declaration signed at the Earth Summit in Rio de Janeiro (1992) to achieve global sustainable development.",
+     "back_hi": "रियो डी जेनेरो पृथ्वी सम्मेलन (1992) में स्वीकृत घोषणा, विश्व स्तर पर सतत पोषणीय विकास के लिए।",
+     "example": "Aims to fight environmental damage, poverty and disease.",
+     "example_hi": "पर्यावरण क्षति, ग़रीबी और रोग से लड़ने का लक्ष्य।"
+    },
+    {
+     "front": "Resource planning",
+     "front_hi": "संसाधन नियोजन",
+     "back": "Identifying and listing resources, building a plan with technology and skills, and matching it with national plans.",
+     "back_hi": "संसाधनों की पहचान और सूची बनाना, तकनीक व कौशल से योजना बनाना और उसे राष्ट्रीय योजनाओं से मिलाना।",
+     "example": "Needed because resources are unevenly spread.",
+     "example_hi": "ज़रूरी, क्योंकि संसाधन असमान रूप से फैले हैं।"
+    },
+    {
+     "front": "Net sown area",
+     "front_hi": "शुद्ध (निवल) बोया गया क्षेत्र",
+     "back": "Area actually sown with crops in a year (land sown more than once counted once).",
+     "back_hi": "एक वर्ष में वास्तव में फ़सल बोया गया क्षेत्र (एक से अधिक बार बोई भूमि एक बार गिनी जाती है)।",
+     "example": "Punjab and Haryana have a very high net sown area.",
+     "example_hi": "पंजाब और हरियाणा में शुद्ध बोया गया क्षेत्र बहुत अधिक।"
+    },
+    {
+     "front": "Alluvial soil",
+     "front_hi": "जलोढ़ मृदा",
+     "back": "Soil deposited by rivers; the most widespread and very fertile soil of India.",
+     "back_hi": "नदियों द्वारा जमा की गई मृदा; भारत की सबसे विस्तृत और बहुत उपजाऊ मृदा।",
+     "example": "Northern plains: Indus, Ganga, Brahmaputra.",
+     "example_hi": "उत्तरी मैदान: सिंधु, गंगा, ब्रह्मपुत्र।"
+    },
+    {
+     "front": "Black soil (regur)",
+     "front_hi": "काली मृदा (रेगर)",
+     "back": "Black soil that holds moisture well; ideal for cotton.",
+     "back_hi": "नमी अच्छी तरह रोकने वाली काली मृदा; कपास के लिए आदर्श।",
+     "example": "Deccan trap: Maharashtra, Malwa, Gujarat.",
+     "example_hi": "दक्कन ट्रैप: महाराष्ट्र, मालवा, गुजरात।"
+    },
+    {
+     "front": "Laterite soil",
+     "front_hi": "लेटराइट मृदा",
+     "back": "Develops under high temperature and heavy rain; humus is removed by leaching. Good for tea and coffee with manure.",
+     "back_hi": "उच्च ताप और भारी वर्षा में बनती है; निक्षालन से ह्यूमस बह जाता है। खाद देने पर चाय और कॉफ़ी के लिए उपयुक्त।",
+     "example": "Karnataka, Kerala, Tamil Nadu hills.",
+     "example_hi": "कर्नाटक, केरल, तमिलनाडु की पहाड़ियाँ।"
+    },
+    {
+     "front": "Soil erosion and gullies",
+     "front_hi": "मृदा अपरदन और अवनालिका",
+     "back": "Removal of top soil by water and wind; running water cuts deep channels called gullies, making bad land.",
+     "back_hi": "जल और पवन द्वारा ऊपरी मृदा का हटना; बहता पानी गहरी नालियाँ (अवनालिकाएँ) बनाता है, भूमि उत्खात बनती है।",
+     "example": "Ravines of the Chambal basin.",
+     "example_hi": "चंबल बेसिन के खड्ड।"
+    },
+    {
+     "front": "Soil conservation methods",
+     "front_hi": "मृदा संरक्षण के उपाय",
+     "back": "Contour ploughing, terrace farming, strip cropping and shelter belts of trees.",
+     "back_hi": "समोच्च जुताई, सीढ़ीदार कृषि, पट्टी कृषि और पेड़ों की रक्षक मेखला।",
+     "example": "Shelter belts stabilise sand dunes in western India.",
+     "example_hi": "पश्चिमी भारत में रक्षक मेखलाएँ रेत के टीलों को स्थिर करती हैं।"
+    }
+   ]
+  },
+  {
+   "id": "g10-social-science-jess1-ch2",
+   "class": 10,
+   "subject": "g10-social-science-jess1",
+   "chapter": 2,
+   "title": "Social Science · Geography Ch 2 Forest and Wildlife Resources",
+   "title_hi": "सामाजिक विज्ञान · भूगोल अध्याय 2 वन एवं वन्य जीव संसाधन",
+   "cards": [
+    {
+     "front": "Biodiversity",
+     "front_hi": "जैव विविधता",
+     "back": "The great variety of living things – plants, animals and micro-organisms – in an area.",
+     "back_hi": "किसी क्षेत्र में पौधों, जंतुओं और सूक्ष्मजीवों की बड़ी विविधता।",
+     "example": "India is one of the world's richest countries in biodiversity.",
+     "example_hi": "भारत जैव विविधता में विश्व के सबसे समृद्ध देशों में।"
+    },
+    {
+     "front": "Flora and fauna",
+     "front_hi": "वनस्पतिजात और प्राणिजात",
+     "back": "Flora: plants of an area; fauna: animals of an area.",
+     "back_hi": "वनस्पतिजात: क्षेत्र के पौधे; प्राणिजात: क्षेत्र के जंतु।",
+     "example": "Sal trees and tigers of a forest.",
+     "example_hi": "वन के साल वृक्ष और बाघ।"
+    },
+    {
+     "front": "Endangered species",
+     "front_hi": "संकटग्रस्त जातियाँ",
+     "back": "Species in danger of extinction if the negative factors continue.",
+     "back_hi": "वे जातियाँ जो प्रतिकूल कारण जारी रहने पर लुप्त होने के ख़तरे में हैं।",
+     "example": "Black buck, crocodile, Indian wild ass, rhino, lion-tailed macaque.",
+     "example_hi": "काला हिरण, मगरमच्छ, भारतीय जंगली गधा, गैंडा, शेर-पूँछ वाला बंदर।"
+    },
+    {
+     "front": "Vulnerable species",
+     "front_hi": "सुभेद्य जातियाँ",
+     "back": "Species whose numbers are falling and may soon become endangered.",
+     "back_hi": "वे जातियाँ जिनकी संख्या घट रही है और जो जल्द संकटग्रस्त हो सकती हैं।",
+     "example": "Blue sheep, Asiatic elephant, Gangetic dolphin.",
+     "example_hi": "नीली भेड़, एशियाई हाथी, गंगा की डॉल्फ़िन।"
+    },
+    {
+     "front": "Rare species",
+     "front_hi": "दुर्लभ जातियाँ",
+     "back": "Species with small populations that may become endangered or vulnerable.",
+     "back_hi": "कम संख्या वाली जातियाँ जो संकटग्रस्त या सुभेद्य हो सकती हैं।",
+     "example": "Himalayan brown bear, wild Asiatic buffalo.",
+     "example_hi": "हिमालयन भूरा भालू, एशियाई जंगली भैंसा।"
+    },
+    {
+     "front": "Endemic species",
+     "front_hi": "स्थानिक जातियाँ",
+     "back": "Species found only in a particular area.",
+     "back_hi": "वे जातियाँ जो केवल किसी विशेष क्षेत्र में पाई जाती हैं।",
+     "example": "Andaman teal, Nicobar pigeon, Andaman wild pig.",
+     "example_hi": "अंडमानी टील, निकोबारी कबूतर, अंडमानी जंगली सुअर।"
+    },
+    {
+     "front": "Extinct species",
+     "front_hi": "लुप्त जातियाँ",
+     "back": "Species not found after searches of places where they once lived.",
+     "back_hi": "वे जातियाँ जो उनके पुराने आवासों में खोजने पर भी नहीं मिलतीं।",
+     "example": "Asiatic cheetah, pink-head duck.",
+     "example_hi": "एशियाई चीता, गुलाबी सिर वाली बत्तख।"
+    },
+    {
+     "front": "Wild Life (Protection) Act 1972",
+     "front_hi": "वन्य जीव (संरक्षण) अधिनियम 1972",
+     "back": "Law that gave an all-India list of protected species, banned hunting and protected habitats.",
+     "back_hi": "क़ानून जिसने संरक्षित जातियों की अखिल भारतीय सूची दी, शिकार पर रोक लगाई और आवास बचाए।",
+     "example": "National parks and sanctuaries were set up.",
+     "example_hi": "राष्ट्रीय उद्यान और अभयारण्य बनाए गए।"
+    },
+    {
+     "front": "Project Tiger (1973)",
+     "front_hi": "प्रोजेक्ट टाइगर (1973)",
+     "back": "One of the well-publicised wildlife campaigns in the world, launched to save the tiger.",
+     "back_hi": "विश्व के सबसे प्रसिद्ध वन्य जीव अभियानों में से एक, बाघ को बचाने के लिए शुरू।",
+     "example": "Corbett (Uttarakhand), Sunderbans (West Bengal).",
+     "example_hi": "कॉर्बेट (उत्तराखंड), सुंदरबन (पश्चिम बंगाल)।"
+    },
+    {
+     "front": "Reserved forests",
+     "front_hi": "आरक्षित वन",
+     "back": "Forests regarded as most valuable for conserving forest and wildlife resources; more than half of India's forest land.",
+     "back_hi": "वन और वन्य जीव संरक्षण के लिए सबसे मूल्यवान माने जाने वाले वन; देश की आधी से अधिक वन भूमि।",
+     "example": "Madhya Pradesh has the largest area under permanent forests.",
+     "example_hi": "मध्य प्रदेश में स्थायी वनों का क्षेत्र सबसे अधिक।"
+    },
+    {
+     "front": "Protected and unclassed forests",
+     "front_hi": "रक्षित और अवर्गीकृत वन",
+     "back": "Protected forests are guarded from further depletion; unclassed forests belong to government, private individuals or communities.",
+     "back_hi": "रक्षित वनों को और कमी से बचाया जाता है; अवर्गीकृत वन सरकार, व्यक्तियों या समुदायों के होते हैं।",
+     "example": "Unclassed forests are high in the north-eastern states.",
+     "example_hi": "पूर्वोत्तर राज्यों में अवर्गीकृत वन अधिक।"
+    },
+    {
+     "front": "Chipko movement",
+     "front_hi": "चिपको आंदोलन",
+     "back": "A movement in the Himalayas in which villagers hugged trees to stop their cutting.",
+     "back_hi": "हिमालय का आंदोलन जिसमें गाँव वालों ने पेड़ों को कटने से बचाने के लिए उनसे लिपटकर विरोध किया।",
+     "example": "Showed community afforestation can succeed.",
+     "example_hi": "दिखाया कि सामुदायिक वनीकरण सफल हो सकता है।"
+    },
+    {
+     "front": "Joint Forest Management (JFM)",
+     "front_hi": "संयुक्त वन प्रबंधन (JFM)",
+     "back": "Programme in which local communities help manage and restore degraded forests and get benefits like non-timber produce.",
+     "back_hi": "कार्यक्रम जिसमें स्थानीय समुदाय निम्नीकृत वनों के प्रबंधन और पुनर्स्थापना में मदद करते हैं और ग़ैर-इमारती वन उत्पाद जैसे लाभ पाते हैं।",
+     "example": "Also: Beej Bachao Andolan (Tehri) and Navdanya.",
+     "example_hi": "साथ ही: बीज बचाओ आंदोलन (टिहरी) और नवदान्य।"
+    }
+   ]
+  },
+  {
+   "id": "g10-social-science-jess1-ch3",
+   "class": 10,
+   "subject": "g10-social-science-jess1",
+   "chapter": 3,
+   "title": "Social Science · Geography Ch 3 Water Resources",
+   "title_hi": "सामाजिक विज्ञान · भूगोल अध्याय 3 जल संसाधन",
+   "cards": [
+    {
+     "front": "Water scarcity",
+     "front_hi": "जल दुर्लभता",
+     "back": "Shortage of usable water caused by over-use, unequal access and pollution, not only by low rainfall.",
+     "back_hi": "उपयोग योग्य जल की कमी जो केवल कम वर्षा से नहीं, बल्कि अति-उपयोग, असमान पहुँच और प्रदूषण से होती है।",
+     "example": "Even areas with plenty of water may face scarcity if it is polluted.",
+     "example_hi": "भरपूर जल वाले क्षेत्रों में भी प्रदूषण से दुर्लभता।"
+    },
+    {
+     "front": "Hydrological cycle",
+     "front_hi": "जलीय चक्र",
+     "back": "Continuous movement of water between oceans, air and land that keeps fresh water renewable.",
+     "back_hi": "महासागर, वायु और भूमि के बीच जल का निरंतर चक्र जो मीठे जल को नवीकरणीय बनाए रखता है।",
+     "example": "Evaporation → rain → rivers → sea.",
+     "example_hi": "वाष्पीकरण → वर्षा → नदियाँ → समुद्र।"
+    },
+    {
+     "front": "Dam",
+     "front_hi": "बाँध",
+     "back": "A barrier across flowing water that blocks or slows the flow, often creating a reservoir.",
+     "back_hi": "बहते जल के आर-पार बनी रुकावट जो प्रवाह रोकती या धीमा करती है, प्रायः जलाशय बनाती है।",
+     "example": "Bhakra Nangal on the Satluj.",
+     "example_hi": "सतलुज पर भाखड़ा नांगल।"
+    },
+    {
+     "front": "Multi-purpose river projects",
+     "front_hi": "बहुउद्देशीय नदी परियोजनाएँ",
+     "back": "Projects that serve many uses at once: irrigation, electricity, water supply, flood control, fishing.",
+     "back_hi": "एक साथ कई उद्देश्य पूरे करने वाली परियोजनाएँ: सिंचाई, बिजली, जल आपूर्ति, बाढ़ नियंत्रण, मत्स्य पालन।",
+     "example": "Nehru called dams the \"temples of modern India\".",
+     "example_hi": "नेहरू ने बाँधों को \"आधुनिक भारत के मंदिर\" कहा।"
+    },
+    {
+     "front": "Problems of big dams",
+     "front_hi": "बड़े बाँधों की समस्याएँ",
+     "back": "They disturb natural flow, cause sedimentation, displace people and can even trigger floods.",
+     "back_hi": "ये प्राकृतिक प्रवाह बिगाड़ते, अवसादन बढ़ाते, लोगों को विस्थापित करते और बाढ़ भी ला सकते हैं।",
+     "example": "Narmada Bachao Andolan against the Sardar Sarovar Dam.",
+     "example_hi": "सरदार सरोवर बाँध के विरुद्ध नर्मदा बचाओ आंदोलन।"
+    },
+    {
+     "front": "Rainwater harvesting",
+     "front_hi": "वर्षा जल संग्रहण",
+     "back": "Collecting and storing rainwater for later use.",
+     "back_hi": "वर्षा जल को बाद में उपयोग के लिए इकट्ठा करना और जमा करना।",
+     "example": "Rooftop tanks, recharge pits.",
+     "example_hi": "छत के टैंक, पुनर्भरण गड्ढे।"
+    },
+    {
+     "front": "Guls or kuls",
+     "front_hi": "गुल या कुल",
+     "back": "Diversion channels in the western Himalayas used for agriculture.",
+     "back_hi": "पश्चिमी हिमालय में खेती के लिए बनी वाहिकाएँ।",
+     "example": "Carry water from streams to fields.",
+     "example_hi": "नालों से खेतों तक पानी ले जाती हैं।"
+    },
+    {
+     "front": "Tankas",
+     "front_hi": "टाँका",
+     "back": "Underground tanks in Rajasthan houses that store rooftop rainwater for drinking.",
+     "back_hi": "राजस्थान के घरों में भूमिगत टैंक जो पीने के लिए छत का वर्षा जल जमा करते हैं।",
+     "example": "Rain water (palar pani) is the purest form of natural water.",
+     "example_hi": "वर्षा जल (पालर पानी) प्राकृतिक जल का सबसे शुद्ध रूप।"
+    },
+    {
+     "front": "Khadins and johads",
+     "front_hi": "खादीन और जोहड़",
+     "back": "In dry Rajasthan, agricultural fields were turned into rain-fed storage areas to keep the soil moist.",
+     "back_hi": "शुष्क राजस्थान में खेतों को वर्षा-पोषित भंडारण क्षेत्र बनाया जाता था ताकि मृदा नम रहे।",
+     "example": "Jaisalmer has khadins.",
+     "example_hi": "जैसलमेर में खादीन।"
+    },
+    {
+     "front": "Inundation channels",
+     "front_hi": "बाढ़ जल वाहिकाएँ",
+     "back": "In the flood plains of Bengal, channels to carry flood water to fields.",
+     "back_hi": "बंगाल के बाढ़ मैदानों में खेतों तक बाढ़ का पानी ले जाने वाली नहरें।",
+     "example": "Used for irrigation.",
+     "example_hi": "सिंचाई के लिए।"
+    },
+    {
+     "front": "Bamboo drip irrigation",
+     "front_hi": "बाँस ड्रिप सिंचाई",
+     "back": "A 200-year-old system in Meghalaya where stream water is carried through bamboo pipes to plants.",
+     "back_hi": "मेघालय की 200 वर्ष पुरानी प्रणाली जिसमें नालों का पानी बाँस की नलियों से पौधों तक पहुँचता है।",
+     "example": "18–20 litres enter the bamboo pipe per minute.",
+     "example_hi": "बाँस की नली में प्रति मिनट 18–20 लीटर पानी जाता है।"
+    },
+    {
+     "front": "Rooftop harvesting in Shillong",
+     "front_hi": "शिलांग में छत वर्षा जल संग्रहण",
+     "back": "Though Cherrapunji nearby gets very heavy rain, Shillong faces water shortage, so almost every house collects rooftop rainwater.",
+     "back_hi": "पास का चेरापूँजी भारी वर्षा पाता है, फिर भी शिलांग में जल की कमी है, इसलिए लगभग हर घर छत का वर्षा जल इकट्ठा करता है।",
+     "example": "Gendathur (Karnataka) also collects rooftop water.",
+     "example_hi": "गेंडाथुर (कर्नाटक) भी छत का जल जमा करता है।"
+    },
+    {
+     "front": "Tamil Nadu law",
+     "front_hi": "तमिलनाडु का क़ानून",
+     "back": "Tamil Nadu made rooftop rainwater harvesting compulsory for all houses.",
+     "back_hi": "तमिलनाडु ने सभी घरों में छत वर्षा जल संग्रहण अनिवार्य कर दिया।",
+     "example": "Legal action against defaulters.",
+     "example_hi": "न करने वालों पर क़ानूनी कार्रवाई।"
+    }
+   ]
+  },
+  {
+   "id": "g10-social-science-jess1-ch4",
+   "class": 10,
+   "subject": "g10-social-science-jess1",
+   "chapter": 4,
+   "title": "Social Science · Geography Ch 4 Agriculture",
+   "title_hi": "सामाजिक विज्ञान · भूगोल अध्याय 4 कृषि",
+   "cards": [
+    {
+     "front": "Primitive subsistence farming",
+     "front_hi": "प्रारंभिक जीविका निर्वाह कृषि",
+     "back": "Farming on small patches with simple tools (hoe, digging sticks) and family labour, for the family's own needs.",
+     "back_hi": "साधारण औज़ारों (कुदाल, खुदाई डंडे) और पारिवारिक श्रम से छोटे भूखंडों पर परिवार की ज़रूरत के लिए खेती।",
+     "example": "Depends on monsoon and natural fertility.",
+     "example_hi": "मानसून और प्राकृतिक उर्वरता पर निर्भर।"
+    },
+    {
+     "front": "Slash and burn (jhumming)",
+     "front_hi": "कर्तन-दहन (झूम) खेती",
+     "back": "Land is cleared by burning, crops grown, and the land left when fertility falls.",
+     "back_hi": "जलाकर भूमि साफ़ की जाती, फ़सल उगाई जाती और उर्वरता घटने पर भूमि छोड़ दी जाती है।",
+     "example": "Called jhumming in Assam, Meghalaya, Mizoram, Nagaland.",
+     "example_hi": "असम, मेघालय, मिज़ोरम, नागालैंड में \"झूम\"।"
+    },
+    {
+     "front": "Intensive subsistence farming",
+     "front_hi": "गहन जीविका कृषि",
+     "back": "High inputs of biochemicals and irrigation on small land to get more output, in densely populated areas.",
+     "back_hi": "घनी आबादी वाले क्षेत्रों में छोटी भूमि पर अधिक जैव-रसायन और सिंचाई लगाकर अधिक उत्पादन।",
+     "example": "Land holdings shrink as they are divided among heirs.",
+     "example_hi": "उत्तराधिकारियों में बँटने से जोतें छोटी होती जाती हैं।"
+    },
+    {
+     "front": "Commercial farming",
+     "front_hi": "वाणिज्यिक कृषि",
+     "back": "Use of high-yielding seeds, fertilisers, insecticides for higher productivity and sale.",
+     "back_hi": "अधिक उत्पादकता और बिक्री के लिए अधिक उपज वाले बीजों, उर्वरकों, कीटनाशकों का उपयोग।",
+     "example": "Rice is commercial in Punjab and Haryana.",
+     "example_hi": "पंजाब और हरियाणा में चावल वाणिज्यिक फ़सल।"
+    },
+    {
+     "front": "Plantation",
+     "front_hi": "रोपण कृषि",
+     "back": "Commercial farming of a single crop over a large area, using capital and migrant labour.",
+     "back_hi": "पूँजी और प्रवासी श्रमिकों से बड़े क्षेत्र में एक ही फ़सल की वाणिज्यिक खेती।",
+     "example": "Tea, coffee, rubber, sugarcane, banana.",
+     "example_hi": "चाय, कॉफ़ी, रबड़, गन्ना, केला।"
+    },
+    {
+     "front": "Rabi crops",
+     "front_hi": "रबी फ़सलें",
+     "back": "Sown in winter (October–December) and harvested in summer (April–June).",
+     "back_hi": "शीत ऋतु (अक्टूबर–दिसंबर) में बोई और ग्रीष्म (अप्रैल–जून) में काटी जाने वाली फ़सलें।",
+     "example": "Wheat, barley, peas, gram, mustard.",
+     "example_hi": "गेहूँ, जौ, मटर, चना, सरसों।"
+    },
+    {
+     "front": "Kharif crops",
+     "front_hi": "ख़रीफ़ फ़सलें",
+     "back": "Grown with the onset of the monsoon and harvested in September–October.",
+     "back_hi": "मानसून के आगमन के साथ बोई और सितंबर–अक्टूबर में काटी जाने वाली फ़सलें।",
+     "example": "Paddy, maize, jowar, bajra, cotton, groundnut.",
+     "example_hi": "धान, मक्का, ज्वार, बाजरा, कपास, मूँगफली।"
+    },
+    {
+     "front": "Zaid crops",
+     "front_hi": "ज़ायद फ़सलें",
+     "back": "A short summer season between rabi and kharif.",
+     "back_hi": "रबी और ख़रीफ़ के बीच का छोटा ग्रीष्मकालीन मौसम।",
+     "example": "Watermelon, muskmelon, cucumber, fodder crops.",
+     "example_hi": "तरबूज़, ख़रबूज़ा, खीरा, चारे की फ़सलें।"
+    },
+    {
+     "front": "Millets",
+     "front_hi": "मोटे अनाज",
+     "back": "Jowar, bajra and ragi – coarse grains with very high nutritional value.",
+     "back_hi": "ज्वार, बाजरा और रागी – अत्यधिक पोषक मोटे अनाज।",
+     "example": "Ragi is rich in iron, calcium and roughage.",
+     "example_hi": "रागी में लोहा, कैल्सियम और रेशा भरपूर।"
+    },
+    {
+     "front": "Golden fibre",
+     "front_hi": "सुनहरा रेशा",
+     "back": "Jute is called the golden fibre; grows well on well-drained fertile soils of flood plains.",
+     "back_hi": "जूट को सुनहरा रेशा कहते हैं; बाढ़ मैदानों की उपजाऊ, अच्छे जल-निकास वाली मृदा में उगता है।",
+     "example": "Used for gunny bags, mats, ropes.",
+     "example_hi": "बोरे, चटाई, रस्सियों में उपयोग।"
+    },
+    {
+     "front": "Green Revolution",
+     "front_hi": "हरित क्रांति",
+     "back": "Use of HYV seeds, fertilisers and irrigation from the 1960s to raise food production.",
+     "back_hi": "1960 के दशक से अधिक उपज वाले बीजों, उर्वरकों और सिंचाई से खाद्य उत्पादन बढ़ाना।",
+     "example": "Big gains in wheat in Punjab and Haryana.",
+     "example_hi": "पंजाब और हरियाणा में गेहूँ में भारी वृद्धि।"
+    },
+    {
+     "front": "White Revolution (Operation Flood)",
+     "front_hi": "श्वेत क्रांति (ऑपरेशन फ़्लड)",
+     "back": "Programme to increase milk production in India.",
+     "back_hi": "भारत में दूध उत्पादन बढ़ाने का कार्यक्रम।",
+     "example": "Part of the package of agricultural reforms.",
+     "example_hi": "कृषि सुधारों के पैकेज का हिस्सा।"
+    },
+    {
+     "front": "Bhoodan–Gramdan",
+     "front_hi": "भूदान–ग्रामदान",
+     "back": "Vinoba Bhave's movement in which landowners gave land to the landless – the \"Bloodless Revolution\".",
+     "back_hi": "विनोबा भावे का आंदोलन जिसमें भूस्वामियों ने भूमिहीनों को ज़मीन दी – \"रक्तहीन क्रांति\"।",
+     "example": "Some zamindars gave whole villages (gramdan).",
+     "example_hi": "कुछ ज़मींदारों ने पूरे गाँव दान किए (ग्रामदान)।"
+    }
+   ]
+  },
+  {
+   "id": "g10-social-science-jess1-ch5",
+   "class": 10,
+   "subject": "g10-social-science-jess1",
+   "chapter": 5,
+   "title": "Social Science · Geography Ch 5 Minerals and Energy Resources",
+   "title_hi": "सामाजिक विज्ञान · भूगोल अध्याय 5 खनिज तथा ऊर्जा संसाधन",
+   "cards": [
+    {
+     "front": "Mineral",
+     "front_hi": "खनिज",
+     "back": "A homogeneous, naturally occurring substance with a definite internal structure.",
+     "back_hi": "निश्चित आंतरिक संरचना वाला समांगी, प्राकृतिक रूप से पाया जाने वाला पदार्थ।",
+     "example": "From soft talc to hard diamond.",
+     "example_hi": "नरम टैल्क से कठोर हीरे तक।"
+    },
+    {
+     "front": "Ore",
+     "front_hi": "अयस्क",
+     "back": "An accumulation of a mineral mixed with other elements, enough to make extraction profitable.",
+     "back_hi": "अन्य तत्वों के साथ मिले खनिज का संचय, जो निकालना लाभकारी बनाने के लिए पर्याप्त हो।",
+     "example": "Haematite is an iron ore.",
+     "example_hi": "हेमेटाइट लौह अयस्क है।"
+    },
+    {
+     "front": "Veins and lodes",
+     "front_hi": "शिराएँ और जमाव",
+     "back": "Minerals in cracks, crevices, faults or joints of igneous and metamorphic rocks; small ones are veins, large ones lodes.",
+     "back_hi": "आग्नेय और कायांतरित चट्टानों की दरारों, जोड़ों में मिलने वाले खनिज; छोटे जमाव शिराएँ, बड़े जमाव।",
+     "example": "Tin, copper, zinc, lead.",
+     "example_hi": "टिन, ताँबा, जस्ता, सीसा।"
+    },
+    {
+     "front": "Placer deposits",
+     "front_hi": "प्लेसर निक्षेप",
+     "back": "Minerals in sands of valley floors and hills, not corroded by water.",
+     "back_hi": "घाटी तलों और पहाड़ियों की रेत में मिलने वाले खनिज, जो जल से नहीं घिसते।",
+     "example": "Gold, silver, tin, platinum.",
+     "example_hi": "सोना, चाँदी, टिन, प्लैटिनम।"
+    },
+    {
+     "front": "Ferrous minerals",
+     "front_hi": "लौह खनिज",
+     "back": "Minerals containing iron; about three-fourths of the value of metallic minerals produced.",
+     "back_hi": "लोहा युक्त खनिज; उत्पादित धात्विक खनिजों के मूल्य का लगभग तीन-चौथाई।",
+     "example": "Iron ore, manganese, nickel, cobalt.",
+     "example_hi": "लौह अयस्क, मैंगनीज़, निकल, कोबाल्ट।"
+    },
+    {
+     "front": "Magnetite",
+     "front_hi": "मैग्नेटाइट",
+     "back": "The finest iron ore, with up to 70% iron and excellent magnetic qualities.",
+     "back_hi": "सबसे उत्तम लौह अयस्क, 70% तक लोहा और उत्कृष्ट चुंबकीय गुण।",
+     "example": "Valuable for the electrical industry.",
+     "example_hi": "विद्युत उद्योग के लिए मूल्यवान।"
+    },
+    {
+     "front": "Non-ferrous minerals",
+     "front_hi": "अलौह खनिज",
+     "back": "Metallic minerals without iron.",
+     "back_hi": "लोहे के बिना धात्विक खनिज।",
+     "example": "Copper, bauxite (for aluminium), lead, gold.",
+     "example_hi": "ताँबा, बॉक्साइट (ऐलुमिनियम के लिए), सीसा, सोना।"
+    },
+    {
+     "front": "Mica",
+     "front_hi": "अभ्रक",
+     "back": "A mineral made of plates or leaves; excellent insulator used in electrical and electronic industries.",
+     "back_hi": "परतों में मिलने वाला खनिज; उत्तम विद्युतरोधी, विद्युत व इलेक्ट्रॉनिक उद्योगों में उपयोगी।",
+     "example": "Koderma–Gaya–Hazaribagh belt of Jharkhand.",
+     "example_hi": "झारखंड का कोडरमा–गया–हज़ारीबाग़ क्षेत्र।"
+    },
+    {
+     "front": "Rat-hole mining",
+     "front_hi": "चूहा-बिल खनन",
+     "back": "In Meghalaya, coal is mined by families digging long narrow tunnels.",
+     "back_hi": "मेघालय में परिवार लंबी संकरी सुरंगें खोदकर कोयला निकालते हैं।",
+     "example": "Unsafe and harmful to the environment.",
+     "example_hi": "असुरक्षित और पर्यावरण के लिए हानिकारक।"
+    },
+    {
+     "front": "Types of coal",
+     "front_hi": "कोयले के प्रकार",
+     "back": "By compression and temperature: peat (low carbon), lignite, bituminous, anthracite (highest quality hard coal).",
+     "back_hi": "दबाव और ताप के अनुसार: पीट (कम कार्बन), लिग्नाइट, बिटुमिनस, एंथ्रेसाइट (सबसे उत्तम कठोर कोयला)।",
+     "example": "Lignite reserves at Neyveli in Tamil Nadu.",
+     "example_hi": "तमिलनाडु के नेवेली में लिग्नाइट भंडार।"
+    },
+    {
+     "front": "Petroleum",
+     "front_hi": "पेट्रोलियम",
+     "back": "Mineral oil found in anticlines and fault traps; a nodal industry for many others.",
+     "back_hi": "अपनति और भ्रंश ट्रैप में मिलने वाला खनिज तेल; अनेक उद्योगों का आधार।",
+     "example": "Mumbai High, Gujarat and Assam are major producers.",
+     "example_hi": "मुंबई हाई, गुजरात और असम मुख्य उत्पादक।"
+    },
+    {
+     "front": "Conventional and non-conventional energy",
+     "front_hi": "परंपरागत और ग़ैर-परंपरागत ऊर्जा",
+     "back": "Conventional: firewood, cattle dung, coal, petroleum, natural gas, electricity; non-conventional: solar, wind, tidal, geothermal, biogas, atomic.",
+     "back_hi": "परंपरागत: लकड़ी, गोबर, कोयला, पेट्रोलियम, प्राकृतिक गैस, बिजली; ग़ैर-परंपरागत: सौर, पवन, ज्वारीय, भूतापीय, बायोगैस, परमाणु।",
+     "example": "Biogas plants also give manure.",
+     "example_hi": "बायोगैस संयंत्र खाद भी देते हैं।"
+    },
+    {
+     "front": "Geothermal energy",
+     "front_hi": "भूतापीय ऊर्जा",
+     "back": "Heat from the interior of the Earth used to produce electricity.",
+     "back_hi": "पृथ्वी के भीतर की ऊष्मा से बिजली बनाना।",
+     "example": "Experimental projects: Parvati valley near Manikaran (HP), Puga valley (Ladakh).",
+     "example_hi": "प्रायोगिक परियोजनाएँ: मणिकरण के पास पार्वती घाटी (हि.प्र.), पूगा घाटी (लद्दाख)।"
+    }
+   ]
+  },
+  {
+   "id": "g10-social-science-jess1-ch6",
+   "class": 10,
+   "subject": "g10-social-science-jess1",
+   "chapter": 6,
+   "title": "Social Science · Geography Ch 6 Manufacturing Industries",
+   "title_hi": "सामाजिक विज्ञान · भूगोल अध्याय 6 विनिर्माण उद्योग",
+   "cards": [
+    {
+     "front": "Manufacturing",
+     "front_hi": "विनिर्माण",
+     "back": "Producing goods in large quantities after processing raw materials into more valuable products.",
+     "back_hi": "कच्चे माल को अधिक मूल्यवान उत्पादों में बदलकर बड़ी मात्रा में वस्तुएँ बनाना।",
+     "example": "Cotton → yarn → cloth.",
+     "example_hi": "कपास → धागा → कपड़ा।"
+    },
+    {
+     "front": "Backbone of development",
+     "front_hi": "विकास की रीढ़",
+     "back": "Manufacturing modernises agriculture, reduces dependence on farm income and brings foreign exchange.",
+     "back_hi": "विनिर्माण कृषि का आधुनिकीकरण करता, कृषि आय पर निर्भरता घटाता और विदेशी मुद्रा लाता है।",
+     "example": "Creates jobs in secondary and tertiary sectors.",
+     "example_hi": "द्वितीयक और तृतीयक क्षेत्रों में रोज़गार।"
+    },
+    {
+     "front": "NMCC",
+     "front_hi": "NMCC",
+     "back": "National Manufacturing Competitiveness Council, set up to improve productivity through policy.",
+     "back_hi": "राष्ट्रीय विनिर्माण प्रतिस्पर्धा परिषद, नीतियों द्वारा उत्पादकता बढ़ाने के लिए।",
+     "example": "Aims for manufacturing to grow faster.",
+     "example_hi": "विनिर्माण की तेज़ वृद्धि का लक्ष्य।"
+    },
+    {
+     "front": "Agglomeration economies",
+     "front_hi": "समूहन बचत",
+     "back": "Benefits industries get by locating close to each other and to a city.",
+     "back_hi": "एक-दूसरे और शहर के निकट स्थित होने से उद्योगों को मिलने वाले लाभ।",
+     "example": "Banks, transport, labour and market nearby.",
+     "example_hi": "पास में बैंक, परिवहन, श्रमिक और बाज़ार।"
+    },
+    {
+     "front": "Agro-based industries",
+     "front_hi": "कृषि आधारित उद्योग",
+     "back": "Industries using agricultural products as raw material.",
+     "back_hi": "कृषि उत्पादों को कच्चे माल के रूप में उपयोग करने वाले उद्योग।",
+     "example": "Cotton, jute, silk, woollen textiles, sugar, vegetable oil.",
+     "example_hi": "सूती, जूट, रेशम, ऊनी वस्त्र, चीनी, वनस्पति तेल।"
+    },
+    {
+     "front": "Mineral-based industries",
+     "front_hi": "खनिज आधारित उद्योग",
+     "back": "Industries using minerals as raw material.",
+     "back_hi": "खनिजों को कच्चे माल के रूप में उपयोग करने वाले उद्योग।",
+     "example": "Iron and steel, cement, aluminium.",
+     "example_hi": "लोहा-इस्पात, सीमेंट, ऐलुमिनियम।"
+    },
+    {
+     "front": "Basic and consumer industries",
+     "front_hi": "आधारभूत और उपभोक्ता उद्योग",
+     "back": "Basic (key) industries supply raw material to others; consumer industries make goods for direct use.",
+     "back_hi": "आधारभूत उद्योग दूसरों को कच्चा माल देते हैं; उपभोक्ता उद्योग सीधे उपयोग की वस्तुएँ बनाते हैं।",
+     "example": "Iron and steel (basic) vs soaps, sugar (consumer).",
+     "example_hi": "लोहा-इस्पात (आधारभूत) बनाम साबुन, चीनी (उपभोक्ता)।"
+    },
+    {
+     "front": "Public, private, joint, cooperative sector",
+     "front_hi": "सार्वजनिक, निजी, संयुक्त, सहकारी क्षेत्र",
+     "back": "Industries owned by government, by individuals, jointly by both, or by producers of raw material.",
+     "back_hi": "सरकार, व्यक्तियों, दोनों के संयुक्त रूप से, या कच्चे माल के उत्पादकों के स्वामित्व वाले उद्योग।",
+     "example": "BHEL (public), TISCO (private), OIL (joint), sugar in Maharashtra (cooperative).",
+     "example_hi": "BHEL (सार्वजनिक), TISCO (निजी), OIL (संयुक्त), महाराष्ट्र की चीनी (सहकारी)।"
+    },
+    {
+     "front": "Cotton textile industry",
+     "front_hi": "सूती वस्त्र उद्योग",
+     "back": "First successful mill in Mumbai in 1854; close links with agriculture, from fibre to finished cloth.",
+     "back_hi": "1854 में मुंबई में पहली सफल मिल; कृषि से गहरा जुड़ाव, रेशे से तैयार कपड़े तक।",
+     "example": "Concentrated in Maharashtra, Gujarat, Tamil Nadu.",
+     "example_hi": "महाराष्ट्र, गुजरात, तमिलनाडु में केंद्रित।"
+    },
+    {
+     "front": "Jute industry",
+     "front_hi": "जूट उद्योग",
+     "back": "Mostly located along the Hugli river in West Bengal; India is the largest producer of raw jute and jute goods.",
+     "back_hi": "अधिकतर पश्चिम बंगाल में हुगली नदी के किनारे; भारत कच्चे जूट और जूट वस्तुओं का सबसे बड़ा उत्पादक।",
+     "example": "Cheap water transport and labour.",
+     "example_hi": "सस्ता जल परिवहन और श्रमिक।"
+    },
+    {
+     "front": "Iron and steel industry",
+     "front_hi": "लोहा-इस्पात उद्योग",
+     "back": "A basic heavy industry; raw materials iron ore, coking coal and limestone in the ratio about 4 : 2 : 1.",
+     "back_hi": "आधारभूत भारी उद्योग; कच्चे माल लौह अयस्क, कोकिंग कोयला और चूना पत्थर लगभग 4 : 2 : 1 के अनुपात में।",
+     "example": "Chhotanagpur plateau has most plants.",
+     "example_hi": "अधिकतर संयंत्र छोटानागपुर पठार में।"
+    },
+    {
+     "front": "Aluminium smelting",
+     "front_hi": "ऐलुमिनियम प्रगलन",
+     "back": "Second most important metallurgical industry; raw material bauxite; needs regular cheap electricity.",
+     "back_hi": "दूसरा सबसे महत्त्वपूर्ण धातुशोधन उद्योग; कच्चा माल बॉक्साइट; नियमित सस्ती बिजली चाहिए।",
+     "example": "Light, strong, good conductor – used in aircraft and utensils.",
+     "example_hi": "हल्का, मज़बूत, सुचालक – विमान और बर्तनों में।"
+    },
+    {
+     "front": "Industrial pollution",
+     "front_hi": "औद्योगिक प्रदूषण",
+     "back": "Industries pollute air, water, land and cause noise; can be controlled by treatment and cleaner technology.",
+     "back_hi": "उद्योग वायु, जल, भूमि को प्रदूषित करते और शोर करते हैं; उपचार और स्वच्छ तकनीक से नियंत्रित।",
+     "example": "Electrostatic precipitators reduce smoke particles.",
+     "example_hi": "स्थिरवैद्युत अवक्षेपक धुएँ के कण घटाते हैं।"
+    }
+   ]
+  },
+  {
+   "id": "g10-social-science-jess1-ch7",
+   "class": 10,
+   "subject": "g10-social-science-jess1",
+   "chapter": 7,
+   "title": "Social Science · Geography Ch 7 Lifelines of National Economy",
+   "title_hi": "सामाजिक विज्ञान · भूगोल अध्याय 7 राष्ट्रीय अर्थव्यवस्था की जीवन रेखाएँ",
+   "cards": [
+    {
+     "front": "Lifelines",
+     "front_hi": "जीवन रेखाएँ",
+     "back": "Means of transport and communication that keep the economy moving.",
+     "back_hi": "परिवहन और संचार के साधन जो अर्थव्यवस्था को गतिशील रखते हैं।",
+     "example": "Roads, railways, pipelines, waterways, airways.",
+     "example_hi": "सड़कें, रेलें, पाइपलाइन, जलमार्ग, वायुमार्ग।"
+    },
+    {
+     "front": "Golden Quadrilateral",
+     "front_hi": "स्वर्णिम चतुर्भुज",
+     "back": "Super highways linking Delhi–Kolkata–Chennai–Mumbai–Delhi.",
+     "back_hi": "दिल्ली–कोलकाता–चेन्नई–मुंबई–दिल्ली को जोड़ने वाले महा राजमार्ग।",
+     "example": "Built by the National Highway Authority of India.",
+     "example_hi": "भारतीय राष्ट्रीय राजमार्ग प्राधिकरण द्वारा।"
+    },
+    {
+     "front": "North–South and East–West corridors",
+     "front_hi": "उत्तर–दक्षिण और पूर्व–पश्चिम गलियारे",
+     "back": "Highways linking Srinagar–Kanyakumari and Silchar–Porbandar.",
+     "back_hi": "श्रीनगर–कन्याकुमारी और सिलचर–पोरबंदर को जोड़ने वाले राजमार्ग।",
+     "example": "Part of the same super-highway project, built by NHAI.",
+     "example_hi": "उसी महा राजमार्ग परियोजना का भाग, NHAI द्वारा निर्मित।"
+    },
+    {
+     "front": "Kinds of roads",
+     "front_hi": "सड़कों के प्रकार",
+     "back": "National Highways, State Highways, District Roads, Other (rural) Roads and Border Roads.",
+     "back_hi": "राष्ट्रीय राजमार्ग, राज्य राजमार्ग, ज़िला सड़कें, अन्य (ग्रामीण) सड़कें और सीमांत सड़कें।",
+     "example": "Border Roads Organisation set up in 1960.",
+     "example_hi": "सीमा सड़क संगठन 1960 में बना।"
+    },
+    {
+     "front": "Road density",
+     "front_hi": "सड़क घनत्व",
+     "back": "Length of road per 100 sq km of area.",
+     "back_hi": "प्रति 100 वर्ग km क्षेत्र में सड़कों की लंबाई।",
+     "example": "Low in hilly states, high in plains.",
+     "example_hi": "पहाड़ी राज्यों में कम, मैदानों में अधिक।"
+    },
+    {
+     "front": "Railways",
+     "front_hi": "रेलवे",
+     "back": "The principal mode of transport for freight and passengers in India.",
+     "back_hi": "भारत में माल और यात्रियों के परिवहन का प्रमुख साधन।",
+     "example": "Also help in tourism, pilgrimage and trade.",
+     "example_hi": "पर्यटन, तीर्थ यात्रा और व्यापार में भी मदद।"
+    },
+    {
+     "front": "Pipelines",
+     "front_hi": "पाइपलाइन",
+     "back": "Used to carry crude oil, petroleum products and natural gas from fields to refineries and plants.",
+     "back_hi": "कच्चे तेल, पेट्रोलियम उत्पादों और प्राकृतिक गैस को क्षेत्रों से शोधनशालाओं और संयंत्रों तक ले जाती हैं।",
+     "example": "Low running costs; no transit losses.",
+     "example_hi": "कम चालू ख़र्च; मार्ग में हानि नहीं।"
+    },
+    {
+     "front": "Waterways",
+     "front_hi": "जलमार्ग",
+     "back": "The cheapest means of transport, good for heavy and bulky goods; fuel-efficient and eco-friendly.",
+     "back_hi": "सबसे सस्ता परिवहन साधन, भारी और भारी-भरकम माल के लिए उपयुक्त; ईंधन बचाने वाला और पर्यावरण अनुकूल।",
+     "example": "National Waterway 1: Ganga between Haldia and Prayagraj.",
+     "example_hi": "राष्ट्रीय जलमार्ग 1: हल्दिया–प्रयागराज के बीच गंगा।"
+    },
+    {
+     "front": "Major sea ports",
+     "front_hi": "प्रमुख समुद्री पत्तन",
+     "back": "India has major ports on its coasts handling most of its foreign trade.",
+     "back_hi": "भारत के तटों पर प्रमुख पत्तन जो अधिकांश विदेशी व्यापार संभालते हैं।",
+     "example": "Mumbai is the biggest port; Deendayal (Kandla) is a tidal port.",
+     "example_hi": "मुंबई सबसे बड़ा पत्तन; दीनदयाल (कांडला) ज्वारीय पत्तन है।"
+    },
+    {
+     "front": "Hazira–Vijaipur–Jagdishpur pipeline",
+     "front_hi": "हज़ीरा–विजयपुर–जगदीशपुर पाइपलाइन",
+     "back": "The first 1,700 km long cross-country gas pipeline, linking Mumbai High and Bassein gas fields with northern India.",
+     "back_hi": "पहली 1,700 km लंबी अंतरदेशीय गैस पाइपलाइन, जो मुंबई हाई और बसीन गैस क्षेत्रों को उत्तरी भारत से जोड़ती है।",
+     "example": "Supplies gas to fertiliser and power plants.",
+     "example_hi": "उर्वरक और बिजली संयंत्रों को गैस देती है।"
+    },
+    {
+     "front": "Personal and mass communication",
+     "front_hi": "व्यक्तिगत और जन संचार",
+     "back": "Personal: letters, phone, internet; mass: radio, television, newspapers, films.",
+     "back_hi": "व्यक्तिगत: पत्र, फ़ोन, इंटरनेट; जन संचार: रेडियो, टेलीविज़न, समाचार पत्र, फ़िल्में।",
+     "example": "Indian postal network is the largest in the world.",
+     "example_hi": "भारतीय डाक तंत्र विश्व का सबसे बड़ा।"
+    },
+    {
+     "front": "Balance of trade",
+     "front_hi": "व्यापार संतुलन",
+     "back": "Difference between a country's exports and imports; favourable if exports are more.",
+     "back_hi": "किसी देश के निर्यात और आयात का अंतर; निर्यात अधिक हो तो अनुकूल।",
+     "example": "More imports than exports = unfavourable.",
+     "example_hi": "निर्यात से अधिक आयात = प्रतिकूल।"
+    },
+    {
+     "front": "Tourism as trade",
+     "front_hi": "व्यापार के रूप में पर्यटन",
+     "back": "Tourism earns foreign exchange, gives jobs and promotes heritage and handicrafts.",
+     "back_hi": "पर्यटन विदेशी मुद्रा कमाता, रोज़गार देता और विरासत व हस्तशिल्प को बढ़ावा देता है।",
+     "example": "Heritage, eco, medical and business tourism.",
+     "example_hi": "विरासत, पारिस्थितिक, चिकित्सा और व्यापार पर्यटन।"
+    }
+   ]
+  },
+  {
+   "id": "g10-social-science-jess2-ch1",
+   "class": 10,
+   "subject": "g10-social-science-jess2",
+   "chapter": 1,
+   "title": "Social Science · Economics Ch 1 Development",
+   "title_hi": "सामाजिक विज्ञान · अर्थशास्त्र अध्याय 1 विकास",
+   "cards": [
+    {
+     "front": "Development",
+     "front_hi": "विकास",
+     "back": "Progress or improvement in people's lives; different people can have different, even conflicting, goals.",
+     "back_hi": "लोगों के जीवन में प्रगति या सुधार; अलग लोगों के लक्ष्य अलग, यहाँ तक कि परस्पर विरोधी हो सकते हैं।",
+     "example": "A dam may help industry but displace tribals.",
+     "example_hi": "बाँध उद्योग की मदद कर सकता है पर आदिवासियों को विस्थापित।"
+    },
+    {
+     "front": "Developmental goals",
+     "front_hi": "विकास के लक्ष्य",
+     "back": "Besides income, people want equal treatment, freedom, security and respect.",
+     "back_hi": "आय के अलावा लोग बराबरी का व्यवहार, स्वतंत्रता, सुरक्षा और सम्मान चाहते हैं।",
+     "example": "Safe working conditions for women.",
+     "example_hi": "महिलाओं के लिए सुरक्षित कार्य-स्थितियाँ।"
+    },
+    {
+     "front": "National income",
+     "front_hi": "राष्ट्रीय आय",
+     "back": "Total income of the country.",
+     "back_hi": "देश की कुल आय।",
+     "example": "Not useful alone to compare countries with different populations.",
+     "example_hi": "अलग आबादी वाले देशों की तुलना में अकेले उपयोगी नहीं।"
+    },
+    {
+     "front": "Per capita income",
+     "front_hi": "प्रति व्यक्ति आय",
+     "back": "Average income: total income of the country divided by its total population.",
+     "back_hi": "औसत आय: देश की कुल आय को कुल जनसंख्या से भाग देकर।",
+     "example": "World Bank uses it to classify countries.",
+     "example_hi": "विश्व बैंक देशों के वर्गीकरण में इसका उपयोग करता है।"
+    },
+    {
+     "front": "Average hides disparities",
+     "front_hi": "औसत असमानता छुपाता है",
+     "back": "An average can be the same for a fair and an unfair distribution of income.",
+     "back_hi": "आय के न्यायपूर्ण और अन्यायपूर्ण बँटवारे में औसत एक ही हो सकता है।",
+     "example": "Country A (equal) vs Country B (one very rich).",
+     "example_hi": "देश A (बराबर) बनाम देश B (एक बहुत अमीर)।"
+    },
+    {
+     "front": "Infant Mortality Rate",
+     "front_hi": "शिशु मृत्यु दर",
+     "back": "Number of children who die before the age of one, out of 1000 live births in a year.",
+     "back_hi": "एक वर्ष में 1000 जीवित जन्मे बच्चों में से एक वर्ष की आयु से पहले मरने वाले बच्चों की संख्या।",
+     "example": "Kerala has a low IMR.",
+     "example_hi": "केरल में शिशु मृत्यु दर कम।"
+    },
+    {
+     "front": "Literacy rate",
+     "front_hi": "साक्षरता दर",
+     "back": "Proportion of literate population in the 7 years and above age group.",
+     "back_hi": "7 वर्ष और उससे अधिक आयु वर्ग में साक्षर जनसंख्या का अनुपात।",
+     "example": "Higher in Kerala than Bihar.",
+     "example_hi": "बिहार से केरल में अधिक।"
+    },
+    {
+     "front": "Net Attendance Ratio",
+     "front_hi": "निवल उपस्थिति अनुपात",
+     "back": "Children of age 14–15 attending school as a percentage of all children of that age group.",
+     "back_hi": "14–15 आयु के स्कूल जाने वाले बच्चों का उस आयु वर्ग के कुल बच्चों में प्रतिशत।",
+     "example": "Shows how many children really attend.",
+     "example_hi": "बताता है कि वास्तव में कितने बच्चे जाते हैं।"
+    },
+    {
+     "front": "Public facilities",
+     "front_hi": "सार्वजनिक सुविधाएँ",
+     "back": "Goods and services best provided collectively, like health, schools and the PDS.",
+     "back_hi": "वे वस्तुएँ और सेवाएँ जो सामूहिक रूप से सबसे अच्छी तरह मिलती हैं, जैसे स्वास्थ्य, स्कूल और सार्वजनिक वितरण प्रणाली।",
+     "example": "Money cannot buy a pollution-free environment.",
+     "example_hi": "पैसे से प्रदूषण-मुक्त पर्यावरण नहीं ख़रीदा जा सकता।"
+    },
+    {
+     "front": "Human Development Index",
+     "front_hi": "मानव विकास सूचकांक",
+     "back": "UNDP's comparison of countries by education level, health status and per capita income.",
+     "back_hi": "UNDP द्वारा शिक्षा स्तर, स्वास्थ्य स्थिति और प्रति व्यक्ति आय के आधार पर देशों की तुलना।",
+     "example": "Published in the Human Development Report.",
+     "example_hi": "मानव विकास रिपोर्ट में प्रकाशित।"
+    },
+    {
+     "front": "Body Mass Index (BMI)",
+     "front_hi": "शरीर द्रव्यमान सूचकांक (BMI)",
+     "back": "Weight in kg divided by the square of height in metres; used to check nourishment.",
+     "back_hi": "kg में भार को मीटर में लंबाई के वर्ग से भाग देकर; पोषण जाँचने में।",
+     "example": "BMI below 18.5 → undernourished.",
+     "example_hi": "18.5 से कम BMI → अल्पपोषित।"
+    },
+    {
+     "front": "Sustainability of development",
+     "front_hi": "विकास की धारणीयता",
+     "back": "Development should continue for future generations without exhausting resources.",
+     "back_hi": "संसाधन ख़त्म किए बिना विकास भावी पीढ़ियों के लिए भी जारी रहे।",
+     "example": "Overuse of groundwater; limited crude oil.",
+     "example_hi": "भूजल का अति-उपयोग; सीमित कच्चा तेल।"
+    },
+    {
+     "front": "Groundwater overuse",
+     "front_hi": "भूजल का अति-उपयोग",
+     "back": "When water is drawn faster than it is recharged by rain, the water table falls.",
+     "back_hi": "जब वर्षा से पुनर्भरण से अधिक तेज़ी से पानी निकाला जाए तो जल-स्तर गिरता है।",
+     "example": "Seen in parts of Punjab, Western UP and Rajasthan.",
+     "example_hi": "पंजाब, पश्चिमी उ.प्र. और राजस्थान के भागों में।"
+    }
+   ]
+  },
+  {
+   "id": "g10-social-science-jess2-ch2",
+   "class": 10,
+   "subject": "g10-social-science-jess2",
+   "chapter": 2,
+   "title": "Social Science · Economics Ch 2 Sectors of the Indian Economy",
+   "title_hi": "सामाजिक विज्ञान · अर्थशास्त्र अध्याय 2 भारतीय अर्थव्यवस्था के क्षेत्रक",
+   "cards": [
+    {
+     "front": "Primary sector",
+     "front_hi": "प्राथमिक क्षेत्रक",
+     "back": "Activities that directly use natural resources; also called the agriculture and related sector.",
+     "back_hi": "प्राकृतिक संसाधनों का सीधे उपयोग करने वाली गतिविधियाँ; इसे कृषि एवं सहायक क्षेत्रक भी कहते हैं।",
+     "example": "Farming, fishing, mining, dairy.",
+     "example_hi": "खेती, मछली पकड़ना, खनन, डेयरी।"
+    },
+    {
+     "front": "Secondary sector",
+     "front_hi": "द्वितीयक क्षेत्रक",
+     "back": "Natural products are changed into other forms through manufacturing; also called the industrial sector.",
+     "back_hi": "विनिर्माण द्वारा प्राकृतिक उत्पादों को दूसरे रूपों में बदलना; इसे औद्योगिक क्षेत्रक भी कहते हैं।",
+     "example": "Sugarcane → sugar; cotton → cloth.",
+     "example_hi": "गन्ना → चीनी; कपास → कपड़ा।"
+    },
+    {
+     "front": "Tertiary sector",
+     "front_hi": "तृतीयक क्षेत्रक",
+     "back": "Activities that support the other two sectors; they produce services, not goods – the service sector.",
+     "back_hi": "अन्य दो क्षेत्रकों की सहायता करने वाली गतिविधियाँ; ये वस्तुएँ नहीं, सेवाएँ बनाती हैं – सेवा क्षेत्रक।",
+     "example": "Transport, banking, trade, teachers, IT.",
+     "example_hi": "परिवहन, बैंकिंग, व्यापार, शिक्षक, IT।"
+    },
+    {
+     "front": "Final goods",
+     "front_hi": "अंतिम वस्तुएँ",
+     "back": "Goods that reach the consumer for final use.",
+     "back_hi": "वे वस्तुएँ जो अंतिम उपयोग के लिए उपभोक्ता तक पहुँचती हैं।",
+     "example": "A biscuit packet you buy.",
+     "example_hi": "आपके द्वारा ख़रीदा बिस्कुट का पैकेट।"
+    },
+    {
+     "front": "Intermediate goods",
+     "front_hi": "मध्यवर्ती वस्तुएँ",
+     "back": "Goods used up in making final goods; counted only once (in the final good's value).",
+     "back_hi": "अंतिम वस्तुएँ बनाने में लगने वाली वस्तुएँ; केवल एक बार गिनी जाती हैं (अंतिम वस्तु के मूल्य में)।",
+     "example": "Wheat and flour used to make biscuits.",
+     "example_hi": "बिस्कुट बनाने में लगे गेहूँ और आटा।"
+    },
+    {
+     "front": "GDP",
+     "front_hi": "सकल घरेलू उत्पाद (GDP)",
+     "back": "Value of all final goods and services produced within a country during a year.",
+     "back_hi": "एक वर्ष में देश के भीतर उत्पादित सभी अंतिम वस्तुओं और सेवाओं का मूल्य।",
+     "example": "Measured in India by a central government ministry.",
+     "example_hi": "भारत में केंद्र सरकार का एक मंत्रालय मापता है।"
+    },
+    {
+     "front": "Rise of the tertiary sector",
+     "front_hi": "तृतीयक क्षेत्रक का उभार",
+     "back": "The service sector has become the largest producing sector in India.",
+     "back_hi": "सेवा क्षेत्रक भारत में सबसे बड़ा उत्पादक क्षेत्रक बन गया है।",
+     "example": "Basic services, growth of other sectors, rising incomes, IT.",
+     "example_hi": "आधारभूत सेवाएँ, अन्य क्षेत्रकों की वृद्धि, बढ़ती आय, IT।"
+    },
+    {
+     "front": "Disguised unemployment",
+     "front_hi": "प्रच्छन्न बेरोज़गारी",
+     "back": "More people work than needed; if some leave, production does not fall. Also called underemployment.",
+     "back_hi": "आवश्यकता से अधिक लोग काम में लगे हों; कुछ हट जाएँ तो उत्पादन नहीं घटता। इसे अल्प-बेरोज़गारी भी कहते हैं।",
+     "example": "Five family members on a small plot that needs two.",
+     "example_hi": "दो लोगों के काम वाले छोटे खेत पर परिवार के पाँच लोग।"
+    },
+    {
+     "front": "MGNREGA 2005",
+     "front_hi": "मनरेगा 2005",
+     "back": "Right to work: 100 days of guaranteed employment a year in rural areas, or an unemployment allowance.",
+     "back_hi": "काम का अधिकार: ग्रामीण क्षेत्रों में वर्ष में 100 दिन का गारंटीशुदा रोज़गार, वरना बेरोज़गारी भत्ता।",
+     "example": "Work that increases production from land.",
+     "example_hi": "भूमि से उत्पादन बढ़ाने वाले काम।"
+    },
+    {
+     "front": "Organised sector",
+     "front_hi": "संगठित क्षेत्रक",
+     "back": "Enterprises registered with the government with regular, assured work and rules on wages, leave and safety.",
+     "back_hi": "सरकार में पंजीकृत उद्यम, नियमित, सुनिश्चित काम और वेतन, छुट्टी, सुरक्षा के नियम।",
+     "example": "Provident fund, paid leave, medical benefits.",
+     "example_hi": "भविष्य निधि, सवेतन छुट्टी, चिकित्सा लाभ।"
+    },
+    {
+     "front": "Unorganised sector",
+     "front_hi": "असंगठित क्षेत्रक",
+     "back": "Small, scattered units largely outside government control; low pay, no job security.",
+     "back_hi": "छोटी, बिखरी इकाइयाँ जो प्रायः सरकारी नियंत्रण से बाहर; कम वेतन, नौकरी की सुरक्षा नहीं।",
+     "example": "Street vendors, casual construction workers.",
+     "example_hi": "फेरीवाले, निर्माण के दिहाड़ी मज़दूर।"
+    },
+    {
+     "front": "Public sector",
+     "front_hi": "सार्वजनिक क्षेत्रक",
+     "back": "Government owns most assets and provides services, aiming at public welfare, not only profit.",
+     "back_hi": "अधिकांश परिसंपत्तियों पर सरकार का स्वामित्व; केवल लाभ नहीं, जन-कल्याण का उद्देश्य।",
+     "example": "Indian Railways, post office.",
+     "example_hi": "भारतीय रेल, डाकघर।"
+    },
+    {
+     "front": "Private sector",
+     "front_hi": "निजी क्षेत्रक",
+     "back": "Ownership of assets and delivery of services in the hands of private individuals or companies, mainly for profit.",
+     "back_hi": "परिसंपत्तियों का स्वामित्व और सेवाएँ निजी व्यक्तियों या कंपनियों के हाथ में, मुख्यतः लाभ के लिए।",
+     "example": "TISCO, Reliance Industries.",
+     "example_hi": "टिस्को, रिलायंस इंडस्ट्रीज़।"
+    }
+   ]
+  },
+  {
+   "id": "g10-social-science-jess2-ch3",
+   "class": 10,
+   "subject": "g10-social-science-jess2",
+   "chapter": 3,
+   "title": "Social Science · Economics Ch 3 Money and Credit",
+   "title_hi": "सामाजिक विज्ञान · अर्थशास्त्र अध्याय 3 मुद्रा और साख",
+   "cards": [
+    {
+     "front": "Medium of exchange",
+     "front_hi": "विनिमय का माध्यम",
+     "back": "Money acts as an intermediate in exchange: people accept it in return for goods and services.",
+     "back_hi": "मुद्रा विनिमय में बिचौलिए का काम करती है: लोग वस्तुओं-सेवाओं के बदले इसे स्वीकार करते हैं।",
+     "example": "A shoe-maker sells shoes for money, then buys wheat.",
+     "example_hi": "मोची जूते बेचकर पैसा लेता और फिर गेहूँ ख़रीदता है।"
+    },
+    {
+     "front": "Double coincidence of wants",
+     "front_hi": "आवश्यकताओं का दोहरा संयोग",
+     "back": "In barter, what one person wants to sell must be exactly what the other wants to buy.",
+     "back_hi": "वस्तु विनिमय में एक व्यक्ति जो बेचना चाहे, दूसरा ठीक वही ख़रीदना चाहे।",
+     "example": "Money removes this need.",
+     "example_hi": "मुद्रा इस ज़रूरत को ख़त्म करती है।"
+    },
+    {
+     "front": "Currency",
+     "front_hi": "करेंसी",
+     "back": "Paper notes and coins; in India issued by the Reserve Bank of India on behalf of the central government.",
+     "back_hi": "काग़ज़ी नोट और सिक्के; भारत में केंद्र सरकार की ओर से भारतीय रिज़र्व बैंक जारी करता है।",
+     "example": "Accepted by law as a medium of payment.",
+     "example_hi": "क़ानूनन भुगतान का माध्यम।"
+    },
+    {
+     "front": "Demand deposits",
+     "front_hi": "माँग जमा",
+     "back": "Deposits in bank accounts that can be withdrawn on demand.",
+     "back_hi": "बैंक खातों की जमा जो माँगने पर निकाली जा सकती है।",
+     "example": "Payment by cheque uses demand deposits.",
+     "example_hi": "चेक से भुगतान माँग जमा का उपयोग है।"
+    },
+    {
+     "front": "Cheque",
+     "front_hi": "चेक",
+     "back": "A paper instructing the bank to pay a specific amount from the account holder's account to the named person.",
+     "back_hi": "काग़ज़ जो बैंक को खाताधारक के खाते से नामित व्यक्ति को निश्चित राशि देने का निर्देश देता है।",
+     "example": "Avoids carrying cash.",
+     "example_hi": "नक़द ले जाने से बचाता है।"
+    },
+    {
+     "front": "Credit",
+     "front_hi": "साख (ऋण)",
+     "back": "An agreement in which the lender supplies money, goods or services to the borrower for future payment.",
+     "back_hi": "समझौता जिसमें ऋणदाता भविष्य में भुगतान के वादे पर कर्ज़दार को पैसा, वस्तुएँ या सेवाएँ देता है।",
+     "example": "Salim takes a loan to meet working capital needs.",
+     "example_hi": "सलीम कार्यशील पूँजी के लिए ऋण लेता है।"
+    },
+    {
+     "front": "Debt trap",
+     "front_hi": "ऋण-जाल",
+     "back": "When repayment fails and the borrower has to sell assets or take more loans, ending worse off.",
+     "back_hi": "भुगतान न हो पाने पर कर्ज़दार को संपत्ति बेचनी या और ऋण लेना पड़े और स्थिति बदतर हो जाए।",
+     "example": "Swapna's crop failed and she sold land.",
+     "example_hi": "स्वप्ना की फ़सल बर्बाद हुई और उसे ज़मीन बेचनी पड़ी।"
+    },
+    {
+     "front": "Collateral",
+     "front_hi": "समर्थक ऋणाधार",
+     "back": "An asset owned by the borrower, used as a guarantee to the lender until the loan is repaid.",
+     "back_hi": "कर्ज़दार की संपत्ति जो ऋण चुकने तक ऋणदाता को गारंटी के रूप में दी जाती है।",
+     "example": "Land, building, vehicle, deposits.",
+     "example_hi": "भूमि, भवन, वाहन, जमा।"
+    },
+    {
+     "front": "Terms of credit",
+     "front_hi": "ऋण की शर्तें",
+     "back": "Interest rate, collateral, documents and mode of repayment.",
+     "back_hi": "ब्याज दर, समर्थक ऋणाधार, काग़ज़ात और भुगतान का तरीक़ा।",
+     "example": "They vary from one lender to another.",
+     "example_hi": "ये ऋणदाता के अनुसार बदलती हैं।"
+    },
+    {
+     "front": "Formal sources of credit",
+     "front_hi": "ऋण के औपचारिक स्रोत",
+     "back": "Loans from banks and cooperatives, supervised by the Reserve Bank of India.",
+     "back_hi": "बैंकों और सहकारी समितियों के ऋण, जिन पर भारतीय रिज़र्व बैंक नज़र रखता है।",
+     "example": "Lower interest rates.",
+     "example_hi": "कम ब्याज दरें।"
+    },
+    {
+     "front": "Informal sources of credit",
+     "front_hi": "ऋण के अनौपचारिक स्रोत",
+     "back": "Moneylenders, traders, employers, relatives and friends; no organisation supervises them.",
+     "back_hi": "साहूकार, व्यापारी, मालिक, रिश्तेदार और दोस्त; इन पर कोई संस्था नज़र नहीं रखती।",
+     "example": "Often very high interest.",
+     "example_hi": "प्रायः बहुत अधिक ब्याज।"
+    },
+    {
+     "front": "Self Help Group (SHG)",
+     "front_hi": "स्वयं सहायता समूह",
+     "back": "A group of 15–20 members, usually poor women, who pool savings and give small loans to members.",
+     "back_hi": "15–20 सदस्यों का समूह, प्रायः ग़रीब महिलाएँ, जो बचत इकट्ठा कर सदस्यों को छोटे ऋण देती हैं।",
+     "example": "After 1–2 years they can get bank loans.",
+     "example_hi": "1–2 वर्ष बाद बैंक से ऋण पा सकती हैं।"
+    },
+    {
+     "front": "Grameen Bank of Bangladesh",
+     "front_hi": "बांग्लादेश का ग्रामीण बैंक",
+     "back": "Started by Professor Muhammad Yunus; gives credit to the poor at reasonable rates. Yunus won the Nobel Peace Prize (2006).",
+     "back_hi": "प्रोफ़ेसर मुहम्मद यूनुस द्वारा शुरू; ग़रीबों को उचित दरों पर ऋण देता है। यूनुस को नोबेल शांति पुरस्कार (2006) मिला।",
+     "example": "Most borrowers are women.",
+     "example_hi": "अधिकतर कर्ज़दार महिलाएँ।"
+    }
+   ]
+  },
+  {
+   "id": "g10-social-science-jess2-ch4",
+   "class": 10,
+   "subject": "g10-social-science-jess2",
+   "chapter": 4,
+   "title": "Social Science · Economics Ch 4 Globalisation and the Indian Economy",
+   "title_hi": "सामाजिक विज्ञान · अर्थशास्त्र अध्याय 4 वैश्वीकरण और भारतीय अर्थव्यवस्था",
+   "cards": [
+    {
+     "front": "Multinational corporation (MNC)",
+     "front_hi": "बहुराष्ट्रीय कंपनी (MNC)",
+     "back": "A company that owns or controls production in more than one nation.",
+     "back_hi": "ऐसी कंपनी जो एक से अधिक देशों में उत्पादन पर नियंत्रण या स्वामित्व रखती है।",
+     "example": "Ford Motors set up a plant near Chennai.",
+     "example_hi": "फ़ोर्ड मोटर्स ने चेन्नई के पास संयंत्र लगाया।"
+    },
+    {
+     "front": "Investment",
+     "front_hi": "निवेश",
+     "back": "Money spent to buy assets like land, buildings, machines and equipment.",
+     "back_hi": "भूमि, भवन, मशीन और उपकरण जैसी परिसंपत्तियाँ ख़रीदने में लगाया गया धन।",
+     "example": "Foreign investment = investment made by MNCs.",
+     "example_hi": "विदेशी निवेश = MNC द्वारा किया गया निवेश।"
+    },
+    {
+     "front": "Ways MNCs spread",
+     "front_hi": "MNC के फैलने के तरीक़े",
+     "back": "Joint production with local companies, buying local companies, or placing orders with small producers.",
+     "back_hi": "स्थानीय कंपनियों के साथ संयुक्त उत्पादन, स्थानीय कंपनियाँ ख़रीदना, या छोटे उत्पादकों को ऑर्डर देना।",
+     "example": "Cargill bought Parakh Foods.",
+     "example_hi": "कारगिल ने परख फ़ूड्स ख़रीदी।"
+    },
+    {
+     "front": "Foreign trade",
+     "front_hi": "विदेश व्यापार",
+     "back": "Trade between countries; it connects markets and gives producers and buyers more choice.",
+     "back_hi": "देशों के बीच व्यापार; यह बाज़ारों को जोड़ता और उत्पादकों-ख़रीदारों को अधिक विकल्प देता है।",
+     "example": "Chinese toys in Indian markets.",
+     "example_hi": "भारतीय बाज़ारों में चीनी खिलौने।"
+    },
+    {
+     "front": "Globalisation",
+     "front_hi": "वैश्वीकरण",
+     "back": "Rapid integration or interconnection between countries through trade, investment and movement of people and ideas.",
+     "back_hi": "व्यापार, निवेश और लोगों व विचारों के आवागमन से देशों का तेज़ी से जुड़ना।",
+     "example": "More goods, services and jobs moving across borders.",
+     "example_hi": "सीमाओं के पार अधिक वस्तुएँ, सेवाएँ और नौकरियाँ।"
+    },
+    {
+     "front": "Technology and globalisation",
+     "front_hi": "प्रौद्योगिकी और वैश्वीकरण",
+     "back": "Improvements in transport and information technology made globalisation faster.",
+     "back_hi": "परिवहन और सूचना प्रौद्योगिकी में सुधार ने वैश्वीकरण को तेज़ किया।",
+     "example": "Containers for transport; internet for services.",
+     "example_hi": "परिवहन के लिए कंटेनर; सेवाओं के लिए इंटरनेट।"
+    },
+    {
+     "front": "Trade barrier",
+     "front_hi": "व्यापार अवरोधक",
+     "back": "A restriction on trade such as a tax on imports.",
+     "back_hi": "व्यापार पर प्रतिबंध, जैसे आयात पर कर।",
+     "example": "India put barriers after Independence to protect its producers.",
+     "example_hi": "आज़ादी के बाद अपने उत्पादकों की रक्षा के लिए भारत ने अवरोधक लगाए।"
+    },
+    {
+     "front": "Liberalisation",
+     "front_hi": "उदारीकरण",
+     "back": "Removing barriers or restrictions set by the government.",
+     "back_hi": "सरकार द्वारा लगाए अवरोध या प्रतिबंध हटाना।",
+     "example": "Around 1991 India changed its policies.",
+     "example_hi": "लगभग 1991 में भारत ने अपनी नीतियाँ बदलीं।"
+    },
+    {
+     "front": "World Trade Organisation (WTO)",
+     "front_hi": "विश्व व्यापार संगठन (WTO)",
+     "back": "An organisation that aims to liberalise international trade and sets its rules.",
+     "back_hi": "संगठन जिसका उद्देश्य अंतरराष्ट्रीय व्यापार को उदार बनाना है और जो इसके नियम तय करता है।",
+     "example": "Developed countries still protect their farmers.",
+     "example_hi": "विकसित देश अब भी अपने किसानों की रक्षा करते हैं।"
+    },
+    {
+     "front": "Special Economic Zones (SEZ)",
+     "front_hi": "विशेष आर्थिक क्षेत्र (SEZ)",
+     "back": "Industrial zones with world-class facilities and tax breaks to attract foreign companies.",
+     "back_hi": "विदेशी कंपनियों को आकर्षित करने के लिए विश्वस्तरीय सुविधाओं और कर छूट वाले औद्योगिक क्षेत्र।",
+     "example": "Companies there may not pay taxes for an initial period of five years.",
+     "example_hi": "वहाँ की कंपनियों को शुरू के पाँच वर्ष कर छूट।"
+    },
+    {
+     "front": "Labour flexibility",
+     "front_hi": "श्रम में लचीलापन",
+     "back": "Employers prefer workers on short contracts so they can cut costs.",
+     "back_hi": "लागत घटाने के लिए नियोक्ता कम अवधि के अनुबंध वाले मज़दूर पसंद करते हैं।",
+     "example": "Garment workers often get no job security.",
+     "example_hi": "वस्त्र मज़दूरों को प्रायः नौकरी की सुरक्षा नहीं।"
+    },
+    {
+     "front": "Impact on consumers",
+     "front_hi": "उपभोक्ताओं पर प्रभाव",
+     "back": "Well-off consumers got more choice, better quality and lower prices.",
+     "back_hi": "संपन्न उपभोक्ताओं को अधिक विकल्प, बेहतर गुणवत्ता और कम क़ीमतें मिलीं।",
+     "example": "Small producers faced tough competition.",
+     "example_hi": "छोटे उत्पादकों को कड़ी प्रतिस्पर्धा।"
+    },
+    {
+     "front": "Fair globalisation",
+     "front_hi": "न्यायसंगत वैश्वीकरण",
+     "back": "Globalisation that creates opportunities for all and makes sure its benefits are better shared.",
+     "back_hi": "ऐसा वैश्वीकरण जो सबके लिए अवसर बनाए और इसके लाभ बेहतर ढंग से बाँटे।",
+     "example": "Government can enforce labour laws and protect small producers.",
+     "example_hi": "सरकार श्रम क़ानून लागू करके छोटे उत्पादकों की रक्षा कर सकती है।"
+    }
+   ]
+  },
+  {
+   "id": "g10-social-science-jess2-ch5",
+   "class": 10,
+   "subject": "g10-social-science-jess2",
+   "chapter": 5,
+   "title": "Social Science · Economics Ch 5 Consumer Rights",
+   "title_hi": "सामाजिक विज्ञान · अर्थशास्त्र अध्याय 5 उपभोक्ता अधिकार",
+   "cards": [
+    {
+     "front": "Consumer",
+     "front_hi": "उपभोक्ता",
+     "back": "A person who buys goods or services for use.",
+     "back_hi": "वस्तुएँ या सेवाएँ उपयोग के लिए ख़रीदने वाला व्यक्ति।",
+     "example": "You buying a pen at a shop.",
+     "example_hi": "दुकान से पेन ख़रीदते हुए आप।"
+    },
+    {
+     "front": "Consumer exploitation",
+     "front_hi": "उपभोक्ता शोषण",
+     "back": "Cheating consumers by underweight, adulteration, false information or poor service.",
+     "back_hi": "कम तौल, मिलावट, ग़लत जानकारी या ख़राब सेवा से उपभोक्ताओं को ठगना।",
+     "example": "Adulterated oil or ghee.",
+     "example_hi": "मिलावटी तेल या घी।"
+    },
+    {
+     "front": "Consumer movement",
+     "front_hi": "उपभोक्ता आंदोलन",
+     "back": "Organised effort of consumers against unfair trade practices.",
+     "back_hi": "अनुचित व्यापार प्रथाओं के विरुद्ध उपभोक्ताओं का संगठित प्रयास।",
+     "example": "Began in India as a social force from food shortages and adulteration.",
+     "example_hi": "भारत में खाद्य कमी और मिलावट से सामाजिक शक्ति के रूप में शुरू।"
+    },
+    {
+     "front": "COPRA",
+     "front_hi": "उपभोक्ता संरक्षण अधिनियम (कोपरा)",
+     "back": "Consumer Protection Act 1986, a major step for consumers; it was amended in 2019.",
+     "back_hi": "उपभोक्ता संरक्षण अधिनियम 1986, उपभोक्ताओं के लिए बड़ा क़दम; 2019 में संशोधित।",
+     "example": "Set up consumer courts.",
+     "example_hi": "उपभोक्ता अदालतें बनीं।"
+    },
+    {
+     "front": "Right to safety",
+     "front_hi": "सुरक्षा का अधिकार",
+     "back": "Protection against goods and services that are hazardous to life and property.",
+     "back_hi": "जीवन और संपत्ति के लिए ख़तरनाक वस्तुओं और सेवाओं से सुरक्षा।",
+     "example": "Pressure cooker with a safety valve.",
+     "example_hi": "सेफ़्टी वाल्व वाला प्रेशर कुकर।"
+    },
+    {
+     "front": "Right to be informed",
+     "front_hi": "सूचना का अधिकार (उपभोक्ता)",
+     "back": "Consumers must be told about ingredients, price, batch number, date of manufacture and expiry.",
+     "back_hi": "उपभोक्ता को सामग्री, मूल्य, बैच संख्या, निर्माण तिथि और समाप्ति तिथि बताई जाए।",
+     "example": "MRP printed on packets.",
+     "example_hi": "पैकेट पर छपा अधिकतम खुदरा मूल्य।"
+    },
+    {
+     "front": "Right to choose",
+     "front_hi": "चुनने का अधिकार",
+     "back": "A consumer can choose any goods or service and cannot be forced to buy something extra.",
+     "back_hi": "उपभोक्ता कोई भी वस्तु या सेवा चुन सकता है; अतिरिक्त चीज़ ख़रीदने को मजबूर नहीं किया जा सकता।",
+     "example": "A gas dealer cannot force you to buy a stove.",
+     "example_hi": "गैस विक्रेता चूल्हा ख़रीदने को मजबूर नहीं कर सकता।"
+    },
+    {
+     "front": "Right to seek redressal",
+     "front_hi": "क्षतिपूर्ति निवारण का अधिकार",
+     "back": "Consumers can seek compensation against unfair trade practices and exploitation.",
+     "back_hi": "अनुचित व्यापार और शोषण के विरुद्ध उपभोक्ता क्षतिपूर्ति माँग सकते हैं।",
+     "example": "Complaint in a consumer court.",
+     "example_hi": "उपभोक्ता अदालत में शिकायत।"
+    },
+    {
+     "front": "Right to represent",
+     "front_hi": "प्रतिनिधित्व का अधिकार",
+     "back": "Consumers can be represented in consumer protection councils.",
+     "back_hi": "उपभोक्ता संरक्षण परिषदों में उपभोक्ताओं का प्रतिनिधित्व।",
+     "example": "Consumer forums and councils.",
+     "example_hi": "उपभोक्ता फ़ोरम और परिषदें।"
+    },
+    {
+     "front": "Three-tier consumer courts",
+     "front_hi": "त्रिस्तरीय उपभोक्ता अदालतें",
+     "back": "District, state and national level courts, by the value of the claim.",
+     "back_hi": "दावे की राशि के अनुसार ज़िला, राज्य और राष्ट्रीय स्तर की अदालतें।",
+     "example": "District forum for smaller claims.",
+     "example_hi": "छोटे दावों के लिए ज़िला फ़ोरम।"
+    },
+    {
+     "front": "Standardisation marks",
+     "front_hi": "मानकीकरण चिह्न",
+     "back": "Logos that certify quality.",
+     "back_hi": "गुणवत्ता प्रमाणित करने वाले चिह्न।",
+     "example": "ISI, Agmark, Hallmark.",
+     "example_hi": "ISI, एगमार्क, हॉलमार्क।"
+    },
+    {
+     "front": "Right to Information Act",
+     "front_hi": "सूचना का अधिकार अधिनियम",
+     "back": "Law of 2005 that lets citizens get information about the functions of government departments.",
+     "back_hi": "2005 का क़ानून जिससे नागरिक सरकारी विभागों के कामकाज की जानकारी ले सकते हैं।",
+     "example": "Used to ask about delayed results or services.",
+     "example_hi": "देरी से आए परिणाम या सेवाओं के बारे में पूछने में।"
+    },
+    {
+     "front": "National Consumers' Day",
+     "front_hi": "राष्ट्रीय उपभोक्ता दिवस",
+     "back": "24 December, the day COPRA was enacted in 1986.",
+     "back_hi": "24 दिसंबर, जिस दिन 1986 में कोपरा पारित हुआ।",
+     "example": "Consumer awareness programmes are held.",
+     "example_hi": "उपभोक्ता जागरूकता कार्यक्रम होते हैं।"
+    }
+   ]
+  },
+  {
+   "id": "g10-social-science-jess3-ch1",
+   "class": 10,
+   "subject": "g10-social-science-jess3",
+   "chapter": 1,
+   "title": "Social Science · History Ch 1 The Rise of Nationalism in Europe",
+   "title_hi": "सामाजिक विज्ञान · इतिहास अध्याय 1 यूरोप में राष्ट्रवाद का उदय",
+   "cards": [
+    {
+     "front": "Nation-state",
+     "front_hi": "राष्ट्र-राज्य",
+     "back": "A state in which most citizens share a common identity, history and sense of belonging.",
+     "back_hi": "ऐसा राज्य जिसके अधिकतर नागरिक एक साझी पहचान, इतिहास और अपनेपन की भावना रखते हैं।",
+     "example": "France after the Revolution of 1789.",
+     "example_hi": "1789 की क्रांति के बाद फ़्रांस।"
+    },
+    {
+     "front": "Frédéric Sorrieu",
+     "front_hi": "फ़्रेडरिक सॉरियू",
+     "back": "French artist who in 1848 made prints showing his dream of a world of democratic and social republics.",
+     "back_hi": "फ़्रांसीसी कलाकार जिसने 1848 में जनतांत्रिक और सामाजिक गणतंत्रों वाले विश्व का अपना सपना चित्रों में दिखाया।",
+     "example": "People of Europe march to the Statue of Liberty.",
+     "example_hi": "यूरोप के लोग स्वतंत्रता की प्रतिमा की ओर बढ़ते हुए।"
+    },
+    {
+     "front": "La patrie and le citoyen",
+     "front_hi": "ला पैट्रिए और ल सिटॉयन",
+     "back": "Ideas spread by the French revolutionaries: \"the fatherland\" and \"the citizen\", to create a collective identity.",
+     "back_hi": "फ़्रांसीसी क्रांतिकारियों द्वारा फैलाए विचार: \"पितृभूमि\" और \"नागरिक\", ताकि सामूहिक पहचान बने।",
+     "example": "A new French flag, the tricolour, replaced the royal standard.",
+     "example_hi": "शाही झंडे की जगह नया फ़्रांसीसी तिरंगा।"
+    },
+    {
+     "front": "Napoleonic Code (1804)",
+     "front_hi": "नेपोलियन संहिता (1804)",
+     "back": "Civil Code that ended privileges by birth, gave equality before law and secured the right to property.",
+     "back_hi": "नागरिक संहिता जिसने जन्म पर आधारित विशेषाधिकार खत्म किए, क़ानून के समक्ष समानता दी और संपत्ति का अधिकार सुरक्षित किया।",
+     "example": "Also removed guild restrictions in towns.",
+     "example_hi": "शहरों में श्रेणी-संघों (गिल्ड) के प्रतिबंध भी हटाए।"
+    },
+    {
+     "front": "Liberalism",
+     "front_hi": "उदारवाद",
+     "back": "From Latin liber (free): individual freedom, equality before law, government by consent, end of autocracy.",
+     "back_hi": "लैटिन शब्द लिबर (स्वतंत्र) से: व्यक्ति की स्वतंत्रता, क़ानून के समक्ष समानता, सहमति से सरकार, निरंकुशता का अंत।",
+     "example": "In economics: free movement of goods and capital.",
+     "example_hi": "अर्थशास्त्र में: वस्तुओं और पूँजी का मुक्त आवागमन।"
+    },
+    {
+     "front": "Zollverein (1834)",
+     "front_hi": "ज़ॉलवेराइन (1834)",
+     "back": "A customs union formed at the initiative of Prussia that removed tariff barriers among German states.",
+     "back_hi": "प्रशा की पहल पर बना शुल्क संघ जिसने जर्मन राज्यों के बीच शुल्क अवरोध हटाए।",
+     "example": "Reduced 30 currencies to two.",
+     "example_hi": "मुद्राओं की संख्या 30 से घटाकर दो कर दी।"
+    },
+    {
+     "front": "Conservatism",
+     "front_hi": "रूढ़िवाद",
+     "back": "Belief that established, traditional institutions – monarchy, Church, property, family – should be kept.",
+     "back_hi": "यह मान्यता कि राजतंत्र, चर्च, संपत्ति, परिवार जैसी स्थापित पारंपरिक संस्थाएँ बनी रहें।",
+     "example": "Treaty of Vienna (1815) restored the Bourbon dynasty.",
+     "example_hi": "वियना संधि (1815) से बूर्बों वंश की वापसी।"
+    },
+    {
+     "front": "Giuseppe Mazzini",
+     "front_hi": "ज्युसेपे मेत्सिनी",
+     "back": "Italian revolutionary who founded Young Italy and Young Europe; Metternich called him \"the most dangerous enemy of our social order\".",
+     "back_hi": "इतालवी क्रांतिकारी जिसने यंग इटली और यंग यूरोप बनाए; मैटरनिख़ ने उसे \"हमारी सामाजिक व्यवस्था का सबसे ख़तरनाक दुश्मन\" कहा।",
+     "example": "Believed nations were the natural units of mankind.",
+     "example_hi": "मानता था कि राष्ट्र मानव जाति की स्वाभाविक इकाइयाँ हैं।"
+    },
+    {
+     "front": "Romanticism",
+     "front_hi": "रूमानीवाद",
+     "back": "A cultural movement that used emotion, folk songs, poetry and dances to build a national feeling.",
+     "back_hi": "सांस्कृतिक आंदोलन जिसने भावनाओं, लोकगीतों, कविता और नृत्यों से राष्ट्रीय भावना जगाई।",
+     "example": "Grimm brothers collected German folktales.",
+     "example_hi": "ग्रिम बंधुओं ने जर्मन लोककथाएँ इकट्ठी कीं।"
+    },
+    {
+     "front": "Frankfurt Parliament (1848)",
+     "front_hi": "फ़्रैंकफ़र्ट संसद (1848)",
+     "back": "An all-German assembly in the Church of St Paul that drafted a constitution for a German nation; it failed.",
+     "back_hi": "सेंट पॉल चर्च में बैठी सर्व-जर्मन सभा जिसने जर्मन राष्ट्र का संविधान बनाया; यह असफल रही।",
+     "example": "King of Prussia rejected the crown offered.",
+     "example_hi": "प्रशा के राजा ने दिया गया ताज ठुकरा दिया।"
+    },
+    {
+     "front": "Unification of Germany",
+     "front_hi": "जर्मनी का एकीकरण",
+     "back": "Led by Prussia's chief minister Otto von Bismarck through wars; Kaiser William I proclaimed emperor at Versailles in 1871.",
+     "back_hi": "प्रशा के प्रमुख मंत्री ऑटो वॉन बिस्मार्क ने युद्धों से कराया; 1871 में वर्साय में कैसर विलियम प्रथम सम्राट घोषित।",
+     "example": "Wars with Austria, Denmark and France.",
+     "example_hi": "ऑस्ट्रिया, डेनमार्क और फ़्रांस से युद्ध।"
+    },
+    {
+     "front": "Unification of Italy",
+     "front_hi": "इटली का एकीकरण",
+     "back": "Achieved by Cavour, Garibaldi and his Red Shirts; Victor Emmanuel II became king of united Italy in 1861.",
+     "back_hi": "कावूर, गैरीबाल्डी और उसके लाल कुर्ती वालों ने किया; 1861 में विक्टर इमेनुएल द्वितीय संयुक्त इटली के राजा बने।",
+     "example": "Rome joined later.",
+     "example_hi": "रोम बाद में जुड़ा।"
+    },
+    {
+     "front": "Allegory",
+     "front_hi": "रूपक (नारी रूपक)",
+     "back": "An abstract idea shown through a person or thing; nations were shown as female figures.",
+     "back_hi": "अमूर्त विचार को किसी व्यक्ति या वस्तु से दिखाना; राष्ट्रों को नारी आकृतियों से दिखाया गया।",
+     "example": "Marianne (France), Germania wearing oak leaves (Germany).",
+     "example_hi": "मारियान (फ़्रांस), बलूत पत्तों का मुकुट पहने जर्मेनिया (जर्मनी)।"
+    }
+   ]
+  },
+  {
+   "id": "g10-social-science-jess3-ch2",
+   "class": 10,
+   "subject": "g10-social-science-jess3",
+   "chapter": 2,
+   "title": "Social Science · History Ch 2 Nationalism in India",
+   "title_hi": "सामाजिक विज्ञान · इतिहास अध्याय 2 भारत में राष्ट्रवाद",
+   "cards": [
+    {
+     "front": "Satyagraha",
+     "front_hi": "सत्याग्रह",
+     "back": "Gandhiji's method of struggle based on the power of truth and non-violence.",
+     "back_hi": "सत्य और अहिंसा की शक्ति पर आधारित गांधीजी का संघर्ष का तरीक़ा।",
+     "example": "Champaran (1917), Kheda (1917), Ahmedabad mill workers (1918).",
+     "example_hi": "चंपारन (1917), खेड़ा (1917), अहमदाबाद मिल मज़दूर (1918)।"
+    },
+    {
+     "front": "Rowlatt Act (1919)",
+     "front_hi": "रॉलट एक्ट (1919)",
+     "back": "Law that let the government detain political prisoners without trial for two years.",
+     "back_hi": "क़ानून जिससे सरकार राजनीतिक क़ैदियों को बिना मुक़दमे दो वर्ष तक बंद रख सकती थी।",
+     "example": "Gandhiji started a nationwide satyagraha against it.",
+     "example_hi": "गांधीजी ने इसके विरुद्ध राष्ट्रव्यापी सत्याग्रह शुरू किया।"
+    },
+    {
+     "front": "Jallianwala Bagh",
+     "front_hi": "जलियाँवाला बाग़",
+     "back": "On 13 April 1919 General Dyer's troops fired on an unarmed crowd in Amritsar, killing hundreds.",
+     "back_hi": "13 अप्रैल 1919 को अमृतसर में जनरल डायर के सैनिकों ने निहत्थी भीड़ पर गोली चलाई; सैकड़ों मारे गए।",
+     "example": "It was Baisakhi day.",
+     "example_hi": "उस दिन बैसाखी थी।"
+    },
+    {
+     "front": "Khilafat movement",
+     "front_hi": "ख़िलाफ़त आंदोलन",
+     "back": "Movement to defend the Ottoman emperor (Khalifa); Gandhiji joined it to bring Hindus and Muslims together.",
+     "back_hi": "ऑटोमन सम्राट (ख़लीफ़ा) के बचाव का आंदोलन; गांधीजी ने हिंदू-मुस्लिम एकता के लिए इसमें साथ दिया।",
+     "example": "Led by Muhammad Ali and Shaukat Ali.",
+     "example_hi": "मुहम्मद अली और शौकत अली के नेतृत्व में।"
+    },
+    {
+     "front": "Non-Cooperation Movement",
+     "front_hi": "असहयोग आंदोलन",
+     "back": "Started 1921: surrender titles, boycott civil services, army, police, courts, councils, schools and foreign goods.",
+     "back_hi": "1921 में शुरू: उपाधियाँ लौटाना, सरकारी नौकरियों, सेना, पुलिस, अदालतों, परिषदों, स्कूलों और विदेशी वस्तुओं का बहिष्कार।",
+     "example": "Adopted at the Nagpur session, December 1920.",
+     "example_hi": "दिसंबर 1920 के नागपुर अधिवेशन में स्वीकृत।"
+    },
+    {
+     "front": "Chauri Chaura",
+     "front_hi": "चौरी-चौरा",
+     "back": "In February 1922 a peaceful demonstration turned violent at Chauri Chaura (Gorakhpur); Gandhiji called off Non-Cooperation.",
+     "back_hi": "फ़रवरी 1922 में चौरी-चौरा (गोरखपुर) में शांतिपूर्ण प्रदर्शन हिंसक हुआ; गांधीजी ने असहयोग वापस लिया।",
+     "example": "A police station was set on fire.",
+     "example_hi": "एक थाने में आग लगा दी गई।"
+    },
+    {
+     "front": "Begar",
+     "front_hi": "बेगार",
+     "back": "Labour that villagers were forced to give without any payment.",
+     "back_hi": "वह श्रम जो गाँव वालों से बिना किसी भुगतान के ज़बरदस्ती करवाया जाता था।",
+     "example": "Gudem Hills tribals and peasants of Awadh resisted it.",
+     "example_hi": "गूडेम पहाड़ियों के आदिवासियों और अवध के किसानों ने इसका विरोध किया।"
+    },
+    {
+     "front": "Simon Commission",
+     "front_hi": "साइमन कमीशन",
+     "back": "Statutory commission that reached India in 1928 without a single Indian member; greeted with \"Go back Simon\".",
+     "back_hi": "वैधानिक आयोग जो 1928 में भारत आया, उसमें एक भी भारतीय सदस्य नहीं था; \"साइमन वापस जाओ\" से स्वागत।",
+     "example": "Both Congress and the Muslim League protested.",
+     "example_hi": "कांग्रेस और मुस्लिम लीग दोनों ने विरोध किया।"
+    },
+    {
+     "front": "Purna Swaraj",
+     "front_hi": "पूर्ण स्वराज",
+     "back": "Demand for complete independence, made at the Lahore Congress, December 1929, under Jawaharlal Nehru.",
+     "back_hi": "पूर्ण स्वतंत्रता की माँग, दिसंबर 1929 के लाहौर अधिवेशन में जवाहरलाल नेहरू की अध्यक्षता में।",
+     "example": "26 January 1930 was celebrated as Independence Day.",
+     "example_hi": "26 जनवरी 1930 को स्वतंत्रता दिवस मनाया गया।"
+    },
+    {
+     "front": "Salt March (Dandi)",
+     "front_hi": "नमक यात्रा (दांडी)",
+     "back": "Gandhiji walked over 240 miles from Sabarmati to Dandi in 24 days and broke the salt law, starting Civil Disobedience.",
+     "back_hi": "गांधीजी 24 दिनों में साबरमती से दांडी तक 240 मील से अधिक चले और नमक क़ानून तोड़ा; सविनय अवज्ञा शुरू।",
+     "example": "Salt is used by rich and poor alike.",
+     "example_hi": "नमक अमीर-ग़रीब सब उपयोग करते हैं।"
+    },
+    {
+     "front": "Civil Disobedience Movement",
+     "front_hi": "सविनय अवज्ञा आंदोलन",
+     "back": "People were asked not only to refuse cooperation but also to break colonial laws.",
+     "back_hi": "लोगों से केवल सहयोग न करने ही नहीं, बल्कि औपनिवेशिक क़ानून तोड़ने को भी कहा गया।",
+     "example": "Forest laws were broken; foreign cloth was picketed.",
+     "example_hi": "वन क़ानून तोड़े गए; विदेशी कपड़े की दुकानों पर धरना।"
+    },
+    {
+     "front": "Poona Pact (1932)",
+     "front_hi": "पूना पैक्ट (1932)",
+     "back": "Agreement between Gandhiji and Dr B.R. Ambedkar: reserved seats for the Depressed Classes, voted by the general electorate.",
+     "back_hi": "गांधीजी और डॉ. बी.आर. अंबेडकर का समझौता: दमित वर्गों को आरक्षित सीटें, पर मतदान सामान्य निर्वाचक मंडल द्वारा।",
+     "example": "Signed in September 1932.",
+     "example_hi": "सितंबर 1932 में हुआ।"
+    },
+    {
+     "front": "Picketing",
+     "front_hi": "धरना (पिकेटिंग)",
+     "back": "A protest in which people block the entrance to a shop, factory or office.",
+     "back_hi": "विरोध का तरीक़ा जिसमें लोग किसी दुकान, कारख़ाने या दफ़्तर का रास्ता रोकते हैं।",
+     "example": "Liquor and foreign-cloth shops were picketed.",
+     "example_hi": "शराब और विदेशी कपड़े की दुकानों पर धरना।"
+    },
+    {
+     "front": "Bharat Mata",
+     "front_hi": "भारत माता",
+     "back": "An image of India as a mother; Abanindranath Tagore painted her as calm, composed and spiritual.",
+     "back_hi": "भारत को माँ के रूप में दिखाने वाली छवि; अवनींद्रनाथ टैगोर ने उन्हें शांत, गंभीर और आध्यात्मिक रूप में चित्रित किया।",
+     "example": "Bankim Chandra wrote \"Vande Mataram\".",
+     "example_hi": "बंकिमचंद्र ने \"वंदे मातरम्\" लिखा।"
+    }
+   ]
+  },
+  {
+   "id": "g10-social-science-jess3-ch3",
+   "class": 10,
+   "subject": "g10-social-science-jess3",
+   "chapter": 3,
+   "title": "Social Science · History Ch 3 The Making of a Global World",
+   "title_hi": "सामाजिक विज्ञान · इतिहास अध्याय 3 भूमंडलीकृत विश्व का बनना",
+   "cards": [
+    {
+     "front": "Globalisation",
+     "front_hi": "वैश्वीकरण",
+     "back": "An economic system in which goods, people, money and ideas move freely across the world.",
+     "back_hi": "ऐसी आर्थिक व्यवस्था जिसमें वस्तुएँ, लोग, पैसा और विचार दुनिया भर में स्वतंत्र रूप से आते-जाते हैं।",
+     "example": "It has a long history of trade and migration.",
+     "example_hi": "इसका व्यापार और प्रवास का लंबा इतिहास है।"
+    },
+    {
+     "front": "Silk routes",
+     "front_hi": "सिल्क मार्ग (रेशम मार्ग)",
+     "back": "Land and sea routes linking Asia with Europe and northern Africa; Chinese silk travelled west on them.",
+     "back_hi": "एशिया को यूरोप और उत्तरी अफ़्रीका से जोड़ने वाले थल और समुद्री मार्ग; इन्हीं से चीनी रेशम पश्चिम गया।",
+     "example": "Buddhism and Christian missionaries also travelled along them.",
+     "example_hi": "बौद्ध धर्म और ईसाई प्रचारक भी इन्हीं से गए।"
+    },
+    {
+     "front": "Food travels",
+     "front_hi": "भोजन का सफ़र",
+     "back": "Foods spread across continents through trade and travellers.",
+     "back_hi": "व्यापार और यात्रियों के साथ खाद्य पदार्थ महाद्वीपों में फैले।",
+     "example": "Potato, maize, tomatoes and chillies came from the Americas.",
+     "example_hi": "आलू, मक्का, टमाटर और मिर्च अमेरिका से आए।"
+    },
+    {
+     "front": "El Dorado",
+     "front_hi": "एल डोराडो",
+     "back": "A fabled city of gold in South America that attracted many European expeditions.",
+     "back_hi": "दक्षिण अमेरिका का सोने का कल्पित शहर जिसने कई यूरोपीय अभियानों को आकर्षित किया।",
+     "example": "Silver from Peru and Mexico enriched Europe.",
+     "example_hi": "पेरू और मेक्सिको की चाँदी ने यूरोप को समृद्ध किया।"
+    },
+    {
+     "front": "Smallpox as a weapon",
+     "front_hi": "चेचक – एक हथियार",
+     "back": "Germs carried by Spanish conquerors killed many native Americans who had no immunity.",
+     "back_hi": "स्पेनी विजेताओं के साथ आए कीटाणुओं ने उन अमेरिकी मूल निवासियों को मारा जिनमें प्रतिरोधक क्षमता नहीं थी।",
+     "example": "Conquest happened more by disease than by guns.",
+     "example_hi": "जीत बंदूकों से अधिक बीमारी से हुई।"
+    },
+    {
+     "front": "Corn Laws",
+     "front_hi": "कॉर्न लॉ",
+     "back": "British laws that restricted import of corn; after they were scrapped (1840s) cheap food was imported.",
+     "back_hi": "ब्रिटेन के क़ानून जो अनाज के आयात पर रोक लगाते थे; हटाए जाने (1840 के दशक) पर सस्ता अनाज आयात होने लगा।",
+     "example": "British farmers could not compete; land lay uncultivated.",
+     "example_hi": "ब्रिटिश किसान टिक नहीं पाए; ज़मीन बिना जुताई रह गई।"
+    },
+    {
+     "front": "Rinderpest",
+     "front_hi": "रिंडरपेस्ट (मवेशी प्लेग)",
+     "back": "A fast-spreading cattle disease that hit Africa in the 1890s and killed about 90% of cattle.",
+     "back_hi": "तेज़ी से फैलने वाली मवेशियों की बीमारी जो 1890 के दशक में अफ़्रीका में फैली और लगभग 90% मवेशी मरे।",
+     "example": "Africans lost their livelihood and were forced into wage labour.",
+     "example_hi": "अफ़्रीकियों की आजीविका छिनी और वे मज़दूरी करने को मजबूर हुए।"
+    },
+    {
+     "front": "Indentured labour",
+     "front_hi": "गिरमिटिया (अनुबंधित) मज़दूर",
+     "back": "A labourer bound by a contract to work for an employer for a fixed time, often to pay off travel costs.",
+     "back_hi": "अनुबंध से बँधा मज़दूर जो तय अवधि तक मालिक के लिए काम करता, प्रायः यात्रा का खर्च चुकाने के लिए।",
+     "example": "Indians went to Caribbean islands, Mauritius and Fiji.",
+     "example_hi": "भारतीय कैरेबियाई द्वीपों, मॉरीशस और फ़िजी गए।"
+    },
+    {
+     "front": "Hosay and chutney music",
+     "front_hi": "होसे और चटनी म्यूज़िक",
+     "back": "New cultural forms of Indian migrants in the Caribbean: Hosay carnival (for Imam Hussain) and chutney music in Trinidad and Guyana.",
+     "back_hi": "कैरेबियाई क्षेत्र में भारतीय प्रवासियों के नए सांस्कृतिक रूप: होसे उत्सव (इमाम हुसैन के लिए) और त्रिनिदाद-गुयाना का चटनी संगीत।",
+     "example": "V.S. Naipaul was a descendant of such migrants.",
+     "example_hi": "वी.एस. नायपॉल ऐसे ही प्रवासियों के वंशज थे।"
+    },
+    {
+     "front": "Shikaripuri shroffs and Nattukottai Chettiars",
+     "front_hi": "शिकारीपुरी श्रॉफ़ और नटूकोट्टई चेट्टियार",
+     "back": "Indian bankers and traders who financed export agriculture in Central and Southeast Asia.",
+     "back_hi": "भारतीय बैंकर और व्यापारी जिन्होंने मध्य और दक्षिण-पूर्व एशिया में निर्यात खेती के लिए पैसा दिया।",
+     "example": "They followed European colonisers into Africa too.",
+     "example_hi": "वे यूरोपीय उपनिवेशकारों के साथ अफ़्रीका भी गए।"
+    },
+    {
+     "front": "Great Depression",
+     "front_hi": "महामंदी",
+     "back": "From around 1929 to the mid-1930s: production, jobs, incomes and trade fell sharply across the world.",
+     "back_hi": "लगभग 1929 से 1930 के दशक के मध्य तक: दुनिया भर में उत्पादन, रोज़गार, आय और व्यापार में भारी गिरावट।",
+     "example": "In India wheat prices fell by 50% (1928–1934).",
+     "example_hi": "भारत में गेहूँ की क़ीमत 50% गिरी (1928–1934)।"
+    },
+    {
+     "front": "Bretton Woods institutions",
+     "front_hi": "ब्रेटन वुड्स संस्थान",
+     "back": "IMF and World Bank, set up after a conference at Bretton Woods (USA) in July 1944.",
+     "back_hi": "IMF और विश्व बैंक, जो जुलाई 1944 में ब्रेटन वुड्स (अमेरिका) सम्मेलन के बाद बने।",
+     "example": "IMF deals with external surpluses and deficits; World Bank with reconstruction.",
+     "example_hi": "IMF बाहरी अधिशेष-घाटे देखता है; विश्व बैंक पुनर्निर्माण।"
+    },
+    {
+     "front": "G-77",
+     "front_hi": "G-77",
+     "back": "Group of developing countries that demanded a New International Economic Order (NIEO).",
+     "back_hi": "विकासशील देशों का समूह जिसने नई अंतरराष्ट्रीय आर्थिक व्यवस्था (NIEO) की माँग की।",
+     "example": "Wanted real control over their natural resources.",
+     "example_hi": "अपने प्राकृतिक संसाधनों पर वास्तविक नियंत्रण चाहते थे।"
+    }
+   ]
+  },
+  {
+   "id": "g10-social-science-jess3-ch4",
+   "class": 10,
+   "subject": "g10-social-science-jess3",
+   "chapter": 4,
+   "title": "Social Science · History Ch 4 The Age of Industrialisation",
+   "title_hi": "सामाजिक विज्ञान · इतिहास अध्याय 4 औद्योगीकरण का युग",
+   "cards": [
+    {
+     "front": "Proto-industrialisation",
+     "front_hi": "आदि-औद्योगीकरण",
+     "back": "Large-scale production for international markets before factories began, often in village homes.",
+     "back_hi": "कारख़ानों से पहले, प्रायः गाँव के घरों में, अंतरराष्ट्रीय बाज़ार के लिए बड़े पैमाने पर उत्पादन।",
+     "example": "Merchants gave money to peasants to make cloth.",
+     "example_hi": "सौदागर किसानों को कपड़ा बनाने के लिए पैसा देते थे।"
+    },
+    {
+     "front": "Guilds",
+     "front_hi": "गिल्ड (श्रेणी-संघ)",
+     "back": "Associations of producers in towns that trained craftsmen, controlled production and prices.",
+     "back_hi": "शहरों में उत्पादकों के संघ जो कारीगरों को प्रशिक्षण देते और उत्पादन व क़ीमतों पर नियंत्रण रखते थे।",
+     "example": "Merchants moved to the countryside to escape them.",
+     "example_hi": "इनसे बचने के लिए सौदागर गाँवों की ओर गए।"
+    },
+    {
+     "front": "Stapler and fuller",
+     "front_hi": "स्टेपलर और फ़ुलर",
+     "back": "Stapler sorts wool according to its fibres; fuller gathers cloth by pleating it.",
+     "back_hi": "स्टेपलर रेशों के अनुसार ऊन छाँटता है; फ़ुलर कपड़े को चुन्नटों से इकट्ठा करता है।",
+     "example": "Steps in proto-industrial cloth making.",
+     "example_hi": "आदि-औद्योगिक कपड़ा निर्माण के चरण।"
+    },
+    {
+     "front": "Carding",
+     "front_hi": "कार्डिंग",
+     "back": "Preparing cotton or wool fibres for spinning.",
+     "back_hi": "कताई के लिए कपास या ऊन के रेशे तैयार करना।",
+     "example": "Done after the stapler.",
+     "example_hi": "स्टेपलर के बाद किया जाता है।"
+    },
+    {
+     "front": "Spinning Jenny",
+     "front_hi": "स्पिनिंग जेनी",
+     "back": "Machine made by James Hargreaves in 1764; one worker could turn many spindles at once.",
+     "back_hi": "1764 में जेम्स हरग्रीव्स की बनाई मशीन; एक मज़दूर एक साथ कई तकलियाँ घुमा सकता था।",
+     "example": "Women who lived by hand spinning attacked it.",
+     "example_hi": "हाथ से कताई पर जीने वाली औरतों ने इस पर हमला किया।"
+    },
+    {
+     "front": "Seasonal work",
+     "front_hi": "मौसमी काम",
+     "back": "Industries like gas works, breweries and book-binding needed workers only in some seasons.",
+     "back_hi": "गैस घर, शराबखाने, जिल्दसाज़ी जैसे उद्योगों को कुछ ही मौसमों में मज़दूर चाहिए होते थे।",
+     "example": "Workers stayed jobless in the off-season.",
+     "example_hi": "बाक़ी समय मज़दूर बेरोज़गार रहते।"
+    },
+    {
+     "front": "Why hand labour in Victorian Britain",
+     "front_hi": "विक्टोरियाई ब्रिटेन में हाथ का श्रम क्यों",
+     "back": "Labour was cheap and plentiful, machines were costly; the upper classes preferred handmade things.",
+     "back_hi": "मज़दूर सस्ते और भरपूर थे, मशीनें महँगी; उच्च वर्ग हाथ की बनी चीज़ें पसंद करता था।",
+     "example": "Hand-made products meant refinement and class.",
+     "example_hi": "हस्तनिर्मित चीज़ें परिष्कार और रुतबे की निशानी थीं।"
+    },
+    {
+     "front": "Gomastha",
+     "front_hi": "गुमाश्ता",
+     "back": "Paid servant of the East India Company who supervised weavers, collected supplies and checked cloth quality.",
+     "back_hi": "ईस्ट इंडिया कंपनी का वेतनभोगी कर्मचारी जो बुनकरों पर नज़र रखता, माल इकट्ठा करता और कपड़े की गुणवत्ता जाँचता।",
+     "example": "Weavers often clashed with gomasthas.",
+     "example_hi": "बुनकरों और गुमाश्तों में अक्सर झड़पें होती थीं।"
+    },
+    {
+     "front": "Advance system",
+     "front_hi": "पेशगी व्यवस्था",
+     "back": "Weavers were given loans to buy raw material and had to sell cloth only to the Company.",
+     "back_hi": "बुनकरों को कच्चा माल ख़रीदने के लिए क़र्ज़ दिया जाता और उन्हें कपड़ा केवल कंपनी को बेचना पड़ता।",
+     "example": "Many weavers fell into debt.",
+     "example_hi": "कई बुनकर क़र्ज़ में डूब गए।"
+    },
+    {
+     "front": "First cotton mill in Bombay",
+     "front_hi": "बंबई की पहली सूती मिल",
+     "back": "Came up in 1854 and went into production two years later.",
+     "back_hi": "1854 में बनी और दो वर्ष बाद उत्पादन शुरू हुआ।",
+     "example": "Early entrepreneurs: Dwarkanath Tagore, Dinshaw Petit, Jamsetjee Tata.",
+     "example_hi": "आरंभिक उद्यमी: द्वारकानाथ टैगोर, डिनशॉ पेटिट, जमशेदजी टाटा।"
+    },
+    {
+     "front": "Jobber",
+     "front_hi": "जॉबर",
+     "back": "A trusted old worker employed by industrialists to recruit new workers from his village.",
+     "back_hi": "उद्योगपतियों द्वारा रखा गया भरोसेमंद पुराना मज़दूर जो अपने गाँव से नए मज़दूर लाता था।",
+     "example": "He later demanded money and gifts for favours.",
+     "example_hi": "बाद में वह मदद के बदले पैसे और तोहफ़े माँगने लगा।"
+    },
+    {
+     "front": "Swadeshi and industry",
+     "front_hi": "स्वदेशी और उद्योग",
+     "back": "The swadeshi movement urged people to boycott foreign cloth, helping Indian mills grow.",
+     "back_hi": "स्वदेशी आंदोलन ने विदेशी कपड़े के बहिष्कार का आह्वान किया, जिससे भारतीय मिलें बढ़ीं।",
+     "example": "World War I also cut Manchester imports.",
+     "example_hi": "प्रथम विश्व युद्ध ने भी मैनचेस्टर का आयात घटाया।"
+    },
+    {
+     "front": "Advertisements and labels",
+     "front_hi": "विज्ञापन और लेबल",
+     "back": "Manufacturers used labels, calendars and images of gods and leaders to sell goods.",
+     "back_hi": "निर्माताओं ने सामान बेचने के लिए लेबल, कैलेंडर और देवताओं व नेताओं के चित्रों का उपयोग किया।",
+     "example": "\"Made in Manchester\" labels; later \"Made in India\".",
+     "example_hi": "\"मेड इन मैनचेस्टर\" लेबल; बाद में \"मेड इन इंडिया\"।"
+    }
+   ]
+  },
+  {
+   "id": "g10-social-science-jess3-ch5",
+   "class": 10,
+   "subject": "g10-social-science-jess3",
+   "chapter": 5,
+   "title": "Social Science · History Ch 5 Print Culture and the Modern World",
+   "title_hi": "सामाजिक विज्ञान · इतिहास अध्याय 5 मुद्रण संस्कृति और आधुनिक दुनिया",
+   "cards": [
+    {
+     "front": "Woodblock printing",
+     "front_hi": "काठ की छपाई (वुडब्लॉक)",
+     "back": "Printing by rubbing paper against inked wooden blocks; developed in China.",
+     "back_hi": "स्याही लगे लकड़ी के ब्लॉक पर काग़ज़ रगड़कर छपाई; चीन में विकसित।",
+     "example": "Accordion books folded and stitched at the side.",
+     "example_hi": "किनारे से मोड़ी और सिली गई \"एकॉर्डियन\" किताबें।"
+    },
+    {
+     "front": "Diamond Sutra",
+     "front_hi": "डायमंड सूत्र",
+     "back": "The oldest known Japanese book, printed in AD 868: a Buddhist text with six sheets and woodcut pictures.",
+     "back_hi": "सबसे पुरानी ज्ञात जापानी किताब, 868 ईस्वी में छपी: छह पन्नों और काष्ठ-चित्रों वाला बौद्ध ग्रंथ।",
+     "example": "Buddhist missionaries brought printing to Japan around AD 768–770.",
+     "example_hi": "बौद्ध प्रचारक लगभग 768–770 ईस्वी में छपाई जापान लाए।"
+    },
+    {
+     "front": "Calligraphy",
+     "front_hi": "सुलेखन",
+     "back": "The art of beautiful and stylised writing.",
+     "back_hi": "सुंदर और अलंकृत लेखन की कला।",
+     "example": "Handwritten manuscripts before print.",
+     "example_hi": "छपाई से पहले हाथ से लिखी पांडुलिपियाँ।"
+    },
+    {
+     "front": "Gutenberg's press",
+     "front_hi": "गुटेनबर्ग की प्रेस",
+     "back": "Johann Gutenberg of Strasbourg developed the first-known printing press in the 1430s; the first book printed was the Bible.",
+     "back_hi": "स्ट्रासबर्ग के योहान गुटेनबर्ग ने 1430 के दशक में पहली ज्ञात प्रिंटिंग प्रेस बनाई; पहली छपी किताब बाइबिल थी।",
+     "example": "He adapted the olive and wine press.",
+     "example_hi": "उसने जैतून और अंगूर पेरने की मशीन को ढाला।"
+    },
+    {
+     "front": "Print revolution",
+     "front_hi": "मुद्रण क्रांति",
+     "back": "Not just a new way of making books: it changed how people read, thought and related to information.",
+     "back_hi": "केवल किताबें बनाने का नया तरीक़ा नहीं: इसने लोगों के पढ़ने, सोचने और जानकारी से जुड़ने का ढंग बदल दिया।",
+     "example": "A new reading public emerged.",
+     "example_hi": "एक नया पाठक वर्ग उभरा।"
+    },
+    {
+     "front": "Martin Luther",
+     "front_hi": "मार्टिन लूथर",
+     "back": "In 1517 he wrote Ninety-Five Theses criticising the Roman Catholic Church; print spread them, leading to the Protestant Reformation.",
+     "back_hi": "1517 में उसने रोमन कैथोलिक चर्च की आलोचना में पंचानवे स्थापनाएँ लिखीं; छपाई ने इन्हें फैलाया और प्रोटेस्टेंट धर्म-सुधार हुआ।",
+     "example": "Luther: \"Printing is the ultimate gift of God.\"",
+     "example_hi": "लूथर: \"मुद्रण ईश्वर की दी हुई महानतम देन है।\""
+    },
+    {
+     "front": "Index of Prohibited Books",
+     "front_hi": "प्रतिबंधित किताबों की सूची",
+     "back": "A list of banned books kept by the Roman Catholic Church from 1558.",
+     "back_hi": "1558 से रोमन कैथोलिक चर्च द्वारा रखी गई प्रतिबंधित किताबों की सूची।",
+     "example": "Menocchio, an Italian miller, was punished for his ideas.",
+     "example_hi": "इतालवी मिल-मालिक मेनोकियो को उसके विचारों के लिए सज़ा मिली।"
+    },
+    {
+     "front": "Chapbooks",
+     "front_hi": "चैपबुक",
+     "back": "Cheap pocket-size books sold by travelling pedlars (chapmen) in England.",
+     "back_hi": "इंग्लैंड में फेरीवालों (चैपमेन) द्वारा बेची जाने वाली सस्ती, जेब में आने वाली किताबें।",
+     "example": "In France: the low-priced Bibliothèque Bleue.",
+     "example_hi": "फ़्रांस में: सस्ती \"बिब्लियोथीक ब्ल्यू\"।"
+    },
+    {
+     "front": "Ballad",
+     "front_hi": "बैलेड",
+     "back": "A historical account or folk tale in verse, usually sung or recited.",
+     "back_hi": "पद्य में ऐतिहासिक वृत्तांत या लोककथा, जिसे प्रायः गाया या सुनाया जाता है।",
+     "example": "Oral culture entered print through ballads.",
+     "example_hi": "बैलेड से मौखिक संस्कृति छपाई में आई।"
+    },
+    {
+     "front": "Print and the French Revolution",
+     "front_hi": "मुद्रण और फ़्रांसीसी क्रांति",
+     "back": "Print spread the ideas of Enlightenment thinkers, created a culture of debate and criticised the monarchy.",
+     "back_hi": "छपाई ने ज्ञानोदय के विचारकों के विचार फैलाए, वाद-विवाद की संस्कृति बनाई और राजशाही की आलोचना की।",
+     "example": "Voltaire and Rousseau were widely read.",
+     "example_hi": "वॉल्तेयर और रूसो ख़ूब पढ़े गए।"
+    },
+    {
+     "front": "Print comes to India",
+     "front_hi": "भारत में मुद्रण",
+     "back": "Portuguese missionaries brought the printing press to Goa in the mid-16th century.",
+     "back_hi": "पुर्तगाली धर्मप्रचारक 16वीं सदी के मध्य में गोवा में प्रिंटिंग प्रेस लाए।",
+     "example": "James Augustus Hickey began the Bengal Gazette in 1780.",
+     "example_hi": "जेम्स ऑगस्टस हिकी ने 1780 में बंगाल गज़ट शुरू किया।"
+    },
+    {
+     "front": "Women and print",
+     "front_hi": "महिलाएँ और मुद्रण",
+     "back": "Print gave women readers and writers; Rashsundari Debi wrote her autobiography Amar Jiban (1876).",
+     "back_hi": "छपाई ने महिलाओं को पाठक और लेखिका बनाया; राशसुंदरी देवी ने आत्मकथा \"आमार जीबन\" (1876) लिखी।",
+     "example": "She learnt to read secretly in the kitchen.",
+     "example_hi": "उन्होंने रसोई में छिपकर पढ़ना सीखा।"
+    },
+    {
+     "front": "Vernacular Press Act (1878)",
+     "front_hi": "वर्नाक्युलर प्रेस एक्ट (1878)",
+     "back": "Gave the government wide powers to censor reports and editorials in the vernacular (Indian language) press.",
+     "back_hi": "इससे सरकार को देशी भाषा के अख़बारों की रिपोर्टों और संपादकीयों पर सेंसर के व्यापक अधिकार मिले।",
+     "example": "Modelled on the Irish Press Laws.",
+     "example_hi": "आयरिश प्रेस क़ानूनों के नमूने पर।"
+    }
+   ]
+  },
+  {
+   "id": "g10-social-science-jess4-ch1",
+   "class": 10,
+   "subject": "g10-social-science-jess4",
+   "chapter": 1,
+   "title": "Social Science · Political Science Ch 1 Power-sharing",
+   "title_hi": "सामाजिक विज्ञान · राजनीति विज्ञान अध्याय 1 सत्ता की साझेदारी",
+   "cards": [
+    {
+     "front": "Power-sharing",
+     "front_hi": "सत्ता की साझेदारी",
+     "back": "Spreading power among different organs, levels and groups so no one has all of it.",
+     "back_hi": "सत्ता को विभिन्न अंगों, स्तरों और समूहों में बाँटना ताकि सारी सत्ता किसी एक के पास न रहे।",
+     "example": "The spirit of democracy.",
+     "example_hi": "लोकतंत्र की मूल भावना।"
+    },
+    {
+     "front": "Belgium's communities",
+     "front_hi": "बेल्जियम के समुदाय",
+     "back": "Of the country's population, 59% live in Flemish region (Dutch), 40% in Wallonia (French), 1% speak German.",
+     "back_hi": "देश की आबादी में 59% फ़्लेमिश क्षेत्र में (डच), 40% वेलोनिया में (फ़्रेंच), 1% जर्मन बोलते हैं।",
+     "example": "In Brussels 80% speak French.",
+     "example_hi": "ब्रुसेल्स में 80% फ़्रेंच बोलते हैं।"
+    },
+    {
+     "front": "Belgian model",
+     "front_hi": "बेल्जियम मॉडल",
+     "back": "Equal Dutch and French ministers in central government, power to state governments, equal representation in Brussels, community government.",
+     "back_hi": "केंद्र में डच और फ़्रेंच मंत्री बराबर, राज्य सरकारों को शक्ति, ब्रुसेल्स में बराबर प्रतिनिधित्व, सामुदायिक सरकार।",
+     "example": "Avoided civic strife and a break-up.",
+     "example_hi": "गृह संघर्ष और विभाजन टला।"
+    },
+    {
+     "front": "Community government",
+     "front_hi": "सामुदायिक सरकार",
+     "back": "In Belgium, a government elected by people of one language community, with power over culture, education and language.",
+     "back_hi": "बेल्जियम में एक भाषायी समुदाय के लोगों द्वारा चुनी सरकार, जिसे संस्कृति, शिक्षा और भाषा पर अधिकार।",
+     "example": "Dutch, French and German-speaking communities.",
+     "example_hi": "डच, फ़्रेंच और जर्मन भाषी समुदाय।"
+    },
+    {
+     "front": "Sri Lanka's communities",
+     "front_hi": "श्रीलंका के समुदाय",
+     "back": "Sinhala speakers 74%, Tamil speakers 18% (Sri Lankan Tamils and Indian Tamils).",
+     "back_hi": "सिंहली भाषी 74%, तमिल भाषी 18% (श्रीलंकाई तमिल और भारतीय तमिल)।",
+     "example": "Most Sinhalese are Buddhists.",
+     "example_hi": "अधिकतर सिंहली बौद्ध हैं।"
+    },
+    {
+     "front": "Majoritarianism",
+     "front_hi": "बहुसंख्यकवाद",
+     "back": "Belief that the majority community should rule the country in whatever way it wants, ignoring the minority.",
+     "back_hi": "यह मान्यता कि बहुसंख्यक समुदाय अल्पसंख्यकों की उपेक्षा कर जैसे चाहे वैसे देश पर शासन करे।",
+     "example": "Sri Lanka's 1956 Act made Sinhala the only official language.",
+     "example_hi": "श्रीलंका के 1956 के क़ानून से सिंहली एकमात्र राजभाषा बनी।"
+    },
+    {
+     "front": "Civil war",
+     "front_hi": "गृहयुद्ध",
+     "back": "A violent conflict between opposing groups within a country.",
+     "back_hi": "किसी देश के भीतर विरोधी समूहों के बीच हिंसक संघर्ष।",
+     "example": "Sri Lanka's conflict with Tamil groups.",
+     "example_hi": "श्रीलंका का तमिल समूहों से संघर्ष।"
+    },
+    {
+     "front": "Prudential reason",
+     "front_hi": "समझदारी भरा (युक्तिपरक) कारण",
+     "back": "Power-sharing gives better outcomes: it reduces conflict between social groups and ensures political stability.",
+     "back_hi": "सत्ता की साझेदारी से बेहतर परिणाम: सामाजिक समूहों का टकराव घटता और राजनीतिक स्थिरता आती है।",
+     "example": "Based on careful calculation of gains and losses.",
+     "example_hi": "लाभ-हानि के सावधान आकलन पर आधारित।"
+    },
+    {
+     "front": "Moral reason",
+     "front_hi": "नैतिक कारण",
+     "back": "Power-sharing is the very spirit of democracy; people affected by policies should have a say.",
+     "back_hi": "सत्ता की साझेदारी लोकतंत्र की आत्मा है; नीतियों से प्रभावित लोगों की भी राय होनी चाहिए।",
+     "example": "Valuable in itself.",
+     "example_hi": "अपने आप में मूल्यवान।"
+    },
+    {
+     "front": "Horizontal distribution",
+     "front_hi": "क्षैतिज वितरण",
+     "back": "Power shared among legislature, executive and judiciary at the same level.",
+     "back_hi": "एक ही स्तर पर विधायिका, कार्यपालिका और न्यायपालिका में सत्ता का बँटवारा।",
+     "example": "Each organ checks the others.",
+     "example_hi": "हर अंग दूसरों पर अंकुश रखता है।"
+    },
+    {
+     "front": "Checks and balances",
+     "front_hi": "नियंत्रण और संतुलन",
+     "back": "A system in which each organ of government checks the others, so none has unlimited power.",
+     "back_hi": "व्यवस्था जिसमें सरकार का हर अंग दूसरों पर अंकुश रखता है, ताकि किसी के पास असीमित शक्ति न हो।",
+     "example": "Judges check the executive and laws.",
+     "example_hi": "न्यायाधीश कार्यपालिका और क़ानूनों की जाँच करते हैं।"
+    },
+    {
+     "front": "Vertical distribution",
+     "front_hi": "ऊर्ध्वाधर वितरण",
+     "back": "Power shared among governments at different levels: union, state and local.",
+     "back_hi": "विभिन्न स्तरों की सरकारों – केंद्र, राज्य और स्थानीय – में सत्ता का बँटवारा।",
+     "example": "Federal government in India.",
+     "example_hi": "भारत में संघीय सरकार।"
+    },
+    {
+     "front": "Coalition government",
+     "front_hi": "गठबंधन सरकार",
+     "back": "A government formed by two or more parties together.",
+     "back_hi": "दो या अधिक दलों द्वारा मिलकर बनाई सरकार।",
+     "example": "Power shared among parties after elections.",
+     "example_hi": "चुनाव के बाद दलों में सत्ता की साझेदारी।"
+    }
+   ]
+  },
+  {
+   "id": "g10-social-science-jess4-ch2",
+   "class": 10,
+   "subject": "g10-social-science-jess4",
+   "chapter": 2,
+   "title": "Social Science · Political Science Ch 2 Federalism",
+   "title_hi": "सामाजिक विज्ञान · राजनीति विज्ञान अध्याय 2 संघवाद",
+   "cards": [
+    {
+     "front": "Federalism",
+     "front_hi": "संघवाद",
+     "back": "A system with two or more levels of government, each with its own powers over the same citizens.",
+     "back_hi": "दो या अधिक स्तरों की सरकारों वाली व्यवस्था, जिनमें हर स्तर के अपने अधिकार हों और नागरिक वही हों।",
+     "example": "India: Union, State and local governments.",
+     "example_hi": "भारत: केंद्र, राज्य और स्थानीय सरकारें।"
+    },
+    {
+     "front": "Unitary government",
+     "front_hi": "एकात्मक शासन",
+     "back": "Only one level of government, or lower units are subordinate to the centre.",
+     "back_hi": "केवल एक स्तर की सरकार, या निचली इकाइयाँ केंद्र के अधीन।",
+     "example": "Sri Lanka, France (earlier Belgium).",
+     "example_hi": "श्रीलंका, फ़्रांस (पहले बेल्जियम)।"
+    },
+    {
+     "front": "Coming together federation",
+     "front_hi": "साथ आकर संघ बनाना",
+     "back": "Independent states join to form a bigger unit, keeping their identity; units usually equally strong.",
+     "back_hi": "स्वतंत्र राज्य अपनी पहचान बनाए रखते हुए मिलकर बड़ी इकाई बनाते हैं; इकाइयाँ प्रायः बराबर शक्ति वाली।",
+     "example": "USA, Switzerland, Australia.",
+     "example_hi": "अमेरिका, स्विट्ज़रलैंड, ऑस्ट्रेलिया।"
+    },
+    {
+     "front": "Holding together federation",
+     "front_hi": "साथ रखकर संघ बनाना",
+     "back": "A large country divides power between the centre and states; centre is often stronger.",
+     "back_hi": "बड़ा देश सत्ता केंद्र और राज्यों में बाँटता है; केंद्र प्रायः अधिक शक्तिशाली।",
+     "example": "India, Spain, Belgium.",
+     "example_hi": "भारत, स्पेन, बेल्जियम।"
+    },
+    {
+     "front": "Union List",
+     "front_hi": "संघ सूची",
+     "back": "Subjects of national importance on which only the Union government makes laws.",
+     "back_hi": "राष्ट्रीय महत्त्व के विषय जिन पर केवल केंद्र सरकार क़ानून बनाती है।",
+     "example": "Defence, foreign affairs, banking, communications, currency.",
+     "example_hi": "रक्षा, विदेशी मामले, बैंकिंग, संचार, मुद्रा।"
+    },
+    {
+     "front": "State List",
+     "front_hi": "राज्य सूची",
+     "back": "Subjects of state and local importance on which state governments make laws.",
+     "back_hi": "राज्य और स्थानीय महत्त्व के विषय जिन पर राज्य सरकारें क़ानून बनाती हैं।",
+     "example": "Police, trade, commerce, agriculture, irrigation.",
+     "example_hi": "पुलिस, व्यापार, वाणिज्य, कृषि, सिंचाई।"
+    },
+    {
+     "front": "Concurrent List",
+     "front_hi": "समवर्ती सूची",
+     "back": "Subjects of common interest; both can make laws, but the Union law prevails in a conflict.",
+     "back_hi": "साझा हित के विषय; दोनों क़ानून बना सकते हैं, टकराव में केंद्र का क़ानून मान्य।",
+     "example": "Education, forest, trade unions, marriage, adoption.",
+     "example_hi": "शिक्षा, वन, मज़दूर संघ, विवाह, गोद लेना।"
+    },
+    {
+     "front": "Residuary subjects",
+     "front_hi": "शेष (अवशिष्ट) विषय",
+     "back": "Subjects not in any list; the Union government can make laws on them.",
+     "back_hi": "जो विषय किसी सूची में नहीं; इन पर केंद्र सरकार क़ानून बना सकती है।",
+     "example": "Computer software.",
+     "example_hi": "कंप्यूटर सॉफ़्टवेयर।"
+    },
+    {
+     "front": "Linguistic states",
+     "front_hi": "भाषायी राज्य",
+     "back": "States formed on the basis of language, which made the country more united.",
+     "back_hi": "भाषा के आधार पर बने राज्य, जिनसे देश और अधिक एकजुट हुआ।",
+     "example": "Many old states were redrawn to create new states.",
+     "example_hi": "कई पुराने राज्यों की सीमाएँ बदलकर नए राज्य बने।"
+    },
+    {
+     "front": "Language policy",
+     "front_hi": "भाषा नीति",
+     "back": "No national language; Hindi is the official language, besides which 21 other languages are recognised as Scheduled Languages.",
+     "back_hi": "कोई राष्ट्रभाषा नहीं; हिंदी राजभाषा है, इसके अलावा 21 अन्य भाषाएँ अनुसूचित भाषाएँ हैं।",
+     "example": "States have their own official languages.",
+     "example_hi": "राज्यों की अपनी राजभाषाएँ हैं।"
+    },
+    {
+     "front": "Decentralisation",
+     "front_hi": "विकेंद्रीकरण",
+     "back": "Taking power away from central and state governments and giving it to local government.",
+     "back_hi": "केंद्र और राज्य सरकारों से शक्ति लेकर स्थानीय सरकार को देना।",
+     "example": "A major step was taken in 1992 (constitutional amendment).",
+     "example_hi": "1992 में (संविधान संशोधन) बड़ा क़दम उठाया गया।"
+    },
+    {
+     "front": "Panchayati Raj",
+     "front_hi": "पंचायती राज",
+     "back": "Rural local government: gram panchayat (sarpanch), panchayat samiti (block) and zila parishad (district).",
+     "back_hi": "ग्रामीण स्थानीय शासन: ग्राम पंचायत (सरपंच), पंचायत समिति (प्रखंड) और ज़िला परिषद (ज़िला)।",
+     "example": "Gram sabha = all voters of the village.",
+     "example_hi": "ग्राम सभा = गाँव के सभी मतदाता।"
+    },
+    {
+     "front": "Reservation for women",
+     "front_hi": "महिलाओं के लिए आरक्षण",
+     "back": "At least one-third of all positions in local bodies are reserved for women.",
+     "back_hi": "स्थानीय निकायों के सभी पदों में कम-से-कम एक-तिहाई महिलाओं के लिए आरक्षित।",
+     "example": "Seats also reserved for SC, ST and OBC.",
+     "example_hi": "अनुसूचित जाति, जनजाति और पिछड़े वर्गों के लिए भी।"
+    }
+   ]
+  },
+  {
+   "id": "g10-social-science-jess4-ch3",
+   "class": 10,
+   "subject": "g10-social-science-jess4",
+   "chapter": 3,
+   "title": "Social Science · Political Science Ch 3 Gender, Religion and Caste",
+   "title_hi": "सामाजिक विज्ञान · राजनीति विज्ञान अध्याय 3 जाति, धर्म और लैंगिक मसले",
+   "cards": [
+    {
+     "front": "Sexual division of labour",
+     "front_hi": "श्रम का लैंगिक विभाजन",
+     "back": "The idea that housework and child care are women's jobs and outside work is men's.",
+     "back_hi": "यह धारणा कि घर का काम और बच्चों की देखभाल औरतों का और बाहर का काम मर्दों का है।",
+     "example": "Men cook as chefs in hotels but not at home.",
+     "example_hi": "होटल में मर्द रसोइया बनते हैं पर घर में नहीं।"
+    },
+    {
+     "front": "Feminist movement",
+     "front_hi": "नारीवादी आंदोलन",
+     "back": "Movements for equality of women in personal and family life, education, work and politics.",
+     "back_hi": "निजी और पारिवारिक जीवन, शिक्षा, काम और राजनीति में औरतों की समानता के आंदोलन।",
+     "example": "Demanded voting rights for women.",
+     "example_hi": "महिलाओं के मताधिकार की माँग।"
+    },
+    {
+     "front": "Patriarchy",
+     "front_hi": "पितृसत्ता",
+     "back": "A system that values men more and gives them power over women.",
+     "back_hi": "ऐसी व्यवस्था जो पुरुषों को अधिक महत्त्व और औरतों पर अधिकार देती है।",
+     "example": "Boys preferred to girls in many families.",
+     "example_hi": "कई परिवारों में लड़कियों से अधिक लड़कों को चाहा जाना।"
+    },
+    {
+     "front": "Sex ratio",
+     "front_hi": "लिंग अनुपात",
+     "back": "Number of girls/women per thousand boys/men.",
+     "back_hi": "प्रति हज़ार पुरुषों पर स्त्रियों की संख्या।",
+     "example": "A low child sex ratio shows sex-selective abortion.",
+     "example_hi": "कम बाल लिंग अनुपात लिंग-चयनात्मक गर्भपात दिखाता है।"
+    },
+    {
+     "front": "Women's representation",
+     "front_hi": "महिलाओं का प्रतिनिधित्व",
+     "back": "Women's share in legislatures has been low; reservation in local bodies has increased it there.",
+     "back_hi": "विधायिकाओं में महिलाओं का हिस्सा कम रहा; स्थानीय निकायों में आरक्षण से वहाँ बढ़ा।",
+     "example": "One-third seats in panchayats and municipalities.",
+     "example_hi": "पंचायतों और नगरपालिकाओं में एक-तिहाई सीटें।"
+    },
+    {
+     "front": "Family laws",
+     "front_hi": "पारिवारिक क़ानून",
+     "back": "Laws on family matters like marriage, divorce, adoption and inheritance.",
+     "back_hi": "विवाह, तलाक़, गोद लेने और उत्तराधिकार जैसे पारिवारिक मामलों के क़ानून।",
+     "example": "Different religions have different family laws in India.",
+     "example_hi": "भारत में अलग धर्मों के अलग पारिवारिक क़ानून।"
+    },
+    {
+     "front": "Communalism",
+     "front_hi": "सांप्रदायिकता",
+     "back": "Politics based on the belief that religion is the main basis of social community and that followers of one religion form one community with the same interests.",
+     "back_hi": "यह मान्यता कि धर्म ही सामाजिक समुदाय का मुख्य आधार है और एक धर्म के लोग एक जैसे हितों वाला एक समुदाय हैं।",
+     "example": "Can lead to communal violence and riots.",
+     "example_hi": "सांप्रदायिक हिंसा और दंगों तक ले जा सकती है।"
+    },
+    {
+     "front": "Secular state",
+     "front_hi": "धर्मनिरपेक्ष राज्य",
+     "back": "India has no official religion; all religions are free and equal; no discrimination on grounds of religion.",
+     "back_hi": "भारत का कोई राजकीय धर्म नहीं; सब धर्म स्वतंत्र और बराबर; धर्म के आधार पर भेदभाव नहीं।",
+     "example": "Unlike Buddhism in Sri Lanka or Islam in Pakistan.",
+     "example_hi": "श्रीलंका में बौद्ध धर्म या पाकिस्तान में इस्लाम के विपरीत।"
+    },
+    {
+     "front": "Caste hierarchy",
+     "front_hi": "जातिगत ऊँच-नीच (पदानुक्रम)",
+     "back": "A ladder-like ordering of caste groups from \"highest\" to \"lowest\".",
+     "back_hi": "जाति समूहों का \"सबसे ऊँचे\" से \"सबसे नीचे\" तक सीढ़ीनुमा क्रम।",
+     "example": "Untouchability is banned by the Constitution.",
+     "example_hi": "संविधान द्वारा छुआछूत प्रतिबंधित।"
+    },
+    {
+     "front": "Caste in politics",
+     "front_hi": "राजनीति में जाति",
+     "back": "Parties consider caste in choosing candidates and appealing to voters; but no constituency has a single-caste majority.",
+     "back_hi": "दल उम्मीदवार चुनने और मतदाताओं को लुभाने में जाति देखते हैं; पर किसी क्षेत्र में एक ही जाति का बहुमत नहीं।",
+     "example": "Voters also vote on other issues.",
+     "example_hi": "मतदाता अन्य मुद्दों पर भी वोट देते हैं।"
+    },
+    {
+     "front": "Politics in caste",
+     "front_hi": "जाति में राजनीति",
+     "back": "Caste groups come together and bargain politically, and new kinds of caste groups emerge.",
+     "back_hi": "जाति समूह राजनीतिक रूप से संगठित होकर मोलभाव करते हैं, नए प्रकार के जाति समूह बनते हैं।",
+     "example": "\"Backward\" and \"forward\" caste groups.",
+     "example_hi": "\"पिछड़ा\" और \"अगड़ा\" जाति समूह।"
+    },
+    {
+     "front": "Urbanisation",
+     "front_hi": "शहरीकरण",
+     "back": "Shift of population from rural to urban areas; it weakens caste barriers.",
+     "back_hi": "गाँवों से शहरों की ओर आबादी का खिसकाव; इससे जातिगत दीवारें कमज़ोर होती हैं।",
+     "example": "In cities, people of different castes work and eat together.",
+     "example_hi": "शहरों में अलग जातियों के लोग साथ काम करते और खाते हैं।"
+    },
+    {
+     "front": "Social change",
+     "front_hi": "सामाजिक परिवर्तन",
+     "back": "Economic development, literacy and occupational mobility have weakened old ideas of caste.",
+     "back_hi": "आर्थिक विकास, साक्षरता और पेशा बदलने की आज़ादी से जाति की पुरानी धारणाएँ कमज़ोर हुईं।",
+     "example": "Reformers like Jotiba Phule, Gandhiji, Dr Ambedkar.",
+     "example_hi": "जोतिबा फुले, गांधीजी, डॉ. अंबेडकर जैसे सुधारक।"
+    }
+   ]
+  },
+  {
+   "id": "g10-social-science-jess4-ch4",
+   "class": 10,
+   "subject": "g10-social-science-jess4",
+   "chapter": 4,
+   "title": "Social Science · Political Science Ch 4 Political Parties",
+   "title_hi": "सामाजिक विज्ञान · राजनीति विज्ञान अध्याय 4 राजनीतिक दल",
+   "cards": [
+    {
+     "front": "Political party",
+     "front_hi": "राजनीतिक दल",
+     "back": "A group of people who come together to contest elections and hold power in government.",
+     "back_hi": "लोगों का समूह जो चुनाव लड़ने और सरकार में सत्ता पाने के लिए इकट्ठा होता है।",
+     "example": "Parties agree on policies for the society.",
+     "example_hi": "दल समाज के लिए नीतियों पर सहमत होते हैं।"
+    },
+    {
+     "front": "Components of a party",
+     "front_hi": "दल के हिस्से",
+     "back": "Leaders, active members and followers.",
+     "back_hi": "नेता, सक्रिय सदस्य और अनुयायी।",
+     "example": "Followers support it at elections.",
+     "example_hi": "अनुयायी चुनाव में समर्थन करते हैं।"
+    },
+    {
+     "front": "Partisan",
+     "front_hi": "पक्षपाती (पक्षधर)",
+     "back": "A person strongly committed to a party, group or faction.",
+     "back_hi": "किसी दल, समूह या गुट के प्रति पक्का प्रतिबद्ध व्यक्ति।",
+     "example": "Partisanship means taking a side.",
+     "example_hi": "पक्षधरता यानी किसी पक्ष का साथ।"
+    },
+    {
+     "front": "Functions of parties",
+     "front_hi": "दलों के कार्य",
+     "back": "Contest elections, put forward policies, make laws, form and run governments, play opposition, shape public opinion.",
+     "back_hi": "चुनाव लड़ना, नीतियाँ रखना, क़ानून बनाना, सरकार बनाना-चलाना, विपक्ष की भूमिका, जनमत बनाना।",
+     "example": "Also give access to government schemes.",
+     "example_hi": "सरकारी योजनाओं तक पहुँच भी दिलाते हैं।"
+    },
+    {
+     "front": "One-party system",
+     "front_hi": "एकदलीय व्यवस्था",
+     "back": "Only one party is allowed to control and run the government.",
+     "back_hi": "केवल एक दल को सरकार चलाने की अनुमति।",
+     "example": "China (Communist Party). Not a democratic option.",
+     "example_hi": "चीन (कम्युनिस्ट पार्टी)। लोकतांत्रिक विकल्प नहीं।"
+    },
+    {
+     "front": "Two-party system",
+     "front_hi": "दो-दलीय व्यवस्था",
+     "back": "Power usually changes between two main parties.",
+     "back_hi": "सत्ता प्रायः दो मुख्य दलों के बीच बदलती है।",
+     "example": "USA and the UK.",
+     "example_hi": "अमेरिका और ब्रिटेन।"
+    },
+    {
+     "front": "Multi-party system",
+     "front_hi": "बहुदलीय व्यवस्था",
+     "back": "Several parties compete and more than two have a real chance of coming to power, alone or in alliance.",
+     "back_hi": "कई दल मुक़ाबला करते हैं और दो से अधिक को अकेले या गठबंधन में सत्ता पाने का वास्तविक अवसर।",
+     "example": "India.",
+     "example_hi": "भारत।"
+    },
+    {
+     "front": "Alliance or front",
+     "front_hi": "गठबंधन या मोर्चा",
+     "back": "Parties come together to contest elections and win power.",
+     "back_hi": "दल मिलकर चुनाव लड़ते और सत्ता पाते हैं।",
+     "example": "NDA, UPA, Left Front.",
+     "example_hi": "राजग (NDA), संप्रग (UPA), वाम मोर्चा।"
+    },
+    {
+     "front": "Recognised party",
+     "front_hi": "मान्यता प्राप्त दल",
+     "back": "A party given a special symbol and privileges by the Election Commission.",
+     "back_hi": "चुनाव आयोग द्वारा विशेष चुनाव चिह्न और सुविधाएँ प्राप्त दल।",
+     "example": "Only its official candidates use the symbol.",
+     "example_hi": "केवल उसके अधिकृत उम्मीदवार वह चिह्न उपयोग करते हैं।"
+    },
+    {
+     "front": "National and state parties",
+     "front_hi": "राष्ट्रीय और राज्य दल",
+     "back": "Recognised by the Election Commission according to their share of votes and seats.",
+     "back_hi": "चुनाव आयोग द्वारा मतों और सीटों के हिस्से के आधार पर मान्यता।",
+     "example": "A state party may be strong in one state only.",
+     "example_hi": "राज्य दल प्रायः एक ही राज्य में मज़बूत।"
+    },
+    {
+     "front": "Defection",
+     "front_hi": "दल-बदल",
+     "back": "Changing party allegiance from the party on whose ticket one was elected.",
+     "back_hi": "जिस दल के टिकट पर चुने गए, उसे छोड़कर दूसरे दल में जाना।",
+     "example": "Anti-defection law: such a member loses the seat.",
+     "example_hi": "दल-बदल विरोधी क़ानून: ऐसे सदस्य की सीट जाती है।"
+    },
+    {
+     "front": "Affidavit",
+     "front_hi": "शपथपत्र",
+     "back": "A signed document in which a person makes a sworn statement.",
+     "back_hi": "हस्ताक्षरित दस्तावेज़ जिसमें व्यक्ति शपथ लेकर बयान देता है।",
+     "example": "Candidates must declare property and criminal cases.",
+     "example_hi": "उम्मीदवारों को संपत्ति और आपराधिक मामले बताने होते हैं।"
+    },
+    {
+     "front": "Challenges to parties",
+     "front_hi": "दलों के सामने चुनौतियाँ",
+     "back": "Lack of internal democracy, dynastic succession, money and muscle power, no meaningful choice.",
+     "back_hi": "आंतरिक लोकतंत्र की कमी, वंशवाद, धन और बाहुबल, सार्थक विकल्प का अभाव।",
+     "example": "Reforms: internal elections, fewer criminal candidates.",
+     "example_hi": "सुधार: आंतरिक चुनाव, कम आपराधिक उम्मीदवार।"
+    }
+   ]
+  },
+  {
+   "id": "g10-social-science-jess4-ch5",
+   "class": 10,
+   "subject": "g10-social-science-jess4",
+   "chapter": 5,
+   "title": "Social Science · Political Science Ch 5 Outcomes of Democracy",
+   "title_hi": "सामाजिक विज्ञान · राजनीति विज्ञान अध्याय 5 लोकतंत्र के परिणाम",
+   "cards": [
+    {
+     "front": "Accountable government",
+     "front_hi": "जवाबदेह सरकार",
+     "back": "A government that is answerable to the citizens for its decisions.",
+     "back_hi": "ऐसी सरकार जो अपने निर्णयों के लिए नागरिकों के प्रति उत्तरदायी हो।",
+     "example": "Regular, free and fair elections.",
+     "example_hi": "नियमित, स्वतंत्र और निष्पक्ष चुनाव।"
+    },
+    {
+     "front": "Responsive government",
+     "front_hi": "जनता की ज़रूरतों के प्रति संवेदनशील सरकार",
+     "back": "A government that is attentive to the needs and expectations of the people.",
+     "back_hi": "ऐसी सरकार जो लोगों की ज़रूरतों और अपेक्षाओं पर ध्यान दे।",
+     "example": "Open public debate on major policies.",
+     "example_hi": "बड़ी नीतियों पर खुली सार्वजनिक बहस।"
+    },
+    {
+     "front": "Legitimate government",
+     "front_hi": "वैध सरकार",
+     "back": "A government that is the people's own; democracy's strongest point.",
+     "back_hi": "ऐसी सरकार जो जनता की अपनी हो; लोकतंत्र की सबसे बड़ी ताक़त।",
+     "example": "People across South Asia prefer democracy.",
+     "example_hi": "पूरे दक्षिण एशिया के लोग लोकतंत्र पसंद करते हैं।"
+    },
+    {
+     "front": "Transparency",
+     "front_hi": "पारदर्शिता",
+     "back": "Citizens have the right and means to examine how decisions are taken.",
+     "back_hi": "नागरिकों को यह जाँचने का अधिकार और साधन कि निर्णय कैसे लिए गए।",
+     "example": "Right to information.",
+     "example_hi": "सूचना का अधिकार।"
+    },
+    {
+     "front": "Decisions in democracy",
+     "front_hi": "लोकतंत्र में निर्णय",
+     "back": "Take more time because they follow procedures and deliberation, but are more acceptable.",
+     "back_hi": "प्रक्रिया और विचार-विमर्श के कारण अधिक समय लेते हैं, पर अधिक स्वीकार्य होते हैं।",
+     "example": "Cost of time is worth it.",
+     "example_hi": "समय की क़ीमत चुकाने लायक़।"
+    },
+    {
+     "front": "Economic growth",
+     "front_hi": "आर्थिक संवृद्धि",
+     "back": "Dictatorships have had slightly higher growth on average, but democracy is preferred for its other positive outcomes.",
+     "back_hi": "औसतन तानाशाही में संवृद्धि थोड़ी अधिक रही, पर अन्य सकारात्मक परिणामों के कारण लोकतंत्र बेहतर माना जाता है।",
+     "example": "Growth also depends on population, global situation, cooperation.",
+     "example_hi": "संवृद्धि जनसंख्या, वैश्विक स्थिति, सहयोग पर भी निर्भर।"
+    },
+    {
+     "front": "Economic inequality",
+     "front_hi": "आर्थिक असमानता",
+     "back": "Democracies have not reduced economic inequalities much; poverty remains.",
+     "back_hi": "लोकतंत्र आर्थिक असमानताएँ बहुत कम नहीं कर पाए; ग़रीबी बनी है।",
+     "example": "A small rich group has a large share of wealth.",
+     "example_hi": "एक छोटे अमीर वर्ग के पास संपत्ति का बड़ा हिस्सा।"
+    },
+    {
+     "front": "Accommodation of social diversity",
+     "front_hi": "सामाजिक विविधताओं में सामंजस्य",
+     "back": "Democracies handle social differences and conflicts peacefully.",
+     "back_hi": "लोकतंत्र सामाजिक भिन्नताओं और टकरावों को शांति से सुलझाते हैं।",
+     "example": "Belgium's accommodation of language groups.",
+     "example_hi": "बेल्जियम में भाषा समूहों का समायोजन।"
+    },
+    {
+     "front": "Majority and minority",
+     "front_hi": "बहुमत और अल्पमत",
+     "back": "Majority rule should not be rule by one religious or ethnic group; anyone could be in the majority on some decision.",
+     "back_hi": "बहुमत का शासन किसी एक धर्म या नस्ल का शासन न हो; किसी निर्णय पर कोई भी बहुमत में हो सकता है।",
+     "example": "Every citizen should have a chance of being in the majority.",
+     "example_hi": "हर नागरिक के बहुमत में होने का अवसर हो।"
+    },
+    {
+     "front": "Dignity of women",
+     "front_hi": "महिलाओं की गरिमा",
+     "back": "Democracy recognises women's equality in principle, giving them strength to fight for it.",
+     "back_hi": "लोकतंत्र सिद्धांत में महिलाओं की समानता मानता है, जिससे उन्हें इसके लिए लड़ने की ताक़त मिलती है।",
+     "example": "Unequal treatment is now legally and morally wrong.",
+     "example_hi": "असमान व्यवहार अब क़ानूनी और नैतिक रूप से ग़लत।"
+    },
+    {
+     "front": "Dignity of disadvantaged castes",
+     "front_hi": "वंचित जातियों की गरिमा",
+     "back": "Democracy strengthened the claims of disadvantaged and discriminated castes to equal status.",
+     "back_hi": "लोकतंत्र ने वंचित और भेदभाव झेलने वाली जातियों के बराबरी के दावों को मज़बूत किया।",
+     "example": "Laws against caste discrimination.",
+     "example_hi": "जातिगत भेदभाव के विरुद्ध क़ानून।"
+    },
+    {
+     "front": "Freedom of citizens",
+     "front_hi": "नागरिकों की स्वतंत्रता",
+     "back": "Democracy promotes dignity and freedom of the individual better than any other form.",
+     "back_hi": "लोकतंत्र किसी भी अन्य शासन से बेहतर व्यक्ति की गरिमा और स्वतंत्रता बढ़ाता है।",
+     "example": "People also complain more – a sign of success.",
+     "example_hi": "लोग शिकायत भी अधिक करते हैं – यह सफलता का संकेत।"
+    },
+    {
+     "front": "Examining democracy",
+     "front_hi": "लोकतंत्र की परख",
+     "back": "Its outcomes should be judged by real results, not by expecting it to solve every problem.",
+     "back_hi": "इसके परिणामों को वास्तविक नतीजों से परखना चाहिए, यह उम्मीद करके नहीं कि यह हर समस्या हल कर देगा।",
+     "example": "Democracy is better than other alternatives.",
+     "example_hi": "लोकतंत्र दूसरे विकल्पों से बेहतर।"
     }
    ]
   },
