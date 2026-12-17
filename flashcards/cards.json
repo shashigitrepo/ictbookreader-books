@@ -1,494 +1,6 @@
 {
- "version": 8,
+ "version": 9,
  "decks": [
-  {
-   "id": "g11-mathematics-ch1",
-   "class": 11,
-   "subject": "g11-mathematics",
-   "chapter": 1,
-   "title": "Mathematics · Chapter 1 Sets",
-   "title_hi": "गणित · अध्याय 1 समुच्चय",
-   "cards": [
-    {
-     "front": "Set",
-     "front_hi": "समुच्चय",
-     "back": "A well-defined collection of objects: for any object we can say for sure whether it belongs or not.",
-     "back_hi": "वस्तुओं का सुपरिभाषित संग्रह: किसी भी वस्तु के बारे में निश्चित रूप से कहा जा सके कि वह इसमें है या नहीं।",
-     "example": "Vowels {a, e, i, o, u} – a set; \"best singers\" – not a set.",
-     "example_hi": "स्वर {a, e, i, o, u} – समुच्चय; \"सर्वश्रेष्ठ गायक\" – समुच्चय नहीं।"
-    },
-    {
-     "front": "∈ and ∉",
-     "front_hi": "∈ और ∉",
-     "back": "a ∈ A: \"a belongs to A\" (a is an element of A); b ∉ A: \"b does not belong to A\".",
-     "back_hi": "a ∈ A: \"a, A का सदस्य है\"; b ∉ A: \"b, A का सदस्य नहीं है\"।",
-     "example": "P = prime factors of 30: 3 ∈ P, 15 ∉ P.",
-     "example_hi": "P = 30 के अभाज्य गुणनखंड: 3 ∈ P, 15 ∉ P।"
-    },
-    {
-     "front": "Roster form",
-     "front_hi": "रोस्टर रूप",
-     "back": "All elements listed inside braces, separated by commas; order does not matter and no element is repeated.",
-     "back_hi": "सभी अवयव धनु कोष्ठक में अल्पविराम से अलग करके; क्रम का महत्त्व नहीं, कोई अवयव दोहराया नहीं जाता।",
-     "example": "Letters of SCHOOL = {S, C, H, O, L}.",
-     "example_hi": "SCHOOL के अक्षर = {S, C, H, O, L}।"
-    },
-    {
-     "front": "Set-builder form",
-     "front_hi": "समुच्चय निर्माण रूप",
-     "back": "The set is described by the common property of its elements: {x : property of x}. \":\" means \"such that\".",
-     "back_hi": "अवयवों के सर्वनिष्ठ गुणधर्म से वर्णन: {x : x का गुणधर्म}। \":\" का अर्थ \"ऐसे कि\"।",
-     "example": "{x : x is a natural number and 3 < x < 10} = {4, 5, …, 9}.",
-     "example_hi": "{x : x एक प्राकृत संख्या है और 3 < x < 10} = {4, 5, …, 9}।"
-    },
-    {
-     "front": "Empty set φ",
-     "front_hi": "रिक्त समुच्चय φ",
-     "back": "A set with no element; also called null or void set; written φ or { }. Note φ ≠ {φ} and φ ≠ {0}.",
-     "back_hi": "जिस समुच्चय में कोई अवयव नहीं; शून्य समुच्चय भी कहते हैं; φ या { }। ध्यान दें φ ≠ {φ}, φ ≠ {0}।",
-     "example": "{x : x is a natural number and 1 < x < 2} = φ.",
-     "example_hi": "{x : x एक प्राकृत संख्या है और 1 < x < 2} = φ।"
-    },
-    {
-     "front": "Finite and infinite set",
-     "front_hi": "परिमित और अपरिमित समुच्चय",
-     "back": "Finite: empty or a definite number of elements, n(S). Infinite: not finite.",
-     "back_hi": "परिमित: रिक्त या अवयवों की निश्चित संख्या, n(S)। अपरिमित: जो परिमित न हो।",
-     "example": "Days of the week – finite; N = {1, 2, 3, …} – infinite.",
-     "example_hi": "सप्ताह के दिन – परिमित; N = {1, 2, 3, …} – अपरिमित।"
-    },
-    {
-     "front": "Equal sets",
-     "front_hi": "समान समुच्चय",
-     "back": "A = B when both have exactly the same elements.",
-     "back_hi": "A = B जब दोनों में तथ्यतः वही अवयव हों।",
-     "example": "Letters of ALLOY = letters of LOYAL = {A, L, O, Y}.",
-     "example_hi": "ALLOY के अक्षर = LOYAL के अक्षर = {A, L, O, Y}।"
-    },
-    {
-     "front": "Subset ⊂",
-     "front_hi": "उपसमुच्चय ⊂",
-     "back": "A ⊂ B if every element of A is in B. φ ⊂ every set; A ⊂ A; a set with n elements has 2ⁿ subsets.",
-     "back_hi": "A ⊂ B यदि A का हर अवयव B में है। φ हर समुच्चय का उपसमुच्चय; A ⊂ A; n अवयवों वाले समुच्चय के 2ⁿ उपसमुच्चय।",
-     "example": "{1, 2, 3} has 2³ = 8 subsets.",
-     "example_hi": "{1, 2, 3} के 2³ = 8 उपसमुच्चय।"
-    },
-    {
-     "front": "Proper subset and superset",
-     "front_hi": "उचित उपसमुच्चय और अधिसमुच्चय",
-     "back": "If A ⊂ B and A ≠ B, A is a proper subset of B and B is a superset of A.",
-     "back_hi": "यदि A ⊂ B और A ≠ B, तो A, B का उचित उपसमुच्चय और B, A का अधिसमुच्चय है।",
-     "example": "{1, 2, 3} is a proper subset of {1, 2, 3, 4}.",
-     "example_hi": "{1, 2, 3}, {1, 2, 3, 4} का उचित उपसमुच्चय है।"
-    },
-    {
-     "front": "Intervals",
-     "front_hi": "अंतराल",
-     "back": "(a, b) open: a < x < b; [a, b] closed: a ≤ x ≤ b; [a, b) and (a, b] half-open. Length = b – a.",
-     "back_hi": "(a, b) विवृत: a < x < b; [a, b] संवृत: a ≤ x ≤ b; [a, b) और (a, b] अर्ध-खुले। लंबाई = b – a।",
-     "example": "{x : –4 < x ≤ 6} = (–4, 6].",
-     "example_hi": "{x : –4 < x ≤ 6} = (–4, 6]।"
-    },
-    {
-     "front": "Universal set U",
-     "front_hi": "सार्वत्रिक समुच्चय U",
-     "back": "The basic set of a context; all sets under discussion are its subsets. Drawn as a rectangle in a Venn diagram.",
-     "back_hi": "किसी संदर्भ का आधारभूत समुच्चय; चर्चा के सभी समुच्चय इसके उपसमुच्चय। वेन आरेख में आयत।",
-     "example": "For triangles of different kinds, U = all triangles in the plane.",
-     "example_hi": "भिन्न प्रकार के त्रिभुजों के लिए U = समतल के सभी त्रिभुज।"
-    },
-    {
-     "front": "Union and intersection",
-     "front_hi": "सम्मिलन और सर्वनिष्ठ",
-     "back": "A ∪ B = elements in A or B (or both); A ∩ B = elements in both. A ∩ B = φ ⇒ disjoint sets.",
-     "back_hi": "A ∪ B = A में या B में (या दोनों में); A ∩ B = दोनों में उभयनिष्ठ। A ∩ B = φ ⇒ असंयुक्त समुच्चय।",
-     "example": "{2, 4, 6, 8} ∪ {6, 8, 10} = {2, 4, 6, 8, 10}; ∩ = {6, 8}.",
-     "example_hi": "{2, 4, 6, 8} ∪ {6, 8, 10} = {2, 4, 6, 8, 10}; ∩ = {6, 8}।"
-    },
-    {
-     "front": "Difference A – B",
-     "front_hi": "अंतर A – B",
-     "back": "Elements of A that are not in B: {x : x ∈ A and x ∉ B}. In general A – B ≠ B – A.",
-     "back_hi": "A के वे अवयव जो B में नहीं: {x : x ∈ A और x ∉ B}। सामान्यतः A – B ≠ B – A।",
-     "example": "{1, 2, 3, 4, 5, 6} – {2, 4, 6, 8} = {1, 3, 5}.",
-     "example_hi": "{1, 2, 3, 4, 5, 6} – {2, 4, 6, 8} = {1, 3, 5}।"
-    },
-    {
-     "front": "Complement and De Morgan",
-     "front_hi": "पूरक और डी मॉर्गन",
-     "back": "A′ = U – A. De Morgan: (A ∪ B)′ = A′ ∩ B′ and (A ∩ B)′ = A′ ∪ B′. Also (A′)′ = A, A ∪ A′ = U, A ∩ A′ = φ.",
-     "back_hi": "A′ = U – A। डी मॉर्गन: (A ∪ B)′ = A′ ∩ B′ और (A ∩ B)′ = A′ ∪ B′। साथ ही (A′)′ = A, A ∪ A′ = U, A ∩ A′ = φ।",
-     "example": "U = {1, …, 10}, A = odd numbers ⇒ A′ = {2, 4, 6, 8, 10}.",
-     "example_hi": "U = {1, …, 10}, A = विषम संख्याएँ ⇒ A′ = {2, 4, 6, 8, 10}।"
-    }
-   ]
-  },
-  {
-   "id": "g11-physics-ch1",
-   "class": 11,
-   "subject": "g11-physics",
-   "chapter": 1,
-   "title": "Physics · Chapter 1 Units and Measurement",
-   "title_hi": "भौतिकी · अध्याय 1 मात्रक एवं मापन",
-   "cards": [
-    {
-     "front": "Measurement",
-     "front_hi": "मापन",
-     "back": "Comparing a physical quantity with an internationally accepted reference standard called a unit; result = number × unit.",
-     "back_hi": "किसी भौतिक राशि की तुलना एक अंतर्राष्ट्रीय मान्य संदर्भ-मानक (मात्रक) से करना; परिणाम = संख्या × मात्रक।",
-     "example": "Room length = 5.2 m.",
-     "example_hi": "कमरे की लंबाई = 5.2 m।"
-    },
-    {
-     "front": "Base and derived units",
-     "front_hi": "मूल और व्युत्पन्न मात्रक",
-     "back": "Base units belong to the 7 chosen base quantities; all other units (derived units) are combinations of them.",
-     "back_hi": "मूल मात्रक 7 चुनी हुई मूल राशियों के हैं; बाकी सभी मात्रक (व्युत्पन्न) इन्हीं के संयोजन हैं।",
-     "example": "newton = kg m s⁻²",
-     "example_hi": "न्यूटन = kg m s⁻²"
-    },
-    {
-     "front": "SI base units",
-     "front_hi": "SI मूल मात्रक",
-     "back": "metre (m), kilogram (kg), second (s), ampere (A), kelvin (K), mole (mol), candela (cd); revised in November 2018.",
-     "back_hi": "मीटर (m), किलोग्राम (kg), सेकंड (s), ऐम्पियर (A), केल्विन (K), मोल (mol), कैंडेला (cd); नवंबर 2018 में संशोधित।",
-     "example": "The kilogram is now fixed by the Planck constant.",
-     "example_hi": "किलोग्राम अब प्लांक स्थिरांक से परिभाषित है।"
-    },
-    {
-     "front": "Radian and steradian",
-     "front_hi": "रेडियन और स्टेरेडियन",
-     "back": "Units of plane angle (dθ = ds/r) and solid angle (dΩ = dA/r²); both are dimensionless.",
-     "back_hi": "समतलीय कोण (dθ = ds/r) और घन कोण (dΩ = dA/r²) के मात्रक; दोनों विमाहीन।",
-     "example": "A full sphere = 4π sr.",
-     "example_hi": "पूरा गोला = 4π sr।"
-    },
-    {
-     "front": "Significant figures",
-     "front_hi": "सार्थक अंक",
-     "back": "All reliably known digits plus the first uncertain digit of a measurement.",
-     "back_hi": "किसी मापन के सभी विश्वसनीय अंक + पहला अनिश्चित अंक।",
-     "example": "1.62 s → 3 significant figures.",
-     "example_hi": "1.62 s → 3 सार्थक अंक।"
-    },
-    {
-     "front": "Zeros as significant figures",
-     "front_hi": "शून्य कब सार्थक",
-     "back": "Zeros between digits: yes. Leading zeros: no. Trailing zeros: yes only with a decimal point.",
-     "back_hi": "अंकों के बीच के शून्य: हाँ। आरंभ के शून्य: नहीं। अंत के शून्य: केवल दशमलव होने पर।",
-     "example": "0.06900 → 4; 123000 → 3.",
-     "example_hi": "0.06900 → 4; 123000 → 3।"
-    },
-    {
-     "front": "Scientific notation",
-     "front_hi": "वैज्ञानिक संकेत",
-     "back": "Writing a number as a × 10ᵇ with 1 ≤ a < 10; all digits of a are significant, the power is not counted.",
-     "back_hi": "संख्या को a × 10ᵇ (1 ≤ a < 10) लिखना; a के सभी अंक सार्थक, घात नहीं गिनी जाती।",
-     "example": "4.700 m = 4.700 × 10³ mm",
-     "example_hi": "4.700 m = 4.700 × 10³ mm"
-    },
-    {
-     "front": "Order of magnitude",
-     "front_hi": "परिमाण की कोटि",
-     "back": "The power of 10 after rounding a (in a × 10ᵇ) to 1 if a ≤ 5, or to 10 if 5 < a ≤ 10.",
-     "back_hi": "a × 10ᵇ में a ≤ 5 हो तो 1, 5 < a ≤ 10 हो तो 10 तक पूर्णांकित करने के बाद 10 की घात।",
-     "example": "Earth 1.28 × 10⁷ m → 10⁷ m.",
-     "example_hi": "पृथ्वी 1.28 × 10⁷ m → 10⁷ m।"
-    },
-    {
-     "front": "Rules for calculations",
-     "front_hi": "परिकलन के नियम",
-     "back": "× and ÷: keep the fewest significant figures. + and −: keep the fewest decimal places.",
-     "back_hi": "× और ÷: सबसे कम सार्थक अंक। + और −: सबसे कम दशमलव स्थान।",
-     "example": "436.32 + 227.2 + 0.301 = 663.8 g",
-     "example_hi": "436.32 + 227.2 + 0.301 = 663.8 g"
-    },
-    {
-     "front": "Rounding off a 5",
-     "front_hi": "5 का पूर्णांकन",
-     "back": "If the digit dropped is 5: leave an even preceding digit unchanged; raise an odd one by 1.",
-     "back_hi": "हटाया जाने वाला अंक 5 हो: पिछला अंक सम हो तो न बदलें; विषम हो तो 1 जोड़ें।",
-     "example": "2.745 → 2.74; 2.735 → 2.74",
-     "example_hi": "2.745 → 2.74; 2.735 → 2.74"
-    },
-    {
-     "front": "Dimensions",
-     "front_hi": "विमाएँ",
-     "back": "The powers to which the base quantities [M], [L], [T]… are raised to represent a physical quantity.",
-     "back_hi": "वे घातें जिन पर मूल राशियों [M], [L], [T]… को चढ़ाकर कोई भौतिक राशि व्यक्त होती है।",
-     "example": "Force: [M L T⁻²]",
-     "example_hi": "बल: [M L T⁻²]"
-    },
-    {
-     "front": "Dimensional formula",
-     "front_hi": "विमीय सूत्र",
-     "back": "The expression showing which base quantities, with which powers, make up a quantity.",
-     "back_hi": "वह व्यंजक जो बताता है कि किसी राशि में कौन-सी मूल राशियाँ किन घातों के साथ हैं।",
-     "example": "Pressure: [M L⁻¹ T⁻²]",
-     "example_hi": "दाब: [M L⁻¹ T⁻²]"
-    },
-    {
-     "front": "Principle of homogeneity",
-     "front_hi": "समांगता का सिद्धांत",
-     "back": "Every term of a correct physical equation has the same dimensions; only like quantities can be added or compared.",
-     "back_hi": "सही भौतिक समीकरण के हर पद की विमाएँ समान होती हैं; केवल समान राशियाँ जोड़ी या तुलना की जा सकती हैं।",
-     "example": "x = x₀ + v₀t + ½at² – every term is [L].",
-     "example_hi": "x = x₀ + v₀t + ½at² – हर पद [L]।"
-    },
-    {
-     "front": "Uses and limits of dimensional analysis",
-     "front_hi": "विमीय विश्लेषण: उपयोग और सीमाएँ",
-     "back": "Uses: check equations, convert units, deduce relations. Limits: cannot find constants like 2π or tell work from torque.",
-     "back_hi": "उपयोग: समीकरण जाँचना, मात्रक बदलना, संबंध निकालना। सीमाएँ: 2π जैसे स्थिरांक नहीं निकाल सकता, कार्य और बल-आघूर्ण में अंतर नहीं कर सकता।",
-     "example": "T = k√(l/g); 1 J = 10⁷ erg.",
-     "example_hi": "T = k√(l/g); 1 J = 10⁷ अर्ग।"
-    }
-   ]
-  },
-  {
-   "id": "g11-chemistry-ch1",
-   "class": 11,
-   "subject": "g11-chemistry",
-   "chapter": 1,
-   "title": "Chemistry · Unit 1 Some Basic Concepts of Chemistry",
-   "title_hi": "रसायन विज्ञान · इकाई 1 रसायन विज्ञान की कुछ मूल अवधारणाएँ",
-   "cards": [
-    {
-     "front": "Matter",
-     "front_hi": "द्रव्य",
-     "back": "Anything that has mass and occupies space; exists as solid, liquid or gas.",
-     "back_hi": "जिसमें द्रव्यमान हो और जो स्थान घेरे; ठोस, द्रव या गैस अवस्था में।",
-     "example": "Book, water, air.",
-     "example_hi": "पुस्तक, जल, वायु।"
-    },
-    {
-     "front": "Mixture vs compound",
-     "front_hi": "मिश्रण बनाम यौगिक",
-     "back": "Mixture: any ratio, separated physically. Compound: fixed ratio, separated only chemically.",
-     "back_hi": "मिश्रण: कोई भी अनुपात, भौतिक पृथक्करण। यौगिक: निश्चित अनुपात, केवल रासायनिक पृथक्करण।",
-     "example": "Air is a mixture; water is a compound.",
-     "example_hi": "वायु मिश्रण है; जल यौगिक है।"
-    },
-    {
-     "front": "SI base units",
-     "front_hi": "SI मूल मात्रक",
-     "back": "Seven: metre, kilogram, second, ampere, kelvin, mole, candela.",
-     "back_hi": "सात: मीटर, किलोग्राम, सेकंड, ऐम्पियर, केल्विन, मोल, कैंडेला।",
-     "example": "The litre is not an SI unit.",
-     "example_hi": "लिटर SI मात्रक नहीं है।"
-    },
-    {
-     "front": "Mass vs weight",
-     "front_hi": "द्रव्यमान बनाम भार",
-     "back": "Mass = amount of matter (constant). Weight = force of gravity (varies with place).",
-     "back_hi": "द्रव्यमान = द्रव्य की मात्रा (स्थिर)। भार = गुरुत्व बल (स्थान से बदलता है)।",
-     "example": "Measured with an analytical balance.",
-     "example_hi": "विश्लेषिक तुला से मापा जाता है।"
-    },
-    {
-     "front": "Temperature scales",
-     "front_hi": "ताप पैमाने",
-     "back": "K = °C + 273.15; °F = (9/5)°C + 32. No negative values on the Kelvin scale.",
-     "back_hi": "K = °C + 273.15; °F = (9/5)°C + 32। केल्विन पैमाने पर ऋणात्मक मान नहीं।",
-     "example": "25 °C = 77 °F = 298.15 K.",
-     "example_hi": "25 °C = 77 °F = 298.15 K।"
-    },
-    {
-     "front": "Significant figures",
-     "front_hi": "सार्थक अंक",
-     "back": "Digits known with certainty plus one estimated digit.",
-     "back_hi": "निश्चित रूप से ज्ञात अंक तथा एक अनुमानित अंक।",
-     "example": "0.00340 has 3; 100.0 has 4.",
-     "example_hi": "0.00340 में 3; 100.0 में 4।"
-    },
-    {
-     "front": "Precision and accuracy",
-     "front_hi": "परिशुद्धता और यथार्थता",
-     "back": "Precision: readings close to each other. Accuracy: close to the true value.",
-     "back_hi": "परिशुद्धता: पाठ्यांक आपस में पास। यथार्थता: वास्तविक मान के पास।",
-     "example": "1.95 g and 1.93 g for 2.00 g: precise, not accurate.",
-     "example_hi": "2.00 g के लिए 1.95 g, 1.93 g: परिशुद्ध, यथार्थ नहीं।"
-    },
-    {
-     "front": "Law of multiple proportions",
-     "front_hi": "गुणित अनुपात का नियम",
-     "back": "Masses of one element combining with a fixed mass of another are in small whole-number ratios (Dalton, 1803).",
-     "back_hi": "एक तत्व के स्थिर द्रव्यमान से जुड़ने वाले दूसरे तत्व के द्रव्यमान छोटी पूर्ण संख्याओं के अनुपात में (डाल्टन, 1803)।",
-     "example": "H₂O and H₂O₂: oxygen 16 : 32 = 1 : 2.",
-     "example_hi": "H₂O और H₂O₂: ऑक्सीजन 16 : 32 = 1 : 2।"
-    },
-    {
-     "front": "Avogadro's law",
-     "front_hi": "आवोगाद्रो नियम",
-     "back": "Equal volumes of all gases at the same temperature and pressure contain equal numbers of molecules (1811).",
-     "back_hi": "समान ताप और दाब पर सभी गैसों के समान आयतनों में अणु समान संख्या में (1811)।",
-     "example": "Explains 2 vol H₂ + 1 vol O₂ → 2 vol H₂O.",
-     "example_hi": "2 आयतन H₂ + 1 आयतन O₂ → 2 आयतन H₂O को समझाता है।"
-    },
-    {
-     "front": "Atomic mass unit (u)",
-     "front_hi": "परमाणु द्रव्यमान इकाई (u)",
-     "back": "1/12 of the mass of one carbon-12 atom = 1.66056 × 10⁻²⁴ g.",
-     "back_hi": "एक कार्बन-12 परमाणु के द्रव्यमान का 1/12 = 1.66056 × 10⁻²⁴ g।",
-     "example": "Average atomic mass of C = 12.011 u.",
-     "example_hi": "C का औसत परमाणु द्रव्यमान = 12.011 u।"
-    },
-    {
-     "front": "Mole",
-     "front_hi": "मोल",
-     "back": "Exactly 6.02214076 × 10²³ entities (Avogadro number). Molar mass in g = molecular mass in u.",
-     "back_hi": "ठीक 6.02214076 × 10²³ कण (आवोगाद्रो संख्या)। g में मोलर द्रव्यमान = u में आण्विक द्रव्यमान।",
-     "example": "18 g water = 1 mol = 6.022 × 10²³ molecules.",
-     "example_hi": "18 g जल = 1 मोल = 6.022 × 10²³ अणु।"
-    },
-    {
-     "front": "Empirical vs molecular formula",
-     "front_hi": "मूलानुपाती बनाम आण्विक सूत्र",
-     "back": "Empirical = simplest whole-number ratio; molecular = empirical × n, n = molar mass ÷ empirical mass.",
-     "back_hi": "मूलानुपाती = सरलतम पूर्ण संख्या अनुपात; आण्विक = मूलानुपाती × n, n = मोलर द्रव्यमान ÷ मूलानुपाती द्रव्यमान।",
-     "example": "CH₂Cl → C₂H₄Cl₂ (n = 2).",
-     "example_hi": "CH₂Cl → C₂H₄Cl₂ (n = 2)।"
-    },
-    {
-     "front": "Limiting reagent",
-     "front_hi": "सीमांत अभिकर्मक",
-     "back": "The reactant consumed first; it limits the amount of product.",
-     "back_hi": "जो अभिकारक पहले समाप्त होता है; यह उत्पाद की मात्रा सीमित करता है।",
-     "example": "50 kg N₂ + 10 kg H₂ → H₂ limiting, 56.1 kg NH₃.",
-     "example_hi": "50 kg N₂ + 10 kg H₂ → H₂ सीमांत, 56.1 kg NH₃।"
-    },
-    {
-     "front": "Molarity vs molality",
-     "front_hi": "मोलरता बनाम मोललता",
-     "back": "Molarity = mol per litre of solution (changes with temperature). Molality = mol per kg of solvent (does not).",
-     "back_hi": "मोलरता = प्रति लिटर विलयन मोल (ताप से बदलती है)। मोललता = प्रति kg विलायक मोल (नहीं बदलती)।",
-     "example": "4 g NaOH in 250 mL = 0.4 M; dilution: M₁V₁ = M₂V₂.",
-     "example_hi": "250 mL में 4 g NaOH = 0.4 M; तनुकरण: M₁V₁ = M₂V₂।"
-    }
-   ]
-  },
-  {
-   "id": "g11-biology-ch1",
-   "class": 11,
-   "subject": "g11-biology",
-   "chapter": 1,
-   "title": "Biology · Ch 1 The Living World",
-   "title_hi": "जीव विज्ञान · अध्याय 1 जीव जगत",
-   "cards": [
-    {
-     "front": "Biodiversity",
-     "front_hi": "जैविक विविधता",
-     "back": "The number and types of organisms present on earth. About 1.7–1.8 million species are known and described.",
-     "back_hi": "पृथ्वी पर स्थित जीवों की संख्या तथा प्रकार। लगभग 1.7–1.8 मिलियन जातियाँ ज्ञात और वर्णित हैं।",
-     "example": "New species are still being found every year.",
-     "example_hi": "हर वर्ष नई जातियाँ मिलती रहती हैं।"
-    },
-    {
-     "front": "Identification",
-     "front_hi": "पहचान (अभिज्ञान)",
-     "back": "Describing an organism correctly so that we know which organism a name belongs to. It comes before naming.",
-     "back_hi": "जीव का सही वर्णन, जिससे पता चले कि कोई नाम किस जीव का है। यह नामकरण से पहले आती है।",
-     "example": "A new frog is first described in detail, then named.",
-     "example_hi": "नए मेंढक का पहले विस्तार से वर्णन, फिर नामकरण।"
-    },
-    {
-     "front": "Nomenclature",
-     "front_hi": "नाम-पद्धति",
-     "back": "Standardising names so that an organism is known by the same name all over the world.",
-     "back_hi": "नामों को मानक बनाना, ताकि कोई जीव सारे विश्व में एक ही नाम से जाना जाए।",
-     "example": "\"Aam\", \"mamidi\" and \"mango\" all = Mangifera indica.",
-     "example_hi": "\"आम\", \"मामिडी\" और \"मैंगो\" – सब Mangifera indica।"
-    },
-    {
-     "front": "ICBN and ICZN",
-     "front_hi": "ICBN और ICZN",
-     "back": "Codes of naming rules: ICBN (International Code for Botanical Nomenclature) for plants; ICZN (International Code of Zoological Nomenclature) for animals.",
-     "back_hi": "नामकरण के नियमों के कोड: ICBN पौधों के लिए; ICZN जंतुओं के लिए।",
-     "example": "B = Botanical (plants), Z = Zoological (animals).",
-     "example_hi": "B = बोटैनिकल (पौधे), Z = ज़ूलॉजिकल (जंतु)।"
-    },
-    {
-     "front": "Binomial nomenclature",
-     "front_hi": "द्विपदनाम पद्धति",
-     "back": "Two-part scientific name: generic name + specific epithet. Given by Carolus Linnaeus.",
-     "back_hi": "दो घटकों वाला वैज्ञानिक नाम: वंशनाम + जाति संकेत पद। कैरोलस लीनियस ने दिया।",
-     "example": "Mangifera (genus) indica (specific epithet).",
-     "example_hi": "Mangifera (वंशनाम) indica (जाति संकेत पद)।"
-    },
-    {
-     "front": "Writing a scientific name",
-     "front_hi": "वैज्ञानिक नाम लिखना",
-     "back": "Latin, in italics; genus with a capital letter, epithet with a small letter; handwritten = each word underlined separately; author's name short at the end.",
-     "back_hi": "लैटिन, तिरछे अक्षरों में; वंशनाम बड़े अक्षर से, जाति संकेत पद छोटे से; हाथ से लिखने पर हर शब्द अलग रेखांकित; अंत में लेखक का संक्षिप्त नाम।",
-     "example": "Mangifera indica Linn. – first described by Linnaeus.",
-     "example_hi": "Mangifera indica Linn. – पहला वर्णन लीनियस ने किया।"
-    },
-    {
-     "front": "Classification",
-     "front_hi": "वर्गीकरण",
-     "back": "Grouping anything into convenient categories based on easily observable characters.",
-     "back_hi": "सरलता से दिखने वाले गुणों के आधार पर सुविधाजनक वर्गों में रखना।",
-     "example": "\"Mammals\" = animals with body hair and external ears.",
-     "example_hi": "\"स्तनधारी\" = शरीर पर बाल और बाह्य कान वाले जंतु।"
-    },
-    {
-     "front": "Taxon / taxa",
-     "front_hi": "टैक्सॉन / टैक्सा",
-     "back": "A category (group of organisms) at any level of classification; plural taxa.",
-     "back_hi": "वर्गीकरण के किसी भी स्तर पर एक वर्ग; बहुवचन टैक्सा।",
-     "example": "Dogs, mammals and animals are taxa at different levels.",
-     "example_hi": "कुत्ता, स्तनधारी और जंतु अलग-अलग स्तरों के टैक्सा हैं।"
-    },
-    {
-     "front": "Taxonomy",
-     "front_hi": "वर्गिकी",
-     "back": "Classifying organisms into taxa. Basic processes: characterisation, identification, classification, nomenclature.",
-     "back_hi": "जीवों को टैक्सा में वर्गीकृत करना। मूल प्रक्रम: विशेषीकरण, पहचान, वर्गीकरण, नाम-पद्धति।",
-     "example": "Earliest classifications were based on the \"uses\" of organisms.",
-     "example_hi": "प्रारंभिक वर्गीकरण जीवों के \"उपयोग\" पर आधारित थे।"
-    },
-    {
-     "front": "Systematics",
-     "front_hi": "वर्गीकरण पद्धति (सिस्टेमेटिक्स)",
-     "back": "Study of kinds of organisms, their diversity and relationships, including evolutionary relationships. Latin \"systema\" = systematic arrangement.",
-     "back_hi": "जीवों के प्रकार, उनकी विविधता और आपसी (विकासीय) संबंधों का अध्ययन। लैटिन \"सिस्टेमा\" = नियमित व्यवस्था।",
-     "example": "Linnaeus' book: Systema Naturae.",
-     "example_hi": "लीनियस की पुस्तक: Systema Naturae।"
-    },
-    {
-     "front": "Taxonomic hierarchy",
-     "front_hi": "वर्गिकी पदानुक्रम",
-     "back": "Species → Genus → Family → Order → Class → Phylum (Division in plants) → Kingdom.",
-     "back_hi": "जाति → वंश → कुल → गण → वर्ग → संघ (पौधों में भाग) → जगत।",
-     "example": "Going up, common characters decrease.",
-     "example_hi": "ऊपर जाने पर समान लक्षण घटते हैं।"
-    },
-    {
-     "front": "Species and genus",
-     "front_hi": "जाति और वंश",
-     "back": "Species: individuals with fundamental similarities (lowest category). Genus: a group of closely related species.",
-     "back_hi": "जाति: मौलिक समानता वाले जीव (सबसे निचला संवर्ग)। वंश: निकट संबंधित जातियों का समूह।",
-     "example": "Lion, tiger, leopard = species of genus Panthera.",
-     "example_hi": "शेर, बाघ, तेंदुआ = Panthera वंश की जातियाँ।"
-    },
-    {
-     "front": "Family and order",
-     "front_hi": "कुल और गण",
-     "back": "Family: related genera (plants: vegetative + reproductive features). Order: families with a few similar characters.",
-     "back_hi": "कुल: संबंधित वंश (पौधे: कायिक + जनन लक्षण)। गण: कुछ समान लक्षणों वाले कुल।",
-     "example": "Felidae (cats) + Canidae (dogs) → order Carnivora.",
-     "example_hi": "फेलिडी (बिल्ली) + कैनीडी (कुत्ता) → गण कारनीवोरा।"
-    },
-    {
-     "front": "Class, phylum and kingdom",
-     "front_hi": "वर्ग, संघ और जगत",
-     "back": "Class: related orders. Phylum (plants: Division): related classes. Kingdom: highest – Animalia, Plantae.",
-     "back_hi": "वर्ग: संबंधित गण। संघ (पौधों में भाग): संबंधित वर्ग। जगत: उच्चतम – एनिमेलिया, प्लांटी।",
-     "example": "Chordata: notochord + dorsal hollow neural system.",
-     "example_hi": "कॉर्डेटा: पृष्ठरज्जु + पृष्ठीय खोखला तंत्रिका तंत्र।"
-    }
-   ]
-  },
   {
    "id": "g9-science-ch1",
    "class": 9,
@@ -608,128 +120,6 @@
      "back_hi": "भौतिकी, रसायन, जीव विज्ञान और पृथ्वी विज्ञान केवल ज्ञान व्यवस्थित करने के विभाजन हैं; वास्तविक समस्याओं में ये साथ चाहिए।",
      "example": "A mask needs physics, chemistry, biology and mathematics.",
      "example_hi": "मास्क को समझने के लिए भौतिकी, रसायन, जीव विज्ञान और गणित चाहिए।"
-    }
-   ]
-  },
-  {
-   "id": "g10-science-ch1",
-   "class": 10,
-   "subject": "g10-science",
-   "chapter": 1,
-   "title": "Science · Ch 1 Chemical Reactions and Equations",
-   "title_hi": "विज्ञान · अध्याय 1 रासायनिक अभिक्रियाएँ एवं समीकरण",
-   "cards": [
-    {
-     "front": "Chemical reaction",
-     "front_hi": "रासायनिक अभिक्रिया",
-     "back": "A change in which one or more new substances with new properties are formed.",
-     "back_hi": "वह परिवर्तन जिसमें नए गुणों वाले एक या अधिक नए पदार्थ बनते हैं।",
-     "example": "Burning magnesium ribbon gives white magnesium oxide.",
-     "example_hi": "मैग्नीशियम रिबन जलने पर सफ़ेद मैग्नीशियम ऑक्साइड बनता है।"
-    },
-    {
-     "front": "Skeletal chemical equation",
-     "front_hi": "ढाँचा (कंकाली) रासायनिक समीकरण",
-     "back": "An equation written with formulae but not yet balanced – the atoms on the two sides are not equal.",
-     "back_hi": "सूत्रों में लिखा ऐसा समीकरण जो अभी संतुलित नहीं है – दोनों ओर परमाणुओं की संख्या बराबर नहीं होती।",
-     "example": "Mg + O₂ → MgO (balanced: 2Mg + O₂ → 2MgO)",
-     "example_hi": "Mg + O₂ → MgO (संतुलित: 2Mg + O₂ → 2MgO)"
-    },
-    {
-     "front": "Balanced chemical equation",
-     "front_hi": "संतुलित रासायनिक समीकरण",
-     "back": "An equation with the same number of atoms of each element on both sides (law of conservation of mass).",
-     "back_hi": "ऐसा समीकरण जिसमें दोनों ओर हर तत्व के परमाणुओं की संख्या बराबर हो (द्रव्यमान संरक्षण का नियम)।",
-     "example": "Zn + H₂SO₄ → ZnSO₄ + H₂",
-     "example_hi": "Zn + H₂SO₄ → ZnSO₄ + H₂"
-    },
-    {
-     "front": "State symbols",
-     "front_hi": "भौतिक अवस्था के संकेत",
-     "back": "(s) solid, (l) liquid, (g) gas, (aq) aqueous – dissolved in water.",
-     "back_hi": "(s) ठोस, (l) द्रव, (g) गैस, (aq) जलीय – जल में घुला हुआ।",
-     "example": "3Fe(s) + 4H₂O(g) → Fe₃O₄(s) + 4H₂(g) – (g) with H₂O means steam.",
-     "example_hi": "3Fe(s) + 4H₂O(g) → Fe₃O₄(s) + 4H₂(g) – H₂O के साथ (g) का अर्थ भाप है।"
-    },
-    {
-     "front": "Combination reaction",
-     "front_hi": "संयोजन अभिक्रिया",
-     "back": "Two or more reactants combine to form a single product.",
-     "back_hi": "दो या अधिक अभिकारक मिलकर एक ही उत्पाद बनाते हैं।",
-     "example": "CaO + H₂O → Ca(OH)₂ (slaked lime)",
-     "example_hi": "CaO + H₂O → Ca(OH)₂ (बुझा हुआ चूना)"
-    },
-    {
-     "front": "Decomposition reaction",
-     "front_hi": "वियोजन अभिक्रिया",
-     "back": "A single reactant breaks down into simpler products, using heat, light or electricity.",
-     "back_hi": "एक अभिकारक ऊष्मा, प्रकाश या विद्युत से टूटकर सरल उत्पाद बनाता है।",
-     "example": "2AgCl → 2Ag + Cl₂ in sunlight",
-     "example_hi": "सूर्य के प्रकाश में 2AgCl → 2Ag + Cl₂"
-    },
-    {
-     "front": "Electrolysis of water",
-     "front_hi": "जल का वैद्युत अपघटन",
-     "back": "Decomposition of water by electricity; hydrogen and oxygen form in the volume ratio 2 : 1.",
-     "back_hi": "विद्युत द्वारा जल का वियोजन; हाइड्रोजन और ऑक्सीजन 2 : 1 के आयतन अनुपात में बनती हैं।",
-     "example": "2H₂O(l) → 2H₂(g) + O₂(g)",
-     "example_hi": "2H₂O(l) → 2H₂(g) + O₂(g)"
-    },
-    {
-     "front": "Displacement reaction",
-     "front_hi": "विस्थापन अभिक्रिया",
-     "back": "A more reactive element displaces a less reactive element from its compound.",
-     "back_hi": "अधिक क्रियाशील तत्व कम क्रियाशील तत्व को उसके यौगिक से हटा देता है।",
-     "example": "Fe + CuSO₄ → FeSO₄ + Cu",
-     "example_hi": "Fe + CuSO₄ → FeSO₄ + Cu"
-    },
-    {
-     "front": "Double displacement reaction",
-     "front_hi": "द्विविस्थापन अभिक्रिया",
-     "back": "Two compounds exchange their ions to form two new compounds.",
-     "back_hi": "दो यौगिक आपस में आयनों का आदान-प्रदान करके दो नए यौगिक बनाते हैं।",
-     "example": "Na₂SO₄ + BaCl₂ → BaSO₄ (white precipitate) + 2NaCl",
-     "example_hi": "Na₂SO₄ + BaCl₂ → BaSO₄ (सफ़ेद अवक्षेप) + 2NaCl"
-    },
-    {
-     "front": "Precipitate",
-     "front_hi": "अवक्षेप",
-     "back": "An insoluble solid formed in a reaction between solutions.",
-     "back_hi": "विलयनों की अभिक्रिया में बनने वाला अविलेय ठोस।",
-     "example": "White BaSO₄ in the reaction above.",
-     "example_hi": "ऊपर की अभिक्रिया में सफ़ेद BaSO₄।"
-    },
-    {
-     "front": "Oxidation and reduction",
-     "front_hi": "उपचयन और अपचयन",
-     "back": "Oxidation = gain of oxygen (or loss of hydrogen); reduction = loss of oxygen (or gain of hydrogen). Together they make a redox reaction.",
-     "back_hi": "उपचयन = ऑक्सीजन का जुड़ना (या हाइड्रोजन का निकलना); अपचयन = ऑक्सीजन का निकलना (या हाइड्रोजन का जुड़ना)। दोनों मिलकर रेडॉक्स अभिक्रिया बनाते हैं।",
-     "example": "CuO + H₂ → Cu + H₂O: CuO is reduced, H₂ is oxidised.",
-     "example_hi": "CuO + H₂ → Cu + H₂O: CuO का अपचयन, H₂ का उपचयन।"
-    },
-    {
-     "front": "Exothermic and endothermic",
-     "front_hi": "ऊष्माक्षेपी और ऊष्माशोषी",
-     "back": "Exothermic reactions give out heat; endothermic reactions take in heat.",
-     "back_hi": "ऊष्माक्षेपी अभिक्रियाएँ ऊष्मा छोड़ती हैं; ऊष्माशोषी अभिक्रियाएँ ऊष्मा लेती हैं।",
-     "example": "Respiration is exothermic; decomposing CaCO₃ by heating is endothermic.",
-     "example_hi": "श्वसन ऊष्माक्षेपी है; गर्म करके CaCO₃ का वियोजन ऊष्माशोषी है।"
-    },
-    {
-     "front": "Corrosion",
-     "front_hi": "संक्षारण",
-     "back": "A metal is slowly eaten away by air, moisture or chemicals around it.",
-     "back_hi": "धातु पर हवा, नमी या रसायनों का धीरे-धीरे असर होकर उसका क्षय होना।",
-     "example": "Rusting of iron; black coating on silver.",
-     "example_hi": "लोहे पर जंग लगना; चाँदी पर काली परत।"
-    },
-    {
-     "front": "Rancidity",
-     "front_hi": "विकृतगंधिता",
-     "back": "Fats and oils get oxidised, so food smells and tastes bad.",
-     "back_hi": "वसा और तेल का उपचयन होने से भोजन की गंध और स्वाद बिगड़ जाना।",
-     "example": "Chips packets are filled with nitrogen to prevent it.",
-     "example_hi": "इसे रोकने के लिए चिप्स के पैकेट में नाइट्रोजन भरी जाती है।"
     }
    ]
   },
@@ -1462,6 +852,2032 @@
      "back_hi": "शब्द का मूल्य देता है: TF × log10(N ÷ DF); हर दस्तावेज़ में आने वाले शब्द का मूल्य 0।",
      "example": "log(3 ÷ 2) = 0.176 and log 3 = 0.477.",
      "example_hi": "log(3 ÷ 2) = 0.176 और log 3 = 0.477।"
+    }
+   ]
+  },
+  {
+   "id": "g10-science-ch1",
+   "class": 10,
+   "subject": "g10-science",
+   "chapter": 1,
+   "title": "Science · Ch 1 Chemical Reactions and Equations",
+   "title_hi": "विज्ञान · अध्याय 1 रासायनिक अभिक्रियाएँ एवं समीकरण",
+   "cards": [
+    {
+     "front": "Chemical reaction",
+     "front_hi": "रासायनिक अभिक्रिया",
+     "back": "A change in which one or more new substances with new properties are formed.",
+     "back_hi": "वह परिवर्तन जिसमें नए गुणों वाले एक या अधिक नए पदार्थ बनते हैं।",
+     "example": "Burning magnesium ribbon gives white magnesium oxide.",
+     "example_hi": "मैग्नीशियम रिबन जलने पर सफ़ेद मैग्नीशियम ऑक्साइड बनता है।"
+    },
+    {
+     "front": "Skeletal chemical equation",
+     "front_hi": "ढाँचा (कंकाली) रासायनिक समीकरण",
+     "back": "An equation written with formulae but not yet balanced – the atoms on the two sides are not equal.",
+     "back_hi": "सूत्रों में लिखा ऐसा समीकरण जो अभी संतुलित नहीं है – दोनों ओर परमाणुओं की संख्या बराबर नहीं होती।",
+     "example": "Mg + O₂ → MgO (balanced: 2Mg + O₂ → 2MgO)",
+     "example_hi": "Mg + O₂ → MgO (संतुलित: 2Mg + O₂ → 2MgO)"
+    },
+    {
+     "front": "Balanced chemical equation",
+     "front_hi": "संतुलित रासायनिक समीकरण",
+     "back": "An equation with the same number of atoms of each element on both sides (law of conservation of mass).",
+     "back_hi": "ऐसा समीकरण जिसमें दोनों ओर हर तत्व के परमाणुओं की संख्या बराबर हो (द्रव्यमान संरक्षण का नियम)।",
+     "example": "Zn + H₂SO₄ → ZnSO₄ + H₂",
+     "example_hi": "Zn + H₂SO₄ → ZnSO₄ + H₂"
+    },
+    {
+     "front": "State symbols",
+     "front_hi": "भौतिक अवस्था के संकेत",
+     "back": "(s) solid, (l) liquid, (g) gas, (aq) aqueous – dissolved in water.",
+     "back_hi": "(s) ठोस, (l) द्रव, (g) गैस, (aq) जलीय – जल में घुला हुआ।",
+     "example": "3Fe(s) + 4H₂O(g) → Fe₃O₄(s) + 4H₂(g) – (g) with H₂O means steam.",
+     "example_hi": "3Fe(s) + 4H₂O(g) → Fe₃O₄(s) + 4H₂(g) – H₂O के साथ (g) का अर्थ भाप है।"
+    },
+    {
+     "front": "Combination reaction",
+     "front_hi": "संयोजन अभिक्रिया",
+     "back": "Two or more reactants combine to form a single product.",
+     "back_hi": "दो या अधिक अभिकारक मिलकर एक ही उत्पाद बनाते हैं।",
+     "example": "CaO + H₂O → Ca(OH)₂ (slaked lime)",
+     "example_hi": "CaO + H₂O → Ca(OH)₂ (बुझा हुआ चूना)"
+    },
+    {
+     "front": "Decomposition reaction",
+     "front_hi": "वियोजन अभिक्रिया",
+     "back": "A single reactant breaks down into simpler products, using heat, light or electricity.",
+     "back_hi": "एक अभिकारक ऊष्मा, प्रकाश या विद्युत से टूटकर सरल उत्पाद बनाता है।",
+     "example": "2AgCl → 2Ag + Cl₂ in sunlight",
+     "example_hi": "सूर्य के प्रकाश में 2AgCl → 2Ag + Cl₂"
+    },
+    {
+     "front": "Electrolysis of water",
+     "front_hi": "जल का वैद्युत अपघटन",
+     "back": "Decomposition of water by electricity; hydrogen and oxygen form in the volume ratio 2 : 1.",
+     "back_hi": "विद्युत द्वारा जल का वियोजन; हाइड्रोजन और ऑक्सीजन 2 : 1 के आयतन अनुपात में बनती हैं।",
+     "example": "2H₂O(l) → 2H₂(g) + O₂(g)",
+     "example_hi": "2H₂O(l) → 2H₂(g) + O₂(g)"
+    },
+    {
+     "front": "Displacement reaction",
+     "front_hi": "विस्थापन अभिक्रिया",
+     "back": "A more reactive element displaces a less reactive element from its compound.",
+     "back_hi": "अधिक क्रियाशील तत्व कम क्रियाशील तत्व को उसके यौगिक से हटा देता है।",
+     "example": "Fe + CuSO₄ → FeSO₄ + Cu",
+     "example_hi": "Fe + CuSO₄ → FeSO₄ + Cu"
+    },
+    {
+     "front": "Double displacement reaction",
+     "front_hi": "द्विविस्थापन अभिक्रिया",
+     "back": "Two compounds exchange their ions to form two new compounds.",
+     "back_hi": "दो यौगिक आपस में आयनों का आदान-प्रदान करके दो नए यौगिक बनाते हैं।",
+     "example": "Na₂SO₄ + BaCl₂ → BaSO₄ (white precipitate) + 2NaCl",
+     "example_hi": "Na₂SO₄ + BaCl₂ → BaSO₄ (सफ़ेद अवक्षेप) + 2NaCl"
+    },
+    {
+     "front": "Precipitate",
+     "front_hi": "अवक्षेप",
+     "back": "An insoluble solid formed in a reaction between solutions.",
+     "back_hi": "विलयनों की अभिक्रिया में बनने वाला अविलेय ठोस।",
+     "example": "White BaSO₄ in the reaction above.",
+     "example_hi": "ऊपर की अभिक्रिया में सफ़ेद BaSO₄।"
+    },
+    {
+     "front": "Oxidation and reduction",
+     "front_hi": "उपचयन और अपचयन",
+     "back": "Oxidation = gain of oxygen (or loss of hydrogen); reduction = loss of oxygen (or gain of hydrogen). Together they make a redox reaction.",
+     "back_hi": "उपचयन = ऑक्सीजन का जुड़ना (या हाइड्रोजन का निकलना); अपचयन = ऑक्सीजन का निकलना (या हाइड्रोजन का जुड़ना)। दोनों मिलकर रेडॉक्स अभिक्रिया बनाते हैं।",
+     "example": "CuO + H₂ → Cu + H₂O: CuO is reduced, H₂ is oxidised.",
+     "example_hi": "CuO + H₂ → Cu + H₂O: CuO का अपचयन, H₂ का उपचयन।"
+    },
+    {
+     "front": "Exothermic and endothermic",
+     "front_hi": "ऊष्माक्षेपी और ऊष्माशोषी",
+     "back": "Exothermic reactions give out heat; endothermic reactions take in heat.",
+     "back_hi": "ऊष्माक्षेपी अभिक्रियाएँ ऊष्मा छोड़ती हैं; ऊष्माशोषी अभिक्रियाएँ ऊष्मा लेती हैं।",
+     "example": "Respiration is exothermic; decomposing CaCO₃ by heating is endothermic.",
+     "example_hi": "श्वसन ऊष्माक्षेपी है; गर्म करके CaCO₃ का वियोजन ऊष्माशोषी है।"
+    },
+    {
+     "front": "Corrosion",
+     "front_hi": "संक्षारण",
+     "back": "A metal is slowly eaten away by air, moisture or chemicals around it.",
+     "back_hi": "धातु पर हवा, नमी या रसायनों का धीरे-धीरे असर होकर उसका क्षय होना।",
+     "example": "Rusting of iron; black coating on silver.",
+     "example_hi": "लोहे पर जंग लगना; चाँदी पर काली परत।"
+    },
+    {
+     "front": "Rancidity",
+     "front_hi": "विकृतगंधिता",
+     "back": "Fats and oils get oxidised, so food smells and tastes bad.",
+     "back_hi": "वसा और तेल का उपचयन होने से भोजन की गंध और स्वाद बिगड़ जाना।",
+     "example": "Chips packets are filled with nitrogen to prevent it.",
+     "example_hi": "इसे रोकने के लिए चिप्स के पैकेट में नाइट्रोजन भरी जाती है।"
+    }
+   ]
+  },
+  {
+   "id": "g10-science-ch2",
+   "class": 10,
+   "subject": "g10-science",
+   "chapter": 2,
+   "title": "Science · Ch 2 Acids, Bases and Salts",
+   "title_hi": "विज्ञान · अध्याय 2 अम्ल, क्षारक एवं लवण",
+   "cards": [
+    {
+     "front": "Indicator",
+     "front_hi": "सूचक",
+     "back": "A substance that shows by a change of colour (or smell) whether a solution is acidic or basic.",
+     "back_hi": "ऐसा पदार्थ जो रंग (या गंध) बदलकर बताता है कि विलयन अम्लीय है या क्षारकीय।",
+     "example": "Litmus, turmeric, phenolphthalein, methyl orange.",
+     "example_hi": "लिटमस, हल्दी, फ़ीनॉल्फ़्थेलिन, मेथिल ऑरेंज।"
+    },
+    {
+     "front": "Litmus test",
+     "front_hi": "लिटमस परीक्षण",
+     "back": "Acids turn blue litmus red; bases turn red litmus blue.",
+     "back_hi": "अम्ल नीले लिटमस को लाल करते हैं; क्षारक लाल लिटमस को नीला करते हैं।",
+     "example": "Lemon juice turns blue litmus red.",
+     "example_hi": "नींबू का रस नीले लिटमस को लाल कर देता है।"
+    },
+    {
+     "front": "Olfactory indicator",
+     "front_hi": "गंधीय सूचक",
+     "back": "A substance whose smell changes in acidic or basic medium.",
+     "back_hi": "ऐसा पदार्थ जिसकी गंध अम्लीय या क्षारकीय माध्यम में बदल जाती है।",
+     "example": "Onion, vanilla essence and clove oil lose their smell in a base.",
+     "example_hi": "प्याज़, वेनिला एसेंस और लौंग के तेल की गंध क्षारक में नहीं रहती।"
+    },
+    {
+     "front": "Neutralisation",
+     "front_hi": "उदासीनीकरण अभिक्रिया",
+     "back": "Reaction of an acid with a base to give salt and water.",
+     "back_hi": "अम्ल और क्षारक की अभिक्रिया जिसमें लवण और जल बनते हैं।",
+     "example": "NaOH + HCl → NaCl + H₂O",
+     "example_hi": "NaOH + HCl → NaCl + H₂O"
+    },
+    {
+     "front": "Alkali",
+     "front_hi": "क्षार",
+     "back": "A base that dissolves in water. It gives OH⁻ ions in water.",
+     "back_hi": "जल में घुलनशील क्षारक। यह जल में OH⁻ आयन देता है।",
+     "example": "NaOH, KOH (feel soapy, bitter taste).",
+     "example_hi": "NaOH, KOH (छूने में साबुन जैसे, स्वाद कड़वा)।"
+    },
+    {
+     "front": "H⁺ / hydronium ion",
+     "front_hi": "H⁺ / हाइड्रोनियम आयन",
+     "back": "Acids give H⁺ ions in water; H⁺ joins water to form H₃O⁺. No water, no acidic behaviour.",
+     "back_hi": "अम्ल जल में H⁺ आयन देते हैं; H⁺ जल से जुड़कर H₃O⁺ बनाता है। जल के बिना अम्लीय व्यवहार नहीं।",
+     "example": "Dry HCl gas does not change dry blue litmus.",
+     "example_hi": "शुष्क HCl गैस शुष्क नीले लिटमस का रंग नहीं बदलती।"
+    },
+    {
+     "front": "pH scale",
+     "front_hi": "pH स्केल",
+     "back": "A scale from 0 to 14 to measure H⁺ ion concentration: below 7 acidic, 7 neutral, above 7 basic.",
+     "back_hi": "H⁺ आयन की सांद्रता मापने का 0 से 14 तक का स्केल: 7 से कम अम्लीय, 7 उदासीन, 7 से अधिक क्षारकीय।",
+     "example": "Pure water pH 7; lemon juice about 2.2.",
+     "example_hi": "शुद्ध जल का pH 7; नींबू का रस लगभग 2.2।"
+    },
+    {
+     "front": "Strong and weak acid",
+     "front_hi": "प्रबल और दुर्बल अम्ल",
+     "back": "A strong acid gives more H⁺ ions; a weak acid gives fewer H⁺ ions in water.",
+     "back_hi": "प्रबल अम्ल जल में अधिक H⁺ आयन देता है; दुर्बल अम्ल कम।",
+     "example": "HCl is strong; acetic acid is weak.",
+     "example_hi": "HCl प्रबल है; ऐसीटिक अम्ल दुर्बल।"
+    },
+    {
+     "front": "Tooth decay and pH",
+     "front_hi": "दंत क्षय और pH",
+     "back": "Tooth decay starts when the pH in the mouth falls below 5.5; toothpastes are basic.",
+     "back_hi": "मुँह में pH 5.5 से कम होने पर दंत क्षय शुरू होता है; टूथपेस्ट क्षारकीय होते हैं।",
+     "example": "Bacteria break down sugar left in the mouth into acids.",
+     "example_hi": "मुँह में बचे शर्करा को जीवाणु अम्ल में बदलते हैं।"
+    },
+    {
+     "front": "Chlor-alkali process",
+     "front_hi": "क्लोर-क्षार प्रक्रिया",
+     "back": "Electrolysis of brine (NaCl solution) to make sodium hydroxide, chlorine and hydrogen.",
+     "back_hi": "लवण-जल (NaCl विलयन) का विद्युत अपघटन जिससे सोडियम हाइड्रॉक्साइड, क्लोरीन और हाइड्रोजन बनते हैं।",
+     "example": "2NaCl + 2H₂O → 2NaOH + Cl₂ + H₂",
+     "example_hi": "2NaCl + 2H₂O → 2NaOH + Cl₂ + H₂"
+    },
+    {
+     "front": "Baking soda",
+     "front_hi": "बेकिंग सोडा",
+     "back": "Sodium hydrogencarbonate, NaHCO₃ – a mild base used in cooking and antacids.",
+     "back_hi": "सोडियम हाइड्रोजनकार्बोनेट, NaHCO₃ – दुर्बल क्षारक, खाना पकाने और ऐन्टैसिड में उपयोग।",
+     "example": "Baking powder (with tartaric acid) makes cake soft and spongy.",
+     "example_hi": "बेकिंग पाउडर (टार्टरिक अम्ल के साथ) केक को मुलायम-स्पंजी बनाता है।"
+    },
+    {
+     "front": "Water of crystallisation",
+     "front_hi": "क्रिस्टलन जल",
+     "back": "The fixed number of water molecules present in one formula unit of a salt crystal.",
+     "back_hi": "लवण के एक सूत्र इकाई में उपस्थित जल के अणुओं की निश्चित संख्या।",
+     "example": "CuSO₄·5H₂O is blue; on heating it turns white.",
+     "example_hi": "CuSO₄·5H₂O नीला है; गर्म करने पर सफ़ेद हो जाता है।"
+    },
+    {
+     "front": "Plaster of Paris",
+     "front_hi": "प्लास्टर ऑफ़ पेरिस",
+     "back": "Calcium sulphate hemihydrate, CaSO₄·½H₂O, made by heating gypsum at 373 K; sets hard with water.",
+     "back_hi": "कैल्सियम सल्फ़ेट हेमिहाइड्रेट, CaSO₄·½H₂O, जिप्सम को 373 K पर गर्म करके; जल मिलाने पर कठोर हो जाता है।",
+     "example": "Used by doctors to support fractured bones, and for toys.",
+     "example_hi": "टूटी हड्डियों को सहारा देने और खिलौने बनाने में।"
+    }
+   ]
+  },
+  {
+   "id": "g10-science-ch3",
+   "class": 10,
+   "subject": "g10-science",
+   "chapter": 3,
+   "title": "Science · Ch 3 Metals and Non-metals",
+   "title_hi": "विज्ञान · अध्याय 3 धातु एवं अधातु",
+   "cards": [
+    {
+     "front": "Malleable",
+     "front_hi": "आघातवर्ध्य",
+     "back": "Can be beaten into thin sheets.",
+     "back_hi": "पीटकर पतली चादर बनाई जा सके।",
+     "example": "Gold and silver are the most malleable metals.",
+     "example_hi": "सोना और चाँदी सबसे अधिक आघातवर्ध्य धातुएँ हैं।"
+    },
+    {
+     "front": "Ductile",
+     "front_hi": "तन्य",
+     "back": "Can be drawn into thin wires.",
+     "back_hi": "खींचकर पतले तार बनाए जा सकें।",
+     "example": "1 g of gold can be drawn into a wire about 2 km long.",
+     "example_hi": "1 g सोने से लगभग 2 km लंबा तार बन सकता है।"
+    },
+    {
+     "front": "Sonorous",
+     "front_hi": "ध्वानिक",
+     "back": "Makes a ringing sound when struck.",
+     "back_hi": "टकराने पर आवाज़ (ध्वनि) उत्पन्न करना।",
+     "example": "School bells are made of metal.",
+     "example_hi": "स्कूल की घंटी धातु की बनती है।"
+    },
+    {
+     "front": "Amphoteric oxide",
+     "front_hi": "उभयधर्मी ऑक्साइड",
+     "back": "A metal oxide that reacts with both acids and bases to give salt and water.",
+     "back_hi": "ऐसा धातु ऑक्साइड जो अम्ल और क्षारक दोनों से अभिक्रिया करके लवण और जल देता है।",
+     "example": "Aluminium oxide, zinc oxide.",
+     "example_hi": "ऐलुमिनियम ऑक्साइड, ज़िंक ऑक्साइड।"
+    },
+    {
+     "front": "Reactivity series",
+     "front_hi": "सक्रियता श्रेणी",
+     "back": "A list of metals in decreasing order of their reactivity.",
+     "back_hi": "धातुओं की उनकी सक्रियता के घटते क्रम में सूची।",
+     "example": "K > Na > Ca > Mg > Al > Zn > Fe > Pb > H > Cu > Hg > Ag > Au",
+     "example_hi": "K > Na > Ca > Mg > Al > Zn > Fe > Pb > H > Cu > Hg > Ag > Au"
+    },
+    {
+     "front": "Ionic compound",
+     "front_hi": "आयनिक यौगिक",
+     "back": "A compound formed by transfer of electrons from a metal to a non-metal; high melting point, conducts electricity when molten or dissolved.",
+     "back_hi": "धातु से अधातु में इलेक्ट्रॉन स्थानांतरण से बना यौगिक; उच्च गलनांक, गलित या विलयन अवस्था में विद्युत चालक।",
+     "example": "NaCl: Na⁺ and Cl⁻ ions.",
+     "example_hi": "NaCl: Na⁺ और Cl⁻ आयन।"
+    },
+    {
+     "front": "Ore and gangue",
+     "front_hi": "अयस्क और गैंग",
+     "back": "An ore is a mineral from which a metal can be extracted profitably; gangue is the soil and sand impurity in it.",
+     "back_hi": "अयस्क वह खनिज है जिससे धातु लाभकारी रूप से निकाली जा सके; गैंग उसमें मिली मिट्टी-रेत की अशुद्धि है।",
+     "example": "Cinnabar (HgS) is an ore of mercury.",
+     "example_hi": "सिनाबार (HgS) पारे का अयस्क है।"
+    },
+    {
+     "front": "Roasting",
+     "front_hi": "भर्जन",
+     "back": "Heating a sulphide ore strongly in excess air to change it into an oxide.",
+     "back_hi": "सल्फ़ाइड अयस्क को वायु की अधिकता में तेज़ गर्म करके ऑक्साइड में बदलना।",
+     "example": "2ZnS + 3O₂ → 2ZnO + 2SO₂",
+     "example_hi": "2ZnS + 3O₂ → 2ZnO + 2SO₂"
+    },
+    {
+     "front": "Calcination",
+     "front_hi": "निस्तापन",
+     "back": "Heating a carbonate ore strongly in limited air to change it into an oxide.",
+     "back_hi": "कार्बोनेट अयस्क को सीमित वायु में तेज़ गर्म करके ऑक्साइड में बदलना।",
+     "example": "ZnCO₃ → ZnO + CO₂",
+     "example_hi": "ZnCO₃ → ZnO + CO₂"
+    },
+    {
+     "front": "Thermit reaction",
+     "front_hi": "थर्मिट अभिक्रिया",
+     "back": "Aluminium reduces iron(III) oxide; so much heat is given out that the iron formed is molten.",
+     "back_hi": "ऐलुमिनियम आयरन(III) ऑक्साइड को अपचयित करता है; इतनी ऊष्मा निकलती है कि आयरन पिघली अवस्था में बनता है।",
+     "example": "Fe₂O₃ + 2Al → 2Fe + Al₂O₃ + heat; used to join railway tracks.",
+     "example_hi": "Fe₂O₃ + 2Al → 2Fe + Al₂O₃ + ऊष्मा; रेल की पटरियाँ जोड़ने में।"
+    },
+    {
+     "front": "Electrolytic refining",
+     "front_hi": "विद्युत अपघटनी परिष्करण",
+     "back": "Purifying a metal by electrolysis: impure metal is the anode, a thin strip of pure metal the cathode.",
+     "back_hi": "विद्युत अपघटन से धातु शुद्ध करना: अशुद्ध धातु एनोड, शुद्ध धातु की पतली पट्टी कैथोड।",
+     "example": "Insoluble impurities settle below the anode as anode mud.",
+     "example_hi": "अविलेय अशुद्धियाँ एनोड के नीचे एनोड पंक के रूप में जमती हैं।"
+    },
+    {
+     "front": "Corrosion",
+     "front_hi": "संक्षारण",
+     "back": "Slow eating away of a metal by air, moisture or chemicals around it.",
+     "back_hi": "आसपास की वायु, नमी या रसायनों द्वारा धातु का धीरे-धीरे क्षय।",
+     "example": "Iron gets rust; silver turns black; copper gets a green coat.",
+     "example_hi": "लोहे पर जंग; चाँदी काली; ताँबे पर हरी परत।"
+    },
+    {
+     "front": "Galvanisation",
+     "front_hi": "यशदलेपन",
+     "back": "Coating steel or iron with a thin layer of zinc to protect it from rusting.",
+     "back_hi": "जंग से बचाने के लिए लोहे या स्टील पर ज़िंक की पतली परत चढ़ाना।",
+     "example": "Galvanised iron sheets on roofs.",
+     "example_hi": "छतों पर लगी यशदलेपित लोहे की चादरें।"
+    },
+    {
+     "front": "Alloy",
+     "front_hi": "मिश्रातु",
+     "back": "A homogeneous mixture of two or more metals, or a metal and a non-metal.",
+     "back_hi": "दो या अधिक धातुओं या धातु और अधातु का समांगी मिश्रण।",
+     "example": "Brass = copper + zinc; bronze = copper + tin; solder = lead + tin.",
+     "example_hi": "पीतल = ताँबा + ज़िंक; काँसा = ताँबा + टिन; सोल्डर = लेड + टिन।"
+    }
+   ]
+  },
+  {
+   "id": "g10-science-ch4",
+   "class": 10,
+   "subject": "g10-science",
+   "chapter": 4,
+   "title": "Science · Ch 4 Carbon and its Compounds",
+   "title_hi": "विज्ञान · अध्याय 4 कार्बन एवं उसके यौगिक",
+   "cards": [
+    {
+     "front": "Covalent bond",
+     "front_hi": "सहसंयोजी आबंध",
+     "back": "A bond formed by sharing a pair of electrons between two atoms.",
+     "back_hi": "दो परमाणुओं के बीच इलेक्ट्रॉन युग्म की साझेदारी से बना आबंध।",
+     "example": "Methane CH₄: carbon shares one pair with each H.",
+     "example_hi": "मेथेन CH₄: कार्बन हर H के साथ एक युग्म साझा करता है।"
+    },
+    {
+     "front": "Tetravalency",
+     "front_hi": "चतुःसंयोजकता",
+     "back": "Carbon has valency four, so it can bond with four other atoms.",
+     "back_hi": "कार्बन की संयोजकता चार है, इसलिए यह चार अन्य परमाणुओं से आबंध बना सकता है।",
+     "example": "C bonds with H, O, N, S, Cl and other carbons.",
+     "example_hi": "C, H, O, N, S, Cl और अन्य कार्बन से आबंध बनाता है।"
+    },
+    {
+     "front": "Catenation",
+     "front_hi": "शृंखलन",
+     "back": "The unique ability of carbon to form bonds with other carbon atoms, giving long chains, branches and rings.",
+     "back_hi": "कार्बन का अन्य कार्बन परमाणुओं से आबंध बनाकर लंबी शृंखलाएँ, शाखाएँ और वलय बनाने का अनोखा गुण।",
+     "example": "This is why millions of carbon compounds exist.",
+     "example_hi": "इसी कारण लाखों कार्बन यौगिक मौजूद हैं।"
+    },
+    {
+     "front": "Allotropes of carbon",
+     "front_hi": "कार्बन के अपररूप",
+     "back": "Different forms of the same element carbon with different arrangement of atoms.",
+     "back_hi": "एक ही तत्व कार्बन के भिन्न रूप जिनमें परमाणुओं की व्यवस्था अलग होती है।",
+     "example": "Diamond (hardest), graphite (conducts electricity), fullerene C-60.",
+     "example_hi": "हीरा (सबसे कठोर), ग्रेफ़ाइट (विद्युत चालक), फ़ुलेरीन C-60।"
+    },
+    {
+     "front": "Saturated compound",
+     "front_hi": "संतृप्त यौगिक",
+     "back": "A carbon compound with only single bonds between carbon atoms.",
+     "back_hi": "ऐसा कार्बन यौगिक जिसमें कार्बन परमाणुओं के बीच केवल एकल आबंध हों।",
+     "example": "Alkanes like ethane C₂H₆.",
+     "example_hi": "ऐल्केन जैसे एथेन C₂H₆।"
+    },
+    {
+     "front": "Unsaturated compound",
+     "front_hi": "असंतृप्त यौगिक",
+     "back": "A carbon compound with a double or triple bond between carbon atoms.",
+     "back_hi": "कार्बन परमाणुओं के बीच द्वि या त्रि-आबंध वाला यौगिक।",
+     "example": "Ethene C₂H₄ (double), ethyne C₂H₂ (triple).",
+     "example_hi": "एथीन C₂H₄ (द्वि-आबंध), एथाइन C₂H₂ (त्रि-आबंध)।"
+    },
+    {
+     "front": "Structural isomers",
+     "front_hi": "संरचनात्मक समावयव",
+     "back": "Compounds with the same molecular formula but different structures.",
+     "back_hi": "एक ही अणुसूत्र परंतु भिन्न संरचना वाले यौगिक।",
+     "example": "Butane C₄H₁₀ has a straight-chain and a branched form.",
+     "example_hi": "ब्यूटेन C₄H₁₀ की सीधी शृंखला और शाखित दो संरचनाएँ।"
+    },
+    {
+     "front": "Functional group",
+     "front_hi": "प्रकार्यात्मक समूह",
+     "back": "An atom or group of atoms (heteroatom) that decides the properties of a carbon compound.",
+     "back_hi": "परमाणु या परमाणुओं का समूह (विषम परमाणु) जो कार्बन यौगिक के गुणधर्म तय करता है।",
+     "example": "–OH alcohol, –CHO aldehyde, >C=O ketone, –COOH carboxylic acid.",
+     "example_hi": "–OH ऐल्कोहॉल, –CHO ऐल्डिहाइड, >C=O कीटोन, –COOH कार्बोक्सिलिक अम्ल।"
+    },
+    {
+     "front": "Homologous series",
+     "front_hi": "समजातीय श्रेणी",
+     "back": "A series of compounds with the same functional group, where each member differs from the next by –CH₂– (14 u).",
+     "back_hi": "एक ही प्रकार्यात्मक समूह वाले यौगिकों की श्रेणी जिसमें क्रमागत सदस्यों में –CH₂– (14 u) का अंतर हो।",
+     "example": "CH₃OH, C₂H₅OH, C₃H₇OH …",
+     "example_hi": "CH₃OH, C₂H₅OH, C₃H₇OH …"
+    },
+    {
+     "front": "Addition reaction (hydrogenation)",
+     "front_hi": "संकलन अभिक्रिया (हाइड्रोजनीकरण)",
+     "back": "Hydrogen adds to an unsaturated compound in the presence of a catalyst such as nickel.",
+     "back_hi": "निकेल जैसे उत्प्रेरक की उपस्थिति में असंतृप्त यौगिक में हाइड्रोजन जुड़ना।",
+     "example": "Vegetable oils are hydrogenated to make vanaspati ghee.",
+     "example_hi": "वनस्पति तेलों के हाइड्रोजनीकरण से वनस्पति घी बनता है।"
+    },
+    {
+     "front": "Substitution reaction",
+     "front_hi": "प्रतिस्थापन अभिक्रिया",
+     "back": "One atom or group takes the place of another in a saturated compound.",
+     "back_hi": "संतृप्त यौगिक में एक परमाणु या समूह का दूसरे का स्थान लेना।",
+     "example": "CH₄ + Cl₂ → CH₃Cl + HCl (in sunlight)",
+     "example_hi": "CH₄ + Cl₂ → CH₃Cl + HCl (सूर्य के प्रकाश में)"
+    },
+    {
+     "front": "Esterification",
+     "front_hi": "एस्टरीकरण",
+     "back": "A carboxylic acid reacts with an alcohol (acid catalyst) to form a sweet-smelling ester.",
+     "back_hi": "कार्बोक्सिलिक अम्ल और ऐल्कोहॉल (अम्ल उत्प्रेरक) की अभिक्रिया से मधुर गंध वाला एस्टर बनना।",
+     "example": "Ethanoic acid + ethanol → ethyl ethanoate + water.",
+     "example_hi": "एथेनॉइक अम्ल + एथनॉल → एथिल एथेनोएट + जल।"
+    },
+    {
+     "front": "Micelle",
+     "front_hi": "मिसेल",
+     "back": "A cluster of soap molecules: the ionic ends face water, the carbon-chain tails hold the oily dirt in the centre.",
+     "back_hi": "साबुन के अणुओं का गुच्छा: आयनिक सिरे जल की ओर, कार्बन शृंखला वाली पूँछें तैलीय मैल को बीच में पकड़ती हैं।",
+     "example": "The dirt in micelles is rinsed away with water.",
+     "example_hi": "मिसेल में फँसा मैल जल से धुल जाता है।"
+    },
+    {
+     "front": "Scum and detergents",
+     "front_hi": "स्कम और अपमार्जक",
+     "back": "Soap forms an insoluble scum with calcium and magnesium salts of hard water; detergents do not.",
+     "back_hi": "कठोर जल के कैल्सियम-मैग्नीशियम लवणों से साबुन अविलेय स्कम बनाता है; अपमार्जक नहीं बनाते।",
+     "example": "Shampoos and washing powders are detergents.",
+     "example_hi": "शैंपू और कपड़े धोने के पाउडर अपमार्जक हैं।"
+    }
+   ]
+  },
+  {
+   "id": "g10-science-ch5",
+   "class": 10,
+   "subject": "g10-science",
+   "chapter": 5,
+   "title": "Science · Ch 5 Life Processes",
+   "title_hi": "विज्ञान · अध्याय 5 जैव प्रक्रम",
+   "cards": [
+    {
+     "front": "Life processes",
+     "front_hi": "जैव प्रक्रम",
+     "back": "Processes that together keep up the maintenance of a living body: nutrition, respiration, transport, excretion.",
+     "back_hi": "वे प्रक्रम जो मिलकर जीव के अनुरक्षण का कार्य करते हैं: पोषण, श्वसन, वहन, उत्सर्जन।",
+     "example": "They go on even when we sleep.",
+     "example_hi": "ये नींद में भी चलते रहते हैं।"
+    },
+    {
+     "front": "Autotrophic nutrition",
+     "front_hi": "स्वपोषी पोषण",
+     "back": "Making own food from simple substances like CO₂ and water, using sunlight and chlorophyll.",
+     "back_hi": "सूर्य के प्रकाश और क्लोरोफ़िल से CO₂ और जल जैसे सरल पदार्थों से भोजन स्वयं बनाना।",
+     "example": "Green plants and some bacteria.",
+     "example_hi": "हरे पौधे और कुछ जीवाणु।"
+    },
+    {
+     "front": "Photosynthesis",
+     "front_hi": "प्रकाश संश्लेषण",
+     "back": "Process by which green plants make carbohydrates from CO₂ and water in sunlight and release oxygen.",
+     "back_hi": "वह प्रक्रम जिसमें हरे पौधे सूर्य के प्रकाश में CO₂ और जल से कार्बोहाइड्रेट बनाते हैं और ऑक्सीजन छोड़ते हैं।",
+     "example": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O",
+     "example_hi": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O"
+    },
+    {
+     "front": "Stomata",
+     "front_hi": "रंध्र",
+     "back": "Tiny pores on the leaf surface for exchange of gases; opened and closed by guard cells.",
+     "back_hi": "पत्ती की सतह पर गैसों के आदान-प्रदान के छोटे छिद्र; द्वार कोशिकाएँ इन्हें खोलती-बंद करती हैं।",
+     "example": "Stomata close when the plant is short of water.",
+     "example_hi": "पानी की कमी में रंध्र बंद हो जाते हैं।"
+    },
+    {
+     "front": "Heterotrophic nutrition",
+     "front_hi": "विषमपोषी पोषण",
+     "back": "Getting food directly or indirectly from other organisms.",
+     "back_hi": "प्रत्यक्ष या परोक्ष रूप से दूसरे जीवों से भोजन प्राप्त करना।",
+     "example": "Animals, fungi; Cuscuta (amar-bel) is a parasite.",
+     "example_hi": "जंतु, कवक; अमरबेल (कस्कुटा) परजीवी है।"
+    },
+    {
+     "front": "Peristalsis",
+     "front_hi": "क्रमाकुंचन",
+     "back": "Rhythmic contraction of the muscles of the alimentary canal that pushes food forward.",
+     "back_hi": "आहार नली की पेशियों का लयबद्ध संकुचन जो भोजन को आगे धकेलता है।",
+     "example": "Food moves from the mouth to the stomach by peristalsis.",
+     "example_hi": "भोजन क्रमाकुंचन से मुँह से आमाशय तक पहुँचता है।"
+    },
+    {
+     "front": "Villi",
+     "front_hi": "दीर्घरोम",
+     "back": "Finger-like projections of the small intestine wall that increase the surface for absorption.",
+     "back_hi": "क्षुद्रांत्र की दीवार के अंगुली जैसे प्रवर्ध जो अवशोषण का सतही क्षेत्र बढ़ाते हैं।",
+     "example": "Digested food passes from villi into blood.",
+     "example_hi": "पचा हुआ भोजन दीर्घरोम से रुधिर में जाता है।"
+    },
+    {
+     "front": "Aerobic and anaerobic respiration",
+     "front_hi": "वायवीय और अवायवीय श्वसन",
+     "back": "Aerobic: glucose broken down with oxygen to CO₂ and water; anaerobic: without oxygen, less energy.",
+     "back_hi": "वायवीय: ऑक्सीजन से ग्लूकोज़ का CO₂ और जल में विखंडन; अवायवीय: ऑक्सीजन के बिना, कम ऊर्जा।",
+     "example": "Yeast makes ethanol + CO₂; tired muscles make lactic acid (cramps).",
+     "example_hi": "यीस्ट एथनॉल + CO₂ बनाता है; थकी पेशियों में लैक्टिक अम्ल (क्रैम्प)।"
+    },
+    {
+     "front": "ATP",
+     "front_hi": "ATP",
+     "back": "The energy currency of the cell: energy released in respiration is stored as ATP and used for cell work.",
+     "back_hi": "कोशिका की ऊर्जा मुद्रा: श्वसन में मुक्त ऊर्जा ATP में संचित होकर कोशिका के कार्यों में लगती है।",
+     "example": "Muscle contraction uses ATP.",
+     "example_hi": "पेशियों के संकुचन में ATP का उपयोग होता है।"
+    },
+    {
+     "front": "Alveoli",
+     "front_hi": "कूपिका",
+     "back": "Tiny balloon-like sacs in the lungs where O₂ and CO₂ are exchanged with blood.",
+     "back_hi": "फुफ्फुस में गुब्बारे जैसी छोटी थैलियाँ जहाँ रुधिर के साथ O₂ और CO₂ का विनिमय होता है।",
+     "example": "Spread out, their surface would be about 80 m².",
+     "example_hi": "फैलाने पर इनका क्षेत्रफल लगभग 80 m² होगा।"
+    },
+    {
+     "front": "Double circulation",
+     "front_hi": "दोहरा परिसंचरण",
+     "back": "Blood passes through the heart twice in one cycle – once to the lungs and once to the body.",
+     "back_hi": "एक चक्र में रुधिर हृदय से दो बार गुज़रता है – एक बार फुफ्फुस को, एक बार शरीर को।",
+     "example": "Keeps oxygenated and deoxygenated blood separate in birds and mammals.",
+     "example_hi": "पक्षियों और स्तनधारियों में ऑक्सीजनित और विऑक्सीजनित रुधिर अलग रहता है।"
+    },
+    {
+     "front": "Xylem and phloem",
+     "front_hi": "जाइलम और फ्लोएम",
+     "back": "Xylem carries water and minerals up from the roots; phloem carries food (translocation) to all parts.",
+     "back_hi": "जाइलम जड़ों से जल और खनिज ऊपर ले जाता है; फ्लोएम भोजन सब भागों तक ले जाता है (स्थानांतरण)।",
+     "example": "Transpiration from leaves helps pull water up the xylem.",
+     "example_hi": "पत्तियों से वाष्पोत्सर्जन जाइलम में जल को ऊपर खींचने में मदद करता है।"
+    },
+    {
+     "front": "Nephron",
+     "front_hi": "वृक्काणु (नेफ्रॉन)",
+     "back": "The basic filtering unit of the kidney: glomerulus, Bowman's capsule and tubule.",
+     "back_hi": "वृक्क की मूल निस्यंदन इकाई: केशिका गुच्छ (ग्लोमेरुलस), बोमन संपुट और नलिका।",
+     "example": "Useful glucose, salts and water are reabsorbed; urine is formed.",
+     "example_hi": "उपयोगी ग्लूकोज़, लवण और जल पुनः अवशोषित होते हैं; मूत्र बनता है।"
+    }
+   ]
+  },
+  {
+   "id": "g10-science-ch6",
+   "class": 10,
+   "subject": "g10-science",
+   "chapter": 6,
+   "title": "Science · Ch 6 Control and Coordination",
+   "title_hi": "विज्ञान · अध्याय 6 नियंत्रण एवं समन्वय",
+   "cards": [
+    {
+     "front": "Receptor",
+     "front_hi": "ग्राही",
+     "back": "Specialised tips of nerve cells in sense organs that detect information from the surroundings.",
+     "back_hi": "ज्ञानेंद्रियों में तंत्रिका कोशिकाओं के विशिष्ट सिरे जो वातावरण से सूचना पहचानते हैं।",
+     "example": "Taste receptors in the tongue, olfactory receptors in the nose.",
+     "example_hi": "जीभ में स्वाद ग्राही, नाक में घ्राण ग्राही।"
+    },
+    {
+     "front": "Neuron",
+     "front_hi": "तंत्रिका कोशिका (न्यूरॉन)",
+     "back": "Nerve cell: dendrites receive the message, it travels as an electrical impulse along the axon.",
+     "back_hi": "तंत्रिका कोशिका: द्रुमिका संदेश लेती है, संदेश विद्युत आवेग बनकर तंत्रिकाक्ष से आगे जाता है।",
+     "example": "Neurons carry messages from the skin to the brain.",
+     "example_hi": "न्यूरॉन त्वचा से मस्तिष्क तक संदेश ले जाते हैं।"
+    },
+    {
+     "front": "Synapse",
+     "front_hi": "सिनेप्स (अंतर्ग्रथन)",
+     "back": "The gap between two neurons; chemicals released at the axon end carry the message across it.",
+     "back_hi": "दो न्यूरॉनों के बीच का अंतराल; तंत्रिकाक्ष के सिरे पर निकले रसायन संदेश को इसके पार ले जाते हैं।",
+     "example": "Message passes one way only: axon → next dendrite.",
+     "example_hi": "संदेश एक ही दिशा में: तंत्रिकाक्ष → अगली द्रुमिका।"
+    },
+    {
+     "front": "Reflex action",
+     "front_hi": "प्रतिवर्ती क्रिया",
+     "back": "A sudden, automatic response to a stimulus without thinking.",
+     "back_hi": "उद्दीपन के प्रति बिना सोचे अचानक, स्वतः होने वाली अनुक्रिया।",
+     "example": "Pulling the hand back from a hot plate.",
+     "example_hi": "गर्म प्लेट से हाथ झटके से हटाना।"
+    },
+    {
+     "front": "Reflex arc",
+     "front_hi": "प्रतिवर्ती चाप",
+     "back": "The path of a reflex: receptor → sensory neuron → spinal cord → motor neuron → muscle.",
+     "back_hi": "प्रतिवर्ती क्रिया का पथ: ग्राही → संवेदी न्यूरॉन → मेरुरज्जु → प्रेरक न्यूरॉन → पेशी।",
+     "example": "It is formed in the spinal cord, so the response is quick.",
+     "example_hi": "यह मेरुरज्जु में बनता है, इसलिए अनुक्रिया तेज़ होती है।"
+    },
+    {
+     "front": "Cerebellum",
+     "front_hi": "अनुमस्तिष्क",
+     "back": "Part of the hind-brain that keeps posture and balance of the body.",
+     "back_hi": "पश्चमस्तिष्क का भाग जो शरीर की स्थिति और संतुलन बनाए रखता है।",
+     "example": "Walking straight, riding a bicycle.",
+     "example_hi": "सीधे चलना, साइकिल चलाना।"
+    },
+    {
+     "front": "Medulla",
+     "front_hi": "मेडुला",
+     "back": "Part of the hind-brain that controls involuntary actions.",
+     "back_hi": "पश्चमस्तिष्क का भाग जो अनैच्छिक क्रियाओं को नियंत्रित करता है।",
+     "example": "Blood pressure, salivation, vomiting.",
+     "example_hi": "रक्तचाप, लार आना, वमन।"
+    },
+    {
+     "front": "Fore-brain",
+     "front_hi": "अग्रमस्तिष्क",
+     "back": "The main thinking part of the brain; has areas for hearing, smell, sight and voluntary movements.",
+     "back_hi": "मस्तिष्क का मुख्य सोचने वाला भाग; इसमें सुनने, सूँघने, देखने और ऐच्छिक गतियों के क्षेत्र होते हैं।",
+     "example": "Deciding to pick up a pen.",
+     "example_hi": "पेन उठाने का निर्णय लेना।"
+    },
+    {
+     "front": "Phototropism",
+     "front_hi": "प्रकाशानुवर्तन",
+     "back": "Directional growth of a plant part in response to light.",
+     "back_hi": "प्रकाश की ओर (या दूर) पौधे के भाग की दिशिक वृद्धि।",
+     "example": "Shoots bend towards light; roots bend away.",
+     "example_hi": "प्ररोह प्रकाश की ओर मुड़ते हैं; जड़ें दूर।"
+    },
+    {
+     "front": "Geotropism",
+     "front_hi": "गुरुत्वानुवर्तन",
+     "back": "Growth of a plant part in response to gravity.",
+     "back_hi": "गुरुत्व के प्रति पौधे के भाग की वृद्धि।",
+     "example": "Roots grow downwards.",
+     "example_hi": "जड़ें नीचे की ओर बढ़ती हैं।"
+    },
+    {
+     "front": "Auxin",
+     "front_hi": "ऑक्सिन",
+     "back": "A plant hormone made at the shoot tip that makes cells on the shady side grow longer.",
+     "back_hi": "प्ररोह के अग्रभाग पर बनने वाला पादप हॉर्मोन जो छाया वाली ओर की कोशिकाओं को लंबा करता है।",
+     "example": "Makes the shoot bend towards light.",
+     "example_hi": "प्ररोह प्रकाश की ओर मुड़ता है।"
+    },
+    {
+     "front": "Movement in sensitive plant",
+     "front_hi": "छुई-मुई में गति",
+     "back": "Leaves fold on touch because cells change shape by changing their water content – no growth involved.",
+     "back_hi": "छूने पर पत्तियाँ मुड़ जाती हैं क्योंकि कोशिकाएँ जल की मात्रा बदलकर आकार बदलती हैं – इसमें वृद्धि नहीं होती।",
+     "example": "Touch-me-not (chhui-mui) plant.",
+     "example_hi": "छुई-मुई का पौधा।"
+    },
+    {
+     "front": "Hormone",
+     "front_hi": "हॉर्मोन",
+     "back": "Chemical made by an endocrine gland and carried in blood to act on target organs.",
+     "back_hi": "अंतःस्रावी ग्रंथि द्वारा बना रसायन जो रुधिर से लक्ष्य अंगों तक पहुँचकर कार्य करता है।",
+     "example": "Adrenaline (adrenal gland) prepares the body for an emergency.",
+     "example_hi": "एड्रीनलीन (अधिवृक्क ग्रंथि) शरीर को आपात स्थिति के लिए तैयार करता है।"
+    },
+    {
+     "front": "Thyroxin and iodine",
+     "front_hi": "थायरॉक्सिन और आयोडीन",
+     "back": "The thyroid needs iodine to make thyroxin; lack of iodine can cause goitre (swollen neck).",
+     "back_hi": "थायरॉक्सिन बनाने के लिए थायरॉइड को आयोडीन चाहिए; आयोडीन की कमी से गॉयटर (गला फूलना) हो सकता है।",
+     "example": "Hence we use iodised salt.",
+     "example_hi": "इसलिए आयोडीन युक्त नमक खाते हैं।"
+    },
+    {
+     "front": "Feedback mechanism",
+     "front_hi": "पुनर्भरण क्रियाविधि",
+     "back": "The timing and amount of hormone released are controlled by the body's need.",
+     "back_hi": "हॉर्मोन कब और कितना निकले, यह शरीर की आवश्यकता से नियंत्रित होता है।",
+     "example": "High blood sugar → pancreas releases more insulin.",
+     "example_hi": "रुधिर में शर्करा अधिक → अग्न्याशय अधिक इंसुलिन छोड़ता है।"
+    }
+   ]
+  },
+  {
+   "id": "g10-science-ch7",
+   "class": 10,
+   "subject": "g10-science",
+   "chapter": 7,
+   "title": "Science · Ch 7 How do Organisms Reproduce?",
+   "title_hi": "विज्ञान · अध्याय 7 जीव जनन कैसे करते हैं",
+   "cards": [
+    {
+     "front": "DNA copying",
+     "front_hi": "DNA प्रतिकृति",
+     "back": "The basic event in reproduction: a cell makes a copy of its DNA; copies are never exactly identical.",
+     "back_hi": "जनन की मूल घटना: कोशिका अपने DNA की प्रतिकृति बनाती है; प्रतिकृतियाँ कभी पूरी तरह एक-सी नहीं होतीं।",
+     "example": "Small changes in copying give variation.",
+     "example_hi": "प्रतिकृति के छोटे अंतर से विभिन्नता आती है।"
+    },
+    {
+     "front": "Variation",
+     "front_hi": "विभिन्नता",
+     "back": "Differences among individuals; useful for survival of a species when the environment changes.",
+     "back_hi": "जीवों में अंतर; पर्यावरण बदलने पर स्पीशीज़ के बने रहने में उपयोगी।",
+     "example": "Some bacteria that resist heat survive a heat wave.",
+     "example_hi": "ऊष्मा सहने वाले कुछ जीवाणु गर्म लहर में बच जाते हैं।"
+    },
+    {
+     "front": "Binary fission",
+     "front_hi": "द्विखंडन",
+     "back": "A single-celled organism splits into two equal halves.",
+     "back_hi": "एककोशिक जीव का दो बराबर भागों में बँटना।",
+     "example": "Amoeba; Leishmania splits in a definite plane.",
+     "example_hi": "अमीबा; लीशमानिया एक निश्चित तल में बँटता है।"
+    },
+    {
+     "front": "Multiple fission",
+     "front_hi": "बहुखंडन",
+     "back": "One cell divides into many daughter cells at the same time.",
+     "back_hi": "एक कोशिका का एक साथ अनेक संतति कोशिकाओं में बँटना।",
+     "example": "Plasmodium, the malaria parasite.",
+     "example_hi": "प्लाज़्मोडियम, मलेरिया परजीवी।"
+    },
+    {
+     "front": "Regeneration",
+     "front_hi": "पुनरुद्भवन (पुनर्जनन)",
+     "back": "A complete organism grows from a cut body piece using specialised cells.",
+     "back_hi": "कटे हुए टुकड़े से विशिष्ट कोशिकाओं द्वारा पूरा जीव बन जाना।",
+     "example": "Planaria and Hydra.",
+     "example_hi": "प्लेनेरिया और हाइड्रा।"
+    },
+    {
+     "front": "Budding",
+     "front_hi": "मुकुलन",
+     "back": "An outgrowth (bud) forms on the body, grows into a small individual and then separates.",
+     "back_hi": "शरीर पर उभार (मुकुल) बनकर छोटा जीव बनता है और फिर अलग हो जाता है।",
+     "example": "Hydra, yeast.",
+     "example_hi": "हाइड्रा, यीस्ट।"
+    },
+    {
+     "front": "Vegetative propagation",
+     "front_hi": "कायिक प्रवर्धन",
+     "back": "New plants from roots, stems or leaves, without seeds.",
+     "back_hi": "बीज के बिना जड़, तना या पत्ती से नए पौधे बनना।",
+     "example": "Sugarcane, rose, grapes (layering, grafting); buds on Bryophyllum leaves.",
+     "example_hi": "गन्ना, गुलाब, अंगूर (परतन, रोपण); ब्रायोफ़िलम की पत्तियों की कलिकाएँ।"
+    },
+    {
+     "front": "Spore formation",
+     "front_hi": "बीजाणु समासंघ",
+     "back": "Sporangia make spores, which grow into new individuals in moist conditions.",
+     "back_hi": "बीजाणुधानी बीजाणु बनाती है, जो नमी में नए जीव बन जाते हैं।",
+     "example": "Rhizopus (bread mould).",
+     "example_hi": "राइज़ोपस (ब्रेड का फफूँद)।"
+    },
+    {
+     "front": "Gametes",
+     "front_hi": "युग्मक",
+     "back": "Germ cells with half the number of chromosomes; male and female gametes fuse in sexual reproduction.",
+     "back_hi": "आधे गुणसूत्रों वाली जनन कोशिकाएँ; लैंगिक जनन में नर और मादा युग्मक संलयित होते हैं।",
+     "example": "Sperm and egg in humans.",
+     "example_hi": "मानव में शुक्राणु और अंड।"
+    },
+    {
+     "front": "Pollination",
+     "front_hi": "परागण",
+     "back": "Transfer of pollen from the anther to the stigma.",
+     "back_hi": "परागकोश से वर्तिकाग्र तक परागकणों का स्थानांतरण।",
+     "example": "Self-pollination (same flower) or cross-pollination by wind, water, insects.",
+     "example_hi": "स्वपरागण (उसी पुष्प में) या पवन, जल, कीटों द्वारा परपरागण।"
+    },
+    {
+     "front": "Fertilisation and seed",
+     "front_hi": "निषेचन और बीज",
+     "back": "Male and female gametes fuse to form a zygote; the ovule becomes the seed and the ovary the fruit.",
+     "back_hi": "नर और मादा युग्मक मिलकर युग्मनज बनाते हैं; बीजांड बीज और अंडाशय फल बनता है।",
+     "example": "The seed contains the future plant (embryo).",
+     "example_hi": "बीज में भावी पौधा (भ्रूण) होता है।"
+    },
+    {
+     "front": "Puberty",
+     "front_hi": "किशोरावस्था (यौवनारंभ)",
+     "back": "Period when the reproductive tissues begin to mature and body changes appear.",
+     "back_hi": "वह अवधि जब जनन ऊतक परिपक्व होने लगते हैं और शरीर में परिवर्तन दिखते हैं।",
+     "example": "Voice change in boys, breast growth in girls.",
+     "example_hi": "लड़कों में आवाज़ बदलना, लड़कियों में वक्ष विकास।"
+    },
+    {
+     "front": "Placenta",
+     "front_hi": "प्लैसेंटा",
+     "back": "Disc-like tissue in the uterus wall that passes food and oxygen from mother to embryo and removes waste.",
+     "back_hi": "गर्भाशय की दीवार में तश्तरी जैसा ऊतक जो माँ से भ्रूण को भोजन व ऑक्सीजन देता है और अपशिष्ट हटाता है।",
+     "example": "Has villi on the embryo's side for a large surface.",
+     "example_hi": "भ्रूण की ओर अधिक सतह हेतु दीर्घरोम होते हैं।"
+    },
+    {
+     "front": "Contraception",
+     "front_hi": "गर्भनिरोधन",
+     "back": "Methods to prevent pregnancy: barrier (condom), oral pills, copper-T, surgery.",
+     "back_hi": "गर्भधारण रोकने की विधियाँ: यांत्रिक अवरोध (कंडोम), मुख से ली जाने वाली गोलियाँ, कॉपर-T, शल्य क्रिया।",
+     "example": "Condoms also prevent STDs like HIV-AIDS.",
+     "example_hi": "कंडोम HIV-AIDS जैसे यौन संचारित रोगों से भी बचाते हैं।"
+    }
+   ]
+  },
+  {
+   "id": "g10-science-ch8",
+   "class": 10,
+   "subject": "g10-science",
+   "chapter": 8,
+   "title": "Science · Ch 8 Heredity",
+   "title_hi": "विज्ञान · अध्याय 8 आनुवंशिकता",
+   "cards": [
+    {
+     "front": "Heredity",
+     "front_hi": "आनुवंशिकता",
+     "back": "Passing of traits reliably from parents to offspring.",
+     "back_hi": "माता-पिता से संतान में लक्षणों का विश्वसनीय रूप से जाना।",
+     "example": "A child looks similar to the parents.",
+     "example_hi": "बच्चा माता-पिता जैसा दिखता है।"
+    },
+    {
+     "front": "Trait",
+     "front_hi": "लक्षण",
+     "back": "A feature or character of an organism.",
+     "back_hi": "जीव का कोई गुण या विशेषता।",
+     "example": "Free or attached earlobe.",
+     "example_hi": "स्वतंत्र या जुड़ी हुई कर्ण पालि।"
+    },
+    {
+     "front": "Gene",
+     "front_hi": "जीन",
+     "back": "A section of DNA that carries information for making a protein, and so for a trait.",
+     "back_hi": "DNA का खंड जो प्रोटीन बनाने की, और इसलिए लक्षण की, सूचना रखता है।",
+     "example": "A gene for an enzyme controls plant height.",
+     "example_hi": "एक एंज़ाइम का जीन पौधे की लंबाई नियंत्रित करता है।"
+    },
+    {
+     "front": "Dominant trait",
+     "front_hi": "प्रभावी लक्षण",
+     "back": "The trait that shows itself in the F1 generation.",
+     "back_hi": "वह लक्षण जो F1 पीढ़ी में दिखाई देता है।",
+     "example": "Tallness in Mendel's pea plants.",
+     "example_hi": "मेंडल के मटर के पौधों में लंबाई।"
+    },
+    {
+     "front": "Recessive trait",
+     "front_hi": "अप्रभावी लक्षण",
+     "back": "A trait that stays hidden in F1 and shows only when both copies are recessive.",
+     "back_hi": "जो लक्षण F1 में छिपा रहता है और तभी दिखता है जब दोनों प्रतियाँ अप्रभावी हों।",
+     "example": "Dwarfness (tt) in pea plants.",
+     "example_hi": "मटर में बौनापन (tt)।"
+    },
+    {
+     "front": "Gregor Mendel",
+     "front_hi": "ग्रेगर मेंडल",
+     "back": "Worked out the rules of inheritance from experiments on the garden pea.",
+     "back_hi": "उद्यान मटर पर प्रयोगों से वंशागति के नियम खोजे।",
+     "example": "He studied contrasting traits like tall/short, round/wrinkled seeds.",
+     "example_hi": "लंबा/बौना, गोल/झुर्रीदार बीज जैसे विपर्यासी लक्षणों का अध्ययन।"
+    },
+    {
+     "front": "Monohybrid cross",
+     "front_hi": "एकसंकर संकरण",
+     "back": "A cross studying one pair of contrasting traits.",
+     "back_hi": "एक जोड़ी विपर्यासी लक्षणों का अध्ययन करने वाला संकरण।",
+     "example": "TT × tt → F1 all tall (Tt); F2 tall : dwarf = 3 : 1.",
+     "example_hi": "TT × tt → F1 सभी लंबे (Tt); F2 लंबे : बौने = 3 : 1।"
+    },
+    {
+     "front": "Dihybrid cross",
+     "front_hi": "द्विसंकर संकरण",
+     "back": "A cross studying two pairs of traits; F2 gives 9 : 3 : 3 : 1.",
+     "back_hi": "दो जोड़ी लक्षणों का संकरण; F2 में 9 : 3 : 3 : 1।",
+     "example": "Round yellow × wrinkled green seeds.",
+     "example_hi": "गोल पीले × झुर्रीदार हरे बीज।"
+    },
+    {
+     "front": "Independent inheritance",
+     "front_hi": "स्वतंत्र वंशागति",
+     "back": "Traits of two characters are inherited independently of each other.",
+     "back_hi": "दो गुणों के लक्षण एक-दूसरे से स्वतंत्र रूप से वंशागत होते हैं।",
+     "example": "F2 has new mixes like tall plants with wrinkled seeds.",
+     "example_hi": "F2 में नए मेल जैसे लंबे पौधे झुर्रीदार बीज के साथ।"
+    },
+    {
+     "front": "Germ cells and chromosomes",
+     "front_hi": "जनन कोशिकाएँ और गुणसूत्र",
+     "back": "Each germ cell takes one copy of each chromosome pair, so the offspring gets one set from each parent.",
+     "back_hi": "हर जनन कोशिका हर गुणसूत्र युग्म की एक प्रति लेती है, इसलिए संतान को हर जनक से एक सेट मिलता है।",
+     "example": "This keeps the chromosome number constant.",
+     "example_hi": "इससे गुणसूत्रों की संख्या स्थिर रहती है।"
+    },
+    {
+     "front": "Sex chromosomes",
+     "front_hi": "लिंग गुणसूत्र",
+     "back": "Women have XX; men have one X and one Y.",
+     "back_hi": "स्त्रियों में XX; पुरुषों में एक X और एक Y।",
+     "example": "All eggs carry X; sperm carry X or Y.",
+     "example_hi": "सभी अंडों में X; शुक्राणुओं में X या Y।"
+    },
+    {
+     "front": "Sex determination in humans",
+     "front_hi": "मानव में लिंग निर्धारण",
+     "back": "The child's sex depends on whether the sperm brings X (girl) or Y (boy).",
+     "back_hi": "संतान का लिंग इस पर निर्भर है कि शुक्राणु X (लड़की) लाता है या Y (लड़का)।",
+     "example": "So the father's chromosome decides the sex.",
+     "example_hi": "अतः पिता का गुणसूत्र लिंग तय करता है।"
+    },
+    {
+     "front": "Environmental sex determination",
+     "front_hi": "पर्यावरण से लिंग निर्धारण",
+     "back": "In some animals the temperature at which eggs are kept decides the sex.",
+     "back_hi": "कुछ जंतुओं में अंडों के ताप से लिंग तय होता है।",
+     "example": "Some reptiles; snails can even change sex.",
+     "example_hi": "कुछ सरीसृप; घोंघे तो लिंग बदल भी सकते हैं।"
+    }
+   ]
+  },
+  {
+   "id": "g10-science-ch9",
+   "class": 10,
+   "subject": "g10-science",
+   "chapter": 9,
+   "title": "Science · Ch 9 Light – Reflection and Refraction",
+   "title_hi": "विज्ञान · अध्याय 9 प्रकाश – परावर्तन तथा अपवर्तन",
+   "cards": [
+    {
+     "front": "Laws of reflection",
+     "front_hi": "परावर्तन के नियम",
+     "back": "(i) Angle of incidence = angle of reflection; (ii) incident ray, normal and reflected ray lie in one plane.",
+     "back_hi": "(i) आपतन कोण = परावर्तन कोण; (ii) आपतित किरण, अभिलंब और परावर्तित किरण एक ही तल में।",
+     "example": "True for plane and spherical mirrors.",
+     "example_hi": "समतल और गोलीय दोनों दर्पणों पर लागू।"
+    },
+    {
+     "front": "Concave and convex mirror",
+     "front_hi": "अवतल और उत्तल दर्पण",
+     "back": "Concave: reflecting surface curved inwards (converging); convex: curved outwards (diverging).",
+     "back_hi": "अवतल: परावर्तक पृष्ठ अंदर की ओर वक्रित (अभिसारी); उत्तल: बाहर की ओर वक्रित (अपसारी)।",
+     "example": "Inside and back of a shiny spoon.",
+     "example_hi": "चमकीले चम्मच का भीतरी और बाहरी भाग।"
+    },
+    {
+     "front": "Pole, centre of curvature, principal axis",
+     "front_hi": "ध्रुव, वक्रता केंद्र, मुख्य अक्ष",
+     "back": "Pole P: centre of the mirror surface; C: centre of the sphere it is part of; principal axis: line through P and C.",
+     "back_hi": "ध्रुव P: दर्पण पृष्ठ का केंद्र; C: उस गोले का केंद्र; मुख्य अक्ष: P और C से जाने वाली रेखा।",
+     "example": "Radius of curvature R = distance PC.",
+     "example_hi": "वक्रता त्रिज्या R = दूरी PC।"
+    },
+    {
+     "front": "Principal focus and focal length",
+     "front_hi": "मुख्य फ़ोकस और फ़ोकस दूरी",
+     "back": "Rays parallel to the axis meet (or seem to come from) F; f = PF = R/2.",
+     "back_hi": "अक्ष के समांतर किरणें F पर मिलती हैं (या वहाँ से आती लगती हैं); f = PF = R/2।",
+     "example": "R = 20 cm → f = 10 cm.",
+     "example_hi": "R = 20 cm → f = 10 cm।"
+    },
+    {
+     "front": "Real and virtual image",
+     "front_hi": "वास्तविक और आभासी प्रतिबिंब",
+     "back": "Real: rays actually meet, can be taken on a screen, inverted; virtual: rays only seem to meet, erect.",
+     "back_hi": "वास्तविक: किरणें सच में मिलती हैं, परदे पर आता है, उलटा; आभासी: किरणें मिलती प्रतीत होती हैं, सीधा।",
+     "example": "Plane mirror image is virtual.",
+     "example_hi": "समतल दर्पण का प्रतिबिंब आभासी होता है।"
+    },
+    {
+     "front": "Mirror formula",
+     "front_hi": "दर्पण सूत्र",
+     "back": "1/v + 1/u = 1/f, with the New Cartesian sign convention (distances from the pole).",
+     "back_hi": "1/v + 1/u = 1/f, नई कार्तीय चिह्न परिपाटी के साथ (दूरियाँ ध्रुव से)।",
+     "example": "Object distance u is negative (object on the left).",
+     "example_hi": "बिंब दूरी u ऋणात्मक (बिंब बाईं ओर)।"
+    },
+    {
+     "front": "Magnification",
+     "front_hi": "आवर्धन",
+     "back": "m = height of image / height of object = h′/h; for a mirror m = –v/u.",
+     "back_hi": "m = प्रतिबिंब की ऊँचाई / बिंब की ऊँचाई = h′/h; दर्पण के लिए m = –v/u।",
+     "example": "Negative m → real, inverted image.",
+     "example_hi": "ऋणात्मक m → वास्तविक, उलटा प्रतिबिंब।"
+    },
+    {
+     "front": "Uses of mirrors",
+     "front_hi": "दर्पणों के उपयोग",
+     "back": "Concave: torches, shaving mirrors, dentists, solar furnaces; convex: rear-view mirrors (wider view).",
+     "back_hi": "अवतल: टॉर्च, शेविंग दर्पण, दंत चिकित्सक, सौर भट्टी; उत्तल: पश्च-दृश्य दर्पण (बड़ा दृश्य क्षेत्र)।",
+     "example": "Convex mirror always gives a small, erect image.",
+     "example_hi": "उत्तल दर्पण सदा छोटा, सीधा प्रतिबिंब देता है।"
+    },
+    {
+     "front": "Refraction",
+     "front_hi": "अपवर्तन",
+     "back": "Bending of light when it passes from one medium into another, because its speed changes.",
+     "back_hi": "एक माध्यम से दूसरे में जाने पर प्रकाश का मुड़ना, क्योंकि उसकी चाल बदलती है।",
+     "example": "A pencil in water looks bent.",
+     "example_hi": "पानी में पेंसिल मुड़ी दिखती है।"
+    },
+    {
+     "front": "Snell's law",
+     "front_hi": "स्नेल का नियम",
+     "back": "sin i / sin r = constant (refractive index of the second medium with respect to the first).",
+     "back_hi": "sin i / sin r = स्थिरांक (पहले के सापेक्ष दूसरे माध्यम का अपवर्तनांक)।",
+     "example": "Light going into glass bends towards the normal.",
+     "example_hi": "काँच में जाते समय प्रकाश अभिलंब की ओर मुड़ता है।"
+    },
+    {
+     "front": "Refractive index",
+     "front_hi": "अपवर्तनांक",
+     "back": "Absolute refractive index n = speed of light in air (c) / speed in the medium (v).",
+     "back_hi": "निरपेक्ष अपवर्तनांक n = वायु में प्रकाश की चाल (c) / माध्यम में चाल (v)।",
+     "example": "Diamond 2.42 (highest in the table), water 1.33.",
+     "example_hi": "हीरा 2.42 (सारणी में सबसे अधिक), जल 1.33।"
+    },
+    {
+     "front": "Lens formula",
+     "front_hi": "लेंस सूत्र",
+     "back": "1/v – 1/u = 1/f; magnification m = h′/h = v/u.",
+     "back_hi": "1/v – 1/u = 1/f; आवर्धन m = h′/h = v/u।",
+     "example": "Convex lens f is positive, concave lens f negative.",
+     "example_hi": "उत्तल लेंस का f धनात्मक, अवतल का ऋणात्मक।"
+    },
+    {
+     "front": "Power of a lens",
+     "front_hi": "लेंस की क्षमता",
+     "back": "P = 1/f (f in metres); unit dioptre (D). Convex +, concave –.",
+     "back_hi": "P = 1/f (f मीटर में); मात्रक डाइऑप्टर (D)। उत्तल +, अवतल –।",
+     "example": "f = +0.5 m → P = +2 D.",
+     "example_hi": "f = +0.5 m → P = +2 D।"
+    }
+   ]
+  },
+  {
+   "id": "g10-science-ch10",
+   "class": 10,
+   "subject": "g10-science",
+   "chapter": 10,
+   "title": "Science · Ch 10 The Human Eye and the Colourful World",
+   "title_hi": "विज्ञान · अध्याय 10 मानव नेत्र तथा रंग-बिरंगा संसार",
+   "cards": [
+    {
+     "front": "Cornea",
+     "front_hi": "कॉर्निया (स्वच्छ मंडल)",
+     "back": "Thin transparent front bulge of the eye; most refraction of light happens here.",
+     "back_hi": "नेत्र के सामने का पतला पारदर्शी उभार; प्रकाश का अधिकांश अपवर्तन यहीं होता है।",
+     "example": "Light enters the eye through it.",
+     "example_hi": "प्रकाश इसी से नेत्र में प्रवेश करता है।"
+    },
+    {
+     "front": "Iris and pupil",
+     "front_hi": "परितारिका और पुतली",
+     "back": "The iris is the coloured muscle that changes the size of the pupil to control light entering.",
+     "back_hi": "परितारिका रंगीन पेशी है जो पुतली का आकार बदलकर आने वाले प्रकाश को नियंत्रित करती है।",
+     "example": "In bright light the pupil becomes small.",
+     "example_hi": "तेज़ प्रकाश में पुतली छोटी हो जाती है।"
+    },
+    {
+     "front": "Retina",
+     "front_hi": "दृष्टिपटल (रेटिना)",
+     "back": "Light-sensitive screen at the back of the eye; signals go to the brain through the optic nerves.",
+     "back_hi": "नेत्र के पीछे प्रकाश-सुग्राही परदा; संकेत दृक् तंत्रिकाओं से मस्तिष्क तक जाते हैं।",
+     "example": "The eye lens forms a real, inverted image on it.",
+     "example_hi": "नेत्र लेंस इस पर वास्तविक, उलटा प्रतिबिंब बनाता है।"
+    },
+    {
+     "front": "Power of accommodation",
+     "front_hi": "समंजन क्षमता",
+     "back": "Ability of the eye lens to change its focal length (by ciliary muscles) to see near and far objects.",
+     "back_hi": "पक्ष्माभी पेशियों द्वारा नेत्र लेंस की फ़ोकस दूरी बदलकर निकट और दूर की वस्तुएँ देखने की क्षमता।",
+     "example": "Reading a book, then looking at a far tree.",
+     "example_hi": "किताब पढ़कर फिर दूर के पेड़ को देखना।"
+    },
+    {
+     "front": "Near point and far point",
+     "front_hi": "निकट बिंदु और दूर बिंदु",
+     "back": "Normal eye: near point (least distance of distinct vision) about 25 cm; far point at infinity.",
+     "back_hi": "सामान्य नेत्र: निकट बिंदु (सुस्पष्ट दर्शन की अल्पतम दूरी) लगभग 25 cm; दूर बिंदु अनंत पर।",
+     "example": "We hold a book about 25 cm away.",
+     "example_hi": "हम किताब लगभग 25 cm दूर रखते हैं।"
+    },
+    {
+     "front": "Myopia",
+     "front_hi": "निकट-दृष्टि दोष",
+     "back": "Near objects clear, far objects blurred; image forms in front of the retina. Corrected by a concave lens.",
+     "back_hi": "पास की वस्तुएँ स्पष्ट, दूर की धुँधली; प्रतिबिंब दृष्टिपटल के आगे बनता है। अवतल लेंस से संशोधन।",
+     "example": "Cause: eyeball too long or lens too curved.",
+     "example_hi": "कारण: नेत्र गोलक लंबा या लेंस अधिक वक्रित।"
+    },
+    {
+     "front": "Hypermetropia",
+     "front_hi": "दीर्घ-दृष्टि दोष",
+     "back": "Far objects clear, near objects blurred; image forms behind the retina. Corrected by a convex lens.",
+     "back_hi": "दूर की वस्तुएँ स्पष्ट, पास की धुँधली; प्रतिबिंब दृष्टिपटल के पीछे। उत्तल लेंस से संशोधन।",
+     "example": "Near point is farther than 25 cm.",
+     "example_hi": "निकट बिंदु 25 cm से दूर।"
+    },
+    {
+     "front": "Presbyopia",
+     "front_hi": "जरा-दूरदृष्टिता",
+     "back": "Weakening of ciliary muscles with age; near vision becomes poor. Often bifocal lenses are needed.",
+     "back_hi": "आयु के साथ पक्ष्माभी पेशियाँ दुर्बल; निकट दृष्टि कमज़ोर। अक्सर द्विफ़ोकसी लेंस चाहिए।",
+     "example": "Upper part concave (far), lower part convex (reading).",
+     "example_hi": "ऊपरी भाग अवतल (दूर), निचला उत्तल (पढ़ना)।"
+    },
+    {
+     "front": "Angle of deviation",
+     "front_hi": "विचलन कोण",
+     "back": "The angle between the incident ray and the emergent ray of a prism.",
+     "back_hi": "प्रिज़्म की आपतित किरण और निर्गत किरण के बीच का कोण।",
+     "example": "It depends on the colour of light.",
+     "example_hi": "यह प्रकाश के रंग पर निर्भर है।"
+    },
+    {
+     "front": "Dispersion and spectrum",
+     "front_hi": "विक्षेपण और स्पेक्ट्रम",
+     "back": "Splitting of white light into its seven colours (VIBGYOR) by a prism; the band of colours is the spectrum.",
+     "back_hi": "प्रिज़्म द्वारा श्वेत प्रकाश का सात रंगों (VIBGYOR / बैं जा नी ह पी ना ला) में बँटना; रंगों की पट्टी स्पेक्ट्रम है।",
+     "example": "Violet bends most, red least.",
+     "example_hi": "बैंगनी सबसे अधिक मुड़ता है, लाल सबसे कम।"
+    },
+    {
+     "front": "Rainbow",
+     "front_hi": "इंद्रधनुष",
+     "back": "A spectrum in the sky formed by tiny water drops: refraction, dispersion, internal reflection and refraction again.",
+     "back_hi": "आकाश में जल की सूक्ष्म बूँदों से बना स्पेक्ट्रम: अपवर्तन, विक्षेपण, आंतरिक परावर्तन और फिर अपवर्तन।",
+     "example": "Seen opposite the Sun after rain.",
+     "example_hi": "वर्षा के बाद सूर्य के विपरीत दिशा में दिखता है।"
+    },
+    {
+     "front": "Atmospheric refraction",
+     "front_hi": "वायुमंडलीय अपवर्तन",
+     "back": "Refraction of light by air layers of different density.",
+     "back_hi": "भिन्न घनत्व वाली वायु परतों द्वारा प्रकाश का अपवर्तन।",
+     "example": "Stars twinkle; Sun is seen about 2 minutes before sunrise and after sunset.",
+     "example_hi": "तारे टिमटिमाते हैं; सूर्य लगभग 2 मिनट पहले उगता और बाद में डूबता दिखता है।"
+    },
+    {
+     "front": "Tyndall effect",
+     "front_hi": "टिंडल प्रभाव",
+     "back": "Scattering of light by colloidal particles, which makes the path of a beam visible.",
+     "back_hi": "कोलाइडी कणों द्वारा प्रकाश का प्रकीर्णन, जिससे किरण-पुंज का पथ दिखने लगता है।",
+     "example": "Sunbeam through a dense forest canopy.",
+     "example_hi": "घने जंगल की छतरी से आती सूर्य की किरणें।"
+    },
+    {
+     "front": "Blue sky",
+     "front_hi": "नीला आकाश",
+     "back": "Tiny air molecules scatter blue light much more than red, so the clear sky looks blue.",
+     "back_hi": "वायु के सूक्ष्म अणु लाल की अपेक्षा नीले प्रकाश का अधिक प्रकीर्णन करते हैं, इसलिए स्वच्छ आकाश नीला दिखता है।",
+     "example": "Danger lights are red because red is scattered least.",
+     "example_hi": "खतरे के संकेत लाल होते हैं क्योंकि लाल का प्रकीर्णन सबसे कम है।"
+    }
+   ]
+  },
+  {
+   "id": "g10-science-ch11",
+   "class": 10,
+   "subject": "g10-science",
+   "chapter": 11,
+   "title": "Science · Ch 11 Electricity",
+   "title_hi": "विज्ञान · अध्याय 11 विद्युत",
+   "cards": [
+    {
+     "front": "Electric current",
+     "front_hi": "विद्युत धारा",
+     "back": "Rate of flow of charge: I = Q/t. SI unit ampere (A) = 1 C/s.",
+     "back_hi": "आवेश प्रवाह की दर: I = Q/t। SI मात्रक ऐम्पियर (A) = 1 C/s।",
+     "example": "10 C in 5 s → I = 2 A.",
+     "example_hi": "5 s में 10 C → I = 2 A।"
+    },
+    {
+     "front": "Coulomb and electron charge",
+     "front_hi": "कूलॉम और इलेक्ट्रॉन का आवेश",
+     "back": "SI unit of charge is the coulomb; one electron has 1.6 × 10⁻¹⁹ C.",
+     "back_hi": "आवेश का SI मात्रक कूलॉम; एक इलेक्ट्रॉन पर 1.6 × 10⁻¹⁹ C।",
+     "example": "1 C ≈ 6 × 10¹⁸ electrons.",
+     "example_hi": "1 C ≈ 6 × 10¹⁸ इलेक्ट्रॉन।"
+    },
+    {
+     "front": "Potential difference",
+     "front_hi": "विभवांतर",
+     "back": "Work done to move a unit charge between two points: V = W/Q; unit volt (V).",
+     "back_hi": "दो बिंदुओं के बीच एकांक आवेश ले जाने में किया गया कार्य: V = W/Q; मात्रक वोल्ट (V)।",
+     "example": "A cell keeps a potential difference across its ends.",
+     "example_hi": "सेल अपने सिरों के बीच विभवांतर बनाए रखता है।"
+    },
+    {
+     "front": "Ammeter and voltmeter",
+     "front_hi": "ऐमीटर और वोल्टमीटर",
+     "back": "Ammeter measures current, joined in series; voltmeter measures potential difference, joined in parallel.",
+     "back_hi": "ऐमीटर धारा मापता है, श्रेणीक्रम में; वोल्टमीटर विभवांतर मापता है, पार्श्वक्रम में।",
+     "example": "Voltmeter across the bulb, ammeter in the line.",
+     "example_hi": "वोल्टमीटर बल्ब के सिरों पर, ऐमीटर लाइन में।"
+    },
+    {
+     "front": "Ohm's law",
+     "front_hi": "ओम का नियम",
+     "back": "At constant temperature, current through a conductor is proportional to the potential difference: V = IR.",
+     "back_hi": "नियत ताप पर चालक में धारा विभवांतर के समानुपाती होती है: V = IR।",
+     "example": "V–I graph is a straight line through the origin.",
+     "example_hi": "V–I ग्राफ़ मूल बिंदु से जाती सरल रेखा।"
+    },
+    {
+     "front": "Resistance",
+     "front_hi": "प्रतिरोध",
+     "back": "Property of a conductor to oppose the flow of current; R = V/I, unit ohm (Ω).",
+     "back_hi": "चालक का धारा प्रवाह का विरोध करने का गुण; R = V/I, मात्रक ओम (Ω)।",
+     "example": "6 V gives 2 A → R = 3 Ω.",
+     "example_hi": "6 V पर 2 A → R = 3 Ω।"
+    },
+    {
+     "front": "Resistivity",
+     "front_hi": "प्रतिरोधकता",
+     "back": "R = ρl/A: resistance grows with length and falls with area; ρ depends on the material (unit Ω m).",
+     "back_hi": "R = ρl/A: प्रतिरोध लंबाई के साथ बढ़ता, क्षेत्रफल के साथ घटता है; ρ पदार्थ पर निर्भर (मात्रक Ω m)।",
+     "example": "Copper wires for wiring (low ρ); nichrome in heaters (high ρ).",
+     "example_hi": "तारों में ताँबा (कम ρ); हीटर में नाइक्रोम (अधिक ρ)।"
+    },
+    {
+     "front": "Resistors in series",
+     "front_hi": "श्रेणीक्रम में प्रतिरोधक",
+     "back": "Same current through all; total R = R₁ + R₂ + R₃.",
+     "back_hi": "सब में एक ही धारा; कुल R = R₁ + R₂ + R₃।",
+     "example": "2 Ω + 3 Ω + 5 Ω = 10 Ω.",
+     "example_hi": "2 Ω + 3 Ω + 5 Ω = 10 Ω।"
+    },
+    {
+     "front": "Resistors in parallel",
+     "front_hi": "पार्श्वक्रम में प्रतिरोधक",
+     "back": "Same potential difference across all; 1/R = 1/R₁ + 1/R₂ + 1/R₃.",
+     "back_hi": "सब पर एक ही विभवांतर; 1/R = 1/R₁ + 1/R₂ + 1/R₃।",
+     "example": "Home appliances are joined in parallel.",
+     "example_hi": "घर के उपकरण पार्श्वक्रम में जुड़े होते हैं।"
+    },
+    {
+     "front": "Joule's law of heating",
+     "front_hi": "जूल का तापन नियम",
+     "back": "Heat produced in a resistor: H = I²Rt.",
+     "back_hi": "प्रतिरोधक में उत्पन्न ऊष्मा: H = I²Rt।",
+     "example": "Electric iron, toaster, heater.",
+     "example_hi": "विद्युत इस्तरी, टोस्टर, हीटर।"
+    },
+    {
+     "front": "Electric fuse",
+     "front_hi": "विद्युत फ़्यूज़",
+     "back": "A wire of low melting point that melts and breaks the circuit when too much current flows.",
+     "back_hi": "कम गलनांक वाला तार जो अधिक धारा बहने पर पिघलकर परिपथ तोड़ देता है।",
+     "example": "Fuses of 1 A, 2 A, 3 A, 5 A, 10 A are used.",
+     "example_hi": "1 A, 2 A, 3 A, 5 A, 10 A के फ़्यूज़ प्रयुक्त होते हैं।"
+    },
+    {
+     "front": "Electric power",
+     "front_hi": "विद्युत शक्ति",
+     "back": "Rate of using electric energy: P = VI = I²R = V²/R; unit watt (W).",
+     "back_hi": "विद्युत ऊर्जा व्यय की दर: P = VI = I²R = V²/R; मात्रक वाट (W)।",
+     "example": "220 V × 5 A = 1100 W.",
+     "example_hi": "220 V × 5 A = 1100 W।"
+    },
+    {
+     "front": "Kilowatt hour",
+     "front_hi": "किलोवाट घंटा",
+     "back": "Commercial unit of electric energy: 1 kW h = 3.6 × 10⁶ J (1 \"unit\").",
+     "back_hi": "विद्युत ऊर्जा का व्यापारिक मात्रक: 1 kW h = 3.6 × 10⁶ J (1 \"यूनिट\")।",
+     "example": "A 1000 W heater for 1 hour uses 1 unit.",
+     "example_hi": "1000 W का हीटर 1 घंटे में 1 यूनिट खर्च करता है।"
+    }
+   ]
+  },
+  {
+   "id": "g10-science-ch12",
+   "class": 10,
+   "subject": "g10-science",
+   "chapter": 12,
+   "title": "Science · Ch 12 Magnetic Effects of Electric Current",
+   "title_hi": "विज्ञान · अध्याय 12 विद्युत धारा के चुंबकीय प्रभाव",
+   "cards": [
+    {
+     "front": "Magnetic field",
+     "front_hi": "चुंबकीय क्षेत्र",
+     "back": "The region around a magnet in which its force can be felt; it has size and direction.",
+     "back_hi": "चुंबक के चारों ओर का क्षेत्र जिसमें उसका बल अनुभव होता है; इसका परिमाण और दिशा दोनों हैं।",
+     "example": "A compass needle turns near a magnet.",
+     "example_hi": "चुंबक के पास दिक्सूचक की सुई घूमती है।"
+    },
+    {
+     "front": "Magnetic field lines",
+     "front_hi": "चुंबकीय क्षेत्र रेखाएँ",
+     "back": "Closed curves from N to S outside the magnet; crowded where the field is strong; never cross.",
+     "back_hi": "चुंबक के बाहर N से S तक बंद वक्र; प्रबल क्षेत्र में पास-पास; कभी एक-दूसरे को नहीं काटतीं।",
+     "example": "Iron filings around a bar magnet show them.",
+     "example_hi": "छड़ चुंबक के चारों ओर लौह-चूर्ण इन्हें दिखाता है।"
+    },
+    {
+     "front": "Oersted's observation",
+     "front_hi": "ओर्स्टेड का प्रेक्षण",
+     "back": "A wire carrying current deflects a nearby compass needle – electricity and magnetism are linked.",
+     "back_hi": "धारावाही तार पास के दिक्सूचक की सुई को विक्षेपित करता है – विद्युत और चुंबकत्व जुड़े हैं।",
+     "example": "Hans Christian Oersted, 1820.",
+     "example_hi": "हैंस क्रिश्चियन ओर्स्टेड, 1820।"
+    },
+    {
+     "front": "Right-hand thumb rule",
+     "front_hi": "दक्षिण-हस्त अंगुष्ठ नियम",
+     "back": "Hold the straight wire with the right hand, thumb along the current; curled fingers show the field direction.",
+     "back_hi": "सीधे तार को दाहिने हाथ में पकड़ें, अँगूठा धारा की दिशा में; मुड़ी अँगुलियाँ क्षेत्र की दिशा बताती हैं।",
+     "example": "Field lines are concentric circles around the wire.",
+     "example_hi": "क्षेत्र रेखाएँ तार के चारों ओर संकेंद्री वृत्त।"
+    },
+    {
+     "front": "Field of a circular loop",
+     "front_hi": "वृत्ताकार पाश का क्षेत्र",
+     "back": "Field lines near the centre of a current loop are nearly straight; more turns give a stronger field.",
+     "back_hi": "धारावाही पाश के केंद्र के पास क्षेत्र रेखाएँ लगभग सीधी; अधिक फेरे, प्रबल क्षेत्र।",
+     "example": "n turns give n times the field of one turn.",
+     "example_hi": "n फेरे एक फेरे का n गुना क्षेत्र देते हैं।"
+    },
+    {
+     "front": "Solenoid",
+     "front_hi": "परिनालिका",
+     "back": "A coil of many circular turns of insulated wire shaped like a cylinder; its field is like a bar magnet's.",
+     "back_hi": "बेलन के आकार में लिपटे विद्युतरोधी तार के अनेक वृत्ताकार फेरे; इसका क्षेत्र छड़ चुंबक जैसा।",
+     "example": "Field inside is uniform (parallel lines).",
+     "example_hi": "भीतर क्षेत्र एकसमान (समांतर रेखाएँ)।"
+    },
+    {
+     "front": "Electromagnet",
+     "front_hi": "विद्युत चुंबक",
+     "back": "A soft iron core inside a current-carrying solenoid becomes a strong magnet while current flows.",
+     "back_hi": "धारावाही परिनालिका के भीतर नर्म लोहे का क्रोड धारा बहने तक प्रबल चुंबक बन जाता है।",
+     "example": "Cranes lifting scrap iron.",
+     "example_hi": "लोहे का कबाड़ उठाने वाली क्रेन।"
+    },
+    {
+     "front": "Force on a current-carrying conductor",
+     "front_hi": "धारावाही चालक पर बल",
+     "back": "A conductor carrying current in a magnetic field feels a force; it is largest when current is at right angles to the field.",
+     "back_hi": "चुंबकीय क्षेत्र में धारावाही चालक पर बल लगता है; धारा क्षेत्र के लंबवत हो तो बल अधिकतम।",
+     "example": "Reversing the current reverses the force.",
+     "example_hi": "धारा उलटने पर बल की दिशा उलट जाती है।"
+    },
+    {
+     "front": "Fleming's left-hand rule",
+     "front_hi": "फ़्लेमिंग का वामहस्त नियम",
+     "back": "Left hand: forefinger – field, middle finger – current, thumb – force (motion), all at right angles.",
+     "back_hi": "बायाँ हाथ: तर्जनी – क्षेत्र, मध्यमा – धारा, अँगूठा – बल (गति), तीनों परस्पर लंबवत।",
+     "example": "Used to find which way a rod moves.",
+     "example_hi": "छड़ किस ओर गति करेगी, यह जानने में।"
+    },
+    {
+     "front": "Magnetism in the body",
+     "front_hi": "शरीर में चुंबकत्व",
+     "back": "Weak currents in nerves of the heart and brain make magnetic fields; MRI uses them to take images.",
+     "back_hi": "हृदय और मस्तिष्क की तंत्रिकाओं की दुर्बल धाराएँ चुंबकीय क्षेत्र बनाती हैं; MRI इनसे चित्र लेता है।",
+     "example": "MRI = Magnetic Resonance Imaging.",
+     "example_hi": "MRI = चुंबकीय अनुनाद प्रतिबिंबन।"
+    },
+    {
+     "front": "Live, neutral and earth wire",
+     "front_hi": "विद्युन्मय, उदासीन और भू-संपर्क तार",
+     "back": "Live (red) carries current in, neutral (black) completes the circuit, earth (green) is a safety wire to the ground.",
+     "back_hi": "विद्युन्मय (लाल) धारा लाता है, उदासीन (काला) परिपथ पूरा करता है, भू-संपर्क (हरा) सुरक्षा तार है।",
+     "example": "In India: 220 V, 50 Hz supply.",
+     "example_hi": "भारत में: 220 V, 50 Hz आपूर्ति।"
+    },
+    {
+     "front": "Earthing",
+     "front_hi": "भू-संपर्कण",
+     "back": "Metal body of an appliance joined to the earth wire, so a leak of current goes to the ground and the user is safe.",
+     "back_hi": "उपकरण के धात्विक आवरण को भू-संपर्क तार से जोड़ना ताकि रिसी धारा धरती में जाए और उपयोगकर्ता सुरक्षित रहे।",
+     "example": "Iron, toaster, fridge have a three-pin plug.",
+     "example_hi": "इस्तरी, टोस्टर, फ़्रिज में तीन-पिन प्लग।"
+    },
+    {
+     "front": "Short circuit and overloading",
+     "front_hi": "लघुपथन और अतिभारण",
+     "back": "Short circuit: live and neutral touch; overloading: too many appliances on one socket. Both cause huge current; the fuse protects.",
+     "back_hi": "लघुपथन: विद्युन्मय और उदासीन तार छू जाएँ; अतिभारण: एक सॉकेट पर बहुत उपकरण। दोनों से धारा बहुत बढ़ती है; फ़्यूज़ बचाता है।",
+     "example": "Damaged insulation can cause a short circuit.",
+     "example_hi": "क्षतिग्रस्त विद्युतरोधन से लघुपथन हो सकता है।"
+    }
+   ]
+  },
+  {
+   "id": "g10-science-ch13",
+   "class": 10,
+   "subject": "g10-science",
+   "chapter": 13,
+   "title": "Science · Ch 13 Our Environment",
+   "title_hi": "विज्ञान · अध्याय 13 हमारा पर्यावरण",
+   "cards": [
+    {
+     "front": "Ecosystem",
+     "front_hi": "पारितंत्र",
+     "back": "All living organisms of an area together with the non-living components around them.",
+     "back_hi": "किसी क्षेत्र के सभी जीव और उनके आसपास के अजैव घटक मिलकर।",
+     "example": "Natural: forest, pond, lake; artificial: garden, crop field, aquarium.",
+     "example_hi": "प्राकृतिक: वन, तालाब, झील; कृत्रिम: बगीचा, खेत, जलजीवशाला।"
+    },
+    {
+     "front": "Biotic and abiotic components",
+     "front_hi": "जैव और अजैव घटक",
+     "back": "Biotic: living things (plants, animals, microbes); abiotic: non-living (temperature, rain, wind, soil, minerals).",
+     "back_hi": "जैव: सजीव (पौधे, जंतु, सूक्ष्मजीव); अजैव: निर्जीव (ताप, वर्षा, वायु, मृदा, खनिज)।",
+     "example": "A frog and the pond water.",
+     "example_hi": "मेंढक और तालाब का पानी।"
+    },
+    {
+     "front": "Producers",
+     "front_hi": "उत्पादक",
+     "back": "Organisms that make food from inorganic substances using sunlight.",
+     "back_hi": "वे जीव जो सूर्य के प्रकाश से अकार्बनिक पदार्थों से भोजन बनाते हैं।",
+     "example": "All green plants and certain bacteria.",
+     "example_hi": "सभी हरे पौधे और कुछ जीवाणु।"
+    },
+    {
+     "front": "Consumers",
+     "front_hi": "उपभोक्ता",
+     "back": "Organisms that depend on producers directly or indirectly for food.",
+     "back_hi": "भोजन के लिए प्रत्यक्ष या परोक्ष रूप से उत्पादकों पर निर्भर जीव।",
+     "example": "Herbivores, carnivores, omnivores, parasites.",
+     "example_hi": "शाकाहारी, मांसाहारी, सर्वाहारी, परजीवी।"
+    },
+    {
+     "front": "Decomposers",
+     "front_hi": "अपघटक",
+     "back": "Microbes that break down dead remains and waste into simple substances returned to the soil.",
+     "back_hi": "सूक्ष्मजीव जो मृत अवशेषों और अपशिष्ट को सरल पदार्थों में तोड़कर मृदा में लौटाते हैं।",
+     "example": "Bacteria and fungi.",
+     "example_hi": "जीवाणु और कवक।"
+    },
+    {
+     "front": "Food chain",
+     "front_hi": "आहार शृंखला",
+     "back": "A series of organisms where each eats the one before it.",
+     "back_hi": "जीवों की वह शृंखला जिसमें हर जीव अपने से पहले वाले को खाता है।",
+     "example": "Grass → deer → lion.",
+     "example_hi": "घास → हिरण → शेर।"
+    },
+    {
+     "front": "Trophic level",
+     "front_hi": "पोषी स्तर",
+     "back": "Each step of a food chain where energy is transferred.",
+     "back_hi": "आहार शृंखला का हर चरण जहाँ ऊर्जा का स्थानांतरण होता है।",
+     "example": "Producers form the first trophic level.",
+     "example_hi": "उत्पादक प्रथम पोषी स्तर बनाते हैं।"
+    },
+    {
+     "front": "10 percent law",
+     "front_hi": "10 प्रतिशत नियम",
+     "back": "Only about 10% of the food energy of one trophic level reaches the next.",
+     "back_hi": "एक पोषी स्तर की खाद्य ऊर्जा का केवल लगभग 10% अगले स्तर तक पहुँचता है।",
+     "example": "So food chains usually have only 3–4 steps.",
+     "example_hi": "इसलिए आहार शृंखलाओं में प्रायः 3–4 चरण ही होते हैं।"
+    },
+    {
+     "front": "Food web",
+     "front_hi": "आहार जाल",
+     "back": "Many food chains linked together, because an animal may eat many kinds of food.",
+     "back_hi": "अनेक आहार शृंखलाएँ जुड़कर, क्योंकि एक जंतु कई प्रकार का भोजन खा सकता है।",
+     "example": "A snake eats frogs as well as rats.",
+     "example_hi": "साँप मेंढक भी खाता है और चूहे भी।"
+    },
+    {
+     "front": "Biological magnification",
+     "front_hi": "जैव आवर्धन",
+     "back": "Harmful non-biodegradable chemicals collect more and more at each higher trophic level.",
+     "back_hi": "हानिकारक अजैव निम्नीकरणीय रसायनों का हर ऊँचे पोषी स्तर पर अधिक-अधिक संचय।",
+     "example": "Pesticides reach humans through grains, fish and vegetables.",
+     "example_hi": "पीड़कनाशी अनाज, मछली और सब्ज़ियों से मनुष्य तक पहुँचते हैं।"
+    },
+    {
+     "front": "Ozone layer",
+     "front_hi": "ओज़ोन परत",
+     "back": "A layer of ozone (O₃) high in the atmosphere that shields the Earth from the Sun's harmful UV rays.",
+     "back_hi": "वायुमंडल में ऊपर ओज़ोन (O₃) की परत जो पृथ्वी को सूर्य की हानिकारक पराबैंगनी (UV) किरणों से बचाती है।",
+     "example": "UV rays can cause skin cancer.",
+     "example_hi": "UV किरणें त्वचा कैंसर कर सकती हैं।"
+    },
+    {
+     "front": "CFCs",
+     "front_hi": "CFC (क्लोरोफ़्लुओरोकार्बन)",
+     "back": "Chemicals used in refrigerators and fire extinguishers that deplete the ozone layer.",
+     "back_hi": "फ़्रिज और अग्निशमन में प्रयुक्त रसायन जो ओज़ोन परत को क्षीण करते हैं।",
+     "example": "In 1987 UNEP got countries to freeze CFC production at 1986 levels.",
+     "example_hi": "1987 में UNEP के प्रयास से CFC उत्पादन 1986 के स्तर पर रोका गया।"
+    },
+    {
+     "front": "Biodegradable and non-biodegradable",
+     "front_hi": "जैव निम्नीकरणीय और अजैव निम्नीकरणीय",
+     "back": "Biodegradable waste is broken down by microbes; non-biodegradable is not and stays for long.",
+     "back_hi": "जैव निम्नीकरणीय कचरा सूक्ष्मजीव तोड़ देते हैं; अजैव निम्नीकरणीय नहीं टूटता और लंबे समय तक रहता है।",
+     "example": "Peels and leaves vs plastic and glass.",
+     "example_hi": "छिलके और पत्तियाँ बनाम प्लास्टिक और काँच।"
+    }
+   ]
+  },
+  {
+   "id": "g11-biology-ch1",
+   "class": 11,
+   "subject": "g11-biology",
+   "chapter": 1,
+   "title": "Biology · Ch 1 The Living World",
+   "title_hi": "जीव विज्ञान · अध्याय 1 जीव जगत",
+   "cards": [
+    {
+     "front": "Biodiversity",
+     "front_hi": "जैविक विविधता",
+     "back": "The number and types of organisms present on earth. About 1.7–1.8 million species are known and described.",
+     "back_hi": "पृथ्वी पर स्थित जीवों की संख्या तथा प्रकार। लगभग 1.7–1.8 मिलियन जातियाँ ज्ञात और वर्णित हैं।",
+     "example": "New species are still being found every year.",
+     "example_hi": "हर वर्ष नई जातियाँ मिलती रहती हैं।"
+    },
+    {
+     "front": "Identification",
+     "front_hi": "पहचान (अभिज्ञान)",
+     "back": "Describing an organism correctly so that we know which organism a name belongs to. It comes before naming.",
+     "back_hi": "जीव का सही वर्णन, जिससे पता चले कि कोई नाम किस जीव का है। यह नामकरण से पहले आती है।",
+     "example": "A new frog is first described in detail, then named.",
+     "example_hi": "नए मेंढक का पहले विस्तार से वर्णन, फिर नामकरण।"
+    },
+    {
+     "front": "Nomenclature",
+     "front_hi": "नाम-पद्धति",
+     "back": "Standardising names so that an organism is known by the same name all over the world.",
+     "back_hi": "नामों को मानक बनाना, ताकि कोई जीव सारे विश्व में एक ही नाम से जाना जाए।",
+     "example": "\"Aam\", \"mamidi\" and \"mango\" all = Mangifera indica.",
+     "example_hi": "\"आम\", \"मामिडी\" और \"मैंगो\" – सब Mangifera indica।"
+    },
+    {
+     "front": "ICBN and ICZN",
+     "front_hi": "ICBN और ICZN",
+     "back": "Codes of naming rules: ICBN (International Code for Botanical Nomenclature) for plants; ICZN (International Code of Zoological Nomenclature) for animals.",
+     "back_hi": "नामकरण के नियमों के कोड: ICBN पौधों के लिए; ICZN जंतुओं के लिए।",
+     "example": "B = Botanical (plants), Z = Zoological (animals).",
+     "example_hi": "B = बोटैनिकल (पौधे), Z = ज़ूलॉजिकल (जंतु)।"
+    },
+    {
+     "front": "Binomial nomenclature",
+     "front_hi": "द्विपदनाम पद्धति",
+     "back": "Two-part scientific name: generic name + specific epithet. Given by Carolus Linnaeus.",
+     "back_hi": "दो घटकों वाला वैज्ञानिक नाम: वंशनाम + जाति संकेत पद। कैरोलस लीनियस ने दिया।",
+     "example": "Mangifera (genus) indica (specific epithet).",
+     "example_hi": "Mangifera (वंशनाम) indica (जाति संकेत पद)।"
+    },
+    {
+     "front": "Writing a scientific name",
+     "front_hi": "वैज्ञानिक नाम लिखना",
+     "back": "Latin, in italics; genus with a capital letter, epithet with a small letter; handwritten = each word underlined separately; author's name short at the end.",
+     "back_hi": "लैटिन, तिरछे अक्षरों में; वंशनाम बड़े अक्षर से, जाति संकेत पद छोटे से; हाथ से लिखने पर हर शब्द अलग रेखांकित; अंत में लेखक का संक्षिप्त नाम।",
+     "example": "Mangifera indica Linn. – first described by Linnaeus.",
+     "example_hi": "Mangifera indica Linn. – पहला वर्णन लीनियस ने किया।"
+    },
+    {
+     "front": "Classification",
+     "front_hi": "वर्गीकरण",
+     "back": "Grouping anything into convenient categories based on easily observable characters.",
+     "back_hi": "सरलता से दिखने वाले गुणों के आधार पर सुविधाजनक वर्गों में रखना।",
+     "example": "\"Mammals\" = animals with body hair and external ears.",
+     "example_hi": "\"स्तनधारी\" = शरीर पर बाल और बाह्य कान वाले जंतु।"
+    },
+    {
+     "front": "Taxon / taxa",
+     "front_hi": "टैक्सॉन / टैक्सा",
+     "back": "A category (group of organisms) at any level of classification; plural taxa.",
+     "back_hi": "वर्गीकरण के किसी भी स्तर पर एक वर्ग; बहुवचन टैक्सा।",
+     "example": "Dogs, mammals and animals are taxa at different levels.",
+     "example_hi": "कुत्ता, स्तनधारी और जंतु अलग-अलग स्तरों के टैक्सा हैं।"
+    },
+    {
+     "front": "Taxonomy",
+     "front_hi": "वर्गिकी",
+     "back": "Classifying organisms into taxa. Basic processes: characterisation, identification, classification, nomenclature.",
+     "back_hi": "जीवों को टैक्सा में वर्गीकृत करना। मूल प्रक्रम: विशेषीकरण, पहचान, वर्गीकरण, नाम-पद्धति।",
+     "example": "Earliest classifications were based on the \"uses\" of organisms.",
+     "example_hi": "प्रारंभिक वर्गीकरण जीवों के \"उपयोग\" पर आधारित थे।"
+    },
+    {
+     "front": "Systematics",
+     "front_hi": "वर्गीकरण पद्धति (सिस्टेमेटिक्स)",
+     "back": "Study of kinds of organisms, their diversity and relationships, including evolutionary relationships. Latin \"systema\" = systematic arrangement.",
+     "back_hi": "जीवों के प्रकार, उनकी विविधता और आपसी (विकासीय) संबंधों का अध्ययन। लैटिन \"सिस्टेमा\" = नियमित व्यवस्था।",
+     "example": "Linnaeus' book: Systema Naturae.",
+     "example_hi": "लीनियस की पुस्तक: Systema Naturae।"
+    },
+    {
+     "front": "Taxonomic hierarchy",
+     "front_hi": "वर्गिकी पदानुक्रम",
+     "back": "Species → Genus → Family → Order → Class → Phylum (Division in plants) → Kingdom.",
+     "back_hi": "जाति → वंश → कुल → गण → वर्ग → संघ (पौधों में भाग) → जगत।",
+     "example": "Going up, common characters decrease.",
+     "example_hi": "ऊपर जाने पर समान लक्षण घटते हैं।"
+    },
+    {
+     "front": "Species and genus",
+     "front_hi": "जाति और वंश",
+     "back": "Species: individuals with fundamental similarities (lowest category). Genus: a group of closely related species.",
+     "back_hi": "जाति: मौलिक समानता वाले जीव (सबसे निचला संवर्ग)। वंश: निकट संबंधित जातियों का समूह।",
+     "example": "Lion, tiger, leopard = species of genus Panthera.",
+     "example_hi": "शेर, बाघ, तेंदुआ = Panthera वंश की जातियाँ।"
+    },
+    {
+     "front": "Family and order",
+     "front_hi": "कुल और गण",
+     "back": "Family: related genera (plants: vegetative + reproductive features). Order: families with a few similar characters.",
+     "back_hi": "कुल: संबंधित वंश (पौधे: कायिक + जनन लक्षण)। गण: कुछ समान लक्षणों वाले कुल।",
+     "example": "Felidae (cats) + Canidae (dogs) → order Carnivora.",
+     "example_hi": "फेलिडी (बिल्ली) + कैनीडी (कुत्ता) → गण कारनीवोरा।"
+    },
+    {
+     "front": "Class, phylum and kingdom",
+     "front_hi": "वर्ग, संघ और जगत",
+     "back": "Class: related orders. Phylum (plants: Division): related classes. Kingdom: highest – Animalia, Plantae.",
+     "back_hi": "वर्ग: संबंधित गण। संघ (पौधों में भाग): संबंधित वर्ग। जगत: उच्चतम – एनिमेलिया, प्लांटी।",
+     "example": "Chordata: notochord + dorsal hollow neural system.",
+     "example_hi": "कॉर्डेटा: पृष्ठरज्जु + पृष्ठीय खोखला तंत्रिका तंत्र।"
+    }
+   ]
+  },
+  {
+   "id": "g11-chemistry-ch1",
+   "class": 11,
+   "subject": "g11-chemistry",
+   "chapter": 1,
+   "title": "Chemistry · Unit 1 Some Basic Concepts of Chemistry",
+   "title_hi": "रसायन विज्ञान · इकाई 1 रसायन विज्ञान की कुछ मूल अवधारणाएँ",
+   "cards": [
+    {
+     "front": "Matter",
+     "front_hi": "द्रव्य",
+     "back": "Anything that has mass and occupies space; exists as solid, liquid or gas.",
+     "back_hi": "जिसमें द्रव्यमान हो और जो स्थान घेरे; ठोस, द्रव या गैस अवस्था में।",
+     "example": "Book, water, air.",
+     "example_hi": "पुस्तक, जल, वायु।"
+    },
+    {
+     "front": "Mixture vs compound",
+     "front_hi": "मिश्रण बनाम यौगिक",
+     "back": "Mixture: any ratio, separated physically. Compound: fixed ratio, separated only chemically.",
+     "back_hi": "मिश्रण: कोई भी अनुपात, भौतिक पृथक्करण। यौगिक: निश्चित अनुपात, केवल रासायनिक पृथक्करण।",
+     "example": "Air is a mixture; water is a compound.",
+     "example_hi": "वायु मिश्रण है; जल यौगिक है।"
+    },
+    {
+     "front": "SI base units",
+     "front_hi": "SI मूल मात्रक",
+     "back": "Seven: metre, kilogram, second, ampere, kelvin, mole, candela.",
+     "back_hi": "सात: मीटर, किलोग्राम, सेकंड, ऐम्पियर, केल्विन, मोल, कैंडेला।",
+     "example": "The litre is not an SI unit.",
+     "example_hi": "लिटर SI मात्रक नहीं है।"
+    },
+    {
+     "front": "Mass vs weight",
+     "front_hi": "द्रव्यमान बनाम भार",
+     "back": "Mass = amount of matter (constant). Weight = force of gravity (varies with place).",
+     "back_hi": "द्रव्यमान = द्रव्य की मात्रा (स्थिर)। भार = गुरुत्व बल (स्थान से बदलता है)।",
+     "example": "Measured with an analytical balance.",
+     "example_hi": "विश्लेषिक तुला से मापा जाता है।"
+    },
+    {
+     "front": "Temperature scales",
+     "front_hi": "ताप पैमाने",
+     "back": "K = °C + 273.15; °F = (9/5)°C + 32. No negative values on the Kelvin scale.",
+     "back_hi": "K = °C + 273.15; °F = (9/5)°C + 32। केल्विन पैमाने पर ऋणात्मक मान नहीं।",
+     "example": "25 °C = 77 °F = 298.15 K.",
+     "example_hi": "25 °C = 77 °F = 298.15 K।"
+    },
+    {
+     "front": "Significant figures",
+     "front_hi": "सार्थक अंक",
+     "back": "Digits known with certainty plus one estimated digit.",
+     "back_hi": "निश्चित रूप से ज्ञात अंक तथा एक अनुमानित अंक।",
+     "example": "0.00340 has 3; 100.0 has 4.",
+     "example_hi": "0.00340 में 3; 100.0 में 4।"
+    },
+    {
+     "front": "Precision and accuracy",
+     "front_hi": "परिशुद्धता और यथार्थता",
+     "back": "Precision: readings close to each other. Accuracy: close to the true value.",
+     "back_hi": "परिशुद्धता: पाठ्यांक आपस में पास। यथार्थता: वास्तविक मान के पास।",
+     "example": "1.95 g and 1.93 g for 2.00 g: precise, not accurate.",
+     "example_hi": "2.00 g के लिए 1.95 g, 1.93 g: परिशुद्ध, यथार्थ नहीं।"
+    },
+    {
+     "front": "Law of multiple proportions",
+     "front_hi": "गुणित अनुपात का नियम",
+     "back": "Masses of one element combining with a fixed mass of another are in small whole-number ratios (Dalton, 1803).",
+     "back_hi": "एक तत्व के स्थिर द्रव्यमान से जुड़ने वाले दूसरे तत्व के द्रव्यमान छोटी पूर्ण संख्याओं के अनुपात में (डाल्टन, 1803)।",
+     "example": "H₂O and H₂O₂: oxygen 16 : 32 = 1 : 2.",
+     "example_hi": "H₂O और H₂O₂: ऑक्सीजन 16 : 32 = 1 : 2।"
+    },
+    {
+     "front": "Avogadro's law",
+     "front_hi": "आवोगाद्रो नियम",
+     "back": "Equal volumes of all gases at the same temperature and pressure contain equal numbers of molecules (1811).",
+     "back_hi": "समान ताप और दाब पर सभी गैसों के समान आयतनों में अणु समान संख्या में (1811)।",
+     "example": "Explains 2 vol H₂ + 1 vol O₂ → 2 vol H₂O.",
+     "example_hi": "2 आयतन H₂ + 1 आयतन O₂ → 2 आयतन H₂O को समझाता है।"
+    },
+    {
+     "front": "Atomic mass unit (u)",
+     "front_hi": "परमाणु द्रव्यमान इकाई (u)",
+     "back": "1/12 of the mass of one carbon-12 atom = 1.66056 × 10⁻²⁴ g.",
+     "back_hi": "एक कार्बन-12 परमाणु के द्रव्यमान का 1/12 = 1.66056 × 10⁻²⁴ g।",
+     "example": "Average atomic mass of C = 12.011 u.",
+     "example_hi": "C का औसत परमाणु द्रव्यमान = 12.011 u।"
+    },
+    {
+     "front": "Mole",
+     "front_hi": "मोल",
+     "back": "Exactly 6.02214076 × 10²³ entities (Avogadro number). Molar mass in g = molecular mass in u.",
+     "back_hi": "ठीक 6.02214076 × 10²³ कण (आवोगाद्रो संख्या)। g में मोलर द्रव्यमान = u में आण्विक द्रव्यमान।",
+     "example": "18 g water = 1 mol = 6.022 × 10²³ molecules.",
+     "example_hi": "18 g जल = 1 मोल = 6.022 × 10²³ अणु।"
+    },
+    {
+     "front": "Empirical vs molecular formula",
+     "front_hi": "मूलानुपाती बनाम आण्विक सूत्र",
+     "back": "Empirical = simplest whole-number ratio; molecular = empirical × n, n = molar mass ÷ empirical mass.",
+     "back_hi": "मूलानुपाती = सरलतम पूर्ण संख्या अनुपात; आण्विक = मूलानुपाती × n, n = मोलर द्रव्यमान ÷ मूलानुपाती द्रव्यमान।",
+     "example": "CH₂Cl → C₂H₄Cl₂ (n = 2).",
+     "example_hi": "CH₂Cl → C₂H₄Cl₂ (n = 2)।"
+    },
+    {
+     "front": "Limiting reagent",
+     "front_hi": "सीमांत अभिकर्मक",
+     "back": "The reactant consumed first; it limits the amount of product.",
+     "back_hi": "जो अभिकारक पहले समाप्त होता है; यह उत्पाद की मात्रा सीमित करता है।",
+     "example": "50 kg N₂ + 10 kg H₂ → H₂ limiting, 56.1 kg NH₃.",
+     "example_hi": "50 kg N₂ + 10 kg H₂ → H₂ सीमांत, 56.1 kg NH₃।"
+    },
+    {
+     "front": "Molarity vs molality",
+     "front_hi": "मोलरता बनाम मोललता",
+     "back": "Molarity = mol per litre of solution (changes with temperature). Molality = mol per kg of solvent (does not).",
+     "back_hi": "मोलरता = प्रति लिटर विलयन मोल (ताप से बदलती है)। मोललता = प्रति kg विलायक मोल (नहीं बदलती)।",
+     "example": "4 g NaOH in 250 mL = 0.4 M; dilution: M₁V₁ = M₂V₂.",
+     "example_hi": "250 mL में 4 g NaOH = 0.4 M; तनुकरण: M₁V₁ = M₂V₂।"
+    }
+   ]
+  },
+  {
+   "id": "g11-mathematics-ch1",
+   "class": 11,
+   "subject": "g11-mathematics",
+   "chapter": 1,
+   "title": "Mathematics · Chapter 1 Sets",
+   "title_hi": "गणित · अध्याय 1 समुच्चय",
+   "cards": [
+    {
+     "front": "Set",
+     "front_hi": "समुच्चय",
+     "back": "A well-defined collection of objects: for any object we can say for sure whether it belongs or not.",
+     "back_hi": "वस्तुओं का सुपरिभाषित संग्रह: किसी भी वस्तु के बारे में निश्चित रूप से कहा जा सके कि वह इसमें है या नहीं।",
+     "example": "Vowels {a, e, i, o, u} – a set; \"best singers\" – not a set.",
+     "example_hi": "स्वर {a, e, i, o, u} – समुच्चय; \"सर्वश्रेष्ठ गायक\" – समुच्चय नहीं।"
+    },
+    {
+     "front": "∈ and ∉",
+     "front_hi": "∈ और ∉",
+     "back": "a ∈ A: \"a belongs to A\" (a is an element of A); b ∉ A: \"b does not belong to A\".",
+     "back_hi": "a ∈ A: \"a, A का सदस्य है\"; b ∉ A: \"b, A का सदस्य नहीं है\"।",
+     "example": "P = prime factors of 30: 3 ∈ P, 15 ∉ P.",
+     "example_hi": "P = 30 के अभाज्य गुणनखंड: 3 ∈ P, 15 ∉ P।"
+    },
+    {
+     "front": "Roster form",
+     "front_hi": "रोस्टर रूप",
+     "back": "All elements listed inside braces, separated by commas; order does not matter and no element is repeated.",
+     "back_hi": "सभी अवयव धनु कोष्ठक में अल्पविराम से अलग करके; क्रम का महत्त्व नहीं, कोई अवयव दोहराया नहीं जाता।",
+     "example": "Letters of SCHOOL = {S, C, H, O, L}.",
+     "example_hi": "SCHOOL के अक्षर = {S, C, H, O, L}।"
+    },
+    {
+     "front": "Set-builder form",
+     "front_hi": "समुच्चय निर्माण रूप",
+     "back": "The set is described by the common property of its elements: {x : property of x}. \":\" means \"such that\".",
+     "back_hi": "अवयवों के सर्वनिष्ठ गुणधर्म से वर्णन: {x : x का गुणधर्म}। \":\" का अर्थ \"ऐसे कि\"।",
+     "example": "{x : x is a natural number and 3 < x < 10} = {4, 5, …, 9}.",
+     "example_hi": "{x : x एक प्राकृत संख्या है और 3 < x < 10} = {4, 5, …, 9}।"
+    },
+    {
+     "front": "Empty set φ",
+     "front_hi": "रिक्त समुच्चय φ",
+     "back": "A set with no element; also called null or void set; written φ or { }. Note φ ≠ {φ} and φ ≠ {0}.",
+     "back_hi": "जिस समुच्चय में कोई अवयव नहीं; शून्य समुच्चय भी कहते हैं; φ या { }। ध्यान दें φ ≠ {φ}, φ ≠ {0}।",
+     "example": "{x : x is a natural number and 1 < x < 2} = φ.",
+     "example_hi": "{x : x एक प्राकृत संख्या है और 1 < x < 2} = φ।"
+    },
+    {
+     "front": "Finite and infinite set",
+     "front_hi": "परिमित और अपरिमित समुच्चय",
+     "back": "Finite: empty or a definite number of elements, n(S). Infinite: not finite.",
+     "back_hi": "परिमित: रिक्त या अवयवों की निश्चित संख्या, n(S)। अपरिमित: जो परिमित न हो।",
+     "example": "Days of the week – finite; N = {1, 2, 3, …} – infinite.",
+     "example_hi": "सप्ताह के दिन – परिमित; N = {1, 2, 3, …} – अपरिमित।"
+    },
+    {
+     "front": "Equal sets",
+     "front_hi": "समान समुच्चय",
+     "back": "A = B when both have exactly the same elements.",
+     "back_hi": "A = B जब दोनों में तथ्यतः वही अवयव हों।",
+     "example": "Letters of ALLOY = letters of LOYAL = {A, L, O, Y}.",
+     "example_hi": "ALLOY के अक्षर = LOYAL के अक्षर = {A, L, O, Y}।"
+    },
+    {
+     "front": "Subset ⊂",
+     "front_hi": "उपसमुच्चय ⊂",
+     "back": "A ⊂ B if every element of A is in B. φ ⊂ every set; A ⊂ A; a set with n elements has 2ⁿ subsets.",
+     "back_hi": "A ⊂ B यदि A का हर अवयव B में है। φ हर समुच्चय का उपसमुच्चय; A ⊂ A; n अवयवों वाले समुच्चय के 2ⁿ उपसमुच्चय।",
+     "example": "{1, 2, 3} has 2³ = 8 subsets.",
+     "example_hi": "{1, 2, 3} के 2³ = 8 उपसमुच्चय।"
+    },
+    {
+     "front": "Proper subset and superset",
+     "front_hi": "उचित उपसमुच्चय और अधिसमुच्चय",
+     "back": "If A ⊂ B and A ≠ B, A is a proper subset of B and B is a superset of A.",
+     "back_hi": "यदि A ⊂ B और A ≠ B, तो A, B का उचित उपसमुच्चय और B, A का अधिसमुच्चय है।",
+     "example": "{1, 2, 3} is a proper subset of {1, 2, 3, 4}.",
+     "example_hi": "{1, 2, 3}, {1, 2, 3, 4} का उचित उपसमुच्चय है।"
+    },
+    {
+     "front": "Intervals",
+     "front_hi": "अंतराल",
+     "back": "(a, b) open: a < x < b; [a, b] closed: a ≤ x ≤ b; [a, b) and (a, b] half-open. Length = b – a.",
+     "back_hi": "(a, b) विवृत: a < x < b; [a, b] संवृत: a ≤ x ≤ b; [a, b) और (a, b] अर्ध-खुले। लंबाई = b – a।",
+     "example": "{x : –4 < x ≤ 6} = (–4, 6].",
+     "example_hi": "{x : –4 < x ≤ 6} = (–4, 6]।"
+    },
+    {
+     "front": "Universal set U",
+     "front_hi": "सार्वत्रिक समुच्चय U",
+     "back": "The basic set of a context; all sets under discussion are its subsets. Drawn as a rectangle in a Venn diagram.",
+     "back_hi": "किसी संदर्भ का आधारभूत समुच्चय; चर्चा के सभी समुच्चय इसके उपसमुच्चय। वेन आरेख में आयत।",
+     "example": "For triangles of different kinds, U = all triangles in the plane.",
+     "example_hi": "भिन्न प्रकार के त्रिभुजों के लिए U = समतल के सभी त्रिभुज।"
+    },
+    {
+     "front": "Union and intersection",
+     "front_hi": "सम्मिलन और सर्वनिष्ठ",
+     "back": "A ∪ B = elements in A or B (or both); A ∩ B = elements in both. A ∩ B = φ ⇒ disjoint sets.",
+     "back_hi": "A ∪ B = A में या B में (या दोनों में); A ∩ B = दोनों में उभयनिष्ठ। A ∩ B = φ ⇒ असंयुक्त समुच्चय।",
+     "example": "{2, 4, 6, 8} ∪ {6, 8, 10} = {2, 4, 6, 8, 10}; ∩ = {6, 8}.",
+     "example_hi": "{2, 4, 6, 8} ∪ {6, 8, 10} = {2, 4, 6, 8, 10}; ∩ = {6, 8}।"
+    },
+    {
+     "front": "Difference A – B",
+     "front_hi": "अंतर A – B",
+     "back": "Elements of A that are not in B: {x : x ∈ A and x ∉ B}. In general A – B ≠ B – A.",
+     "back_hi": "A के वे अवयव जो B में नहीं: {x : x ∈ A और x ∉ B}। सामान्यतः A – B ≠ B – A।",
+     "example": "{1, 2, 3, 4, 5, 6} – {2, 4, 6, 8} = {1, 3, 5}.",
+     "example_hi": "{1, 2, 3, 4, 5, 6} – {2, 4, 6, 8} = {1, 3, 5}।"
+    },
+    {
+     "front": "Complement and De Morgan",
+     "front_hi": "पूरक और डी मॉर्गन",
+     "back": "A′ = U – A. De Morgan: (A ∪ B)′ = A′ ∩ B′ and (A ∩ B)′ = A′ ∪ B′. Also (A′)′ = A, A ∪ A′ = U, A ∩ A′ = φ.",
+     "back_hi": "A′ = U – A। डी मॉर्गन: (A ∪ B)′ = A′ ∩ B′ और (A ∩ B)′ = A′ ∪ B′। साथ ही (A′)′ = A, A ∪ A′ = U, A ∩ A′ = φ।",
+     "example": "U = {1, …, 10}, A = odd numbers ⇒ A′ = {2, 4, 6, 8, 10}.",
+     "example_hi": "U = {1, …, 10}, A = विषम संख्याएँ ⇒ A′ = {2, 4, 6, 8, 10}।"
+    }
+   ]
+  },
+  {
+   "id": "g11-physics-ch1",
+   "class": 11,
+   "subject": "g11-physics",
+   "chapter": 1,
+   "title": "Physics · Chapter 1 Units and Measurement",
+   "title_hi": "भौतिकी · अध्याय 1 मात्रक एवं मापन",
+   "cards": [
+    {
+     "front": "Measurement",
+     "front_hi": "मापन",
+     "back": "Comparing a physical quantity with an internationally accepted reference standard called a unit; result = number × unit.",
+     "back_hi": "किसी भौतिक राशि की तुलना एक अंतर्राष्ट्रीय मान्य संदर्भ-मानक (मात्रक) से करना; परिणाम = संख्या × मात्रक।",
+     "example": "Room length = 5.2 m.",
+     "example_hi": "कमरे की लंबाई = 5.2 m।"
+    },
+    {
+     "front": "Base and derived units",
+     "front_hi": "मूल और व्युत्पन्न मात्रक",
+     "back": "Base units belong to the 7 chosen base quantities; all other units (derived units) are combinations of them.",
+     "back_hi": "मूल मात्रक 7 चुनी हुई मूल राशियों के हैं; बाकी सभी मात्रक (व्युत्पन्न) इन्हीं के संयोजन हैं।",
+     "example": "newton = kg m s⁻²",
+     "example_hi": "न्यूटन = kg m s⁻²"
+    },
+    {
+     "front": "SI base units",
+     "front_hi": "SI मूल मात्रक",
+     "back": "metre (m), kilogram (kg), second (s), ampere (A), kelvin (K), mole (mol), candela (cd); revised in November 2018.",
+     "back_hi": "मीटर (m), किलोग्राम (kg), सेकंड (s), ऐम्पियर (A), केल्विन (K), मोल (mol), कैंडेला (cd); नवंबर 2018 में संशोधित।",
+     "example": "The kilogram is now fixed by the Planck constant.",
+     "example_hi": "किलोग्राम अब प्लांक स्थिरांक से परिभाषित है।"
+    },
+    {
+     "front": "Radian and steradian",
+     "front_hi": "रेडियन और स्टेरेडियन",
+     "back": "Units of plane angle (dθ = ds/r) and solid angle (dΩ = dA/r²); both are dimensionless.",
+     "back_hi": "समतलीय कोण (dθ = ds/r) और घन कोण (dΩ = dA/r²) के मात्रक; दोनों विमाहीन।",
+     "example": "A full sphere = 4π sr.",
+     "example_hi": "पूरा गोला = 4π sr।"
+    },
+    {
+     "front": "Significant figures",
+     "front_hi": "सार्थक अंक",
+     "back": "All reliably known digits plus the first uncertain digit of a measurement.",
+     "back_hi": "किसी मापन के सभी विश्वसनीय अंक + पहला अनिश्चित अंक।",
+     "example": "1.62 s → 3 significant figures.",
+     "example_hi": "1.62 s → 3 सार्थक अंक।"
+    },
+    {
+     "front": "Zeros as significant figures",
+     "front_hi": "शून्य कब सार्थक",
+     "back": "Zeros between digits: yes. Leading zeros: no. Trailing zeros: yes only with a decimal point.",
+     "back_hi": "अंकों के बीच के शून्य: हाँ। आरंभ के शून्य: नहीं। अंत के शून्य: केवल दशमलव होने पर।",
+     "example": "0.06900 → 4; 123000 → 3.",
+     "example_hi": "0.06900 → 4; 123000 → 3।"
+    },
+    {
+     "front": "Scientific notation",
+     "front_hi": "वैज्ञानिक संकेत",
+     "back": "Writing a number as a × 10ᵇ with 1 ≤ a < 10; all digits of a are significant, the power is not counted.",
+     "back_hi": "संख्या को a × 10ᵇ (1 ≤ a < 10) लिखना; a के सभी अंक सार्थक, घात नहीं गिनी जाती।",
+     "example": "4.700 m = 4.700 × 10³ mm",
+     "example_hi": "4.700 m = 4.700 × 10³ mm"
+    },
+    {
+     "front": "Order of magnitude",
+     "front_hi": "परिमाण की कोटि",
+     "back": "The power of 10 after rounding a (in a × 10ᵇ) to 1 if a ≤ 5, or to 10 if 5 < a ≤ 10.",
+     "back_hi": "a × 10ᵇ में a ≤ 5 हो तो 1, 5 < a ≤ 10 हो तो 10 तक पूर्णांकित करने के बाद 10 की घात।",
+     "example": "Earth 1.28 × 10⁷ m → 10⁷ m.",
+     "example_hi": "पृथ्वी 1.28 × 10⁷ m → 10⁷ m।"
+    },
+    {
+     "front": "Rules for calculations",
+     "front_hi": "परिकलन के नियम",
+     "back": "× and ÷: keep the fewest significant figures. + and −: keep the fewest decimal places.",
+     "back_hi": "× और ÷: सबसे कम सार्थक अंक। + और −: सबसे कम दशमलव स्थान।",
+     "example": "436.32 + 227.2 + 0.301 = 663.8 g",
+     "example_hi": "436.32 + 227.2 + 0.301 = 663.8 g"
+    },
+    {
+     "front": "Rounding off a 5",
+     "front_hi": "5 का पूर्णांकन",
+     "back": "If the digit dropped is 5: leave an even preceding digit unchanged; raise an odd one by 1.",
+     "back_hi": "हटाया जाने वाला अंक 5 हो: पिछला अंक सम हो तो न बदलें; विषम हो तो 1 जोड़ें।",
+     "example": "2.745 → 2.74; 2.735 → 2.74",
+     "example_hi": "2.745 → 2.74; 2.735 → 2.74"
+    },
+    {
+     "front": "Dimensions",
+     "front_hi": "विमाएँ",
+     "back": "The powers to which the base quantities [M], [L], [T]… are raised to represent a physical quantity.",
+     "back_hi": "वे घातें जिन पर मूल राशियों [M], [L], [T]… को चढ़ाकर कोई भौतिक राशि व्यक्त होती है।",
+     "example": "Force: [M L T⁻²]",
+     "example_hi": "बल: [M L T⁻²]"
+    },
+    {
+     "front": "Dimensional formula",
+     "front_hi": "विमीय सूत्र",
+     "back": "The expression showing which base quantities, with which powers, make up a quantity.",
+     "back_hi": "वह व्यंजक जो बताता है कि किसी राशि में कौन-सी मूल राशियाँ किन घातों के साथ हैं।",
+     "example": "Pressure: [M L⁻¹ T⁻²]",
+     "example_hi": "दाब: [M L⁻¹ T⁻²]"
+    },
+    {
+     "front": "Principle of homogeneity",
+     "front_hi": "समांगता का सिद्धांत",
+     "back": "Every term of a correct physical equation has the same dimensions; only like quantities can be added or compared.",
+     "back_hi": "सही भौतिक समीकरण के हर पद की विमाएँ समान होती हैं; केवल समान राशियाँ जोड़ी या तुलना की जा सकती हैं।",
+     "example": "x = x₀ + v₀t + ½at² – every term is [L].",
+     "example_hi": "x = x₀ + v₀t + ½at² – हर पद [L]।"
+    },
+    {
+     "front": "Uses and limits of dimensional analysis",
+     "front_hi": "विमीय विश्लेषण: उपयोग और सीमाएँ",
+     "back": "Uses: check equations, convert units, deduce relations. Limits: cannot find constants like 2π or tell work from torque.",
+     "back_hi": "उपयोग: समीकरण जाँचना, मात्रक बदलना, संबंध निकालना। सीमाएँ: 2π जैसे स्थिरांक नहीं निकाल सकता, कार्य और बल-आघूर्ण में अंतर नहीं कर सकता।",
+     "example": "T = k√(l/g); 1 J = 10⁷ erg.",
+     "example_hi": "T = k√(l/g); 1 J = 10⁷ अर्ग।"
     }
    ]
   }
