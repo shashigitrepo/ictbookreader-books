@@ -1,5 +1,5 @@
 {
- "version": 9,
+ "version": 10,
  "decks": [
   {
    "id": "g9-science-ch1",
@@ -852,6 +852,1602 @@
      "back_hi": "शब्द का मूल्य देता है: TF × log10(N ÷ DF); हर दस्तावेज़ में आने वाले शब्द का मूल्य 0।",
      "example": "log(3 ÷ 2) = 0.176 and log 3 = 0.477.",
      "example_hi": "log(3 ÷ 2) = 0.176 और log 3 = 0.477।"
+    }
+   ]
+  },
+  {
+   "id": "g10-mathematics-ch1",
+   "class": 10,
+   "subject": "g10-mathematics",
+   "chapter": 1,
+   "title": "Mathematics · Ch 1 Real Numbers",
+   "title_hi": "गणित · अध्याय 1 वास्तविक संख्याएँ",
+   "cards": [
+    {
+     "front": "Prime factorisation",
+     "front_hi": "अभाज्य गुणनखंडन",
+     "back": "Writing a composite number as a product of prime numbers.",
+     "back_hi": "किसी भाज्य संख्या को अभाज्य संख्याओं के गुणनफल के रूप में लिखना।",
+     "example": "140 = 2² × 5 × 7",
+     "example_hi": "140 = 2² × 5 × 7"
+    },
+    {
+     "front": "Fundamental Theorem of Arithmetic",
+     "front_hi": "अंकगणित की आधारभूत प्रमेय",
+     "back": "Every composite number can be written as a product of primes, and this factorisation is unique apart from the order.",
+     "back_hi": "प्रत्येक भाज्य संख्या को अभाज्य संख्याओं के गुणनफल के रूप में लिखा जा सकता है और यह गुणनखंडन (क्रम छोड़कर) अद्वितीय है।",
+     "example": "30 = 2 × 3 × 5 – no other set of primes gives 30.",
+     "example_hi": "30 = 2 × 3 × 5 – अभाज्यों का कोई और समूह 30 नहीं देता।"
+    },
+    {
+     "front": "HCF by prime factors",
+     "front_hi": "अभाज्य गुणनखंडों से HCF",
+     "back": "HCF = product of the smallest power of each common prime factor.",
+     "back_hi": "HCF = प्रत्येक उभयनिष्ठ अभाज्य गुणनखंड की सबसे छोटी घात का गुणनफल।",
+     "example": "HCF(12, 18): 12 = 2²×3, 18 = 2×3² → 2 × 3 = 6.",
+     "example_hi": "HCF(12, 18): 12 = 2²×3, 18 = 2×3² → 2 × 3 = 6।"
+    },
+    {
+     "front": "LCM by prime factors",
+     "front_hi": "अभाज्य गुणनखंडों से LCM",
+     "back": "LCM = product of the greatest power of each prime factor involved.",
+     "back_hi": "LCM = संबंधित प्रत्येक अभाज्य गुणनखंड की सबसे बड़ी घात का गुणनफल।",
+     "example": "LCM(12, 18) = 2² × 3² = 36.",
+     "example_hi": "LCM(12, 18) = 2² × 3² = 36।"
+    },
+    {
+     "front": "HCF × LCM",
+     "front_hi": "HCF × LCM",
+     "back": "For any two positive integers a and b: HCF(a, b) × LCM(a, b) = a × b. (Not true for three numbers.)",
+     "back_hi": "किन्हीं दो धनात्मक पूर्णांकों a, b के लिए: HCF(a, b) × LCM(a, b) = a × b। (तीन संख्याओं के लिए नहीं।)",
+     "example": "6 × 36 = 216 = 12 × 18.",
+     "example_hi": "6 × 36 = 216 = 12 × 18।"
+    },
+    {
+     "front": "Irrational number",
+     "front_hi": "अपरिमेय संख्या",
+     "back": "A number that cannot be written as p/q with p, q integers and q ≠ 0.",
+     "back_hi": "वह संख्या जिसे p/q (p, q पूर्णांक, q ≠ 0) के रूप में नहीं लिखा जा सकता।",
+     "example": "√2, √3, √5, π",
+     "example_hi": "√2, √3, √5, π"
+    },
+    {
+     "front": "Rational number",
+     "front_hi": "परिमेय संख्या",
+     "back": "A number that can be written as p/q, where p and q are integers and q ≠ 0.",
+     "back_hi": "वह संख्या जिसे p/q के रूप में लिखा जा सके, जहाँ p और q पूर्णांक हैं और q ≠ 0।",
+     "example": "3/4, –5, 0.25",
+     "example_hi": "3/4, –5, 0.25"
+    },
+    {
+     "front": "Prime dividing a square",
+     "front_hi": "वर्ग को विभाजित करने वाली अभाज्य संख्या",
+     "back": "If a prime p divides a², then p also divides a (a is a positive integer).",
+     "back_hi": "यदि अभाज्य संख्या p, a² को विभाजित करती है, तो p, a को भी विभाजित करती है (a धनात्मक पूर्णांक)।",
+     "example": "3 divides 36 = 6², so 3 divides 6.",
+     "example_hi": "3, 36 = 6² को विभाजित करता है, अतः 3, 6 को भी।"
+    },
+    {
+     "front": "Proof by contradiction",
+     "front_hi": "विरोधाभास द्वारा उपपत्ति",
+     "back": "Assume the opposite of what is to be proved and show that it leads to something false.",
+     "back_hi": "जो सिद्ध करना है उसका उलटा मानकर दिखाना कि इससे असत्य निष्कर्ष निकलता है।",
+     "example": "Assume √2 = a/b in lowest terms → both a and b even → contradiction.",
+     "example_hi": "√2 = a/b (सरलतम रूप) मानें → a और b दोनों सम → विरोधाभास।"
+    },
+    {
+     "front": "Rational + irrational",
+     "front_hi": "परिमेय + अपरिमेय",
+     "back": "The sum or difference of a rational and an irrational number is irrational.",
+     "back_hi": "परिमेय और अपरिमेय संख्या का योग या अंतर अपरिमेय होता है।",
+     "example": "5 – √3 is irrational.",
+     "example_hi": "5 – √3 अपरिमेय है।"
+    },
+    {
+     "front": "Rational × irrational",
+     "front_hi": "परिमेय × अपरिमेय",
+     "back": "The product or quotient of a non-zero rational and an irrational number is irrational.",
+     "back_hi": "शून्येतर परिमेय और अपरिमेय संख्या का गुणनफल या भागफल अपरिमेय होता है।",
+     "example": "3√2 is irrational.",
+     "example_hi": "3√2 अपरिमेय है।"
+    },
+    {
+     "front": "Coprime numbers",
+     "front_hi": "सहअभाज्य संख्याएँ",
+     "back": "Two numbers whose only common factor is 1 (HCF = 1).",
+     "back_hi": "वे दो संख्याएँ जिनका एकमात्र उभयनिष्ठ गुणनखंड 1 हो (HCF = 1)।",
+     "example": "8 and 15 are coprime.",
+     "example_hi": "8 और 15 सहअभाज्य हैं।"
+    },
+    {
+     "front": "Ending digit 0 test",
+     "front_hi": "अंतिम अंक 0 की जाँच",
+     "back": "A number ends in 0 only if its prime factors include both 2 and 5.",
+     "back_hi": "कोई संख्या 0 पर तभी समाप्त होती है जब उसके अभाज्य गुणनखंडों में 2 और 5 दोनों हों।",
+     "example": "6ⁿ = (2×3)ⁿ has no factor 5, so it never ends in 0.",
+     "example_hi": "6ⁿ = (2×3)ⁿ में 5 नहीं, अतः यह कभी 0 पर समाप्त नहीं होता।"
+    }
+   ]
+  },
+  {
+   "id": "g10-mathematics-ch2",
+   "class": 10,
+   "subject": "g10-mathematics",
+   "chapter": 2,
+   "title": "Mathematics · Ch 2 Polynomials",
+   "title_hi": "गणित · अध्याय 2 बहुपद",
+   "cards": [
+    {
+     "front": "Degree of a polynomial",
+     "front_hi": "बहुपद की घात",
+     "back": "The highest power of the variable in a polynomial.",
+     "back_hi": "बहुपद में चर की सबसे बड़ी घात।",
+     "example": "4x³ – 2x + 1 has degree 3.",
+     "example_hi": "4x³ – 2x + 1 की घात 3 है।"
+    },
+    {
+     "front": "Linear polynomial",
+     "front_hi": "रैखिक बहुपद",
+     "back": "A polynomial of degree 1: ax + b, a ≠ 0.",
+     "back_hi": "घात 1 का बहुपद: ax + b, a ≠ 0।",
+     "example": "2x + 3",
+     "example_hi": "2x + 3"
+    },
+    {
+     "front": "Quadratic polynomial",
+     "front_hi": "द्विघात बहुपद",
+     "back": "A polynomial of degree 2: ax² + bx + c, a ≠ 0.",
+     "back_hi": "घात 2 का बहुपद: ax² + bx + c, a ≠ 0।",
+     "example": "x² – 5x + 6",
+     "example_hi": "x² – 5x + 6"
+    },
+    {
+     "front": "Cubic polynomial",
+     "front_hi": "त्रिघात बहुपद",
+     "back": "A polynomial of degree 3: ax³ + bx² + cx + d, a ≠ 0.",
+     "back_hi": "घात 3 का बहुपद: ax³ + bx² + cx + d, a ≠ 0।",
+     "example": "2x³ – 5x² – 14x + 8",
+     "example_hi": "2x³ – 5x² – 14x + 8"
+    },
+    {
+     "front": "Zero of a polynomial",
+     "front_hi": "बहुपद का शून्यक",
+     "back": "A number k for which p(k) = 0.",
+     "back_hi": "वह संख्या k जिसके लिए p(k) = 0।",
+     "example": "x = 2 is a zero of x² – 4.",
+     "example_hi": "x = 2, x² – 4 का शून्यक है।"
+    },
+    {
+     "front": "Zero on the graph",
+     "front_hi": "ग्राफ़ पर शून्यक",
+     "back": "The zeroes of p(x) are the x-coordinates of the points where the graph y = p(x) meets the x-axis.",
+     "back_hi": "p(x) के शून्यक वे x-निर्देशांक हैं जहाँ y = p(x) का ग्राफ़ x-अक्ष को मिलता है।",
+     "example": "y = x² – 4 cuts the x-axis at –2 and 2.",
+     "example_hi": "y = x² – 4 का ग्राफ़ x-अक्ष को –2 और 2 पर काटता है।"
+    },
+    {
+     "front": "Parabola",
+     "front_hi": "परवलय",
+     "back": "The shape of the graph of a quadratic polynomial; opens upward if a > 0, downward if a < 0.",
+     "back_hi": "द्विघात बहुपद के ग्राफ़ का आकार; a > 0 हो तो ऊपर की ओर खुला, a < 0 हो तो नीचे की ओर।",
+     "example": "A thrown ball follows a parabola-like path.",
+     "example_hi": "फेंकी गई गेंद परवलय जैसा पथ बनाती है।"
+    },
+    {
+     "front": "Number of zeroes",
+     "front_hi": "शून्यकों की संख्या",
+     "back": "A polynomial of degree n has at most n zeroes.",
+     "back_hi": "घात n के बहुपद के अधिक-से-अधिक n शून्यक होते हैं।",
+     "example": "A quadratic has 0, 1 or 2 zeroes.",
+     "example_hi": "द्विघात बहुपद के 0, 1 या 2 शून्यक।"
+    },
+    {
+     "front": "Sum of zeroes (quadratic)",
+     "front_hi": "शून्यकों का योग (द्विघात)",
+     "back": "For ax² + bx + c: α + β = –b/a.",
+     "back_hi": "ax² + bx + c के लिए: α + β = –b/a।",
+     "example": "x² – 5x + 6: sum = 5 (zeroes 2 and 3).",
+     "example_hi": "x² – 5x + 6: योग = 5 (शून्यक 2 और 3)।"
+    },
+    {
+     "front": "Product of zeroes (quadratic)",
+     "front_hi": "शून्यकों का गुणनफल (द्विघात)",
+     "back": "For ax² + bx + c: αβ = c/a.",
+     "back_hi": "ax² + bx + c के लिए: αβ = c/a।",
+     "example": "x² – 5x + 6: product = 6.",
+     "example_hi": "x² – 5x + 6: गुणनफल = 6।"
+    },
+    {
+     "front": "Quadratic from its zeroes",
+     "front_hi": "शून्यकों से द्विघात बहुपद",
+     "back": "A quadratic with zeroes α, β is k[x² – (α + β)x + αβ], k a non-zero constant.",
+     "back_hi": "शून्यक α, β वाला द्विघात बहुपद k[x² – (α + β)x + αβ], k शून्येतर अचर।",
+     "example": "Sum 1/4, product –1 → 4x² – x – 4.",
+     "example_hi": "योग 1/4, गुणनफल –1 → 4x² – x – 4।"
+    },
+    {
+     "front": "Zeroes of a cubic",
+     "front_hi": "त्रिघात बहुपद के शून्यक",
+     "back": "For ax³ + bx² + cx + d: α+β+γ = –b/a, αβ+βγ+γα = c/a, αβγ = –d/a.",
+     "back_hi": "ax³ + bx² + cx + d के लिए: α+β+γ = –b/a, αβ+βγ+γα = c/a, αβγ = –d/a।",
+     "example": "2x³ – 5x² – 14x + 8: zeroes 4, –2, 1/2 → sum 5/2.",
+     "example_hi": "2x³ – 5x² – 14x + 8: शून्यक 4, –2, 1/2 → योग 5/2।"
+    },
+    {
+     "front": "Coefficient",
+     "front_hi": "गुणांक",
+     "back": "The number multiplying a power of the variable in a term.",
+     "back_hi": "किसी पद में चर की घात से गुणा होने वाली संख्या।",
+     "example": "In 3x² – 7x, the coefficient of x is –7.",
+     "example_hi": "3x² – 7x में x का गुणांक –7 है।"
+    }
+   ]
+  },
+  {
+   "id": "g10-mathematics-ch3",
+   "class": 10,
+   "subject": "g10-mathematics",
+   "chapter": 3,
+   "title": "Mathematics · Ch 3 Pair of Linear Equations in Two Variables",
+   "title_hi": "गणित · अध्याय 3 दो चर वाले रैखिक समीकरण युग्म",
+   "cards": [
+    {
+     "front": "Linear equation in two variables",
+     "front_hi": "दो चरों में रैखिक समीकरण",
+     "back": "An equation of the form ax + by + c = 0, where a and b are not both zero.",
+     "back_hi": "ax + by + c = 0 रूप का समीकरण, जहाँ a और b दोनों शून्य नहीं।",
+     "example": "x + 2y = 5",
+     "example_hi": "x + 2y = 5"
+    },
+    {
+     "front": "Solution",
+     "front_hi": "हल",
+     "back": "A pair of values (x, y) that satisfies both equations of the pair.",
+     "back_hi": "मानों का वह युग्म (x, y) जो दोनों समीकरणों को संतुष्ट करे।",
+     "example": "x = 1, y = 2 satisfies x + y = 3 and x – y = –1.",
+     "example_hi": "x = 1, y = 2, x + y = 3 और x – y = –1 को संतुष्ट करता है।"
+    },
+    {
+     "front": "Intersecting lines",
+     "front_hi": "प्रतिच्छेदी रेखाएँ",
+     "back": "Lines meet at one point → unique solution; a₁/a₂ ≠ b₁/b₂.",
+     "back_hi": "रेखाएँ एक बिंदु पर मिलती हैं → अद्वितीय हल; a₁/a₂ ≠ b₁/b₂।",
+     "example": "x + y = 5 and x – y = 1 → (3, 2).",
+     "example_hi": "x + y = 5 और x – y = 1 → (3, 2)।"
+    },
+    {
+     "front": "Parallel lines",
+     "front_hi": "समांतर रेखाएँ",
+     "back": "Lines never meet → no solution; a₁/a₂ = b₁/b₂ ≠ c₁/c₂.",
+     "back_hi": "रेखाएँ कभी नहीं मिलतीं → कोई हल नहीं; a₁/a₂ = b₁/b₂ ≠ c₁/c₂।",
+     "example": "x + 2y = 4 and 2x + 4y = 12.",
+     "example_hi": "x + 2y = 4 और 2x + 4y = 12।"
+    },
+    {
+     "front": "Coincident lines",
+     "front_hi": "संपाती रेखाएँ",
+     "back": "Lines lie on each other → infinitely many solutions; a₁/a₂ = b₁/b₂ = c₁/c₂.",
+     "back_hi": "रेखाएँ एक-दूसरे पर संपाती → अपरिमित रूप से अनेक हल; a₁/a₂ = b₁/b₂ = c₁/c₂।",
+     "example": "x – 2y = 3 and 2x – 4y = 6.",
+     "example_hi": "x – 2y = 3 और 2x – 4y = 6।"
+    },
+    {
+     "front": "Consistent pair",
+     "front_hi": "संगत युग्म",
+     "back": "A pair of equations that has at least one solution.",
+     "back_hi": "समीकरणों का वह युग्म जिसका कम-से-कम एक हल हो।",
+     "example": "Intersecting or coincident lines.",
+     "example_hi": "प्रतिच्छेदी या संपाती रेखाएँ।"
+    },
+    {
+     "front": "Inconsistent pair",
+     "front_hi": "असंगत युग्म",
+     "back": "A pair of equations with no solution.",
+     "back_hi": "समीकरणों का वह युग्म जिसका कोई हल न हो।",
+     "example": "Parallel lines.",
+     "example_hi": "समांतर रेखाएँ।"
+    },
+    {
+     "front": "Dependent pair",
+     "front_hi": "आश्रित युग्म",
+     "back": "A consistent pair with infinitely many solutions (coincident lines).",
+     "back_hi": "अपरिमित रूप से अनेक हलों वाला संगत युग्म (संपाती रेखाएँ)।",
+     "example": "3x + y = 2 and 6x + 2y = 4.",
+     "example_hi": "3x + y = 2 और 6x + 2y = 4।"
+    },
+    {
+     "front": "Graphical method",
+     "front_hi": "ग्राफ़ीय विधि",
+     "back": "Draw both lines on graph paper; the meeting point gives the solution.",
+     "back_hi": "दोनों रेखाएँ ग्राफ़ पेपर पर खींचें; प्रतिच्छेद बिंदु हल देता है।",
+     "example": "Plot two points of each line and join.",
+     "example_hi": "हर रेखा के दो बिंदु अंकित कर मिलाएँ।"
+    },
+    {
+     "front": "Substitution method",
+     "front_hi": "प्रतिस्थापन विधि",
+     "back": "Find one variable from one equation and put it into the other.",
+     "back_hi": "एक समीकरण से एक चर का मान निकालकर दूसरे समीकरण में रखना।",
+     "example": "x = 3 – y put in x – y = –1 → y = 2.",
+     "example_hi": "x = 3 – y को x – y = –1 में रखें → y = 2।"
+    },
+    {
+     "front": "Elimination method",
+     "front_hi": "विलोपन विधि",
+     "back": "Make the coefficients of one variable equal, then add or subtract to remove it.",
+     "back_hi": "एक चर के गुणांक बराबर करके जोड़ना या घटाना ताकि वह हट जाए।",
+     "example": "(x + y = 5) + (x – y = 1) → 2x = 6.",
+     "example_hi": "(x + y = 5) + (x – y = 1) → 2x = 6।"
+    },
+    {
+     "front": "Word problem to equations",
+     "front_hi": "शाब्दिक प्रश्न से समीकरण",
+     "back": "Choose letters for the unknowns and write one equation for each fact given.",
+     "back_hi": "अज्ञात राशियों के लिए अक्षर चुनें और हर दी गई बात के लिए एक समीकरण लिखें।",
+     "example": "2 pens + 3 notebooks = ₹46 → 2x + 3y = 46.",
+     "example_hi": "2 पेन + 3 कॉपियाँ = ₹46 → 2x + 3y = 46।"
+    },
+    {
+     "front": "Checking a solution",
+     "front_hi": "हल की जाँच",
+     "back": "Put the values back into both original equations; both must be true.",
+     "back_hi": "मानों को दोनों मूल समीकरणों में रखें; दोनों सत्य होने चाहिए।",
+     "example": "(3, 2): 3 + 2 = 5 ✓, 3 – 2 = 1 ✓",
+     "example_hi": "(3, 2): 3 + 2 = 5 ✓, 3 – 2 = 1 ✓"
+    }
+   ]
+  },
+  {
+   "id": "g10-mathematics-ch4",
+   "class": 10,
+   "subject": "g10-mathematics",
+   "chapter": 4,
+   "title": "Mathematics · Ch 4 Quadratic Equations",
+   "title_hi": "गणित · अध्याय 4 द्विघात समीकरण",
+   "cards": [
+    {
+     "front": "Quadratic equation",
+     "front_hi": "द्विघात समीकरण",
+     "back": "An equation of the form ax² + bx + c = 0, a ≠ 0 (standard form).",
+     "back_hi": "ax² + bx + c = 0, a ≠ 0 रूप का समीकरण (मानक रूप)।",
+     "example": "2x² – 5x + 3 = 0",
+     "example_hi": "2x² – 5x + 3 = 0"
+    },
+    {
+     "front": "Root",
+     "front_hi": "मूल",
+     "back": "A real number α is a root if aα² + bα + c = 0; roots are the zeroes of ax² + bx + c.",
+     "back_hi": "वास्तविक संख्या α मूल है यदि aα² + bα + c = 0; मूल ही ax² + bx + c के शून्यक हैं।",
+     "example": "x = 1 is a root of x² – 3x + 2 = 0.",
+     "example_hi": "x = 1, x² – 3x + 2 = 0 का मूल है।"
+    },
+    {
+     "front": "Splitting the middle term",
+     "front_hi": "मध्य पद को विभक्त करना",
+     "back": "Write b as the sum of two numbers whose product is ac, then factorise.",
+     "back_hi": "b को ऐसी दो संख्याओं के योग में लिखें जिनका गुणनफल ac हो, फिर गुणनखंड करें।",
+     "example": "2x² – 5x + 3 = 2x² – 2x – 3x + 3 = (2x – 3)(x – 1).",
+     "example_hi": "2x² – 5x + 3 = 2x² – 2x – 3x + 3 = (2x – 3)(x – 1)।"
+    },
+    {
+     "front": "Roots by factorisation",
+     "front_hi": "गुणनखंडन द्वारा मूल",
+     "back": "Put each factor equal to zero.",
+     "back_hi": "प्रत्येक गुणनखंड को शून्य के बराबर रखें।",
+     "example": "(2x – 3)(x – 1) = 0 → x = 3/2, 1.",
+     "example_hi": "(2x – 3)(x – 1) = 0 → x = 3/2, 1।"
+    },
+    {
+     "front": "Quadratic formula",
+     "front_hi": "द्विघाती सूत्र",
+     "back": "x = [–b ± √(b² – 4ac)] / 2a, when b² – 4ac ≥ 0.",
+     "back_hi": "x = [–b ± √(b² – 4ac)] / 2a, जब b² – 4ac ≥ 0।",
+     "example": "x² – 5x + 6 = 0 → x = (5 ± 1)/2 = 3, 2.",
+     "example_hi": "x² – 5x + 6 = 0 → x = (5 ± 1)/2 = 3, 2।"
+    },
+    {
+     "front": "Discriminant",
+     "front_hi": "विविक्तकर",
+     "back": "D = b² – 4ac; it tells the nature of the roots.",
+     "back_hi": "D = b² – 4ac; यह मूलों की प्रकृति बताता है।",
+     "example": "For x² + 4x + 4: D = 16 – 16 = 0.",
+     "example_hi": "x² + 4x + 4 के लिए: D = 16 – 16 = 0।"
+    },
+    {
+     "front": "D > 0",
+     "front_hi": "D > 0",
+     "back": "Two distinct real roots.",
+     "back_hi": "दो भिन्न वास्तविक मूल।",
+     "example": "x² – 5x + 6: D = 1 → roots 2, 3.",
+     "example_hi": "x² – 5x + 6: D = 1 → मूल 2, 3।"
+    },
+    {
+     "front": "D = 0",
+     "front_hi": "D = 0",
+     "back": "Two equal real roots, each –b/2a.",
+     "back_hi": "दो बराबर वास्तविक मूल, प्रत्येक –b/2a।",
+     "example": "x² + 4x + 4 = 0 → x = –2, –2.",
+     "example_hi": "x² + 4x + 4 = 0 → x = –2, –2।"
+    },
+    {
+     "front": "D < 0",
+     "front_hi": "D < 0",
+     "back": "No real roots.",
+     "back_hi": "कोई वास्तविक मूल नहीं।",
+     "example": "x² + x + 1 = 0: D = –3.",
+     "example_hi": "x² + x + 1 = 0: D = –3।"
+    },
+    {
+     "front": "Checking if an equation is quadratic",
+     "front_hi": "समीकरण द्विघात है या नहीं",
+     "back": "Simplify fully; it is quadratic only if the highest power left is 2.",
+     "back_hi": "पूरी तरह सरल करें; सबसे बड़ी बची घात 2 हो तभी द्विघात है।",
+     "example": "(x + 2)³ = x³ – 4 simplifies to 6x² + 12x + 12 = 0 – quadratic.",
+     "example_hi": "(x + 2)³ = x³ – 4 सरल होकर 6x² + 12x + 12 = 0 – द्विघात।"
+    },
+    {
+     "front": "Rejecting a root",
+     "front_hi": "मूल को अस्वीकार करना",
+     "back": "In word problems, drop a root that has no meaning, such as a negative length or age.",
+     "back_hi": "शाब्दिक प्रश्नों में अर्थहीन मूल छोड़ दें, जैसे ऋणात्मक लंबाई या आयु।",
+     "example": "Width x = –8 is rejected; x = 5 is taken.",
+     "example_hi": "चौड़ाई x = –8 अस्वीकार्य; x = 5 लें।"
+    },
+    {
+     "front": "Product of consecutive numbers",
+     "front_hi": "क्रमागत संख्याओं का गुणनफल",
+     "back": "Two consecutive integers: x and x + 1, so x(x + 1) = given product.",
+     "back_hi": "दो क्रमागत पूर्णांक: x और x + 1, अतः x(x + 1) = दिया गुणनफल।",
+     "example": "x(x + 1) = 306 → x = 17 (or –18).",
+     "example_hi": "x(x + 1) = 306 → x = 17 (या –18)।"
+    },
+    {
+     "front": "Area word problem",
+     "front_hi": "क्षेत्रफल वाला प्रश्न",
+     "back": "Area = length × breadth often gives a quadratic.",
+     "back_hi": "क्षेत्रफल = लंबाई × चौड़ाई से प्रायः द्विघात समीकरण बनता है।",
+     "example": "Hall: length = 2 × breadth, area 800 m² → 2x² = 800 → x = 20 m.",
+     "example_hi": "हॉल: लंबाई = 2 × चौड़ाई, क्षेत्रफल 800 m² → 2x² = 800 → x = 20 m।"
+    }
+   ]
+  },
+  {
+   "id": "g10-mathematics-ch5",
+   "class": 10,
+   "subject": "g10-mathematics",
+   "chapter": 5,
+   "title": "Mathematics · Ch 5 Arithmetic Progressions",
+   "title_hi": "गणित · अध्याय 5 समांतर श्रेढ़ियाँ",
+   "cards": [
+    {
+     "front": "Arithmetic progression (AP)",
+     "front_hi": "समांतर श्रेढ़ी (AP)",
+     "back": "A list of numbers where each term after the first is got by adding a fixed number d to the previous term.",
+     "back_hi": "संख्याओं की वह सूची जिसमें पहले पद के बाद हर पद पिछले पद में एक निश्चित संख्या d जोड़कर मिलता है।",
+     "example": "3, 7, 11, 15, …",
+     "example_hi": "3, 7, 11, 15, …"
+    },
+    {
+     "front": "Common difference",
+     "front_hi": "सार्व अंतर",
+     "back": "d = a₂ – a₁ = a₃ – a₂ = …; it can be positive, negative or zero.",
+     "back_hi": "d = a₂ – a₁ = a₃ – a₂ = …; यह धनात्मक, ऋणात्मक या शून्य हो सकता है।",
+     "example": "10, 7, 4, … has d = –3.",
+     "example_hi": "10, 7, 4, … में d = –3।"
+    },
+    {
+     "front": "First term",
+     "front_hi": "प्रथम पद",
+     "back": "The starting term a (or a₁) of the AP.",
+     "back_hi": "AP का आरंभिक पद a (या a₁)।",
+     "example": "In 5, 9, 13, …, a = 5.",
+     "example_hi": "5, 9, 13, … में a = 5।"
+    },
+    {
+     "front": "Finite and infinite AP",
+     "front_hi": "परिमित और अपरिमित AP",
+     "back": "A finite AP has a last term; an infinite AP goes on without end.",
+     "back_hi": "परिमित AP का अंतिम पद होता है; अपरिमित AP अनंत तक चलती है।",
+     "example": "Two-digit multiples of 3: 12, 15, …, 99 (finite).",
+     "example_hi": "3 के दो अंकों वाले गुणज: 12, 15, …, 99 (परिमित)।"
+    },
+    {
+     "front": "nth term",
+     "front_hi": "nवाँ पद",
+     "back": "aₙ = a + (n – 1)d (general term).",
+     "back_hi": "aₙ = a + (n – 1)d (व्यापक पद)।",
+     "example": "2, 7, 12, …: a₁₀ = 2 + 9×5 = 47.",
+     "example_hi": "2, 7, 12, …: a₁₀ = 2 + 9×5 = 47।"
+    },
+    {
+     "front": "Last term",
+     "front_hi": "अंतिम पद",
+     "back": "l = a + (n – 1)d for a finite AP with n terms.",
+     "back_hi": "n पदों वाली परिमित AP का l = a + (n – 1)d।",
+     "example": "Number of terms in 7, 13, …, 205: 205 = 7 + (n – 1)6 → n = 34.",
+     "example_hi": "7, 13, …, 205 में पद: 205 = 7 + (n – 1)6 → n = 34।"
+    },
+    {
+     "front": "Testing for an AP",
+     "front_hi": "AP की जाँच",
+     "back": "Find the differences of consecutive terms; if all are equal, it is an AP.",
+     "back_hi": "क्रमागत पदों के अंतर निकालें; सब बराबर हों तो AP है।",
+     "example": "1, 4, 9, 16 – differences 3, 5, 7 – not an AP.",
+     "example_hi": "1, 4, 9, 16 – अंतर 3, 5, 7 – AP नहीं।"
+    },
+    {
+     "front": "Sum of n terms",
+     "front_hi": "n पदों का योग",
+     "back": "Sₙ = n/2 [2a + (n – 1)d].",
+     "back_hi": "Sₙ = n/2 [2a + (n – 1)d]।",
+     "example": "1 + 2 + … + 100 = 50 × 101 = 5050.",
+     "example_hi": "1 + 2 + … + 100 = 50 × 101 = 5050।"
+    },
+    {
+     "front": "Sum using the last term",
+     "front_hi": "अंतिम पद से योग",
+     "back": "Sₙ = n/2 (a + l).",
+     "back_hi": "Sₙ = n/2 (a + l)।",
+     "example": "5 + 10 + … + 50 (10 terms) = 5 × 55 = 275.",
+     "example_hi": "5 + 10 + … + 50 (10 पद) = 5 × 55 = 275।"
+    },
+    {
+     "front": "nth term from the sum",
+     "front_hi": "योग से nवाँ पद",
+     "back": "aₙ = Sₙ – Sₙ₋₁.",
+     "back_hi": "aₙ = Sₙ – Sₙ₋₁।",
+     "example": "If Sₙ = n², a₅ = 25 – 16 = 9.",
+     "example_hi": "यदि Sₙ = n², तो a₅ = 25 – 16 = 9।"
+    },
+    {
+     "front": "Gauss's trick",
+     "front_hi": "गॉस की युक्ति",
+     "back": "Pair the first and last terms; every pair has the same sum.",
+     "back_hi": "पहले और अंतिम पद की जोड़ी बनाएँ; हर जोड़ी का योग समान।",
+     "example": "1 + 100 = 2 + 99 = … = 101, and there are 50 pairs.",
+     "example_hi": "1 + 100 = 2 + 99 = … = 101, कुल 50 जोड़ियाँ।"
+    },
+    {
+     "front": "Middle term",
+     "front_hi": "मध्य पद",
+     "back": "In an AP with an odd number n of terms, the middle term is the ((n + 1)/2)th term.",
+     "back_hi": "विषम संख्या n पदों वाली AP में मध्य पद ((n + 1)/2)वाँ पद है।",
+     "example": "3, 5, …, 19 (9 terms): middle = 5th = 11.",
+     "example_hi": "3, 5, …, 19 (9 पद): मध्य = 5वाँ = 11।"
+    },
+    {
+     "front": "AP in daily life",
+     "front_hi": "दैनिक जीवन में AP",
+     "back": "Fixed yearly increments, savings by a fixed amount, seats in rows increasing by a fixed number.",
+     "back_hi": "प्रति वर्ष निश्चित वेतन वृद्धि, निश्चित राशि की बचत, हर पंक्ति में निश्चित संख्या से बढ़ती सीटें।",
+     "example": "Salary ₹8000 with ₹500 rise each year.",
+     "example_hi": "वेतन ₹8000, हर वर्ष ₹500 वृद्धि।"
+    }
+   ]
+  },
+  {
+   "id": "g10-mathematics-ch6",
+   "class": 10,
+   "subject": "g10-mathematics",
+   "chapter": 6,
+   "title": "Mathematics · Ch 6 Triangles",
+   "title_hi": "गणित · अध्याय 6 त्रिभुज",
+   "cards": [
+    {
+     "front": "Similar figures",
+     "front_hi": "समरूप आकृतियाँ",
+     "back": "Figures with the same shape but not necessarily the same size.",
+     "back_hi": "समान आकार (आकृति) वाली, परंतु आवश्यक नहीं कि समान माप वाली आकृतियाँ।",
+     "example": "All circles are similar; all squares are similar.",
+     "example_hi": "सभी वृत्त समरूप हैं; सभी वर्ग समरूप हैं।"
+    },
+    {
+     "front": "Congruent figures",
+     "front_hi": "सर्वांगसम आकृतियाँ",
+     "back": "Figures with the same shape and the same size. All congruent figures are similar, not the other way round.",
+     "back_hi": "समान आकृति और समान माप वाली आकृतियाँ। सभी सर्वांगसम आकृतियाँ समरूप हैं, उलटा नहीं।",
+     "example": "Two 1-rupee coins of the same type.",
+     "example_hi": "एक ही प्रकार के दो 1-रुपये के सिक्के।"
+    },
+    {
+     "front": "Similar polygons",
+     "front_hi": "समरूप बहुभुज",
+     "back": "Same number of sides, corresponding angles equal and corresponding sides in the same ratio.",
+     "back_hi": "भुजाओं की संख्या समान, संगत कोण बराबर और संगत भुजाएँ एक ही अनुपात में।",
+     "example": "A square and a rectangle are not similar (sides not in proportion).",
+     "example_hi": "वर्ग और आयत समरूप नहीं (भुजाएँ समानुपाती नहीं)।"
+    },
+    {
+     "front": "Scale factor",
+     "front_hi": "स्केल गुणक",
+     "back": "The common ratio of corresponding sides of similar figures.",
+     "back_hi": "समरूप आकृतियों की संगत भुजाओं का उभयनिष्ठ अनुपात।",
+     "example": "A map is a scaled copy of the land.",
+     "example_hi": "नक्शा भूमि की स्केल की हुई प्रति है।"
+    },
+    {
+     "front": "Basic Proportionality Theorem (Thales)",
+     "front_hi": "आधारभूत समानुपातिकता प्रमेय (थेल्स)",
+     "back": "A line parallel to one side of a triangle divides the other two sides in the same ratio.",
+     "back_hi": "त्रिभुज की एक भुजा के समांतर रेखा अन्य दो भुजाओं को एक ही अनुपात में विभाजित करती है।",
+     "example": "DE ∥ BC → AD/DB = AE/EC.",
+     "example_hi": "DE ∥ BC → AD/DB = AE/EC।"
+    },
+    {
+     "front": "Converse of BPT",
+     "front_hi": "BPT का विलोम",
+     "back": "If a line divides two sides of a triangle in the same ratio, it is parallel to the third side.",
+     "back_hi": "यदि कोई रेखा त्रिभुज की दो भुजाओं को एक ही अनुपात में विभाजित करे, तो वह तीसरी भुजा के समांतर है।",
+     "example": "AD/DB = AE/EC → DE ∥ BC.",
+     "example_hi": "AD/DB = AE/EC → DE ∥ BC।"
+    },
+    {
+     "front": "AAA similarity",
+     "front_hi": "AAA समरूपता",
+     "back": "If the corresponding angles of two triangles are equal, the triangles are similar.",
+     "back_hi": "यदि दो त्रिभुजों के संगत कोण बराबर हों, तो वे समरूप होते हैं।",
+     "example": "Two set squares with the same angles.",
+     "example_hi": "समान कोणों वाले दो सेट-स्क्वेयर।"
+    },
+    {
+     "front": "AA similarity",
+     "front_hi": "AA समरूपता",
+     "back": "Two equal pairs of angles are enough, because the third angles are then equal too.",
+     "back_hi": "कोणों के दो युग्म बराबर होना पर्याप्त है, क्योंकि तब तीसरे कोण भी बराबर होंगे।",
+     "example": "∠A = ∠P, ∠B = ∠Q → △ABC ~ △PQR.",
+     "example_hi": "∠A = ∠P, ∠B = ∠Q → △ABC ~ △PQR।"
+    },
+    {
+     "front": "SSS similarity",
+     "front_hi": "SSS समरूपता",
+     "back": "If the sides of one triangle are proportional to the sides of another, the triangles are similar.",
+     "back_hi": "यदि एक त्रिभुज की भुजाएँ दूसरे की भुजाओं के समानुपाती हों, तो त्रिभुज समरूप हैं।",
+     "example": "Sides 3, 4, 5 and 6, 8, 10.",
+     "example_hi": "भुजाएँ 3, 4, 5 और 6, 8, 10।"
+    },
+    {
+     "front": "SAS similarity",
+     "front_hi": "SAS समरूपता",
+     "back": "One angle equal and the sides including it proportional → similar.",
+     "back_hi": "एक कोण बराबर और उसे बनाने वाली भुजाएँ समानुपाती → समरूप।",
+     "example": "AB/PQ = AC/PR and ∠A = ∠P.",
+     "example_hi": "AB/PQ = AC/PR और ∠A = ∠P।"
+    },
+    {
+     "front": "Order of vertices",
+     "front_hi": "शीर्षों का क्रम",
+     "back": "In △ABC ~ △PQR, A ↔ P, B ↔ Q, C ↔ R – the order shows the matching.",
+     "back_hi": "△ABC ~ △PQR में A ↔ P, B ↔ Q, C ↔ R – क्रम संगतता बताता है।",
+     "example": "So AB/PQ = BC/QR = CA/RP.",
+     "example_hi": "अतः AB/PQ = BC/QR = CA/RP।"
+    },
+    {
+     "front": "Shadow problems",
+     "front_hi": "छाया वाले प्रश्न",
+     "back": "At the same time, a pole and its shadow and a tower and its shadow form similar triangles.",
+     "back_hi": "एक ही समय पर खंभा-छाया और मीनार-छाया समरूप त्रिभुज बनाते हैं।",
+     "example": "Pole 6 m casts 4 m; tower casts 28 m → tower = 42 m.",
+     "example_hi": "6 m खंभे की छाया 4 m; मीनार की 28 m → मीनार = 42 m।"
+    },
+    {
+     "front": "Symbol ~",
+     "front_hi": "संकेत ~",
+     "back": "\"~\" is read as \"is similar to\".",
+     "back_hi": "\"~\" को \"समरूप है\" पढ़ते हैं।",
+     "example": "△ABC ~ △DEF",
+     "example_hi": "△ABC ~ △DEF"
+    }
+   ]
+  },
+  {
+   "id": "g10-mathematics-ch7",
+   "class": 10,
+   "subject": "g10-mathematics",
+   "chapter": 7,
+   "title": "Mathematics · Ch 7 Coordinate Geometry",
+   "title_hi": "गणित · अध्याय 7 निर्देशांक ज्यामिति",
+   "cards": [
+    {
+     "front": "Coordinates",
+     "front_hi": "निर्देशांक",
+     "back": "A point is written (x, y): x = distance from the y-axis (abscissa), y = distance from the x-axis (ordinate).",
+     "back_hi": "बिंदु (x, y) लिखा जाता है: x = y-अक्ष से दूरी (भुज), y = x-अक्ष से दूरी (कोटि)।",
+     "example": "(3, –2) is in the fourth quadrant.",
+     "example_hi": "(3, –2) चौथे चतुर्थांश में है।"
+    },
+    {
+     "front": "Point on the axes",
+     "front_hi": "अक्षों पर बिंदु",
+     "back": "A point on the x-axis is (x, 0); on the y-axis (0, y). The origin is (0, 0).",
+     "back_hi": "x-अक्ष पर बिंदु (x, 0); y-अक्ष पर (0, y)। मूल बिंदु (0, 0)।",
+     "example": "(0, 5) lies on the y-axis.",
+     "example_hi": "(0, 5) y-अक्ष पर है।"
+    },
+    {
+     "front": "Distance formula",
+     "front_hi": "दूरी सूत्र",
+     "back": "PQ = √[(x₂ – x₁)² + (y₂ – y₁)²].",
+     "back_hi": "PQ = √[(x₂ – x₁)² + (y₂ – y₁)²]।",
+     "example": "(1, 2) to (4, 6): √(9 + 16) = 5.",
+     "example_hi": "(1, 2) से (4, 6): √(9 + 16) = 5।"
+    },
+    {
+     "front": "Distance from the origin",
+     "front_hi": "मूल बिंदु से दूरी",
+     "back": "OP = √(x² + y²).",
+     "back_hi": "OP = √(x² + y²)।",
+     "example": "(6, 8) is 10 units from O.",
+     "example_hi": "(6, 8) मूल बिंदु से 10 इकाई दूर है।"
+    },
+    {
+     "front": "Collinear points",
+     "front_hi": "संरेख बिंदु",
+     "back": "Points on one line; for A, B, C: AB + BC = AC (in some order).",
+     "back_hi": "एक ही रेखा पर स्थित बिंदु; A, B, C के लिए: AB + BC = AC (किसी क्रम में)।",
+     "example": "(1, 5), (2, 3), (–2, –11)? Check the sums of distances.",
+     "example_hi": "(1, 5), (2, 3), (–2, –11)? दूरियों के योग जाँचें।"
+    },
+    {
+     "front": "Section formula",
+     "front_hi": "विभाजन सूत्र",
+     "back": "Point dividing AB internally in m₁ : m₂ is ((m₁x₂ + m₂x₁)/(m₁ + m₂), (m₁y₂ + m₂y₁)/(m₁ + m₂)).",
+     "back_hi": "AB को m₁ : m₂ में अंतः विभाजित करने वाला बिंदु ((m₁x₂ + m₂x₁)/(m₁ + m₂), (m₁y₂ + m₂y₁)/(m₁ + m₂))।",
+     "example": "(4, –3) and (8, 5) in 3 : 1 → (7, 3).",
+     "example_hi": "(4, –3) और (8, 5) को 3 : 1 में → (7, 3)।"
+    },
+    {
+     "front": "Mid-point formula",
+     "front_hi": "मध्य-बिंदु सूत्र",
+     "back": "Mid-point = ((x₁ + x₂)/2, (y₁ + y₂)/2) – the section formula with ratio 1 : 1.",
+     "back_hi": "मध्य-बिंदु = ((x₁ + x₂)/2, (y₁ + y₂)/2) – अनुपात 1 : 1 वाला विभाजन सूत्र।",
+     "example": "(2, 4) and (6, 8) → (4, 6).",
+     "example_hi": "(2, 4) और (6, 8) → (4, 6)।"
+    },
+    {
+     "front": "Ratio k : 1",
+     "front_hi": "अनुपात k : 1",
+     "back": "To find an unknown ratio, take it as k : 1 and solve for k.",
+     "back_hi": "अज्ञात अनुपात को k : 1 मानकर k निकालें।",
+     "example": "Used to find where the x-axis cuts a segment (y = 0).",
+     "example_hi": "खंड को x-अक्ष कहाँ काटता है (y = 0) यह जानने में।"
+    },
+    {
+     "front": "Points of trisection",
+     "front_hi": "समत्रिभाजन बिंदु",
+     "back": "The two points dividing a segment into three equal parts: ratios 1 : 2 and 2 : 1.",
+     "back_hi": "रेखाखंड को तीन बराबर भागों में बाँटने वाले दो बिंदु: अनुपात 1 : 2 और 2 : 1।",
+     "example": "(2, –2) and (–7, 4) → (–1, 0), (–4, 2).",
+     "example_hi": "(2, –2) और (–7, 4) → (–1, 0), (–4, 2)।"
+    },
+    {
+     "front": "Diagonals of a parallelogram",
+     "front_hi": "समांतर चतुर्भुज के विकर्ण",
+     "back": "The diagonals bisect each other, so they have the same mid-point.",
+     "back_hi": "विकर्ण एक-दूसरे को समद्विभाजित करते हैं, अतः उनका मध्य-बिंदु एक ही है।",
+     "example": "Used to find a missing vertex.",
+     "example_hi": "छूटे हुए शीर्ष को ज्ञात करने में।"
+    },
+    {
+     "front": "Equidistant point",
+     "front_hi": "समदूरस्थ बिंदु",
+     "back": "A point P with PA = PB; square both distances and equate.",
+     "back_hi": "PA = PB वाला बिंदु P; दोनों दूरियों के वर्ग बराबर रखें।",
+     "example": "Point on the x-axis equidistant from (2, –5) and (–2, 9).",
+     "example_hi": "(2, –5) और (–2, 9) से समदूरस्थ x-अक्ष पर बिंदु।"
+    },
+    {
+     "front": "Checking a figure type",
+     "front_hi": "आकृति के प्रकार की जाँच",
+     "back": "Find all sides (and diagonals) with the distance formula and compare.",
+     "back_hi": "दूरी सूत्र से सब भुजाएँ (और विकर्ण) निकालकर तुलना करें।",
+     "example": "All sides equal and diagonals equal → square.",
+     "example_hi": "सब भुजाएँ और विकर्ण बराबर → वर्ग।"
+    },
+    {
+     "front": "Quadrant signs",
+     "front_hi": "चतुर्थांशों के चिह्न",
+     "back": "I (+, +), II (–, +), III (–, –), IV (+, –).",
+     "back_hi": "I (+, +), II (–, +), III (–, –), IV (+, –)।",
+     "example": "(–3, –4) is in the third quadrant.",
+     "example_hi": "(–3, –4) तीसरे चतुर्थांश में है।"
+    }
+   ]
+  },
+  {
+   "id": "g10-mathematics-ch8",
+   "class": 10,
+   "subject": "g10-mathematics",
+   "chapter": 8,
+   "title": "Mathematics · Ch 8 Introduction to Trigonometry",
+   "title_hi": "गणित · अध्याय 8 त्रिकोणमिति का परिचय",
+   "cards": [
+    {
+     "front": "Trigonometry",
+     "front_hi": "त्रिकोणमिति",
+     "back": "Study of relations between the sides and angles of a triangle (tri = three, gon = sides, metron = measure).",
+     "back_hi": "त्रिभुज की भुजाओं और कोणों के संबंधों का अध्ययन (ट्राई = तीन, गॉन = भुजाएँ, मेट्रॉन = माप)।",
+     "example": "Used to find heights of towers.",
+     "example_hi": "मीनारों की ऊँचाई ज्ञात करने में।"
+    },
+    {
+     "front": "sin A",
+     "front_hi": "sin A",
+     "back": "sin A = side opposite to ∠A / hypotenuse (in a right triangle).",
+     "back_hi": "sin A = ∠A की सम्मुख भुजा / कर्ण (समकोण त्रिभुज में)।",
+     "example": "Sides 3, 4, 5: sin A = 3/5 (opposite 3).",
+     "example_hi": "भुजाएँ 3, 4, 5: sin A = 3/5 (सम्मुख 3)।"
+    },
+    {
+     "front": "cos A",
+     "front_hi": "cos A",
+     "back": "cos A = side adjacent to ∠A / hypotenuse.",
+     "back_hi": "cos A = ∠A की संलग्न भुजा / कर्ण।",
+     "example": "cos A = 4/5 in the 3-4-5 triangle.",
+     "example_hi": "3-4-5 त्रिभुज में cos A = 4/5।"
+    },
+    {
+     "front": "tan A",
+     "front_hi": "tan A",
+     "back": "tan A = opposite / adjacent = sin A / cos A.",
+     "back_hi": "tan A = सम्मुख / संलग्न = sin A / cos A।",
+     "example": "tan A = 3/4.",
+     "example_hi": "tan A = 3/4।"
+    },
+    {
+     "front": "Reciprocal ratios",
+     "front_hi": "व्युत्क्रम अनुपात",
+     "back": "cosec A = 1/sin A, sec A = 1/cos A, cot A = 1/tan A.",
+     "back_hi": "cosec A = 1/sin A, sec A = 1/cos A, cot A = 1/tan A।",
+     "example": "sin A = 3/5 → cosec A = 5/3.",
+     "example_hi": "sin A = 3/5 → cosec A = 5/3।"
+    },
+    {
+     "front": "Ratios depend only on the angle",
+     "front_hi": "अनुपात केवल कोण पर निर्भर",
+     "back": "The value of a trigonometric ratio does not change with the size of the triangle, only with the angle.",
+     "back_hi": "त्रिकोणमितीय अनुपात का मान त्रिभुज के माप से नहीं, केवल कोण से बदलता है।",
+     "example": "sin 30° = 1/2 in every right triangle with a 30° angle.",
+     "example_hi": "30° कोण वाले हर समकोण त्रिभुज में sin 30° = 1/2।"
+    },
+    {
+     "front": "Values at 30°",
+     "front_hi": "30° पर मान",
+     "back": "sin 30° = 1/2, cos 30° = √3/2, tan 30° = 1/√3.",
+     "back_hi": "sin 30° = 1/2, cos 30° = √3/2, tan 30° = 1/√3।",
+     "example": "From half an equilateral triangle.",
+     "example_hi": "समबाहु त्रिभुज के आधे भाग से।"
+    },
+    {
+     "front": "Values at 45°",
+     "front_hi": "45° पर मान",
+     "back": "sin 45° = cos 45° = 1/√2, tan 45° = 1.",
+     "back_hi": "sin 45° = cos 45° = 1/√2, tan 45° = 1।",
+     "example": "Isosceles right triangle: legs equal.",
+     "example_hi": "समद्विबाहु समकोण त्रिभुज: दोनों भुजाएँ बराबर।"
+    },
+    {
+     "front": "Values at 60°",
+     "front_hi": "60° पर मान",
+     "back": "sin 60° = √3/2, cos 60° = 1/2, tan 60° = √3.",
+     "back_hi": "sin 60° = √3/2, cos 60° = 1/2, tan 60° = √3।",
+     "example": "sin 60° = cos 30°.",
+     "example_hi": "sin 60° = cos 30°।"
+    },
+    {
+     "front": "Values at 0° and 90°",
+     "front_hi": "0° और 90° पर मान",
+     "back": "sin 0° = 0, cos 0° = 1, tan 0° = 0; sin 90° = 1, cos 90° = 0, tan 90° not defined.",
+     "back_hi": "sin 0° = 0, cos 0° = 1, tan 0° = 0; sin 90° = 1, cos 90° = 0, tan 90° अपरिभाषित।",
+     "example": "As A grows from 0° to 90°, sin A grows from 0 to 1.",
+     "example_hi": "A के 0° से 90° बढ़ने पर sin A, 0 से 1 तक बढ़ता है।"
+    },
+    {
+     "front": "Identity sin² + cos²",
+     "front_hi": "सर्वसमिका sin² + cos²",
+     "back": "sin²A + cos²A = 1 for every acute angle A (from Pythagoras).",
+     "back_hi": "हर न्यून कोण A के लिए sin²A + cos²A = 1 (पाइथागोरस से)।",
+     "example": "sin A = 3/5 → cos A = 4/5.",
+     "example_hi": "sin A = 3/5 → cos A = 4/5।"
+    },
+    {
+     "front": "Identities with sec and cosec",
+     "front_hi": "sec और cosec वाली सर्वसमिकाएँ",
+     "back": "1 + tan²A = sec²A; 1 + cot²A = cosec²A.",
+     "back_hi": "1 + tan²A = sec²A; 1 + cot²A = cosec²A।",
+     "example": "tan A = 3/4 → sec²A = 25/16.",
+     "example_hi": "tan A = 3/4 → sec²A = 25/16।"
+    },
+    {
+     "front": "Trigonometric identity",
+     "front_hi": "त्रिकोणमितीय सर्वसमिका",
+     "back": "An equation with trigonometric ratios that is true for all values of the angle involved.",
+     "back_hi": "त्रिकोणमितीय अनुपातों वाला ऐसा समीकरण जो संबंधित कोण के सभी मानों के लिए सत्य हो।",
+     "example": "Prove (sec A – tan A)(sec A + tan A) = 1.",
+     "example_hi": "सिद्ध करें (sec A – tan A)(sec A + tan A) = 1।"
+    }
+   ]
+  },
+  {
+   "id": "g10-mathematics-ch9",
+   "class": 10,
+   "subject": "g10-mathematics",
+   "chapter": 9,
+   "title": "Mathematics · Ch 9 Some Applications of Trigonometry",
+   "title_hi": "गणित · अध्याय 9 त्रिकोणमिति के कुछ अनुप्रयोग",
+   "cards": [
+    {
+     "front": "Line of sight",
+     "front_hi": "दृष्टि रेखा",
+     "back": "The line from the observer's eye to the point of the object being viewed.",
+     "back_hi": "प्रेक्षक की आँख से देखी जा रही वस्तु के बिंदु तक खींची रेखा।",
+     "example": "Eye to the top of a minar.",
+     "example_hi": "आँख से मीनार के शिखर तक।"
+    },
+    {
+     "front": "Horizontal level",
+     "front_hi": "क्षैतिज रेखा",
+     "back": "The horizontal line through the observer's eye; angles are measured from it.",
+     "back_hi": "प्रेक्षक की आँख से गुज़रती क्षैतिज रेखा; कोण इसी से मापे जाते हैं।",
+     "example": "Like the level surface of still water.",
+     "example_hi": "जैसे शांत जल की समतल सतह।"
+    },
+    {
+     "front": "Angle of elevation",
+     "front_hi": "उन्नयन कोण",
+     "back": "Angle between the line of sight and the horizontal when the object is above the eye.",
+     "back_hi": "वस्तु आँख से ऊपर हो तो दृष्टि रेखा और क्षैतिज रेखा के बीच का कोण।",
+     "example": "Looking up at a kite.",
+     "example_hi": "पतंग को ऊपर देखना।"
+    },
+    {
+     "front": "Angle of depression",
+     "front_hi": "अवनमन कोण",
+     "back": "Angle between the line of sight and the horizontal when the object is below the eye.",
+     "back_hi": "वस्तु आँख से नीचे हो तो दृष्टि रेखा और क्षैतिज रेखा के बीच का कोण।",
+     "example": "Looking down at a boat from a lighthouse.",
+     "example_hi": "प्रकाश-स्तंभ से नीचे नाव को देखना।"
+    },
+    {
+     "front": "Elevation = depression",
+     "front_hi": "उन्नयन = अवनमन",
+     "back": "Angle of depression from A to B equals angle of elevation from B to A (alternate angles).",
+     "back_hi": "A से B का अवनमन कोण = B से A का उन्नयन कोण (एकांतर कोण)।",
+     "example": "Lighthouse–boat problems use this.",
+     "example_hi": "प्रकाश-स्तंभ और नाव वाले प्रश्नों में।"
+    },
+    {
+     "front": "Height with tan",
+     "front_hi": "tan से ऊँचाई",
+     "back": "tan θ = height / horizontal distance, so height = distance × tan θ.",
+     "back_hi": "tan θ = ऊँचाई / क्षैतिज दूरी, अतः ऊँचाई = दूरी × tan θ।",
+     "example": "15 m away, elevation 60° → height = 15√3 m.",
+     "example_hi": "15 m दूर, उन्नयन 60° → ऊँचाई = 15√3 m।"
+    },
+    {
+     "front": "Length with sin",
+     "front_hi": "sin से लंबाई",
+     "back": "sin θ = height / slant length, used for ladders, ropes and kites.",
+     "back_hi": "sin θ = ऊँचाई / तिरछी लंबाई; सीढ़ी, रस्सी और पतंग की डोर में।",
+     "example": "Kite at 60 m, string at 60° → string = 40√3 m.",
+     "example_hi": "60 m ऊँची पतंग, डोर 60° पर → डोर = 40√3 m।"
+    },
+    {
+     "front": "Observer's height",
+     "front_hi": "प्रेक्षक की ऊँचाई",
+     "back": "Add the height of the observer's eye (or the building) to the height found from the triangle.",
+     "back_hi": "त्रिभुज से मिली ऊँचाई में प्रेक्षक की आँख (या भवन) की ऊँचाई जोड़ें।",
+     "example": "Student 1.5 m tall: tower = 28.5 + 1.5 m.",
+     "example_hi": "1.5 m लंबा छात्र: मीनार = 28.5 + 1.5 m।"
+    },
+    {
+     "front": "Two-angle problems",
+     "front_hi": "दो कोणों वाले प्रश्न",
+     "back": "Two angles from two places give two right triangles with a common height; solve them together.",
+     "back_hi": "दो स्थानों से दो कोण → उभयनिष्ठ ऊँचाई वाले दो समकोण त्रिभुज; साथ-साथ हल करें।",
+     "example": "Walking towards a tower, elevation rises from 30° to 60°.",
+     "example_hi": "मीनार की ओर चलने पर उन्नयन 30° से 60° हो जाता है।"
+    },
+    {
+     "front": "Figure first",
+     "front_hi": "पहले आकृति",
+     "back": "Draw a neat figure, mark the right angle, the given angle and the unknown before calculating.",
+     "back_hi": "गणना से पहले साफ़ आकृति बनाएँ; समकोण, दिया कोण और अज्ञात अंकित करें।",
+     "example": "Most marks are lost by a wrong figure.",
+     "example_hi": "गलत आकृति से सबसे अधिक अंक कटते हैं।"
+    },
+    {
+     "front": "Useful values",
+     "front_hi": "उपयोगी मान",
+     "back": "√3 ≈ 1.732 and √2 ≈ 1.414 when a decimal answer is asked.",
+     "back_hi": "दशमलव उत्तर माँगा जाए तो √3 ≈ 1.732, √2 ≈ 1.414।",
+     "example": "10√3 m ≈ 17.32 m.",
+     "example_hi": "10√3 m ≈ 17.32 m।"
+    },
+    {
+     "front": "Shadow and Sun's altitude",
+     "front_hi": "छाया और सूर्य का उन्नतांश",
+     "back": "When the Sun is higher (bigger elevation), shadows are shorter.",
+     "back_hi": "सूर्य जितना ऊँचा (बड़ा उन्नयन कोण), छाया उतनी छोटी।",
+     "example": "Shadow equals height when the Sun's elevation is 45°.",
+     "example_hi": "सूर्य का उन्नयन 45° हो तो छाया = ऊँचाई।"
+    },
+    {
+     "front": "Real-life uses",
+     "front_hi": "वास्तविक जीवन में उपयोग",
+     "back": "Finding heights and distances that cannot be measured directly.",
+     "back_hi": "उन ऊँचाइयों और दूरियों को ज्ञात करना जिन्हें सीधे नहीं मापा जा सकता।",
+     "example": "Height of a mountain, width of a river.",
+     "example_hi": "पहाड़ की ऊँचाई, नदी की चौड़ाई।"
+    }
+   ]
+  },
+  {
+   "id": "g10-mathematics-ch10",
+   "class": 10,
+   "subject": "g10-mathematics",
+   "chapter": 10,
+   "title": "Mathematics · Ch 10 Circles",
+   "title_hi": "गणित · अध्याय 10 वृत्त",
+   "cards": [
+    {
+     "front": "Non-intersecting line",
+     "front_hi": "अप्रतिच्छेदी रेखा",
+     "back": "A line that has no common point with the circle.",
+     "back_hi": "वह रेखा जिसका वृत्त के साथ कोई उभयनिष्ठ बिंदु नहीं।",
+     "example": "A line far outside the circle.",
+     "example_hi": "वृत्त से दूर बाहर की रेखा।"
+    },
+    {
+     "front": "Secant",
+     "front_hi": "छेदक रेखा",
+     "back": "A line that cuts the circle at two points.",
+     "back_hi": "वह रेखा जो वृत्त को दो बिंदुओं पर काटती है।",
+     "example": "Every chord lies on a secant.",
+     "example_hi": "हर जीवा एक छेदक रेखा पर होती है।"
+    },
+    {
+     "front": "Tangent",
+     "front_hi": "स्पर्श रेखा",
+     "back": "A line that touches the circle at exactly one point.",
+     "back_hi": "वह रेखा जो वृत्त को ठीक एक बिंदु पर स्पर्श करती है।",
+     "example": "A wheel touching the road.",
+     "example_hi": "सड़क को छूता पहिया।"
+    },
+    {
+     "front": "Point of contact",
+     "front_hi": "स्पर्श बिंदु",
+     "back": "The common point of a tangent and the circle.",
+     "back_hi": "स्पर्श रेखा और वृत्त का उभयनिष्ठ बिंदु।",
+     "example": "A tangent is a special case of a secant whose two end points coincide.",
+     "example_hi": "स्पर्श रेखा छेदक की वह विशेष स्थिति है जब उसके दोनों बिंदु संपाती हो जाएँ।"
+    },
+    {
+     "front": "Tangents at one point",
+     "front_hi": "एक बिंदु पर स्पर्श रेखाएँ",
+     "back": "There is one and only one tangent at a point on a circle.",
+     "back_hi": "वृत्त के एक बिंदु पर एक और केवल एक स्पर्श रेखा होती है।",
+     "example": "Each point of the rim has its own tangent.",
+     "example_hi": "परिधि के हर बिंदु की अपनी स्पर्श रेखा।"
+    },
+    {
+     "front": "Parallel tangents",
+     "front_hi": "समांतर स्पर्श रेखाएँ",
+     "back": "A circle can have at most two tangents parallel to a given secant (at the ends of a diameter).",
+     "back_hi": "किसी दी गई छेदक के समांतर वृत्त की अधिक-से-अधिक दो स्पर्श रेखाएँ (व्यास के सिरों पर)।",
+     "example": "Tangents at the ends of a diameter are parallel.",
+     "example_hi": "व्यास के सिरों पर खींची स्पर्श रेखाएँ समांतर होती हैं।"
+    },
+    {
+     "front": "Tangent ⊥ radius",
+     "front_hi": "स्पर्श रेखा ⊥ त्रिज्या",
+     "back": "The tangent at any point is perpendicular to the radius through the point of contact (Theorem 10.1).",
+     "back_hi": "किसी बिंदु पर स्पर्श रेखा स्पर्श बिंदु से जाने वाली त्रिज्या पर लंब होती है (प्रमेय 10.1)।",
+     "example": "∠OPT = 90°.",
+     "example_hi": "∠OPT = 90°।"
+    },
+    {
+     "front": "Tangents from a point inside",
+     "front_hi": "अंदर के बिंदु से स्पर्श रेखाएँ",
+     "back": "No tangent can be drawn from a point inside the circle.",
+     "back_hi": "वृत्त के अंदर के बिंदु से कोई स्पर्श रेखा नहीं खींची जा सकती।",
+     "example": "Every line through it cuts the circle twice.",
+     "example_hi": "उससे जाने वाली हर रेखा वृत्त को दो बार काटती है।"
+    },
+    {
+     "front": "Tangents from a point outside",
+     "front_hi": "बाहर के बिंदु से स्पर्श रेखाएँ",
+     "back": "Exactly two tangents can be drawn from a point outside the circle.",
+     "back_hi": "वृत्त के बाहर के बिंदु से ठीक दो स्पर्श रेखाएँ खींची जा सकती हैं।",
+     "example": "From P, tangents PQ and PR.",
+     "example_hi": "P से स्पर्श रेखाएँ PQ और PR।"
+    },
+    {
+     "front": "Length of a tangent",
+     "front_hi": "स्पर्श रेखा की लंबाई",
+     "back": "The length of the segment from the external point to the point of contact.",
+     "back_hi": "बाह्य बिंदु से स्पर्श बिंदु तक के रेखाखंड की लंबाई।",
+     "example": "OP = 5, r = 3 → tangent = 4 (Pythagoras).",
+     "example_hi": "OP = 5, r = 3 → स्पर्श रेखा = 4 (पाइथागोरस)।"
+    },
+    {
+     "front": "Equal tangents",
+     "front_hi": "बराबर स्पर्श रेखाएँ",
+     "back": "The lengths of the two tangents from an external point are equal (Theorem 10.2).",
+     "back_hi": "बाह्य बिंदु से खींची दोनों स्पर्श रेखाओं की लंबाइयाँ बराबर होती हैं (प्रमेय 10.2)।",
+     "example": "PQ = PR.",
+     "example_hi": "PQ = PR।"
+    },
+    {
+     "front": "Angle between tangents",
+     "front_hi": "स्पर्श रेखाओं के बीच का कोण",
+     "back": "With centre O, ∠QPR + ∠QOR = 180° (both radius–tangent angles are 90°).",
+     "back_hi": "केंद्र O हो तो ∠QPR + ∠QOR = 180° (दोनों त्रिज्या-स्पर्श कोण 90°)।",
+     "example": "∠QPR = 80° → ∠QOR = 100°.",
+     "example_hi": "∠QPR = 80° → ∠QOR = 100°।"
+    },
+    {
+     "front": "Concentric circles",
+     "front_hi": "संकेंद्रीय वृत्त",
+     "back": "Circles with the same centre; a chord of the larger touching the smaller is bisected at the point of contact.",
+     "back_hi": "एक ही केंद्र वाले वृत्त; बड़े वृत्त की जीवा जो छोटे को स्पर्श करे, स्पर्श बिंदु पर समद्विभाजित होती है।",
+     "example": "Radii 5 and 3 → chord = 2 × 4 = 8.",
+     "example_hi": "त्रिज्याएँ 5 और 3 → जीवा = 2 × 4 = 8।"
+    }
+   ]
+  },
+  {
+   "id": "g10-mathematics-ch11",
+   "class": 10,
+   "subject": "g10-mathematics",
+   "chapter": 11,
+   "title": "Mathematics · Ch 11 Areas Related to Circles",
+   "title_hi": "गणित · अध्याय 11 वृत्तों से संबंधित क्षेत्रफल",
+   "cards": [
+    {
+     "front": "Circumference and area",
+     "front_hi": "परिधि और क्षेत्रफल",
+     "back": "Circumference = 2πr; area = πr².",
+     "back_hi": "परिधि = 2πr; क्षेत्रफल = πr²।",
+     "example": "r = 7 cm (π = 22/7): C = 44 cm, A = 154 cm².",
+     "example_hi": "r = 7 cm (π = 22/7): C = 44 cm, A = 154 cm²।"
+    },
+    {
+     "front": "Sector",
+     "front_hi": "त्रिज्यखंड",
+     "back": "The part of a circle's region enclosed by two radii and the arc between them.",
+     "back_hi": "दो त्रिज्याओं और उनके बीच के चाप से घिरा वृत्तीय क्षेत्र का भाग।",
+     "example": "A slice of a round pizza.",
+     "example_hi": "गोल पिज़्ज़ा का एक टुकड़ा।"
+    },
+    {
+     "front": "Minor and major sector",
+     "front_hi": "लघु और दीर्घ त्रिज्यखंड",
+     "back": "Angle θ gives the minor sector; 360° – θ gives the major sector.",
+     "back_hi": "कोण θ लघु त्रिज्यखंड देता है; 360° – θ दीर्घ त्रिज्यखंड।",
+     "example": "θ = 90°: major sector angle = 270°.",
+     "example_hi": "θ = 90°: दीर्घ त्रिज्यखंड का कोण = 270°।"
+    },
+    {
+     "front": "Angle of the sector",
+     "front_hi": "त्रिज्यखंड का कोण",
+     "back": "The angle the sector makes at the centre.",
+     "back_hi": "त्रिज्यखंड द्वारा केंद्र पर बना कोण।",
+     "example": "Minute hand moves 6° each minute.",
+     "example_hi": "मिनट की सुई हर मिनट 6° घूमती है।"
+    },
+    {
+     "front": "Area of a sector",
+     "front_hi": "त्रिज्यखंड का क्षेत्रफल",
+     "back": "(θ/360) × πr².",
+     "back_hi": "(θ/360) × πr²।",
+     "example": "r = 6 cm, θ = 60° → 6π ≈ 18.84 cm².",
+     "example_hi": "r = 6 cm, θ = 60° → 6π ≈ 18.84 cm²।"
+    },
+    {
+     "front": "Length of an arc",
+     "front_hi": "चाप की लंबाई",
+     "back": "(θ/360) × 2πr.",
+     "back_hi": "(θ/360) × 2πr।",
+     "example": "r = 21 cm, θ = 60° → 22 cm.",
+     "example_hi": "r = 21 cm, θ = 60° → 22 cm।"
+    },
+    {
+     "front": "Segment",
+     "front_hi": "वृत्तखंड",
+     "back": "The region between a chord and its arc.",
+     "back_hi": "जीवा और उसके चाप के बीच का क्षेत्र।",
+     "example": "The cut-off part of a round roti by a straight cut.",
+     "example_hi": "गोल रोटी का सीधे कट से अलग हुआ भाग।"
+    },
+    {
+     "front": "Area of a minor segment",
+     "front_hi": "लघु वृत्तखंड का क्षेत्रफल",
+     "back": "Area of the sector – area of the triangle formed by the two radii and the chord.",
+     "back_hi": "त्रिज्यखंड का क्षेत्रफल – दोनों त्रिज्याओं और जीवा से बने त्रिभुज का क्षेत्रफल।",
+     "example": "θ = 90°, r = 10: 78.5 – 50 = 28.5 cm² (π = 3.14).",
+     "example_hi": "θ = 90°, r = 10: 78.5 – 50 = 28.5 cm² (π = 3.14)।"
+    },
+    {
+     "front": "Area of a major segment",
+     "front_hi": "दीर्घ वृत्तखंड का क्षेत्रफल",
+     "back": "πr² – area of the minor segment.",
+     "back_hi": "πr² – लघु वृत्तखंड का क्षेत्रफल।",
+     "example": "314 – 28.5 = 285.5 cm².",
+     "example_hi": "314 – 28.5 = 285.5 cm²।"
+    },
+    {
+     "front": "Area of a triangle with 60°",
+     "front_hi": "60° वाले त्रिभुज का क्षेत्रफल",
+     "back": "If θ = 60°, the triangle is equilateral: area = (√3/4) r².",
+     "back_hi": "यदि θ = 60° तो त्रिभुज समबाहु: क्षेत्रफल = (√3/4) r²।",
+     "example": "r = 12 → 36√3 cm².",
+     "example_hi": "r = 12 → 36√3 cm²।"
+    },
+    {
+     "front": "Area of a triangle with 120°",
+     "front_hi": "120° वाले त्रिभुज का क्षेत्रफल",
+     "back": "Area = ½ r² sin 120° = (√3/4) r², found by dropping a perpendicular.",
+     "back_hi": "क्षेत्रफल = (√3/4) r², लंब डालकर निकाला जाता है।",
+     "example": "r = 12, θ = 120° → triangle = 36√3 cm².",
+     "example_hi": "r = 12, θ = 120° → त्रिभुज = 36√3 cm²।"
+    },
+    {
+     "front": "Area swept by a hand",
+     "front_hi": "सुई द्वारा घेरा क्षेत्रफल",
+     "back": "The minute hand sweeps a sector: angle = 6° per minute.",
+     "back_hi": "मिनट की सुई त्रिज्यखंड घेरती है: कोण = 6° प्रति मिनट।",
+     "example": "14 cm hand in 5 min: (30/360) × π × 14² ≈ 51.3 cm².",
+     "example_hi": "14 cm सुई 5 मिनट में: (30/360) × π × 14² ≈ 51.3 cm²।"
+    },
+    {
+     "front": "Value of π",
+     "front_hi": "π का मान",
+     "back": "Use π = 22/7 or 3.14 as the question says.",
+     "back_hi": "प्रश्न के अनुसार π = 22/7 या 3.14 लें।",
+     "example": "Take 22/7 when r is a multiple of 7.",
+     "example_hi": "r, 7 का गुणज हो तो 22/7 लें।"
+    }
+   ]
+  },
+  {
+   "id": "g10-mathematics-ch12",
+   "class": 10,
+   "subject": "g10-mathematics",
+   "chapter": 12,
+   "title": "Mathematics · Ch 12 Surface Areas and Volumes",
+   "title_hi": "गणित · अध्याय 12 पृष्ठीय क्षेत्रफल और आयतन",
+   "cards": [
+    {
+     "front": "Combination of solids",
+     "front_hi": "ठोसों का संयोजन",
+     "back": "An object made by joining two or more basic solids.",
+     "back_hi": "दो या अधिक मूल ठोसों को जोड़कर बनी वस्तु।",
+     "example": "Capsule = cylinder + two hemispheres.",
+     "example_hi": "कैप्सूल = बेलन + दो अर्धगोले।"
+    },
+    {
+     "front": "Surface area of a combination",
+     "front_hi": "संयोजन का पृष्ठीय क्षेत्रफल",
+     "back": "Add only the surfaces that can be seen from outside; the joined faces are not counted.",
+     "back_hi": "केवल बाहर से दिखने वाले पृष्ठ जोड़ें; जुड़े हुए फलक नहीं गिने जाते।",
+     "example": "Tent = CSA of cylinder + CSA of cone.",
+     "example_hi": "तंबू = बेलन का वक्र पृष्ठ + शंकु का वक्र पृष्ठ।"
+    },
+    {
+     "front": "Volume of a combination",
+     "front_hi": "संयोजन का आयतन",
+     "back": "Volume of the combined solid = sum of the volumes of the parts (or difference if a part is removed).",
+     "back_hi": "संयुक्त ठोस का आयतन = भागों के आयतनों का योग (कोई भाग निकाला जाए तो अंतर)।",
+     "example": "Ice-cream cone filled + hemisphere on top.",
+     "example_hi": "भरा आइसक्रीम शंकु + ऊपर अर्धगोला।"
+    },
+    {
+     "front": "Cuboid",
+     "front_hi": "घनाभ",
+     "back": "TSA = 2(lb + bh + hl); volume = lbh.",
+     "back_hi": "संपूर्ण पृष्ठ = 2(lb + bh + hl); आयतन = lbh।",
+     "example": "5 × 4 × 3 box: volume 60 cm³.",
+     "example_hi": "5 × 4 × 3 डिब्बा: आयतन 60 cm³।"
+    },
+    {
+     "front": "Cube",
+     "front_hi": "घन",
+     "back": "TSA = 6a²; volume = a³.",
+     "back_hi": "संपूर्ण पृष्ठ = 6a²; आयतन = a³।",
+     "example": "a = 4 cm: TSA 96 cm², volume 64 cm³.",
+     "example_hi": "a = 4 cm: संपूर्ण पृष्ठ 96 cm², आयतन 64 cm³।"
+    },
+    {
+     "front": "Cylinder",
+     "front_hi": "बेलन",
+     "back": "CSA = 2πrh; TSA = 2πr(r + h); volume = πr²h.",
+     "back_hi": "वक्र पृष्ठ = 2πrh; संपूर्ण = 2πr(r + h); आयतन = πr²h।",
+     "example": "r = 7, h = 10: volume = 1540 cm³.",
+     "example_hi": "r = 7, h = 10: आयतन = 1540 cm³।"
+    },
+    {
+     "front": "Cone",
+     "front_hi": "शंकु",
+     "back": "Slant height l = √(r² + h²); CSA = πrl; volume = ⅓πr²h.",
+     "back_hi": "तिर्यक ऊँचाई l = √(r² + h²); वक्र पृष्ठ = πrl; आयतन = ⅓πr²h।",
+     "example": "r = 3, h = 4 → l = 5.",
+     "example_hi": "r = 3, h = 4 → l = 5।"
+    },
+    {
+     "front": "Sphere",
+     "front_hi": "गोला",
+     "back": "Surface area = 4πr²; volume = (4/3)πr³.",
+     "back_hi": "पृष्ठीय क्षेत्रफल = 4πr²; आयतन = (4/3)πr³।",
+     "example": "A football.",
+     "example_hi": "फ़ुटबॉल।"
+    },
+    {
+     "front": "Hemisphere",
+     "front_hi": "अर्धगोला",
+     "back": "CSA = 2πr²; TSA = 3πr²; volume = (2/3)πr³.",
+     "back_hi": "वक्र पृष्ठ = 2πr²; संपूर्ण = 3πr²; आयतन = (2/3)πr³।",
+     "example": "A bowl is a hollow hemisphere.",
+     "example_hi": "कटोरा खोखला अर्धगोला है।"
+    },
+    {
+     "front": "Curved surface area",
+     "front_hi": "वक्र पृष्ठीय क्षेत्रफल",
+     "back": "Area of the curved part only, without the flat ends.",
+     "back_hi": "केवल वक्र भाग का क्षेत्रफल, समतल सिरों के बिना।",
+     "example": "Label wrapped around a tin = CSA of a cylinder.",
+     "example_hi": "डिब्बे पर लिपटा लेबल = बेलन का वक्र पृष्ठ।"
+    },
+    {
+     "front": "Cone on a hemisphere",
+     "front_hi": "अर्धगोले पर शंकु",
+     "back": "Toy: surface = CSA of cone + CSA of hemisphere; height = h of cone + r.",
+     "back_hi": "खिलौना: पृष्ठ = शंकु का वक्र पृष्ठ + अर्धगोले का वक्र पृष्ठ; ऊँचाई = शंकु की h + r।",
+     "example": "Like a top (lattu).",
+     "example_hi": "जैसे लट्टू।"
+    },
+    {
+     "front": "Solid removed",
+     "front_hi": "ठोस निकालना",
+     "back": "When a part is scooped out, subtract its volume, but add the new inner surface to the area.",
+     "back_hi": "कोई भाग खोदकर निकाला जाए तो उसका आयतन घटाएँ, पर नया भीतरी पृष्ठ क्षेत्रफल में जोड़ें।",
+     "example": "Pen stand with conical holes.",
+     "example_hi": "शंक्वाकार छेदों वाला पेन स्टैंड।"
+    },
+    {
+     "front": "Units",
+     "front_hi": "मात्रक",
+     "back": "Area in square units (cm², m²); volume in cubic units (cm³, m³). 1 L = 1000 cm³.",
+     "back_hi": "क्षेत्रफल वर्ग मात्रकों (cm², m²) में; आयतन घन मात्रकों (cm³, m³) में। 1 L = 1000 cm³।",
+     "example": "1 m³ = 1000 L.",
+     "example_hi": "1 m³ = 1000 L।"
+    }
+   ]
+  },
+  {
+   "id": "g10-mathematics-ch13",
+   "class": 10,
+   "subject": "g10-mathematics",
+   "chapter": 13,
+   "title": "Mathematics · Ch 13 Statistics",
+   "title_hi": "गणित · अध्याय 13 सांख्यिकी",
+   "cards": [
+    {
+     "front": "Grouped data",
+     "front_hi": "वर्गीकृत आँकड़े",
+     "back": "Data arranged in class intervals with their frequencies.",
+     "back_hi": "वर्ग अंतरालों और उनकी बारंबारताओं में व्यवस्थित आँकड़े।",
+     "example": "Marks 0–10: 5 students, 10–20: 8 students …",
+     "example_hi": "अंक 0–10: 5 छात्र, 10–20: 8 छात्र …"
+    },
+    {
+     "front": "Class mark",
+     "front_hi": "वर्ग चिह्न",
+     "back": "Mid-point of a class: (upper limit + lower limit)/2.",
+     "back_hi": "वर्ग का मध्य-बिंदु: (उपरि सीमा + निम्न सीमा)/2।",
+     "example": "Class 10–20 → 15.",
+     "example_hi": "वर्ग 10–20 → 15।"
+    },
+    {
+     "front": "Mean – direct method",
+     "front_hi": "माध्य – प्रत्यक्ष विधि",
+     "back": "x̄ = Σfᵢxᵢ / Σfᵢ, using the class marks xᵢ.",
+     "back_hi": "x̄ = Σfᵢxᵢ / Σfᵢ, वर्ग चिह्न xᵢ लेकर।",
+     "example": "Σfx = 1390, Σf = 30 → mean ≈ 46.3.",
+     "example_hi": "Σfx = 1390, Σf = 30 → माध्य ≈ 46.3।"
+    },
+    {
+     "front": "Assumed mean method",
+     "front_hi": "कल्पित माध्य विधि",
+     "back": "x̄ = a + Σfᵢdᵢ / Σfᵢ, where dᵢ = xᵢ – a.",
+     "back_hi": "x̄ = a + Σfᵢdᵢ / Σfᵢ, जहाँ dᵢ = xᵢ – a।",
+     "example": "Take a = a middle class mark to keep numbers small.",
+     "example_hi": "संख्याएँ छोटी रखने के लिए a बीच का वर्ग चिह्न लें।"
+    },
+    {
+     "front": "Step-deviation method",
+     "front_hi": "पग-विचलन विधि",
+     "back": "x̄ = a + (Σfᵢuᵢ / Σfᵢ) × h, where uᵢ = (xᵢ – a)/h.",
+     "back_hi": "x̄ = a + (Σfᵢuᵢ / Σfᵢ) × h, जहाँ uᵢ = (xᵢ – a)/h।",
+     "example": "Useful when all dᵢ share a common factor h.",
+     "example_hi": "जब सभी dᵢ में उभयनिष्ठ गुणनखंड h हो।"
+    },
+    {
+     "front": "Mode",
+     "front_hi": "बहुलक",
+     "back": "The value that occurs most often.",
+     "back_hi": "वह मान जो सबसे अधिक बार आता है।",
+     "example": "Most common shoe size sold in a shop.",
+     "example_hi": "दुकान में सबसे अधिक बिकने वाला जूते का नाप।"
+    },
+    {
+     "front": "Modal class",
+     "front_hi": "बहुलक वर्ग",
+     "back": "The class with the highest frequency.",
+     "back_hi": "सबसे अधिक बारंबारता वाला वर्ग।",
+     "example": "Frequencies 3, 8, 9, 5 → third class.",
+     "example_hi": "बारंबारताएँ 3, 8, 9, 5 → तीसरा वर्ग।"
+    },
+    {
+     "front": "Mode formula",
+     "front_hi": "बहुलक सूत्र",
+     "back": "Mode = l + [(f₁ – f₀)/(2f₁ – f₀ – f₂)] × h.",
+     "back_hi": "बहुलक = l + [(f₁ – f₀)/(2f₁ – f₀ – f₂)] × h।",
+     "example": "f₁ modal class, f₀ class before, f₂ class after.",
+     "example_hi": "f₁ बहुलक वर्ग, f₀ उससे पहले, f₂ उसके बाद का वर्ग।"
+    },
+    {
+     "front": "Median",
+     "front_hi": "माध्यक",
+     "back": "The middle value of the data arranged in order.",
+     "back_hi": "क्रम में व्यवस्थित आँकड़ों का मध्य मान।",
+     "example": "3, 5, 8, 9, 12 → 8.",
+     "example_hi": "3, 5, 8, 9, 12 → 8।"
+    },
+    {
+     "front": "Cumulative frequency",
+     "front_hi": "संचयी बारंबारता",
+     "back": "Running total of frequencies up to a class.",
+     "back_hi": "किसी वर्ग तक बारंबारताओं का क्रमिक योग।",
+     "example": "f: 5, 8, 9 → cf: 5, 13, 22.",
+     "example_hi": "f: 5, 8, 9 → cf: 5, 13, 22।"
+    },
+    {
+     "front": "Median class",
+     "front_hi": "माध्यक वर्ग",
+     "back": "The class whose cumulative frequency is just greater than n/2.",
+     "back_hi": "वह वर्ग जिसकी संचयी बारंबारता n/2 से ठीक अधिक हो।",
+     "example": "n = 40: first cf above 20.",
+     "example_hi": "n = 40: 20 से अधिक पहली cf।"
+    },
+    {
+     "front": "Median formula",
+     "front_hi": "माध्यक सूत्र",
+     "back": "Median = l + [(n/2 – cf)/f] × h.",
+     "back_hi": "माध्यक = l + [(n/2 – cf)/f] × h।",
+     "example": "cf = cumulative frequency of the class before the median class.",
+     "example_hi": "cf = माध्यक वर्ग से पहले वाले वर्ग की संचयी बारंबारता।"
+    },
+    {
+     "front": "Continuous classes",
+     "front_hi": "सतत वर्ग",
+     "back": "Before using the formulas, classes must be continuous (no gaps).",
+     "back_hi": "सूत्र लगाने से पहले वर्ग सतत (बिना अंतराल) होने चाहिए।",
+     "example": "10–19, 20–29 become 9.5–19.5, 19.5–29.5.",
+     "example_hi": "10–19, 20–29 को 9.5–19.5, 19.5–29.5 बनाएँ।"
+    }
+   ]
+  },
+  {
+   "id": "g10-mathematics-ch14",
+   "class": 10,
+   "subject": "g10-mathematics",
+   "chapter": 14,
+   "title": "Mathematics · Ch 14 Probability",
+   "title_hi": "गणित · अध्याय 14 प्रायिकता",
+   "cards": [
+    {
+     "front": "Experiment and outcome",
+     "front_hi": "प्रयोग और परिणाम",
+     "back": "An action with possible results; each result is an outcome.",
+     "back_hi": "संभावित परिणामों वाली क्रिया; हर परिणाम एक परिणाम कहलाता है।",
+     "example": "Tossing a coin: Head or Tail.",
+     "example_hi": "सिक्का उछालना: चित या पट।"
+    },
+    {
+     "front": "Equally likely outcomes",
+     "front_hi": "समप्रायिक परिणाम",
+     "back": "Outcomes that each have the same chance of happening.",
+     "back_hi": "ऐसे परिणाम जिनके होने की संभावना समान हो।",
+     "example": "A fair die: 1 to 6 are equally likely.",
+     "example_hi": "अनभिनत पासा: 1 से 6 समप्रायिक।"
+    },
+    {
+     "front": "Event",
+     "front_hi": "घटना",
+     "back": "A collection of outcomes of an experiment.",
+     "back_hi": "प्रयोग के परिणामों का समूह।",
+     "example": "Getting an even number on a die.",
+     "example_hi": "पासे पर सम संख्या आना।"
+    },
+    {
+     "front": "Theoretical probability",
+     "front_hi": "सैद्धांतिक प्रायिकता",
+     "back": "P(E) = number of outcomes favourable to E / number of all possible outcomes.",
+     "back_hi": "P(E) = E के अनुकूल परिणामों की संख्या / सभी संभव परिणामों की संख्या।",
+     "example": "P(even on a die) = 3/6 = 1/2.",
+     "example_hi": "P(पासे पर सम) = 3/6 = 1/2।"
+    },
+    {
+     "front": "Elementary event",
+     "front_hi": "प्रारंभिक घटना",
+     "back": "An event with only one outcome; the probabilities of all elementary events add up to 1.",
+     "back_hi": "केवल एक परिणाम वाली घटना; सभी प्रारंभिक घटनाओं की प्रायिकताओं का योग 1।",
+     "example": "Getting 4 on a die.",
+     "example_hi": "पासे पर 4 आना।"
+    },
+    {
+     "front": "Impossible event",
+     "front_hi": "असंभव घटना",
+     "back": "An event that cannot happen; probability 0.",
+     "back_hi": "वह घटना जो हो ही नहीं सकती; प्रायिकता 0।",
+     "example": "Getting 8 on an ordinary die.",
+     "example_hi": "साधारण पासे पर 8 आना।"
+    },
+    {
+     "front": "Sure (certain) event",
+     "front_hi": "निश्चित घटना",
+     "back": "An event that is certain to happen; probability 1.",
+     "back_hi": "वह घटना जिसका होना निश्चित है; प्रायिकता 1।",
+     "example": "Getting a number less than 7 on a die.",
+     "example_hi": "पासे पर 7 से छोटी संख्या आना।"
+    },
+    {
+     "front": "Range of probability",
+     "front_hi": "प्रायिकता का परिसर",
+     "back": "0 ≤ P(E) ≤ 1 for every event E.",
+     "back_hi": "हर घटना E के लिए 0 ≤ P(E) ≤ 1।",
+     "example": "A probability like 1.2 or –0.3 is impossible.",
+     "example_hi": "1.2 या –0.3 जैसी प्रायिकता असंभव है।"
+    },
+    {
+     "front": "Complementary event",
+     "front_hi": "पूरक घटना",
+     "back": "\"Not E\" (written Ē); P(E) + P(Ē) = 1.",
+     "back_hi": "\"E नहीं\" (Ē); P(E) + P(Ē) = 1।",
+     "example": "P(rain) = 0.3 → P(no rain) = 0.7.",
+     "example_hi": "P(वर्षा) = 0.3 → P(वर्षा नहीं) = 0.7।"
+    },
+    {
+     "front": "Deck of cards",
+     "front_hi": "ताश की गड्डी",
+     "back": "52 cards: 4 suits of 13; 26 red, 26 black; face cards = kings, queens, jacks = 12.",
+     "back_hi": "52 पत्ते: 13-13 के 4 सूट; 26 लाल, 26 काले; फ़ेस कार्ड = बादशाह, बेगम, गुलाम = 12।",
+     "example": "P(ace) = 4/52 = 1/13.",
+     "example_hi": "P(इक्का) = 4/52 = 1/13।"
+    },
+    {
+     "front": "Two dice",
+     "front_hi": "दो पासे",
+     "back": "Throwing two dice has 6 × 6 = 36 equally likely outcomes.",
+     "back_hi": "दो पासे फेंकने पर 6 × 6 = 36 समप्रायिक परिणाम।",
+     "example": "P(sum 7) = 6/36 = 1/6.",
+     "example_hi": "P(योग 7) = 6/36 = 1/6।"
+    },
+    {
+     "front": "Two coins",
+     "front_hi": "दो सिक्के",
+     "back": "Tossing two coins: HH, HT, TH, TT – 4 outcomes.",
+     "back_hi": "दो सिक्के उछालने पर: HH, HT, TH, TT – 4 परिणाम।",
+     "example": "P(at least one head) = 3/4.",
+     "example_hi": "P(कम-से-कम एक चित) = 3/4।"
+    },
+    {
+     "front": "Probability in daily life",
+     "front_hi": "दैनिक जीवन में प्रायिकता",
+     "back": "Used for weather forecasts, quality checks, games and insurance.",
+     "back_hi": "मौसम पूर्वानुमान, गुणवत्ता जाँच, खेल और बीमा में उपयोग।",
+     "example": "12 bad pens in 144: P(good) = 132/144 = 11/12.",
+     "example_hi": "144 में 12 खराब पेन: P(अच्छा) = 132/144 = 11/12।"
     }
    ]
   },
