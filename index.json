@@ -1173,6 +1173,38 @@
       ]
     },
     {
+      "id": "g9-sanskrit-notes-sharada",
+      "gradeId": "g9",
+      "subjectId": "g9-sanskrit",
+      "title": "शारदा – अध्याय नोट्स",
+      "order": 101,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g9-sanskrit-notes-sharada-01",
+          "title": "सत्यं शिवं सुन्दरं संस्कृतम्",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/sanskrit/sharada/01-satyam-shivam-sundaram-sanskritam.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g9-sanskrit-notes-sharada-02",
+          "title": "सुखस्य मूलं धर्मः धर्मस्य मूलम् अर्थः",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/sanskrit/sharada/02-sukhasya-moolam-dharmah.pdf"
+          },
+          "number": 2
+        }
+      ]
+    },
+    {
       "id": "g9-science-notes",
       "gradeId": "g9",
       "subjectId": "g9-science",
@@ -4141,6 +4173,50 @@
       ]
     },
     {
+      "id": "g12-physics-notes",
+      "gradeId": "g12",
+      "subjectId": "g12-physics",
+      "title": "Physics – Chapter Notes",
+      "order": 100,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g12-physics-notes-01",
+          "title": "Electric Charges and Fields",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/01-electric-charges-and-fields.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "g12-physics-notes-hindi-medium",
+      "gradeId": "g12",
+      "subjectId": "g12-physics",
+      "title": "भौतिकी – अध्याय नोट्स",
+      "order": 101,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g12-physics-notes-hindi-medium-01",
+          "title": "वैद्युत आवेश तथा क्षेत्र",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/hindi-medium/01-electric-charges-and-fields.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
       "id": "teacher-resources-cbse-circulars",
       "gradeId": "teacher-resources",
       "subjectId": "teacher-resources-cbse-circulars",
@@ -4204,6 +4280,1395 @@
       ]
     },
     {
+      "id": "teacher-resources-chapter-worksheets-class-10-artificial-intelligence",
+      "gradeId": "teacher-resources",
+      "subjectId": "teacher-resources-chapter-worksheets",
+      "title": "Class 10 Artificial Intelligence (417) – Worksheets",
+      "order": 19,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "chapters": [
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-artificial-intelligence-01",
+          "title": "Ch 1 Revisiting AI Project Cycle & Ethical Frameworks for AI",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-artificial-intelligence/01-revisiting-ai-project-cycle-ethical-frameworks-for-ai.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-artificial-intelligence-02",
+          "title": "Ch 2 Advanced Concepts of Modeling in AI",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-artificial-intelligence/02-advanced-concepts-of-modeling-in-ai.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-artificial-intelligence-03",
+          "title": "Ch 3 Evaluating Models",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-artificial-intelligence/03-evaluating-models.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-artificial-intelligence-04",
+          "title": "Ch 4 Statistical Data",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-artificial-intelligence/04-statistical-data.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-artificial-intelligence-05",
+          "title": "Ch 5 Computer Vision",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-artificial-intelligence/05-computer-vision.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-artificial-intelligence-06",
+          "title": "Ch 6 Natural Language Processing",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-artificial-intelligence/06-natural-language-processing.pdf"
+          },
+          "number": 6
+        }
+      ]
+    },
+    {
+      "id": "teacher-resources-chapter-worksheets-class-10-artificial-intelligence-hindi",
+      "gradeId": "teacher-resources",
+      "subjectId": "teacher-resources-chapter-worksheets",
+      "title": "कक्षा 10 कृत्रिम बुद्धिमत्ता (417) – कार्यपत्रक",
+      "order": 20,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "chapters": [
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-artificial-intelligence-hindi-01",
+          "title": "अध्याय 1 AI प्रोजेक्ट चक्र और AI के लिए नैतिक फ़्रेमवर्क",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-artificial-intelligence-hindi/01-revisiting-ai-project-cycle-ethical-frameworks-for-ai.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-artificial-intelligence-hindi-02",
+          "title": "अध्याय 2 AI में मॉडलिंग की उन्नत अवधारणाएँ",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-artificial-intelligence-hindi/02-advanced-concepts-of-modeling-in-ai.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-artificial-intelligence-hindi-03",
+          "title": "अध्याय 3 मॉडल का मूल्यांकन",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-artificial-intelligence-hindi/03-evaluating-models.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-artificial-intelligence-hindi-04",
+          "title": "अध्याय 4 Statistical Data (सांख्यिकीय डेटा)",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-artificial-intelligence-hindi/04-statistical-data.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-artificial-intelligence-hindi-05",
+          "title": "अध्याय 5 Computer Vision (कंप्यूटर विज़न)",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-artificial-intelligence-hindi/05-computer-vision.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-artificial-intelligence-hindi-06",
+          "title": "अध्याय 6 Natural Language Processing (प्राकृतिक भाषा संसाधन)",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-artificial-intelligence-hindi/06-natural-language-processing.pdf"
+          },
+          "number": 6
+        }
+      ]
+    },
+    {
+      "id": "teacher-resources-chapter-worksheets-class-10-english",
+      "gradeId": "teacher-resources",
+      "subjectId": "teacher-resources-chapter-worksheets",
+      "title": "Class 10 English – Worksheets",
+      "order": 21,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "chapters": [
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-english-01",
+          "title": "Ch 1 A Letter to God · Dust of Snow · Fire and Ice",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-english/01-a-letter-to-god-dust-of-snow-fire-and-ice.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-english-02",
+          "title": "Ch 2 Nelson Mandela: Long Walk to Freedom · A Tiger in the Zoo",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-english/02-nelson-mandela-long-walk-to-freedom-a-tiger-in-the-zoo.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-english-03",
+          "title": "Ch 3 Two Stories about Flying · How to Tell Wild Animals · The Ball Poem",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-english/03-two-stories-about-flying-how-to-tell-wild-animals-the-ball-p.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-english-04",
+          "title": "Ch 4 From the Diary of Anne Frank · Amanda!",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-english/04-from-the-diary-of-anne-frank-amanda.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-english-05",
+          "title": "Ch 5 Glimpses of India · The Trees",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-english/05-glimpses-of-india-the-trees.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-english-06",
+          "title": "Ch 6 Mijbil the Otter · Fog",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-english/06-mijbil-the-otter-fog.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-english-07",
+          "title": "Ch 7 Madam Rides the Bus · The Tale of Custard the Dragon",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-english/07-madam-rides-the-bus-the-tale-of-custard-the-dragon.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-english-08",
+          "title": "Ch 8 The Sermon at Benares · For Anne Gregory",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-english/08-the-sermon-at-benares-for-anne-gregory.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-english-09",
+          "title": "Ch 9 The Proposal",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-english/09-the-proposal.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-english-10",
+          "title": "Ch 10 A Triumph of Surgery",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-english/10-a-triumph-of-surgery.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-english-11",
+          "title": "Ch 11 The Thief's Story",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-english/11-the-thief-s-story.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-english-12",
+          "title": "Ch 12 The Midnight Visitor",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-english/12-the-midnight-visitor.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-english-13",
+          "title": "Ch 13 A Question of Trust",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-english/13-a-question-of-trust.pdf"
+          },
+          "number": 13
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-english-14",
+          "title": "Ch 14 Footprints without Feet",
+          "order": 14,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-english/14-footprints-without-feet.pdf"
+          },
+          "number": 14
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-english-15",
+          "title": "Ch 15 The Making of a Scientist",
+          "order": 15,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-english/15-the-making-of-a-scientist.pdf"
+          },
+          "number": 15
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-english-16",
+          "title": "Ch 16 The Necklace",
+          "order": 16,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-english/16-the-necklace.pdf"
+          },
+          "number": 16
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-english-17",
+          "title": "Ch 17 Bholi",
+          "order": 17,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-english/17-bholi.pdf"
+          },
+          "number": 17
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-english-18",
+          "title": "Ch 18 The Book That Saved the Earth",
+          "order": 18,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-english/18-the-book-that-saved-the-earth.pdf"
+          },
+          "number": 18
+        }
+      ]
+    },
+    {
+      "id": "teacher-resources-chapter-worksheets-class-10-hindi",
+      "gradeId": "teacher-resources",
+      "subjectId": "teacher-resources-chapter-worksheets",
+      "title": "कक्षा 10 हिंदी – कार्यपत्रक",
+      "order": 22,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "chapters": [
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-hindi-01",
+          "title": "पद – सूरदास (क्षितिज)",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-hindi/01-kshitij.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-hindi-02",
+          "title": "राम-लक्ष्मण-परशुराम संवाद (क्षितिज)",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-hindi/02-kshitij.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-hindi-03",
+          "title": "आत्मकथ्य (क्षितिज)",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-hindi/03-kshitij.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-hindi-04",
+          "title": "उत्साह, अट नहीं रही है – निराला (क्षितिज)",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-hindi/04-kshitij.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-hindi-05",
+          "title": "यह दंतुरित मुसकान, फसल – नागार्जुन (क्षितिज)",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-hindi/05-kshitij.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-hindi-06",
+          "title": "संगतकार (क्षितिज)",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-hindi/06-kshitij.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-hindi-07",
+          "title": "नेताजी का चश्मा (क्षितिज)",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-hindi/07-kshitij.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-hindi-08",
+          "title": "बालगोबिन भगत (क्षितिज)",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-hindi/08-kshitij.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-hindi-09",
+          "title": "लखनवी अंदाज़ (क्षितिज)",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-hindi/09-kshitij.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-hindi-10",
+          "title": "एक कहानी यह भी (क्षितिज)",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-hindi/10-kshitij.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-hindi-11",
+          "title": "नौबतखाने में इबादत (क्षितिज)",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-hindi/11-kshitij.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-hindi-12",
+          "title": "संस्कृति (क्षितिज)",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-hindi/12-kshitij.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-hindi-13",
+          "title": "माता का अँचल (कृतिका)",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-hindi/13-kritika.pdf"
+          },
+          "number": 13
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-hindi-14",
+          "title": "साना-साना हाथ जोड़ि... (कृतिका)",
+          "order": 14,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-hindi/14-kritika.pdf"
+          },
+          "number": 14
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-hindi-15",
+          "title": "मैं क्यों लिखता हूँ? (कृतिका)",
+          "order": 15,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-hindi/15-kritika.pdf"
+          },
+          "number": 15
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-hindi-16",
+          "title": "साखी – कबीर (स्पर्श)",
+          "order": 16,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-hindi/16-sparsh.pdf"
+          },
+          "number": 16
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-hindi-17",
+          "title": "पद – मीराबाई (स्पर्श)",
+          "order": 17,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-hindi/17-sparsh.pdf"
+          },
+          "number": 17
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-hindi-18",
+          "title": "मनुष्यता (स्पर्श)",
+          "order": 18,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-hindi/18-sparsh.pdf"
+          },
+          "number": 18
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-hindi-19",
+          "title": "पर्वत प्रदेश में पावस (स्पर्श)",
+          "order": 19,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-hindi/19-sparsh.pdf"
+          },
+          "number": 19
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-hindi-20",
+          "title": "तोप (स्पर्श)",
+          "order": 20,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-hindi/20-sparsh.pdf"
+          },
+          "number": 20
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-hindi-21",
+          "title": "कर चले हम फ़िदा (स्पर्श)",
+          "order": 21,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-hindi/21-sparsh.pdf"
+          },
+          "number": 21
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-hindi-22",
+          "title": "आत्मत्राण (स्पर्श)",
+          "order": 22,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-hindi/22-sparsh.pdf"
+          },
+          "number": 22
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-hindi-23",
+          "title": "बड़े भाई साहब (स्पर्श)",
+          "order": 23,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-hindi/23-sparsh.pdf"
+          },
+          "number": 23
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-hindi-24",
+          "title": "डायरी का एक पन्ना (स्पर्श)",
+          "order": 24,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-hindi/24-sparsh.pdf"
+          },
+          "number": 24
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-hindi-25",
+          "title": "तताँरा-वामीरो कथा (स्पर्श)",
+          "order": 25,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-hindi/25-sparsh.pdf"
+          },
+          "number": 25
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-hindi-26",
+          "title": "तीसरी कसम के शिल्पकार शैलेंद्र (स्पर्श)",
+          "order": 26,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-hindi/26-sparsh.pdf"
+          },
+          "number": 26
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-hindi-27",
+          "title": "अब कहाँ दूसरे के दुख से दुखी होने वाले (स्पर्श)",
+          "order": 27,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-hindi/27-sparsh.pdf"
+          },
+          "number": 27
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-hindi-28",
+          "title": "पतझर में टूटी पत्तियाँ (स्पर्श)",
+          "order": 28,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-hindi/28-sparsh.pdf"
+          },
+          "number": 28
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-hindi-29",
+          "title": "कारतूस (स्पर्श)",
+          "order": 29,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-hindi/29-sparsh.pdf"
+          },
+          "number": 29
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-hindi-30",
+          "title": "हरिहर काका (संचयन)",
+          "order": 30,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-hindi/30-sanchayan.pdf"
+          },
+          "number": 30
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-hindi-31",
+          "title": "सपनों के-से दिन (संचयन)",
+          "order": 31,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-hindi/31-sanchayan.pdf"
+          },
+          "number": 31
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-hindi-32",
+          "title": "टोपी शुक्ला (संचयन)",
+          "order": 32,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-hindi/32-sanchayan.pdf"
+          },
+          "number": 32
+        }
+      ]
+    },
+    {
+      "id": "teacher-resources-chapter-worksheets-class-10-information-technology",
+      "gradeId": "teacher-resources",
+      "subjectId": "teacher-resources-chapter-worksheets",
+      "title": "Class 10 Information Technology (402) – Worksheets",
+      "order": 17,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "chapters": [
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-information-technology-01",
+          "title": "Ch 1 Introduction to Styles",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-information-technology/01-introduction-to-styles.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-information-technology-02",
+          "title": "Ch 2 Working with Images",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-information-technology/02-working-with-images.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-information-technology-03",
+          "title": "Ch 3 Advanced Features of Writer",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-information-technology/03-advanced-features-of-writer.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-information-technology-04",
+          "title": "Ch 4 Analyse Data using Scenarios and Goal Seek",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-information-technology/04-analyse-data-using-scenarios-and-goal-seek.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-information-technology-05",
+          "title": "Ch 5 Using Macros in Spreadsheet",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-information-technology/05-using-macros-in-spreadsheet.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-information-technology-06",
+          "title": "Ch 6 Linking Spreadsheet Data",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-information-technology/06-linking-spreadsheet-data.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-information-technology-07",
+          "title": "Ch 7 Share and Review a Spreadsheet",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-information-technology/07-share-and-review-a-spreadsheet.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-information-technology-08",
+          "title": "Ch 8 Introduction to Database Management System",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-information-technology/08-introduction-to-database-management-system.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-information-technology-09",
+          "title": "Ch 9 Starting with LibreOffice Base",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-information-technology/09-starting-with-libreoffice-base.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-information-technology-10",
+          "title": "Ch 10 Working with Multiple Tables",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-information-technology/10-working-with-multiple-tables.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-information-technology-11",
+          "title": "Ch 11 Queries in Base",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-information-technology/11-queries-in-base.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-information-technology-12",
+          "title": "Ch 12 Forms and Reports",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-information-technology/12-forms-and-reports.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-information-technology-13",
+          "title": "Ch 13 Health, Safety and Security at Workplace",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-information-technology/13-health-safety-and-security-at-workplace.pdf"
+          },
+          "number": 13
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-information-technology-14",
+          "title": "Ch 14 Workplace Quality Measures",
+          "order": 14,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-information-technology/14-workplace-quality-measures.pdf"
+          },
+          "number": 14
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-information-technology-15",
+          "title": "Ch 15 Prevent Accidents and Emergencies",
+          "order": 15,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-information-technology/15-prevent-accidents-and-emergencies.pdf"
+          },
+          "number": 15
+        }
+      ]
+    },
+    {
+      "id": "teacher-resources-chapter-worksheets-class-10-information-technology-hindi",
+      "gradeId": "teacher-resources",
+      "subjectId": "teacher-resources-chapter-worksheets",
+      "title": "कक्षा 10 सूचना प्रौद्योगिकी (402) – कार्यपत्रक",
+      "order": 18,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "chapters": [
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-information-technology-hindi-01",
+          "title": "अध्याय 1 स्टाइल्स का परिचय",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-information-technology-hindi/01-introduction-to-styles.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-information-technology-hindi-02",
+          "title": "अध्याय 2 चित्रों (इमेज) के साथ कार्य",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-information-technology-hindi/02-working-with-images.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-information-technology-hindi-03",
+          "title": "अध्याय 3 Writer की उन्नत विशेषताएँ",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-information-technology-hindi/03-advanced-features-of-writer.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-information-technology-hindi-04",
+          "title": "अध्याय 4 सिनेरियो और गोल सीक से डेटा विश्लेषण",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-information-technology-hindi/04-analyse-data-using-scenarios-and-goal-seek.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-information-technology-hindi-05",
+          "title": "अध्याय 5 स्प्रेडशीट में मैक्रो का उपयोग",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-information-technology-hindi/05-using-macros-in-spreadsheet.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-information-technology-hindi-06",
+          "title": "अध्याय 6 स्प्रेडशीट डेटा लिंक करना",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-information-technology-hindi/06-linking-spreadsheet-data.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-information-technology-hindi-07",
+          "title": "अध्याय 7 स्प्रेडशीट साझा करना और समीक्षा करना",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-information-technology-hindi/07-share-and-review-a-spreadsheet.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-information-technology-hindi-08",
+          "title": "अध्याय 8 डेटाबेस प्रबंधन प्रणाली का परिचय",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-information-technology-hindi/08-introduction-to-database-management-system.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-information-technology-hindi-09",
+          "title": "अध्याय 9 LibreOffice Base की शुरुआत",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-information-technology-hindi/09-starting-with-libreoffice-base.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-information-technology-hindi-10",
+          "title": "अध्याय 10 कई तालिकाओं के साथ कार्य",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-information-technology-hindi/10-working-with-multiple-tables.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-information-technology-hindi-11",
+          "title": "अध्याय 11 Base में क्वेरी",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-information-technology-hindi/11-queries-in-base.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-information-technology-hindi-12",
+          "title": "अध्याय 12 फ़ॉर्म और रिपोर्ट",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-information-technology-hindi/12-forms-and-reports.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-information-technology-hindi-13",
+          "title": "अध्याय 13 कार्यस्थल पर स्वास्थ्य, सुरक्षा और संरक्षा",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-information-technology-hindi/13-health-safety-and-security-at-workplace.pdf"
+          },
+          "number": 13
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-information-technology-hindi-14",
+          "title": "अध्याय 14 कार्यस्थल गुणवत्ता उपाय",
+          "order": 14,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-information-technology-hindi/14-workplace-quality-measures.pdf"
+          },
+          "number": 14
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-information-technology-hindi-15",
+          "title": "अध्याय 15 दुर्घटनाओं और आपात स्थितियों की रोकथाम",
+          "order": 15,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-information-technology-hindi/15-prevent-accidents-and-emergencies.pdf"
+          },
+          "number": 15
+        }
+      ]
+    },
+    {
+      "id": "teacher-resources-chapter-worksheets-class-10-mathematics",
+      "gradeId": "teacher-resources",
+      "subjectId": "teacher-resources-chapter-worksheets",
+      "title": "Class 10 Mathematics – Worksheets",
+      "order": 13,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "chapters": [
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-mathematics-01",
+          "title": "Ch 1 Real Numbers",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-mathematics/01-real-numbers.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-mathematics-02",
+          "title": "Ch 2 Polynomials",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-mathematics/02-polynomials.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-mathematics-03",
+          "title": "Ch 3 Pair of Linear Equations in Two Variables",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-mathematics/03-pair-of-linear-equations-in-two-variables.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-mathematics-04",
+          "title": "Ch 4 Quadratic Equations",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-mathematics/04-quadratic-equations.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-mathematics-05",
+          "title": "Ch 5 Arithmetic Progressions",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-mathematics/05-arithmetic-progressions.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-mathematics-06",
+          "title": "Ch 6 Triangles",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-mathematics/06-triangles.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-mathematics-07",
+          "title": "Ch 7 Coordinate Geometry",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-mathematics/07-coordinate-geometry.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-mathematics-08",
+          "title": "Ch 8 Introduction to Trigonometry",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-mathematics/08-introduction-to-trigonometry.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-mathematics-09",
+          "title": "Ch 9 Some Applications of Trigonometry",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-mathematics/09-some-applications-of-trigonometry.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-mathematics-10",
+          "title": "Ch 10 Circles",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-mathematics/10-circles.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-mathematics-11",
+          "title": "Ch 11 Areas Related to Circles",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-mathematics/11-areas-related-to-circles.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-mathematics-12",
+          "title": "Ch 12 Surface Areas and Volumes",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-mathematics/12-surface-areas-and-volumes.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-mathematics-13",
+          "title": "Ch 13 Statistics",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-mathematics/13-statistics.pdf"
+          },
+          "number": 13
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-mathematics-14",
+          "title": "Ch 14 Probability",
+          "order": 14,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-mathematics/14-probability.pdf"
+          },
+          "number": 14
+        }
+      ]
+    },
+    {
+      "id": "teacher-resources-chapter-worksheets-class-10-mathematics-hindi",
+      "gradeId": "teacher-resources",
+      "subjectId": "teacher-resources-chapter-worksheets",
+      "title": "कक्षा 10 गणित – कार्यपत्रक",
+      "order": 14,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "chapters": [
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-mathematics-hindi-01",
+          "title": "अध्याय 1 वास्तविक संख्याएँ",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-mathematics-hindi/01-real-numbers.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-mathematics-hindi-02",
+          "title": "अध्याय 2 बहुपद",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-mathematics-hindi/02-polynomials.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-mathematics-hindi-03",
+          "title": "अध्याय 3 दो चर वाले रैखिक समीकरण युग्म",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-mathematics-hindi/03-pair-of-linear-equations-in-two-variables.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-mathematics-hindi-04",
+          "title": "अध्याय 4 द्विघात समीकरण",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-mathematics-hindi/04-quadratic-equations.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-mathematics-hindi-05",
+          "title": "अध्याय 5 समांतर श्रेढ़ियाँ",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-mathematics-hindi/05-arithmetic-progressions.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-mathematics-hindi-06",
+          "title": "अध्याय 6 त्रिभुज",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-mathematics-hindi/06-triangles.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-mathematics-hindi-07",
+          "title": "अध्याय 7 निर्देशांक ज्यामिति",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-mathematics-hindi/07-coordinate-geometry.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-mathematics-hindi-08",
+          "title": "अध्याय 8 त्रिकोणमिति का परिचय",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-mathematics-hindi/08-introduction-to-trigonometry.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-mathematics-hindi-09",
+          "title": "अध्याय 9 त्रिकोणमिति के कुछ अनुप्रयोग",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-mathematics-hindi/09-some-applications-of-trigonometry.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-mathematics-hindi-10",
+          "title": "अध्याय 10 वृत्त",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-mathematics-hindi/10-circles.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-mathematics-hindi-11",
+          "title": "अध्याय 11 वृत्तों से संबंधित क्षेत्रफल",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-mathematics-hindi/11-areas-related-to-circles.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-mathematics-hindi-12",
+          "title": "अध्याय 12 पृष्ठीय क्षेत्रफल और आयतन",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-mathematics-hindi/12-surface-areas-and-volumes.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-mathematics-hindi-13",
+          "title": "अध्याय 13 सांख्यिकी",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-mathematics-hindi/13-statistics.pdf"
+          },
+          "number": 13
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-mathematics-hindi-14",
+          "title": "अध्याय 14 प्रायिकता",
+          "order": 14,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-mathematics-hindi/14-probability.pdf"
+          },
+          "number": 14
+        }
+      ]
+    },
+    {
+      "id": "teacher-resources-chapter-worksheets-class-10-sanskrit",
+      "gradeId": "teacher-resources",
+      "subjectId": "teacher-resources-chapter-worksheets",
+      "title": "कक्षा 10 संस्कृत – कार्यपत्रक",
+      "order": 23,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "chapters": [
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-sanskrit-01",
+          "title": "पाठ 1 शुचिपर्यावरणम्",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-sanskrit/01-shemushi.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-sanskrit-02",
+          "title": "पाठ 2 बुद्धिर्बलवती सदा",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-sanskrit/02-shemushi.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-sanskrit-03",
+          "title": "पाठ 3 शिशुलालनम्",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-sanskrit/03-shemushi.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-sanskrit-04",
+          "title": "पाठ 4 जननी तुल्यवत्सला",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-sanskrit/04-shemushi.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-sanskrit-05",
+          "title": "पाठ 5 सुभाषितानि",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-sanskrit/05-shemushi.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-sanskrit-06",
+          "title": "पाठ 6 सौहार्दं प्रकृतेः शोभा",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-sanskrit/06-shemushi.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-sanskrit-07",
+          "title": "पाठ 7 विचित्रः साक्षी",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-sanskrit/07-shemushi.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-sanskrit-08",
+          "title": "पाठ 8 सूक्तयः",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-sanskrit/08-shemushi.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-sanskrit-10",
+          "title": "पाठ 10 अन्योक्तयः",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-sanskrit/10-shemushi.pdf"
+          },
+          "number": 10
+        }
+      ]
+    },
+    {
       "id": "teacher-resources-chapter-worksheets-class-10-science",
       "gradeId": "teacher-resources",
       "subjectId": "teacher-resources-chapter-worksheets",
@@ -4221,6 +5686,126 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-science/01-chemical-reactions-and-equations.pdf"
           },
           "number": 1
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-science-02",
+          "title": "Ch 2 Acids, Bases and Salts",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-science/02-acids-bases-and-salts.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-science-03",
+          "title": "Ch 3 Metals and Non-metals",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-science/03-metals-and-non-metals.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-science-04",
+          "title": "Ch 4 Carbon and its Compounds",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-science/04-carbon-and-its-compounds.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-science-05",
+          "title": "Ch 5 Life Processes",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-science/05-life-processes.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-science-06",
+          "title": "Ch 6 Control and Coordination",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-science/06-control-and-coordination.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-science-07",
+          "title": "Ch 7 How do Organisms Reproduce?",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-science/07-how-do-organisms-reproduce.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-science-08",
+          "title": "Ch 8 Heredity",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-science/08-heredity.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-science-09",
+          "title": "Ch 9 Light – Reflection and Refraction",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-science/09-light-reflection-and-refraction.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-science-10",
+          "title": "Ch 10 The Human Eye and the Colourful World",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-science/10-the-human-eye-and-the-colourful-world.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-science-11",
+          "title": "Ch 11 Electricity",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-science/11-electricity.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-science-12",
+          "title": "Ch 12 Magnetic Effects of Electric Current",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-science/12-magnetic-effects-of-electric-current.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-science-13",
+          "title": "Ch 13 Our Environment",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-science/13-our-environment.pdf"
+          },
+          "number": 13
         }
       ]
     },
@@ -4242,6 +5827,528 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-science-hindi/01-chemical-reactions-and-equations.pdf"
           },
           "number": 1
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-science-hindi-02",
+          "title": "अध्याय 2 अम्ल, क्षारक एवं लवण",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-science-hindi/02-acids-bases-and-salts.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-science-hindi-03",
+          "title": "अध्याय 3 धातु एवं अधातु",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-science-hindi/03-metals-and-non-metals.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-science-hindi-04",
+          "title": "अध्याय 4 कार्बन एवं उसके यौगिक",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-science-hindi/04-carbon-and-its-compounds.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-science-hindi-05",
+          "title": "अध्याय 5 जैव प्रक्रम",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-science-hindi/05-life-processes.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-science-hindi-06",
+          "title": "अध्याय 6 नियंत्रण एवं समन्वय",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-science-hindi/06-control-and-coordination.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-science-hindi-07",
+          "title": "अध्याय 7 जीव जनन कैसे करते हैं",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-science-hindi/07-how-do-organisms-reproduce.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-science-hindi-08",
+          "title": "अध्याय 8 आनुवंशिकता",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-science-hindi/08-heredity.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-science-hindi-09",
+          "title": "अध्याय 9 प्रकाश – परावर्तन तथा अपवर्तन",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-science-hindi/09-light-reflection-and-refraction.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-science-hindi-10",
+          "title": "अध्याय 10 मानव नेत्र तथा रंग-बिरंगा संसार",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-science-hindi/10-the-human-eye-and-the-colourful-world.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-science-hindi-11",
+          "title": "अध्याय 11 विद्युत",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-science-hindi/11-electricity.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-science-hindi-12",
+          "title": "अध्याय 12 विद्युत धारा के चुंबकीय प्रभाव",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-science-hindi/12-magnetic-effects-of-electric-current.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-science-hindi-13",
+          "title": "अध्याय 13 हमारा पर्यावरण",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-science-hindi/13-our-environment.pdf"
+          },
+          "number": 13
+        }
+      ]
+    },
+    {
+      "id": "teacher-resources-chapter-worksheets-class-10-social-science",
+      "gradeId": "teacher-resources",
+      "subjectId": "teacher-resources-chapter-worksheets",
+      "title": "Class 10 Social Science – Worksheets",
+      "order": 15,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "chapters": [
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-social-science-01",
+          "title": "Ch 1 The Rise of Nationalism in Europe",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-social-science/01-the-rise-of-nationalism-in-europe.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-social-science-02",
+          "title": "Ch 2 Nationalism in India",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-social-science/02-nationalism-in-india.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-social-science-03",
+          "title": "Ch 3 The Making of a Global World",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-social-science/03-the-making-of-a-global-world.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-social-science-05",
+          "title": "Ch 5 Print Culture and the Modern World",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-social-science/05-print-culture-and-the-modern-world.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-social-science-06",
+          "title": "Ch 6 Resources and Development",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-social-science/06-resources-and-development.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-social-science-07",
+          "title": "Ch 7 Forest and Wildlife Resources",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-social-science/07-forest-and-wildlife-resources.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-social-science-08",
+          "title": "Ch 8 Water Resources",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-social-science/08-water-resources.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-social-science-09",
+          "title": "Ch 9 Agriculture",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-social-science/09-agriculture.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-social-science-10",
+          "title": "Ch 10 Minerals and Energy Resources",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-social-science/10-minerals-and-energy-resources.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-social-science-11",
+          "title": "Ch 11 Manufacturing Industries",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-social-science/11-manufacturing-industries.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-social-science-13",
+          "title": "Ch 13 Power-sharing",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-social-science/13-power-sharing.pdf"
+          },
+          "number": 13
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-social-science-14",
+          "title": "Ch 14 Federalism",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-social-science/14-federalism.pdf"
+          },
+          "number": 14
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-social-science-15",
+          "title": "Ch 15 Gender, Religion and Caste",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-social-science/15-gender-religion-and-caste.pdf"
+          },
+          "number": 15
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-social-science-16",
+          "title": "Ch 16 Political Parties",
+          "order": 14,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-social-science/16-political-parties.pdf"
+          },
+          "number": 16
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-social-science-17",
+          "title": "Ch 17 Outcomes of Democracy",
+          "order": 15,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-social-science/17-outcomes-of-democracy.pdf"
+          },
+          "number": 17
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-social-science-18",
+          "title": "Ch 18 Development",
+          "order": 16,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-social-science/18-development.pdf"
+          },
+          "number": 18
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-social-science-19",
+          "title": "Ch 19 Sectors of the Indian Economy",
+          "order": 17,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-social-science/19-sectors-of-the-indian-economy.pdf"
+          },
+          "number": 19
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-social-science-20",
+          "title": "Ch 20 Money and Credit",
+          "order": 18,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-social-science/20-money-and-credit.pdf"
+          },
+          "number": 20
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-social-science-21",
+          "title": "Ch 21 Globalisation and the Indian Economy",
+          "order": 19,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-social-science/21-globalisation-and-the-indian-economy.pdf"
+          },
+          "number": 21
+        }
+      ]
+    },
+    {
+      "id": "teacher-resources-chapter-worksheets-class-10-social-science-hindi",
+      "gradeId": "teacher-resources",
+      "subjectId": "teacher-resources-chapter-worksheets",
+      "title": "कक्षा 10 सामाजिक विज्ञान – कार्यपत्रक",
+      "order": 16,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "chapters": [
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-social-science-hindi-01",
+          "title": "अध्याय 1 यूरोप में राष्ट्रवाद का उदय",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-social-science-hindi/01-the-rise-of-nationalism-in-europe.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-social-science-hindi-02",
+          "title": "अध्याय 2 भारत में राष्ट्रवाद",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-social-science-hindi/02-nationalism-in-india.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-social-science-hindi-03",
+          "title": "अध्याय 3 भूमंडलीकृत विश्व का बनना",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-social-science-hindi/03-the-making-of-a-global-world.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-social-science-hindi-05",
+          "title": "अध्याय 5 मुद्रण संस्कृति और आधुनिक दुनिया",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-social-science-hindi/05-print-culture-and-the-modern-world.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-social-science-hindi-06",
+          "title": "अध्याय 6 संसाधन एवं विकास",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-social-science-hindi/06-resources-and-development.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-social-science-hindi-07",
+          "title": "अध्याय 7 वन एवं वन्य जीव संसाधन",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-social-science-hindi/07-forest-and-wildlife-resources.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-social-science-hindi-08",
+          "title": "अध्याय 8 जल संसाधन",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-social-science-hindi/08-water-resources.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-social-science-hindi-09",
+          "title": "अध्याय 9 कृषि",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-social-science-hindi/09-agriculture.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-social-science-hindi-10",
+          "title": "अध्याय 10 खनिज तथा ऊर्जा संसाधन",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-social-science-hindi/10-minerals-and-energy-resources.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-social-science-hindi-11",
+          "title": "अध्याय 11 विनिर्माण उद्योग",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-social-science-hindi/11-manufacturing-industries.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-social-science-hindi-13",
+          "title": "अध्याय 13 सत्ता की साझेदारी",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-social-science-hindi/13-power-sharing.pdf"
+          },
+          "number": 13
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-social-science-hindi-14",
+          "title": "अध्याय 14 संघवाद",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-social-science-hindi/14-federalism.pdf"
+          },
+          "number": 14
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-social-science-hindi-15",
+          "title": "अध्याय 15 जाति, धर्म और लैंगिक मसले",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-social-science-hindi/15-gender-religion-and-caste.pdf"
+          },
+          "number": 15
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-social-science-hindi-16",
+          "title": "अध्याय 16 राजनीतिक दल",
+          "order": 14,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-social-science-hindi/16-political-parties.pdf"
+          },
+          "number": 16
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-social-science-hindi-17",
+          "title": "अध्याय 17 लोकतंत्र के परिणाम",
+          "order": 15,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-social-science-hindi/17-outcomes-of-democracy.pdf"
+          },
+          "number": 17
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-social-science-hindi-18",
+          "title": "अध्याय 18 विकास",
+          "order": 16,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-social-science-hindi/18-development.pdf"
+          },
+          "number": 18
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-social-science-hindi-19",
+          "title": "अध्याय 19 भारतीय अर्थव्यवस्था के क्षेत्रक",
+          "order": 17,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-social-science-hindi/19-sectors-of-the-indian-economy.pdf"
+          },
+          "number": 19
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-social-science-hindi-20",
+          "title": "अध्याय 20 मुद्रा और साख",
+          "order": 18,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-social-science-hindi/20-money-and-credit.pdf"
+          },
+          "number": 20
+        },
+        {
+          "id": "teacher-resources-chapter-worksheets-class-10-social-science-hindi-21",
+          "title": "अध्याय 21 वैश्वीकरण और भारतीय अर्थव्यवस्था",
+          "order": 19,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/teacher-resources/chapter-worksheets/class-10-social-science-hindi/21-globalisation-and-the-indian-economy.pdf"
+          },
+          "number": 21
         }
       ]
     },
@@ -11377,7 +13484,7 @@
       "gradeId": "g12",
       "subjectId": "g12-physics",
       "title": "Physics – NCERT Solutions",
-      "order": 50,
+      "order": 52,
       "publisher": "Padhaku",
       "medium": "en",
       "type": "solutions",
@@ -11529,7 +13636,7 @@
       "gradeId": "g12",
       "subjectId": "g12-physics",
       "title": "भौतिकी – NCERT समाधान",
-      "order": 51,
+      "order": 53,
       "publisher": "Padhaku",
       "medium": "hi",
       "type": "solutions",
@@ -12231,6 +14338,61 @@
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-10/sqp-2026-27-social-science/01-sample-paper.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "papers-g12-pyq-2026-physics",
+      "gradeId": "papers",
+      "subjectId": "papers-g12",
+      "title": "Physics Board Exam 2026 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "pyq",
+        "grade": 12,
+        "year": 2026,
+        "exam": "main",
+        "subject": "Physics"
+      },
+      "chapters": [
+        {
+          "id": "papers-g12-pyq-2026-physics-01",
+          "title": "Class 12 Physics Board Paper 2026 (Set 55/1/1) – full solution with CBSE step marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-12/pyq-2026-physics/01-set-55-1-1.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "papers-g12-sqp-2026-27-physics",
+      "gradeId": "papers",
+      "subjectId": "papers-g12",
+      "title": "Physics Sample Paper 2026-27 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "sqp",
+        "grade": 12,
+        "session": "2026-27",
+        "subject": "Physics"
+      },
+      "chapters": [
+        {
+          "id": "papers-g12-sqp-2026-27-physics-01",
+          "title": "Class 12 Physics Sample Paper 2026-27 – full solution with CBSE step marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-12/sqp-2026-27-physics/01-sample-paper.pdf"
           }
         }
       ]
