@@ -4,6 +4,9 @@
   "chapters": {
     "01-relations-and-functions.pdf": "संबंध एवं फलन",
     "02-inverse-trigonometric-functions.pdf": "प्रतिलोम त्रिकोणमितीय फलन",
-    "03-matrices.pdf": "आव्यूह"
+    "03-matrices.pdf": "आव्यूह",
+    "11-three-dimensional-geometry.pdf": "त्रि-विमीय ज्यामिति",
+    "12-linear-programming.pdf": "रैखिक प्रोग्रामन",
+    "13-probability.pdf": "प्रायिकता"
   }
 }
