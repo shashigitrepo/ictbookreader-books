@@ -1,5 +1,5 @@
 {
- "version": 12,
+ "version": 13,
  "decks": [
   {
    "id": "g9-science-ch1",
@@ -852,6 +852,1946 @@
      "back_hi": "शब्द का मूल्य देता है: TF × log10(N ÷ DF); हर दस्तावेज़ में आने वाले शब्द का मूल्य 0।",
      "example": "log(3 ÷ 2) = 0.176 and log 3 = 0.477.",
      "example_hi": "log(3 ÷ 2) = 0.176 और log 3 = 0.477।"
+    }
+   ]
+  },
+  {
+   "id": "g10-english-jeff1-ch1",
+   "class": 10,
+   "subject": "g10-english-jeff1",
+   "chapter": 1,
+   "title": "First Flight · Ch 1 A Letter to God · Dust of Snow · Fire and Ice",
+   "title_hi": "First Flight · Ch 1 A Letter to God · Dust of Snow · Fire and Ice",
+   "cards": [
+    {
+     "front": "Lencho",
+     "front_hi": "Lencho",
+     "back": "A hard-working farmer with complete faith in God but no faith in people.",
+     "back_hi": "A hard-working farmer with complete faith in God but no faith in people.",
+     "example": "He calls the post office employees \"a bunch of crooks\".",
+     "example_hi": "He calls the post office employees \"a bunch of crooks\"."
+    },
+    {
+     "front": "\"New coins\"",
+     "front_hi": "\"New coins\"",
+     "back": "Lencho's metaphor for the big raindrops that promised a good harvest.",
+     "back_hi": "Lencho's metaphor for the big raindrops that promised a good harvest.",
+     "example": "Big drops = ten-cent pieces; small drops = five-cent pieces.",
+     "example_hi": "Big drops = ten-cent pieces; small drops = five-cent pieces."
+    },
+    {
+     "front": "The hailstorm",
+     "front_hi": "The hailstorm",
+     "back": "Hail fell for an hour and destroyed Lencho's corn and beans.",
+     "back_hi": "Hail fell for an hour and destroyed Lencho's corn and beans.",
+     "example": "The field looked as if covered with salt.",
+     "example_hi": "The field looked as if covered with salt."
+    },
+    {
+     "front": "The letter",
+     "front_hi": "The letter",
+     "back": "Lencho wrote \"To God\" asking for a hundred pesos to sow again.",
+     "back_hi": "Lencho wrote \"To God\" asking for a hundred pesos to sow again.",
+     "example": "He posted it with complete faith.",
+     "example_hi": "He posted it with complete faith."
+    },
+    {
+     "front": "The postmaster",
+     "front_hi": "The postmaster",
+     "back": "Amiable, kind and generous; collected money so that Lencho's faith would not be shaken.",
+     "back_hi": "Amiable, kind and generous; collected money so that Lencho's faith would not be shaken.",
+     "example": "He signed the letter \"God\".",
+     "example_hi": "He signed the letter \"God\"."
+    },
+    {
+     "front": "Seventy pesos",
+     "front_hi": "Seventy pesos",
+     "back": "The amount the postmaster could collect and send to Lencho.",
+     "back_hi": "The amount the postmaster could collect and send to Lencho.",
+     "example": "Lencho thought the employees had stolen the rest.",
+     "example_hi": "Lencho thought the employees had stolen the rest."
+    },
+    {
+     "front": "Irony in the story",
+     "front_hi": "Irony in the story",
+     "back": "The people who helped Lencho are the ones he blames.",
+     "back_hi": "The people who helped Lencho are the ones he blames.",
+     "example": "He asks God not to send money through the mail.",
+     "example_hi": "He asks God not to send money through the mail."
+    },
+    {
+     "front": "Conflicts",
+     "front_hi": "Conflicts",
+     "back": "Human vs nature (hailstorm) and human vs human (Lencho distrusts the post office).",
+     "back_hi": "Human vs nature (hailstorm) and human vs human (Lencho distrusts the post office).",
+     "example": "Nature destroys; people help.",
+     "example_hi": "Nature destroys; people help."
+    },
+    {
+     "front": "Metaphors in the story",
+     "front_hi": "Metaphors in the story",
+     "back": "New coins, frozen pearls, plague of locusts, an ox of a man, mountains of clouds.",
+     "back_hi": "New coins, frozen pearls, plague of locusts, an ox of a man, mountains of clouds.",
+     "example": "\"Frozen pearls\" = hailstones.",
+     "example_hi": "\"Frozen pearls\" = hailstones."
+    },
+    {
+     "front": "Dust of Snow – poet",
+     "front_hi": "Dust of Snow – poet",
+     "back": "Robert Frost.",
+     "back_hi": "Robert Frost.",
+     "example": "Also wrote \"Fire and Ice\".",
+     "example_hi": "Also wrote \"Fire and Ice\"."
+    },
+    {
+     "front": "Crow and hemlock",
+     "front_hi": "Crow and hemlock",
+     "back": "Usually symbols of sorrow; here they cheer the poet up.",
+     "back_hi": "Usually symbols of sorrow; here they cheer the poet up.",
+     "example": "The dust of snow shaken by a crow changes his mood.",
+     "example_hi": "The dust of snow shaken by a crow changes his mood."
+    },
+    {
+     "front": "Dust of Snow – message",
+     "front_hi": "Dust of Snow – message",
+     "back": "A small thing in nature can change a sad mood; the day is \"saved\".",
+     "back_hi": "A small thing in nature can change a sad mood; the day is \"saved\".",
+     "example": "Rhyme scheme abab.",
+     "example_hi": "Rhyme scheme abab."
+    },
+    {
+     "front": "Fire and Ice – symbols",
+     "front_hi": "Fire and Ice – symbols",
+     "back": "Fire stands for desire; ice stands for hatred. Either could destroy the world.",
+     "back_hi": "Fire stands for desire; ice stands for hatred. Either could destroy the world.",
+     "example": "Ice \"would suffice\".",
+     "example_hi": "Ice \"would suffice\"."
+    }
+   ]
+  },
+  {
+   "id": "g10-english-jeff1-ch2",
+   "class": 10,
+   "subject": "g10-english-jeff1",
+   "chapter": 2,
+   "title": "First Flight · Ch 2 Nelson Mandela · A Tiger in the Zoo",
+   "title_hi": "First Flight · Ch 2 Nelson Mandela · A Tiger in the Zoo",
+   "cards": [
+    {
+     "front": "10 May 1994",
+     "front_hi": "10 May 1994",
+     "back": "Day of Mandela's inauguration as South Africa's first black President.",
+     "back_hi": "Day of Mandela's inauguration as South Africa's first black President.",
+     "example": "Held at the Union Buildings, Pretoria.",
+     "example_hi": "Held at the Union Buildings, Pretoria."
+    },
+    {
+     "front": "Deputy Presidents",
+     "front_hi": "Deputy Presidents",
+     "back": "Thabo Mbeki (first) and F.W. de Klerk (second).",
+     "back_hi": "Thabo Mbeki (first) and F.W. de Klerk (second).",
+     "example": "Sworn in before Mandela.",
+     "example_hi": "Sworn in before Mandela."
+    },
+    {
+     "front": "Guests",
+     "front_hi": "Guests",
+     "back": "Leaders from more than 140 countries attended.",
+     "back_hi": "Leaders from more than 140 countries attended.",
+     "example": "Mandela's daughter Zenani was with him.",
+     "example_hi": "Mandela's daughter Zenani was with him."
+    },
+    {
+     "front": "\"Extraordinary human disaster\"",
+     "front_hi": "\"Extraordinary human disaster\"",
+     "back": "Mandela's words for apartheid.",
+     "back_hi": "Mandela's words for apartheid.",
+     "example": "It had lasted too long.",
+     "example_hi": "It had lasted too long."
+    },
+    {
+     "front": "\"Glorious human achievement\"",
+     "front_hi": "\"Glorious human achievement\"",
+     "back": "A free, non-racial South Africa that the world would be proud of.",
+     "back_hi": "A free, non-racial South Africa that the world would be proud of.",
+     "example": "Born out of the disaster of apartheid.",
+     "example_hi": "Born out of the disaster of apartheid."
+    },
+    {
+     "front": "Air show",
+     "front_hi": "Air show",
+     "back": "Jets and helicopters showed the military's loyalty to democracy.",
+     "back_hi": "Jets and helicopters showed the military's loyalty to democracy.",
+     "example": "Generals who would once have arrested him now saluted him.",
+     "example_hi": "Generals who would once have arrested him now saluted him."
+    },
+    {
+     "front": "Two anthems",
+     "front_hi": "Two anthems",
+     "back": "Whites sang \"Nkosi Sikelel–iAfrika\"; blacks sang \"Die Stem\".",
+     "back_hi": "Whites sang \"Nkosi Sikelel–iAfrika\"; blacks sang \"Die Stem\".",
+     "example": "A sign of unity.",
+     "example_hi": "A sign of unity."
+    },
+    {
+     "front": "Courage",
+     "front_hi": "Courage",
+     "back": "Not the absence of fear but the triumph over it.",
+     "back_hi": "Not the absence of fear but the triumph over it.",
+     "example": "Mandela learnt this from his comrades.",
+     "example_hi": "Mandela learnt this from his comrades."
+    },
+    {
+     "front": "Love and hate",
+     "front_hi": "Love and hate",
+     "back": "People learn to hate; love comes more naturally to the human heart.",
+     "back_hi": "People learn to hate; love comes more naturally to the human heart.",
+     "example": "So they can be taught to love.",
+     "example_hi": "So they can be taught to love."
+    },
+    {
+     "front": "Twin obligations",
+     "front_hi": "Twin obligations",
+     "back": "Duties to family and parents, and to one's people and country.",
+     "back_hi": "Duties to family and parents, and to one's people and country.",
+     "example": "Apartheid made it impossible to fulfil both.",
+     "example_hi": "Apartheid made it impossible to fulfil both."
+    },
+    {
+     "front": "\"Prisoner of hatred\"",
+     "front_hi": "\"Prisoner of hatred\"",
+     "back": "The oppressor, who is robbed of humanity just like the oppressed.",
+     "back_hi": "The oppressor, who is robbed of humanity just like the oppressed.",
+     "example": "Freedom is indivisible.",
+     "example_hi": "Freedom is indivisible."
+    },
+    {
+     "front": "A Tiger in the Zoo – poet",
+     "front_hi": "A Tiger in the Zoo – poet",
+     "back": "Leslie Norris.",
+     "back_hi": "Leslie Norris.",
+     "example": "Rhyme scheme abcb.",
+     "example_hi": "Rhyme scheme abcb."
+    },
+    {
+     "front": "Zoo vs jungle",
+     "front_hi": "Zoo vs jungle",
+     "back": "Stanzas 1, 4, 5 show the tiger in the cage; 2 and 3 imagine him in the jungle.",
+     "back_hi": "Stanzas 1, 4, 5 show the tiger in the cage; 2 and 3 imagine him in the jungle.",
+     "example": "\"Quiet rage\"; \"brilliant eyes\" stare at \"brilliant stars\".",
+     "example_hi": "\"Quiet rage\"; \"brilliant eyes\" stare at \"brilliant stars\"."
+    }
+   ]
+  },
+  {
+   "id": "g10-english-jeff1-ch3",
+   "class": 10,
+   "subject": "g10-english-jeff1",
+   "chapter": 3,
+   "title": "First Flight · Ch 3 Two Stories about Flying · Wild Animals · The Ball Poem",
+   "title_hi": "First Flight · Ch 3 Two Stories about Flying · Wild Animals · The Ball Poem",
+   "cards": [
+    {
+     "front": "The young seagull",
+     "front_hi": "The young seagull",
+     "back": "Afraid to fly because the sea seemed \"miles down\" below the ledge.",
+     "back_hi": "Afraid to fly because the sea seemed \"miles down\" below the ledge.",
+     "example": "His brothers and sister flew away.",
+     "example_hi": "His brothers and sister flew away."
+    },
+    {
+     "front": "Parents' method",
+     "front_hi": "Parents' method",
+     "back": "They scolded, taunted and left him alone without food.",
+     "back_hi": "They scolded, taunted and left him alone without food.",
+     "example": "24 hours alone on the ledge.",
+     "example_hi": "24 hours alone on the ledge."
+    },
+    {
+     "front": "The fish",
+     "front_hi": "The fish",
+     "back": "His mother held a fish just out of reach; hunger made him dive.",
+     "back_hi": "His mother held a fish just out of reach; hunger made him dive.",
+     "example": "\"He had made his first flight.\"",
+     "example_hi": "\"He had made his first flight.\""
+    },
+    {
+     "front": "The Black Aeroplane – plane",
+     "front_hi": "The Black Aeroplane – plane",
+     "back": "An old Dakota, DS 088, flown from Paris at about 1:30 a.m.",
+     "back_hi": "An old Dakota, DS 088, flown from Paris at about 1:30 a.m.",
+     "example": "The pilot was going home to England.",
+     "example_hi": "The pilot was going home to England."
+    },
+    {
+     "front": "\"I'll take the risk\"",
+     "front_hi": "\"I'll take the risk\"",
+     "back": "The pilot flew into the storm instead of going round it.",
+     "back_hi": "The pilot flew into the storm instead of going round it.",
+     "example": "Paris Control had told him to turn 12° west.",
+     "example_hi": "Paris Control had told him to turn 12° west."
+    },
+    {
+     "front": "Instruments fail",
+     "front_hi": "Instruments fail",
+     "back": "Compass, other instruments and radio stopped working in the storm.",
+     "back_hi": "Compass, other instruments and radio stopped working in the storm.",
+     "example": "Only a little fuel was left in the last tank.",
+     "example_hi": "Only a little fuel was left in the last tank."
+    },
+    {
+     "front": "The mystery",
+     "front_hi": "The mystery",
+     "back": "A black plane without lights guided him to a runway and vanished.",
+     "back_hi": "A black plane without lights guided him to a runway and vanished.",
+     "example": "The control centre saw no other plane on the radar.",
+     "example_hi": "The control centre saw no other plane on the radar."
+    },
+    {
+     "front": "How to Tell Wild Animals – poet",
+     "front_hi": "How to Tell Wild Animals – poet",
+     "back": "Carolyn Wells.",
+     "back_hi": "Carolyn Wells.",
+     "example": "Humorous poem, rhyme ababcc.",
+     "example_hi": "Humorous poem, rhyme ababcc."
+    },
+    {
+     "front": "Humour of the poem",
+     "front_hi": "Humour of the poem",
+     "back": "You recognise each animal only when it attacks you.",
+     "back_hi": "You recognise each animal only when it attacks you.",
+     "example": "Bear = the one that hugs you.",
+     "example_hi": "Bear = the one that hugs you."
+    },
+    {
+     "front": "Poetic licence",
+     "front_hi": "Poetic licence",
+     "back": "Breaking grammar or spelling for rhyme or rhythm.",
+     "back_hi": "Breaking grammar or spelling for rhyme or rhythm.",
+     "example": "\"dyin'\", \"lept\", \"nonplus\".",
+     "example_hi": "\"dyin'\", \"lept\", \"nonplus\"."
+    },
+    {
+     "front": "The Ball Poem – poet",
+     "front_hi": "The Ball Poem – poet",
+     "back": "John Berryman.",
+     "back_hi": "John Berryman.",
+     "example": "Free verse.",
+     "example_hi": "Free verse."
+    },
+    {
+     "front": "Loss of the ball",
+     "front_hi": "Loss of the ball",
+     "back": "Stands for the loss of childhood things and memories.",
+     "back_hi": "Stands for the loss of childhood things and memories.",
+     "example": "\"Money is external\" – it cannot buy back memories.",
+     "example_hi": "\"Money is external\" – it cannot buy back memories."
+    },
+    {
+     "front": "\"Epistemology of loss\"",
+     "front_hi": "\"Epistemology of loss\"",
+     "back": "Learning what loss means and \"how to stand up\" after it.",
+     "back_hi": "Learning what loss means and \"how to stand up\" after it.",
+     "example": "Part of growing up.",
+     "example_hi": "Part of growing up."
+    }
+   ]
+  },
+  {
+   "id": "g10-english-jeff1-ch4",
+   "class": 10,
+   "subject": "g10-english-jeff1",
+   "chapter": 4,
+   "title": "First Flight · Ch 4 From the Diary of Anne Frank · Amanda!",
+   "title_hi": "First Flight · Ch 4 From the Diary of Anne Frank · Amanda!",
+   "cards": [
+    {
+     "front": "Anne Frank",
+     "front_hi": "Anne Frank",
+     "back": "Born 12 June 1929; a Jewish girl who wrote a diary while hiding from the Nazis.",
+     "back_hi": "Born 12 June 1929; a Jewish girl who wrote a diary while hiding from the Nazis.",
+     "example": "Died in Bergen-Belsen.",
+     "example_hi": "Died in Bergen-Belsen."
+    },
+    {
+     "front": "The diary",
+     "front_hi": "The diary",
+     "back": "A gift on her 13th birthday; kept from 12 June 1942 to 1 August 1944.",
+     "back_hi": "A gift on her 13th birthday; kept from 12 June 1942 to 1 August 1944.",
+     "example": "Published as \"The Diary of a Young Girl\".",
+     "example_hi": "Published as \"The Diary of a Young Girl\"."
+    },
+    {
+     "front": "\"Paper has more patience than people\"",
+     "front_hi": "\"Paper has more patience than people\"",
+     "back": "Anne's reason for writing: she had no true friend to confide in.",
+     "back_hi": "Anne's reason for writing: she had no true friend to confide in.",
+     "example": "She called the diary Kitty.",
+     "example_hi": "She called the diary Kitty."
+    },
+    {
+     "front": "Kitty",
+     "front_hi": "Kitty",
+     "back": "The name Anne gave her diary, her imagined friend.",
+     "back_hi": "The name Anne gave her diary, her imagined friend.",
+     "example": "Every entry is addressed to Kitty.",
+     "example_hi": "Every entry is addressed to Kitty."
+    },
+    {
+     "front": "Anne's family",
+     "front_hi": "Anne's family",
+     "back": "Father married at 36, mother at 25; sister Margot born 1926.",
+     "back_hi": "Father married at 36, mother at 25; sister Margot born 1926.",
+     "example": "Moved from Frankfurt to Holland in 1933.",
+     "example_hi": "Moved from Frankfurt to Holland in 1933."
+    },
+    {
+     "front": "Grandmother",
+     "front_hi": "Grandmother",
+     "back": "Anne loved her; she died in January 1942.",
+     "back_hi": "Anne loved her; she died in January 1942.",
+     "example": "Anne lit a candle for her.",
+     "example_hi": "Anne lit a candle for her."
+    },
+    {
+     "front": "Mr Keesing",
+     "front_hi": "Mr Keesing",
+     "back": "Anne's old-fashioned maths teacher, annoyed by her talking.",
+     "back_hi": "Anne's old-fashioned maths teacher, annoyed by her talking.",
+     "example": "He gave her extra homework essays.",
+     "example_hi": "He gave her extra homework essays."
+    },
+    {
+     "front": "Three essays",
+     "front_hi": "Three essays",
+     "back": "A Chatterbox; An Incorrigible Chatterbox; \"Quack, Quack, Quack, Said Mistress Chatterbox\".",
+     "back_hi": "A Chatterbox; An Incorrigible Chatterbox; \"Quack, Quack, Quack, Said Mistress Chatterbox\".",
+     "example": "The last was a poem written with Sanne.",
+     "example_hi": "The last was a poem written with Sanne."
+    },
+    {
+     "front": "The ending",
+     "front_hi": "The ending",
+     "back": "Mr Keesing laughed at the poem and stopped punishing Anne.",
+     "back_hi": "Mr Keesing laughed at the poem and stopped punishing Anne.",
+     "example": "He finally accepted her humour.",
+     "example_hi": "He finally accepted her humour."
+    },
+    {
+     "front": "Amanda! – poet",
+     "front_hi": "Amanda! – poet",
+     "back": "Robin Klein.",
+     "back_hi": "Robin Klein.",
+     "example": "Stanzas 1, 3, 5, 7 = the nagging elder; 2, 4, 6 = Amanda's dreams.",
+     "example_hi": "Stanzas 1, 3, 5, 7 = the nagging elder; 2, 4, 6 = Amanda's dreams."
+    },
+    {
+     "front": "Amanda's dreams",
+     "front_hi": "Amanda's dreams",
+     "back": "A mermaid, an orphan and Rapunzel – all images of freedom.",
+     "back_hi": "A mermaid, an orphan and Rapunzel – all images of freedom.",
+     "example": "She escapes the constant instructions.",
+     "example_hi": "She escapes the constant instructions."
+    },
+    {
+     "front": "Irony in Amanda!",
+     "front_hi": "Irony in Amanda!",
+     "back": "\"Anyone would think that I nagged at you\" – the speaker nags all the time.",
+     "back_hi": "\"Anyone would think that I nagged at you\" – the speaker nags all the time.",
+     "example": "Last line of the poem.",
+     "example_hi": "Last line of the poem."
+    }
+   ]
+  },
+  {
+   "id": "g10-english-jeff1-ch5",
+   "class": 10,
+   "subject": "g10-english-jeff1",
+   "chapter": 5,
+   "title": "First Flight · Ch 5 Glimpses of India · The Trees",
+   "title_hi": "First Flight · Ch 5 Glimpses of India · The Trees",
+   "cards": [
+    {
+     "front": "A Baker from Goa – baker",
+     "front_hi": "A Baker from Goa – baker",
+     "back": "Called \"pader\"; came with the \"jhang, jhang\" of his bamboo staff.",
+     "back_hi": "Called \"pader\"; came with the \"jhang, jhang\" of his bamboo staff.",
+     "example": "Wore a kabai (knee-length frock).",
+     "example_hi": "Wore a kabai (knee-length frock)."
+    },
+    {
+     "front": "Bread in Goan life",
+     "front_hi": "Bread in Goan life",
+     "back": "Bol for marriages, sweet bread for engagements, cakes and bolinhas for Christmas.",
+     "back_hi": "Bol for marriages, sweet bread for engagements, cakes and bolinhas for Christmas.",
+     "example": "Bread-bangles for the children.",
+     "example_hi": "Bread-bangles for the children."
+    },
+    {
+     "front": "Bakers' accounts",
+     "front_hi": "Bakers' accounts",
+     "back": "Monthly accounts were written in pencil on a wall.",
+     "back_hi": "Monthly accounts were written in pencil on a wall.",
+     "example": "Bakers had a jackfruit-like physique.",
+     "example_hi": "Bakers had a jackfruit-like physique."
+    },
+    {
+     "front": "Tone of the Goa story",
+     "front_hi": "Tone of the Goa story",
+     "back": "Nostalgic, hopeful and lightly funny.",
+     "back_hi": "Nostalgic, hopeful and lightly funny.",
+     "example": "The writer misses old Portuguese days.",
+     "example_hi": "The writer misses old Portuguese days."
+    },
+    {
+     "front": "Coorg",
+     "front_hi": "Coorg",
+     "back": "Kodagu district of Karnataka, between Mysore and Mangalore.",
+     "back_hi": "Kodagu district of Karnataka, between Mysore and Mangalore.",
+     "example": "30 % of it is rainforest.",
+     "example_hi": "30 % of it is rainforest."
+    },
+    {
+     "front": "Best season for Coorg",
+     "front_hi": "Best season for Coorg",
+     "back": "September to March.",
+     "back_hi": "September to March.",
+     "example": "About 250–260 km from Bangalore.",
+     "example_hi": "About 250–260 km from Bangalore."
+    },
+    {
+     "front": "Origin of Coorgis",
+     "front_hi": "Origin of Coorgis",
+     "back": "Said to be Greek or Arab; the kuppia is like the Arab kuffia.",
+     "back_hi": "Said to be Greek or Arab; the kuppia is like the Arab kuffia.",
+     "example": "They may carry firearms without a licence.",
+     "example_hi": "They may carry firearms without a licence."
+    },
+    {
+     "front": "Coorg sights",
+     "front_hi": "Coorg sights",
+     "back": "Brahmagiri hills, Nisargadhama island, Bylakuppe (Buddhist monks), Madikeri.",
+     "back_hi": "Brahmagiri hills, Nisargadhama island, Bylakuppe (Buddhist monks), Madikeri.",
+     "example": "Rafting, canoeing, rappelling.",
+     "example_hi": "Rafting, canoeing, rappelling."
+    },
+    {
+     "front": "Tea from Assam – facts",
+     "front_hi": "Tea from Assam – facts",
+     "back": "Over 80 crore cups of tea are drunk every day in the world.",
+     "back_hi": "Over 80 crore cups of tea are drunk every day in the world.",
+     "example": "Rajvir travels with Pranjol.",
+     "example_hi": "Rajvir travels with Pranjol."
+    },
+    {
+     "front": "Tea legends",
+     "front_hi": "Tea legends",
+     "back": "A Chinese emperor's boiling water; Bodhidharma's eyelids.",
+     "back_hi": "A Chinese emperor's boiling water; Bodhidharma's eyelids.",
+     "example": "Tea was drunk in China around 2700 B.C.",
+     "example_hi": "Tea was drunk in China around 2700 B.C."
+    },
+    {
+     "front": "Second flush",
+     "front_hi": "Second flush",
+     "back": "The sprouting period from May to July that gives the best tea.",
+     "back_hi": "The sprouting period from May to July that gives the best tea.",
+     "example": "At Dhekiabari, Mr Barua's estate.",
+     "example_hi": "At Dhekiabari, Mr Barua's estate."
+    },
+    {
+     "front": "The Trees – poet",
+     "front_hi": "The Trees – poet",
+     "back": "Adrienne Rich.",
+     "back_hi": "Adrienne Rich.",
+     "example": "Trees move from the house to the empty forest.",
+     "example_hi": "Trees move from the house to the empty forest."
+    },
+    {
+     "front": "The Trees – meaning",
+     "front_hi": "The Trees – meaning",
+     "back": "Nature (or people held back) breaks free from confinement.",
+     "back_hi": "Nature (or people held back) breaks free from confinement.",
+     "example": "The moon is broken like a mirror.",
+     "example_hi": "The moon is broken like a mirror."
+    }
+   ]
+  },
+  {
+   "id": "g10-english-jeff1-ch6",
+   "class": 10,
+   "subject": "g10-english-jeff1",
+   "chapter": 6,
+   "title": "First Flight · Ch 6 Mijbil the Otter · Fog",
+   "title_hi": "First Flight · Ch 6 Mijbil the Otter · Fog",
+   "cards": [
+    {
+     "front": "Gavin Maxwell",
+     "front_hi": "Gavin Maxwell",
+     "back": "The writer, who went to Basra in 1956 and wanted an otter.",
+     "back_hi": "The writer, who went to Basra in 1956 and wanted an otter.",
+     "example": "Stayed at the Consulate-General.",
+     "example_hi": "Stayed at the Consulate-General."
+    },
+    {
+     "front": "Arrival of Mijbil",
+     "front_hi": "Arrival of Mijbil",
+     "back": "Two Arabs brought him in a sack: \"Here is your otter\".",
+     "back_hi": "Two Arabs brought him in a sack: \"Here is your otter\".",
+     "example": "From the Tigris marshes.",
+     "example_hi": "From the Tigris marshes."
+    },
+    {
+     "front": "Maxwell's otter",
+     "front_hi": "Maxwell's otter",
+     "back": "A new race, named Lutrogale perspicillata maxwelli.",
+     "back_hi": "A new race, named Lutrogale perspicillata maxwelli.",
+     "example": "Mij was the first known of it.",
+     "example_hi": "Mij was the first known of it."
+    },
+    {
+     "front": "Mij and water",
+     "front_hi": "Mij and water",
+     "back": "He loved the bathtub and learnt to turn the tap on himself.",
+     "back_hi": "He loved the bathtub and learnt to turn the tap on himself.",
+     "example": "He played with a ball and marbles.",
+     "example_hi": "He played with a ball and marbles."
+    },
+    {
+     "front": "Aloof at first",
+     "front_hi": "Aloof at first",
+     "back": "Mij was distant for a day, then slept in the crook of Maxwell's knees.",
+     "back_hi": "Mij was distant for a day, then slept in the crook of Maxwell's knees.",
+     "example": "He soon became attached.",
+     "example_hi": "He soon became attached."
+    },
+    {
+     "front": "18-inch box",
+     "front_hi": "18-inch box",
+     "back": "Mij tore the airline box and got blood on himself.",
+     "back_hi": "Mij tore the airline box and got blood on himself.",
+     "example": "Maxwell had ten minutes to reach the plane five miles away.",
+     "example_hi": "Maxwell had ten minutes to reach the plane five miles away."
+    },
+    {
+     "front": "Air hostess",
+     "front_hi": "Air hostess",
+     "back": "\"The very queen of her kind\": she let Mij sit on Maxwell's knee.",
+     "back_hi": "\"The very queen of her kind\": she let Mij sit on Maxwell's knee.",
+     "example": "A woman shouted \"A rat! A rat!\"",
+     "example_hi": "A woman shouted \"A rat! A rat!\""
+    },
+    {
+     "front": "London games",
+     "front_hi": "London games",
+     "back": "Ping-pong ball game; ran along a 30-yard school wall on the way home.",
+     "back_hi": "Ping-pong ball game; ran along a 30-yard school wall on the way home.",
+     "example": "Only when coming back.",
+     "example_hi": "Only when coming back."
+    },
+    {
+     "front": "Mustellines",
+     "front_hi": "Mustellines",
+     "back": "The otter's family of animals.",
+     "back_hi": "The otter's family of animals.",
+     "example": "People guessed seal, squirrel, walrus, hippo, beaver, bear cub, leopard, brontosaur.",
+     "example_hi": "People guessed seal, squirrel, walrus, hippo, beaver, bear cub, leopard, brontosaur."
+    },
+    {
+     "front": "Used to vs would",
+     "front_hi": "Used to vs would",
+     "back": "\"Used to\" is for past states and habits; \"would\" only for repeated actions.",
+     "back_hi": "\"Used to\" is for past states and habits; \"would\" only for repeated actions.",
+     "example": "\"Mij used to like…\" not \"would like\".",
+     "example_hi": "\"Mij used to like…\" not \"would like\"."
+    },
+    {
+     "front": "Fog – poet",
+     "front_hi": "Fog – poet",
+     "back": "Carl Sandburg.",
+     "back_hi": "Carl Sandburg.",
+     "example": "Free verse.",
+     "example_hi": "Free verse."
+    },
+    {
+     "front": "Fog as a cat",
+     "front_hi": "Fog as a cat",
+     "back": "Extended metaphor: fog comes on \"little cat feet\" and sits on \"silent haunches\".",
+     "back_hi": "Extended metaphor: fog comes on \"little cat feet\" and sits on \"silent haunches\".",
+     "example": "Then it moves on.",
+     "example_hi": "Then it moves on."
+    }
+   ]
+  },
+  {
+   "id": "g10-english-jeff1-ch7",
+   "class": 10,
+   "subject": "g10-english-jeff1",
+   "chapter": 7,
+   "title": "First Flight · Ch 7 Madam Rides the Bus · The Tale of Custard the Dragon",
+   "title_hi": "First Flight · Ch 7 Madam Rides the Bus · The Tale of Custard the Dragon",
+   "cards": [
+    {
+     "front": "Valli",
+     "front_hi": "Valli",
+     "back": "An 8-year-old girl who longs to ride the bus she watches from her doorway.",
+     "back_hi": "An 8-year-old girl who longs to ride the bus she watches from her doorway.",
+     "example": "The bus is her \"unending joy\".",
+     "example_hi": "The bus is her \"unending joy\"."
+    },
+    {
+     "front": "Planning",
+     "front_hi": "Planning",
+     "back": "She saved coins and learnt the details from other passengers.",
+     "back_hi": "She saved coins and learnt the details from other passengers.",
+     "example": "Wish grows into an \"overwhelming desire\".",
+     "example_hi": "Wish grows into an \"overwhelming desire\"."
+    },
+    {
+     "front": "Trip facts",
+     "front_hi": "Trip facts",
+     "back": "Six miles; thirty paise one way; forty-five minutes.",
+     "back_hi": "Six miles; thirty paise one way; forty-five minutes.",
+     "example": "Sixty paise for the return trip.",
+     "example_hi": "Sixty paise for the return trip."
+    },
+    {
+     "front": "Timing",
+     "front_hi": "Timing",
+     "back": "She took the one-o'clock bus while her mother napped from one to four.",
+     "back_hi": "She took the one-o'clock bus while her mother napped from one to four.",
+     "example": "She came back by the same bus.",
+     "example_hi": "She came back by the same bus."
+    },
+    {
+     "front": "\"Madam\"",
+     "front_hi": "\"Madam\"",
+     "back": "The conductor's teasing name for Valli.",
+     "back_hi": "The conductor's teasing name for Valli.",
+     "example": "She stood on the seat to see past the canvas blind.",
+     "example_hi": "She stood on the seat to see past the canvas blind."
+    },
+    {
+     "front": "Valli's self-respect",
+     "front_hi": "Valli's self-respect",
+     "back": "Refused to be called a child and refused a free drink.",
+     "back_hi": "Refused to be called a child and refused a free drink.",
+     "example": "Ignored the elderly woman she found repulsive.",
+     "example_hi": "Ignored the elderly woman she found repulsive."
+    },
+    {
+     "front": "The dead cow",
+     "front_hi": "The dead cow",
+     "back": "On the way back Valli saw the cow that had run before the bus lying dead.",
+     "back_hi": "On the way back Valli saw the cow that had run before the bus lying dead.",
+     "example": "Her first sense of death.",
+     "example_hi": "Her first sense of death."
+    },
+    {
+     "front": "Knowing vs understanding",
+     "front_hi": "Knowing vs understanding",
+     "back": "Valli's mother talks of something she knows; Valli has her secret.",
+     "back_hi": "Valli's mother talks of something she knows; Valli has her secret.",
+     "example": "Valli smiles to herself.",
+     "example_hi": "Valli smiles to herself."
+    },
+    {
+     "front": "Custard the Dragon – poet",
+     "front_hi": "Custard the Dragon – poet",
+     "back": "Ogden Nash.",
+     "back_hi": "Ogden Nash.",
+     "example": "Humorous ballad, rhyme aabb, refrain.",
+     "example_hi": "Humorous ballad, rhyme aabb, refrain."
+    },
+    {
+     "front": "Belinda's pets",
+     "front_hi": "Belinda's pets",
+     "back": "Ink (kitten), Blink (mouse), Mustard (dog) and Custard (dragon).",
+     "back_hi": "Ink (kitten), Blink (mouse), Mustard (dog) and Custard (dragon).",
+     "example": "Custard is called a coward.",
+     "example_hi": "Custard is called a coward."
+    },
+    {
+     "front": "The pirate",
+     "front_hi": "The pirate",
+     "back": "When a pirate came, the \"brave\" pets ran; Custard ate the pirate.",
+     "back_hi": "When a pirate came, the \"brave\" pets ran; Custard ate the pirate.",
+     "example": "The others still boast afterwards.",
+     "example_hi": "The others still boast afterwards."
+    },
+    {
+     "front": "\"Percival\"",
+     "front_hi": "\"Percival\"",
+     "back": "Custard asks for a \"nice safe cage\" and is called \"Percival\".",
+     "back_hi": "Custard asks for a \"nice safe cage\" and is called \"Percival\".",
+     "example": "Mock name for a cowardly creature.",
+     "example_hi": "Mock name for a cowardly creature."
+    }
+   ]
+  },
+  {
+   "id": "g10-english-jeff1-ch8",
+   "class": 10,
+   "subject": "g10-english-jeff1",
+   "chapter": 8,
+   "title": "First Flight · Ch 8 The Sermon at Benares · For Anne Gregory",
+   "title_hi": "First Flight · Ch 8 The Sermon at Benares · For Anne Gregory",
+   "cards": [
+    {
+     "front": "Gautama Buddha",
+     "front_hi": "Gautama Buddha",
+     "back": "Prince Siddhartha Gautama (563–483 B.C.).",
+     "back_hi": "Prince Siddhartha Gautama (563–483 B.C.).",
+     "example": "Studied scriptures at 12, married at 16.",
+     "example_hi": "Studied scriptures at 12, married at 16."
+    },
+    {
+     "front": "Four sights",
+     "front_hi": "Four sights",
+     "back": "A sick man, an aged man, a funeral and a monk begging alms.",
+     "back_hi": "A sick man, an aged man, a funeral and a monk begging alms.",
+     "example": "Seen at about 25; they made him seek the truth.",
+     "example_hi": "Seen at about 25; they made him seek the truth."
+    },
+    {
+     "front": "Enlightenment",
+     "front_hi": "Enlightenment",
+     "back": "After seven years of wandering, under the peepal (Bodhi) tree.",
+     "back_hi": "After seven years of wandering, under the peepal (Bodhi) tree.",
+     "example": "Gave his first sermon at Benares.",
+     "example_hi": "Gave his first sermon at Benares."
+    },
+    {
+     "front": "Kisa Gotami",
+     "front_hi": "Kisa Gotami",
+     "back": "A woman whose only son died; she went from house to house for medicine.",
+     "back_hi": "A woman whose only son died; she went from house to house for medicine.",
+     "example": "People thought she had lost her senses.",
+     "example_hi": "People thought she had lost her senses."
+    },
+    {
+     "front": "Mustard seed",
+     "front_hi": "Mustard seed",
+     "back": "The Buddha asked for a mustard seed from a house where no one had died.",
+     "back_hi": "The Buddha asked for a mustard seed from a house where no one had died.",
+     "example": "She found no such house.",
+     "example_hi": "She found no such house."
+    },
+    {
+     "front": "City lights",
+     "front_hi": "City lights",
+     "back": "Lights flickering and going out showed her that life ends for all.",
+     "back_hi": "Lights flickering and going out showed her that life ends for all.",
+     "example": "\"I have been selfish in my grief.\"",
+     "example_hi": "\"I have been selfish in my grief.\""
+    },
+    {
+     "front": "Life in the sermon",
+     "front_hi": "Life in the sermon",
+     "back": "Brief, painful and sure to end, like ripe fruits and earthen vessels.",
+     "back_hi": "Brief, painful and sure to end, like ripe fruits and earthen vessels.",
+     "example": "Mortals are like an ox led to slaughter.",
+     "example_hi": "Mortals are like an ox led to slaughter."
+    },
+    {
+     "front": "Arrow of lamentation",
+     "front_hi": "Arrow of lamentation",
+     "back": "Grief that should be pulled out to find peace.",
+     "back_hi": "Grief that should be pulled out to find peace.",
+     "example": "The wise do not grieve.",
+     "example_hi": "The wise do not grieve."
+    },
+    {
+     "front": "For Anne Gregory – poet",
+     "front_hi": "For Anne Gregory – poet",
+     "back": "W.B. Yeats, Nobel Prize 1923.",
+     "back_hi": "W.B. Yeats, Nobel Prize 1923.",
+     "example": "A dialogue poem.",
+     "example_hi": "A dialogue poem."
+    },
+    {
+     "front": "Yellow hair",
+     "front_hi": "Yellow hair",
+     "back": "Stands for outer beauty that attracts young men.",
+     "back_hi": "Stands for outer beauty that attracts young men.",
+     "example": "Anne could dye her hair another colour.",
+     "example_hi": "Anne could dye her hair another colour."
+    },
+    {
+     "front": "\"Great honey-coloured ramparts\"",
+     "front_hi": "\"Great honey-coloured ramparts\"",
+     "back": "Metaphor: Anne's hair is like a protective wall.",
+     "back_hi": "Metaphor: Anne's hair is like a protective wall.",
+     "example": "Ramparts = walls of a fort.",
+     "example_hi": "Ramparts = walls of a fort."
+    },
+    {
+     "front": "Message of the poem",
+     "front_hi": "Message of the poem",
+     "back": "Only God can love a person \"for yourself alone\", not for looks.",
+     "back_hi": "Only God can love a person \"for yourself alone\", not for looks.",
+     "example": "An old religious man's text.",
+     "example_hi": "An old religious man's text."
+    }
+   ]
+  },
+  {
+   "id": "g10-english-jeff1-ch9",
+   "class": 10,
+   "subject": "g10-english-jeff1",
+   "chapter": 9,
+   "title": "First Flight · Ch 9 The Proposal",
+   "title_hi": "First Flight · Ch 9 The Proposal",
+   "cards": [
+    {
+     "front": "Playwright",
+     "front_hi": "Playwright",
+     "back": "Anton Chekhov (Russian), 1888–89.",
+     "back_hi": "Anton Chekhov (Russian), 1888–89.",
+     "example": "A one-act farce.",
+     "example_hi": "A one-act farce."
+    },
+    {
+     "front": "Ivan Lomov",
+     "front_hi": "Ivan Lomov",
+     "back": "A 35-year-old nervous neighbour with palpitations.",
+     "back_hi": "A 35-year-old nervous neighbour with palpitations.",
+     "example": "Comes to propose to Natalya.",
+     "example_hi": "Comes to propose to Natalya."
+    },
+    {
+     "front": "Chubukov",
+     "front_hi": "Chubukov",
+     "back": "Natalya's father, a landowner.",
+     "back_hi": "Natalya's father, a landowner.",
+     "example": "First thinks Lomov wants to borrow money.",
+     "example_hi": "First thinks Lomov wants to borrow money."
+    },
+    {
+     "front": "Natalya",
+     "front_hi": "Natalya",
+     "back": "Chubukov's daughter, 25, quarrelsome like the others.",
+     "back_hi": "Chubukov's daughter, 25, quarrelsome like the others.",
+     "example": "Keen to marry but fights over land and dogs.",
+     "example_hi": "Keen to marry but fights over land and dogs."
+    },
+    {
+     "front": "Why Lomov proposes",
+     "front_hi": "Why Lomov proposes",
+     "back": "Practical reasons: age, health and a settled life.",
+     "back_hi": "Practical reasons: age, health and a settled life.",
+     "example": "Says so in his soliloquy.",
+     "example_hi": "Says so in his soliloquy."
+    },
+    {
+     "front": "Oxen Meadows",
+     "front_hi": "Oxen Meadows",
+     "back": "Land between the Birchwoods and the Burnt Marsh claimed by both families.",
+     "back_hi": "Land between the Birchwoods and the Burnt Marsh claimed by both families.",
+     "example": "About five dessiatins.",
+     "example_hi": "About five dessiatins."
+    },
+    {
+     "front": "\"On principle\"",
+     "front_hi": "\"On principle\"",
+     "back": "Lomov says he is fighting for the land on principle, not its value.",
+     "back_hi": "Lomov says he is fighting for the land on principle, not its value.",
+     "example": "He offers it as a gift, which annoys Natalya.",
+     "example_hi": "He offers it as a gift, which annoys Natalya."
+    },
+    {
+     "front": "Guess vs Squeezer",
+     "front_hi": "Guess vs Squeezer",
+     "back": "Lomov's dog Guess against Natalya's Squeezer.",
+     "back_hi": "Lomov's dog Guess against Natalya's Squeezer.",
+     "example": "Guess cost 125 roubles; Squeezer 85.",
+     "example_hi": "Guess cost 125 roubles; Squeezer 85."
+    },
+    {
+     "front": "Overshot",
+     "front_hi": "Overshot",
+     "back": "Natalya says Guess is overshot (lower jaw shorter than the upper).",
+     "back_hi": "Natalya says Guess is overshot (lower jaw shorter than the upper).",
+     "example": "Lomov denies it.",
+     "example_hi": "Lomov denies it."
+    },
+    {
+     "front": "Lomov faints",
+     "front_hi": "Lomov faints",
+     "back": "After more quarrels he collapses; Chubukov thinks he is dead.",
+     "back_hi": "After more quarrels he collapses; Chubukov thinks he is dead.",
+     "example": "He recovers and Chubukov joins their hands.",
+     "example_hi": "He recovers and Chubukov joins their hands."
+    },
+    {
+     "front": "\"Champagne!\"",
+     "front_hi": "\"Champagne!\"",
+     "back": "Chubukov calls for champagne as the couple quarrel again.",
+     "back_hi": "Chubukov calls for champagne as the couple quarrel again.",
+     "example": "The play ends in comic chaos.",
+     "example_hi": "The play ends in comic chaos."
+    },
+    {
+     "front": "Farce",
+     "front_hi": "Farce",
+     "back": "Comedy with silly situations and exaggerated characters.",
+     "back_hi": "Comedy with silly situations and exaggerated characters.",
+     "example": "Satire on rich families marrying for estates.",
+     "example_hi": "Satire on rich families marrying for estates."
+    }
+   ]
+  },
+  {
+   "id": "g10-english-jefp1-ch1",
+   "class": 10,
+   "subject": "g10-english-jefp1",
+   "chapter": 1,
+   "title": "Footprints without Feet · Ch 1 A Triumph of Surgery",
+   "title_hi": "Footprints without Feet · Ch 1 A Triumph of Surgery",
+   "cards": [
+    {
+     "front": "Tricki",
+     "front_hi": "Tricki",
+     "back": "Mrs Pumphrey's pet dog who became very fat and ill.",
+     "back_hi": "Mrs Pumphrey's pet dog who became very fat and ill.",
+     "example": "Rheumy eyes, listless.",
+     "example_hi": "Rheumy eyes, listless."
+    },
+    {
+     "front": "Mrs Pumphrey",
+     "front_hi": "Mrs Pumphrey",
+     "back": "A rich, kind but over-indulgent dog owner.",
+     "back_hi": "A rich, kind but over-indulgent dog owner.",
+     "example": "Fed Tricki cream cakes and chocolates.",
+     "example_hi": "Fed Tricki cream cakes and chocolates."
+    },
+    {
+     "front": "Cause of illness",
+     "front_hi": "Cause of illness",
+     "back": "Overfeeding and no exercise.",
+     "back_hi": "Overfeeding and no exercise.",
+     "example": "Malt, cod-liver oil, Horlicks between meals.",
+     "example_hi": "Malt, cod-liver oil, Horlicks between meals."
+    },
+    {
+     "front": "James Herriot",
+     "front_hi": "James Herriot",
+     "back": "The vet who narrates; he took Tricki to his surgery.",
+     "back_hi": "The vet who narrates; he took Tricki to his surgery.",
+     "example": "Said he must be hospitalised.",
+     "example_hi": "Said he must be hospitalised."
+    },
+    {
+     "front": "\"Hodgkin's lumbago\"",
+     "front_hi": "\"Hodgkin's lumbago\"",
+     "back": "The old gardener's complaint, an excuse not to throw rings for Tricki.",
+     "back_hi": "The old gardener's complaint, an excuse not to throw rings for Tricki.",
+     "example": "So Tricki got no exercise.",
+     "example_hi": "So Tricki got no exercise."
+    },
+    {
+     "front": "The cure",
+     "front_hi": "The cure",
+     "back": "Water only for two days, then play and fighting for food with the other dogs.",
+     "back_hi": "Water only for two days, then play and fighting for food with the other dogs.",
+     "example": "No medicine at all.",
+     "example_hi": "No medicine at all."
+    },
+    {
+     "front": "Joe",
+     "front_hi": "Joe",
+     "back": "The greyhound at the surgery that Tricki played with.",
+     "back_hi": "The greyhound at the surgery that Tricki played with.",
+     "example": "He became lithe and active.",
+     "example_hi": "He became lithe and active."
+    },
+    {
+     "front": "Gifts",
+     "front_hi": "Gifts",
+     "back": "Mrs Pumphrey sent eggs, wine and brandy for Tricki.",
+     "back_hi": "Mrs Pumphrey sent eggs, wine and brandy for Tricki.",
+     "example": "The vets enjoyed them.",
+     "example_hi": "The vets enjoyed them."
+    },
+    {
+     "front": "Fortnight",
+     "front_hi": "Fortnight",
+     "back": "Tricki stayed two weeks in the surgery.",
+     "back_hi": "Tricki stayed two weeks in the surgery.",
+     "example": "Mrs Pumphrey phoned often.",
+     "example_hi": "Mrs Pumphrey phoned often."
+    },
+    {
+     "front": "The return",
+     "front_hi": "The return",
+     "back": "Tricki leapt into the car into his owner's lap.",
+     "back_hi": "Tricki leapt into the car into his owner's lap.",
+     "example": "Thirty-foot car with a chauffeur.",
+     "example_hi": "Thirty-foot car with a chauffeur."
+    },
+    {
+     "front": "\"A triumph of surgery!\"",
+     "front_hi": "\"A triumph of surgery!\"",
+     "back": "Mrs Pumphrey's words; ironic, because there was no surgery.",
+     "back_hi": "Mrs Pumphrey's words; ironic, because there was no surgery.",
+     "example": "Only diet and exercise.",
+     "example_hi": "Only diet and exercise."
+    },
+    {
+     "front": "Theme",
+     "front_hi": "Theme",
+     "back": "Too much love and food can harm; pets need care, not spoiling.",
+     "back_hi": "Too much love and food can harm; pets need care, not spoiling.",
+     "example": "Also humour and irony.",
+     "example_hi": "Also humour and irony."
+    }
+   ]
+  },
+  {
+   "id": "g10-english-jefp1-ch2",
+   "class": 10,
+   "subject": "g10-english-jefp1",
+   "chapter": 2,
+   "title": "Footprints without Feet · Ch 2 The Thief's Story",
+   "title_hi": "Footprints without Feet · Ch 2 The Thief's Story",
+   "cards": [
+    {
+     "front": "Hari Singh",
+     "front_hi": "Hari Singh",
+     "back": "A 15-year-old thief who changed his name every month.",
+     "back_hi": "A 15-year-old thief who changed his name every month.",
+     "example": "Narrator of the story.",
+     "example_hi": "Narrator of the story."
+    },
+    {
+     "front": "Anil",
+     "front_hi": "Anil",
+     "back": "A 25-year-old writer who lets Hari work for him.",
+     "back_hi": "A 25-year-old writer who lets Hari work for him.",
+     "example": "Easy-going, trusting, kind.",
+     "example_hi": "Easy-going, trusting, kind."
+    },
+    {
+     "front": "First meeting",
+     "front_hi": "First meeting",
+     "back": "At a wrestling match; Hari flattered Anil.",
+     "back_hi": "At a wrestling match; Hari flattered Anil.",
+     "example": "Worked for food only.",
+     "example_hi": "Worked for food only."
+    },
+    {
+     "front": "Hari's cheating",
+     "front_hi": "Hari's cheating",
+     "back": "He kept about a rupee a day from the shopping.",
+     "back_hi": "He kept about a rupee a day from the shopping.",
+     "example": "Anil knew but let it go.",
+     "example_hi": "Anil knew but let it go."
+    },
+    {
+     "front": "Anil's teaching",
+     "front_hi": "Anil's teaching",
+     "back": "Taught Hari to cook, write his name and add numbers.",
+     "back_hi": "Taught Hari to cook, write his name and add numbers.",
+     "example": "Education became Hari's hope.",
+     "example_hi": "Education became Hari's hope."
+    },
+    {
+     "front": "Six hundred rupees",
+     "front_hi": "Six hundred rupees",
+     "back": "Anil sold a book and kept the money under his mattress.",
+     "back_hi": "Anil sold a book and kept the money under his mattress.",
+     "example": "Hari stole it at night.",
+     "example_hi": "Hari stole it at night."
+    },
+    {
+     "front": "Lucknow Express",
+     "front_hi": "Lucknow Express",
+     "back": "The 10.30 train Hari planned to escape on but missed.",
+     "back_hi": "The 10.30 train Hari planned to escape on but missed.",
+     "example": "He hesitated on the platform.",
+     "example_hi": "He hesitated on the platform."
+    },
+    {
+     "front": "Faces of victims",
+     "front_hi": "Faces of victims",
+     "back": "Greedy – fear; rich – anger; poor – acceptance.",
+     "back_hi": "Greedy – fear; rich – anger; poor – acceptance.",
+     "example": "Anil would only be sad at lost trust.",
+     "example_hi": "Anil would only be sad at lost trust."
+    },
+    {
+     "front": "Night in the maidan",
+     "front_hi": "Night in the maidan",
+     "back": "In rain, Hari realised that education would bring respect.",
+     "back_hi": "In rain, Hari realised that education would bring respect.",
+     "example": "Clock tower struck midnight.",
+     "example_hi": "Clock tower struck midnight."
+    },
+    {
+     "front": "Return of the money",
+     "front_hi": "Return of the money",
+     "back": "Hari put back the wet notes under the mattress.",
+     "back_hi": "Hari put back the wet notes under the mattress.",
+     "example": "Anil gave him a fifty-rupee note.",
+     "example_hi": "Anil gave him a fifty-rupee note."
+    },
+    {
+     "front": "Anil knows",
+     "front_hi": "Anil knows",
+     "back": "The wet note showed Anil knew about the theft but forgave.",
+     "back_hi": "The wet note showed Anil knew about the theft but forgave.",
+     "example": "\"Today we'll start writing sentences.\"",
+     "example_hi": "\"Today we'll start writing sentences.\""
+    },
+    {
+     "front": "Theme",
+     "front_hi": "Theme",
+     "back": "Trust and kindness can change a person.",
+     "back_hi": "Trust and kindness can change a person.",
+     "example": "Writer: Ruskin Bond.",
+     "example_hi": "Writer: Ruskin Bond."
+    }
+   ]
+  },
+  {
+   "id": "g10-english-jefp1-ch3",
+   "class": 10,
+   "subject": "g10-english-jefp1",
+   "chapter": 3,
+   "title": "Footprints without Feet · Ch 3 The Midnight Visitor",
+   "title_hi": "Footprints without Feet · Ch 3 The Midnight Visitor",
+   "cards": [
+    {
+     "front": "Ausable",
+     "front_hi": "Ausable",
+     "back": "A fat secret agent with an American accent; lives in a gloomy French hotel.",
+     "back_hi": "A fat secret agent with an American accent; lives in a gloomy French hotel.",
+     "example": "Not the romantic spy Fowler expected.",
+     "example_hi": "Not the romantic spy Fowler expected."
+    },
+    {
+     "front": "Fowler",
+     "front_hi": "Fowler",
+     "back": "A young writer who wanted to see a thrilling secret agent.",
+     "back_hi": "A young writer who wanted to see a thrilling secret agent.",
+     "example": "Disappointed at first.",
+     "example_hi": "Disappointed at first."
+    },
+    {
+     "front": "Max",
+     "front_hi": "Max",
+     "back": "A rival agent waiting in Ausable's room with a pistol.",
+     "back_hi": "A rival agent waiting in Ausable's room with a pistol.",
+     "example": "Wanted a report on new missiles.",
+     "example_hi": "Wanted a report on new missiles."
+    },
+    {
+     "front": "How Max got in",
+     "front_hi": "How Max got in",
+     "back": "With a passkey.",
+     "back_hi": "With a passkey.",
+     "example": "Ausable's room was on the top floor.",
+     "example_hi": "Ausable's room was on the top floor."
+    },
+    {
+     "front": "The balcony lie",
+     "front_hi": "The balcony lie",
+     "back": "Ausable said someone had come through a balcony from the next apartment.",
+     "back_hi": "Ausable said someone had come through a balcony from the next apartment.",
+     "example": "\"Second time in a month.\"",
+     "example_hi": "\"Second time in a month.\""
+    },
+    {
+     "front": "The knock",
+     "front_hi": "The knock",
+     "back": "Ausable said it was the police, coming to guard the report.",
+     "back_hi": "Ausable said it was the police, coming to guard the report.",
+     "example": "Actually it was a waiter.",
+     "example_hi": "Actually it was a waiter."
+    },
+    {
+     "front": "Max's escape",
+     "front_hi": "Max's escape",
+     "back": "He climbed over the window sill to the \"balcony\" – there was none.",
+     "back_hi": "He climbed over the window sill to the \"balcony\" – there was none.",
+     "example": "He fell with a scream.",
+     "example_hi": "He fell with a scream."
+    },
+    {
+     "front": "Henry",
+     "front_hi": "Henry",
+     "back": "The waiter who brought the drink Ausable had ordered.",
+     "back_hi": "The waiter who brought the drink Ausable had ordered.",
+     "example": "He opened the door with a key.",
+     "example_hi": "He opened the door with a key."
+    },
+    {
+     "front": "Ausable's strength",
+     "front_hi": "Ausable's strength",
+     "back": "Presence of mind and quick thinking, not looks.",
+     "back_hi": "Presence of mind and quick thinking, not looks.",
+     "example": "He never lost calm.",
+     "example_hi": "He never lost calm."
+    },
+    {
+     "front": "\"There is no balcony\"",
+     "front_hi": "\"There is no balcony\"",
+     "back": "Ausable's words to Fowler at the end.",
+     "back_hi": "Ausable's words to Fowler at the end.",
+     "example": "Reveals the trick.",
+     "example_hi": "Reveals the trick."
+    },
+    {
+     "front": "Writer",
+     "front_hi": "Writer",
+     "back": "Robert Arthur.",
+     "back_hi": "Robert Arthur.",
+     "example": "A short suspense story.",
+     "example_hi": "A short suspense story."
+    },
+    {
+     "front": "Theme",
+     "front_hi": "Theme",
+     "back": "Intelligence beats force; appearances deceive.",
+     "back_hi": "Intelligence beats force; appearances deceive.",
+     "example": "Fat Ausable outwits armed Max.",
+     "example_hi": "Fat Ausable outwits armed Max."
+    }
+   ]
+  },
+  {
+   "id": "g10-english-jefp1-ch4",
+   "class": 10,
+   "subject": "g10-english-jefp1",
+   "chapter": 4,
+   "title": "Footprints without Feet · Ch 4 A Question of Trust",
+   "title_hi": "Footprints without Feet · Ch 4 A Question of Trust",
+   "cards": [
+    {
+     "front": "Horace Danby",
+     "front_hi": "Horace Danby",
+     "back": "A respectable locksmith of about 50 who robbed one safe a year.",
+     "back_hi": "A respectable locksmith of about 50 who robbed one safe a year.",
+     "example": "Spent the money on rare books.",
+     "example_hi": "Spent the money on rare books."
+    },
+    {
+     "front": "Shotover Grange",
+     "front_hi": "Shotover Grange",
+     "back": "The house he planned to rob.",
+     "back_hi": "The house he planned to rob.",
+     "example": "He studied it for two weeks.",
+     "example_hi": "He studied it for two weeks."
+    },
+    {
+     "front": "The jewels",
+     "front_hi": "The jewels",
+     "back": "Worth about £15,000, in a safe behind a painting.",
+     "back_hi": "Worth about £15,000, in a safe behind a painting.",
+     "example": "Family in London, servants at the movies.",
+     "example_hi": "Family in London, servants at the movies."
+    },
+    {
+     "front": "Sherry",
+     "front_hi": "Sherry",
+     "back": "The dog; Horace knew its name and calmed it.",
+     "back_hi": "The dog; Horace knew its name and calmed it.",
+     "example": "He entered through the kitchen with a key.",
+     "example_hi": "He entered through the kitchen with a key."
+    },
+    {
+     "front": "Hay fever",
+     "front_hi": "Hay fever",
+     "back": "Flowers in the room made Horace sneeze.",
+     "back_hi": "Flowers in the room made Horace sneeze.",
+     "example": "His weakness.",
+     "example_hi": "His weakness."
+    },
+    {
+     "front": "Lady in red",
+     "front_hi": "Lady in red",
+     "back": "A young woman who pretended to be the owner's wife.",
+     "back_hi": "A young woman who pretended to be the owner's wife.",
+     "example": "She \"forgot\" the safe's numbers.",
+     "example_hi": "She \"forgot\" the safe's numbers."
+    },
+    {
+     "front": "\"I have always liked the wrong kind of people\"",
+     "front_hi": "\"I have always liked the wrong kind of people\"",
+     "back": "The lady's flattering line to Horace.",
+     "back_hi": "The lady's flattering line to Horace.",
+     "example": "She threatened him with the police.",
+     "example_hi": "She threatened him with the police."
+    },
+    {
+     "front": "Gloves off",
+     "front_hi": "Gloves off",
+     "back": "Horace removed his gloves to open the safe and left fingerprints.",
+     "back_hi": "Horace removed his gloves to open the safe and left fingerprints.",
+     "example": "Opened it in about an hour.",
+     "example_hi": "Opened it in about an hour."
+    },
+    {
+     "front": "Arrest",
+     "front_hi": "Arrest",
+     "back": "Police arrested Horace by noon of the third day.",
+     "back_hi": "Police arrested Horace by noon of the third day.",
+     "example": "The real owner's wife was over 60 and grey-haired.",
+     "example_hi": "The real owner's wife was over 60 and grey-haired."
+    },
+    {
+     "front": "Irony",
+     "front_hi": "Irony",
+     "back": "A thief was cheated by another thief.",
+     "back_hi": "A thief was cheated by another thief.",
+     "example": "Horace trusted the woman.",
+     "example_hi": "Horace trusted the woman."
+    },
+    {
+     "front": "Horace now",
+     "front_hi": "Horace now",
+     "back": "Assistant librarian in prison; hates talk of \"honour among thieves\".",
+     "back_hi": "Assistant librarian in prison; hates talk of \"honour among thieves\".",
+     "example": "Writer: Victor Canning.",
+     "example_hi": "Writer: Victor Canning."
+    },
+    {
+     "front": "Theme",
+     "front_hi": "Theme",
+     "back": "Crime does not pay; misplaced trust.",
+     "back_hi": "Crime does not pay; misplaced trust.",
+     "example": "The real thief went free.",
+     "example_hi": "The real thief went free."
+    }
+   ]
+  },
+  {
+   "id": "g10-english-jefp1-ch5",
+   "class": 10,
+   "subject": "g10-english-jefp1",
+   "chapter": 5,
+   "title": "Footprints without Feet · Ch 5 Footprints without Feet",
+   "title_hi": "Footprints without Feet · Ch 5 Footprints without Feet",
+   "cards": [
+    {
+     "front": "Griffin",
+     "front_hi": "Griffin",
+     "back": "A brilliant but lawless scientist who made himself invisible with rare drugs.",
+     "back_hi": "A brilliant but lawless scientist who made himself invisible with rare drugs.",
+     "example": "From H.G. Wells's \"The Invisible Man\".",
+     "example_hi": "From H.G. Wells's \"The Invisible Man\"."
+    },
+    {
+     "front": "Muddy footprints",
+     "front_hi": "Muddy footprints",
+     "back": "Two boys saw fresh footprints appearing from nowhere in London.",
+     "back_hi": "Two boys saw fresh footprints appearing from nowhere in London.",
+     "example": "Griffin had stepped in mud.",
+     "example_hi": "Griffin had stepped in mud."
+    },
+    {
+     "front": "Landlord's house",
+     "front_hi": "Landlord's house",
+     "back": "Griffin set fire to it in revenge.",
+     "back_hi": "Griffin set fire to it in revenge.",
+     "example": "Then wandered with no clothes.",
+     "example_hi": "Then wandered with no clothes."
+    },
+    {
+     "front": "London store",
+     "front_hi": "London store",
+     "back": "He hid there in mid-winter, took clothes and food and slept on quilts.",
+     "back_hi": "He hid there in mid-winter, took clothes and food and slept on quilts.",
+     "example": "Overslept and had to flee naked.",
+     "example_hi": "Overslept and had to flee naked."
+    },
+    {
+     "front": "Drury Lane",
+     "front_hi": "Drury Lane",
+     "back": "He robbed a theatrical shop of bandages, dark glasses, false nose, whiskers and hat.",
+     "back_hi": "He robbed a theatrical shop of bandages, dark glasses, false nose, whiskers and hat.",
+     "example": "He hit the shopkeeper.",
+     "example_hi": "He hit the shopkeeper."
+    },
+    {
+     "front": "Iping",
+     "front_hi": "Iping",
+     "back": "Village where he stayed at an inn, wanting \"solitude\".",
+     "back_hi": "Village where he stayed at an inn, wanting \"solitude\".",
+     "example": "Mrs Hall the landlady found him eccentric.",
+     "example_hi": "Mrs Hall the landlady found him eccentric."
+    },
+    {
+     "front": "Clergyman's money",
+     "front_hi": "Clergyman's money",
+     "back": "Stolen from the clergyman's desk at night.",
+     "back_hi": "Stolen from the clergyman's desk at night.",
+     "example": "Griffin had told Mrs Hall a cheque was coming.",
+     "example_hi": "Griffin had told Mrs Hall a cheque was coming."
+    },
+    {
+     "front": "Mrs Hall's scare",
+     "front_hi": "Mrs Hall's scare",
+     "back": "Hat, chair and clothes moved by themselves in his room.",
+     "back_hi": "Hat, chair and clothes moved by themselves in his room.",
+     "example": "She thought it was witchcraft.",
+     "example_hi": "She thought it was witchcraft."
+    },
+    {
+     "front": "\"You don't understand who or what I am\"",
+     "front_hi": "\"You don't understand who or what I am\"",
+     "back": "Griffin took off his bandages and became a headless man.",
+     "back_hi": "Griffin took off his bandages and became a headless man.",
+     "example": "People fled.",
+     "example_hi": "People fled."
+    },
+    {
+     "front": "Jaffers",
+     "front_hi": "Jaffers",
+     "back": "The constable who tried to arrest him and was knocked out.",
+     "back_hi": "The constable who tried to arrest him and was knocked out.",
+     "example": "Griffin escaped.",
+     "example_hi": "Griffin escaped."
+    },
+    {
+     "front": "Theme",
+     "front_hi": "Theme",
+     "back": "Science without ethics is dangerous.",
+     "back_hi": "Science without ethics is dangerous.",
+     "example": "Griffin uses genius for crime.",
+     "example_hi": "Griffin uses genius for crime."
+    },
+    {
+     "front": "Writer",
+     "front_hi": "Writer",
+     "back": "H.G. Wells.",
+     "back_hi": "H.G. Wells.",
+     "example": "Science fiction.",
+     "example_hi": "Science fiction."
+    }
+   ]
+  },
+  {
+   "id": "g10-english-jefp1-ch6",
+   "class": 10,
+   "subject": "g10-english-jefp1",
+   "chapter": 6,
+   "title": "Footprints without Feet · Ch 6 The Making of a Scientist",
+   "title_hi": "Footprints without Feet · Ch 6 The Making of a Scientist",
+   "cards": [
+    {
+     "front": "Richard Ebright",
+     "front_hi": "Richard Ebright",
+     "back": "Scientist who, at 22, offered a new theory of how cells work.",
+     "back_hi": "Scientist who, at 22, offered a new theory of how cells work.",
+     "example": "Published in the Proceedings of the National Academy of Science.",
+     "example_hi": "Published in the Proceedings of the National Academy of Science."
+    },
+    {
+     "front": "Childhood",
+     "front_hi": "Childhood",
+     "back": "Only child in Reading, Pennsylvania; collected butterflies from kindergarten.",
+     "back_hi": "Only child in Reading, Pennsylvania; collected butterflies from kindergarten.",
+     "example": "25 species by second grade.",
+     "example_hi": "25 species by second grade."
+    },
+    {
+     "front": "His mother",
+     "front_hi": "His mother",
+     "back": "Bought him equipment, took him on trips and learnt with him in the evenings.",
+     "back_hi": "Bought him equipment, took him on trips and learnt with him in the evenings.",
+     "example": "His father died when he was in third grade.",
+     "example_hi": "His father died when he was in third grade."
+    },
+    {
+     "front": "\"The Travels of Monarch X\"",
+     "front_hi": "\"The Travels of Monarch X\"",
+     "back": "Book from his mother that started his interest in butterfly migration.",
+     "back_hi": "Book from his mother that started his interest in butterfly migration.",
+     "example": "Invited readers to tag butterflies.",
+     "example_hi": "Invited readers to tag butterflies."
+    },
+    {
+     "front": "Dr Urquhart",
+     "front_hi": "Dr Urquhart",
+     "back": "Scientist at the University of Toronto studying monarch migration.",
+     "back_hi": "Scientist at the University of Toronto studying monarch migration.",
+     "example": "Suggested science-fair projects.",
+     "example_hi": "Suggested science-fair projects."
+    },
+    {
+     "front": "First lesson",
+     "front_hi": "First lesson",
+     "back": "Grade 7: his frog-tissue project lost – he learnt to do real experiments.",
+     "back_hi": "Grade 7: his frog-tissue project lost – he learnt to do real experiments.",
+     "example": "Not just copying.",
+     "example_hi": "Not just copying."
+    },
+    {
+     "front": "Viceroy butterfly",
+     "front_hi": "Viceroy butterfly",
+     "back": "His project showing it copies the monarch because birds avoid monarchs.",
+     "back_hi": "His project showing it copies the monarch because birds avoid monarchs.",
+     "example": "Grade 8 projects included beetles.",
+     "example_hi": "Grade 8 projects included beetles."
+    },
+    {
+     "front": "Gold spots",
+     "front_hi": "Gold spots",
+     "back": "Spots on the monarch pupa; he found they produce a hormone.",
+     "back_hi": "Spots on the monarch pupa; he found they produce a hormone.",
+     "example": "Led to work on cell growth.",
+     "example_hi": "Led to work on cell growth."
+    },
+    {
+     "front": "DNA theory",
+     "front_hi": "DNA theory",
+     "back": "How cells read their DNA, worked out with his college room-mate James R. Wong.",
+     "back_hi": "How cells read their DNA, worked out with his college room-mate James R. Wong.",
+     "example": "At Harvard.",
+     "example_hi": "At Harvard."
+    },
+    {
+     "front": "Mr Weiherer",
+     "front_hi": "Mr Weiherer",
+     "back": "His social studies teacher who encouraged his thinking.",
+     "back_hi": "His social studies teacher who encouraged his thinking.",
+     "example": "Spoke of his curiosity.",
+     "example_hi": "Spoke of his curiosity."
+    },
+    {
+     "front": "Other interests",
+     "front_hi": "Other interests",
+     "back": "Debater, public speaker, canoeist and photographer.",
+     "back_hi": "Debater, public speaker, canoeist and photographer.",
+     "example": "Not only a scientist.",
+     "example_hi": "Not only a scientist."
+    },
+    {
+     "front": "Recipe for a scientist",
+     "front_hi": "Recipe for a scientist",
+     "back": "A first-rate mind, curiosity and the will to win for the right reasons.",
+     "back_hi": "A first-rate mind, curiosity and the will to win for the right reasons.",
+     "example": "Writer: Robert W. Peterson.",
+     "example_hi": "Writer: Robert W. Peterson."
+    }
+   ]
+  },
+  {
+   "id": "g10-english-jefp1-ch7",
+   "class": 10,
+   "subject": "g10-english-jefp1",
+   "chapter": 7,
+   "title": "Footprints without Feet · Ch 7 The Necklace",
+   "title_hi": "Footprints without Feet · Ch 7 The Necklace",
+   "cards": [
+    {
+     "front": "Matilda Loisel",
+     "front_hi": "Matilda Loisel",
+     "back": "A pretty but discontented clerk's wife who dreamed of luxury.",
+     "back_hi": "A pretty but discontented clerk's wife who dreamed of luxury.",
+     "example": "Felt born for riches.",
+     "example_hi": "Felt born for riches."
+    },
+    {
+     "front": "M. Loisel",
+     "front_hi": "M. Loisel",
+     "back": "Her husband, a clerk content with a simple potpie.",
+     "back_hi": "Her husband, a clerk content with a simple potpie.",
+     "example": "Gave up his gun money for her dress.",
+     "example_hi": "Gave up his gun money for her dress."
+    },
+    {
+     "front": "Invitation",
+     "front_hi": "Invitation",
+     "back": "Ball given by the Minister of Public Instruction on January 18.",
+     "back_hi": "Ball given by the Minister of Public Instruction on January 18.",
+     "example": "Matilda cried for lack of a dress.",
+     "example_hi": "Matilda cried for lack of a dress."
+    },
+    {
+     "front": "Four hundred francs",
+     "front_hi": "Four hundred francs",
+     "back": "Price of the dress, money Loisel had saved for a gun.",
+     "back_hi": "Price of the dress, money Loisel had saved for a gun.",
+     "example": "Then she wanted jewels.",
+     "example_hi": "Then she wanted jewels."
+    },
+    {
+     "front": "Mme Forestier",
+     "front_hi": "Mme Forestier",
+     "back": "Rich friend who lent Matilda a diamond necklace.",
+     "back_hi": "Rich friend who lent Matilda a diamond necklace.",
+     "example": "It was in fact false.",
+     "example_hi": "It was in fact false."
+    },
+    {
+     "front": "The ball",
+     "front_hi": "The ball",
+     "back": "Matilda was the prettiest of all; they left at 4 a.m.",
+     "back_hi": "Matilda was the prettiest of all; they left at 4 a.m.",
+     "example": "Then found the necklace lost.",
+     "example_hi": "Then found the necklace lost."
+    },
+    {
+     "front": "Search",
+     "front_hi": "Search",
+     "back": "Police, newspapers, a reward and cab offices.",
+     "back_hi": "Police, newspapers, a reward and cab offices.",
+     "example": "They had no cab number.",
+     "example_hi": "They had no cab number."
+    },
+    {
+     "front": "Replacement",
+     "front_hi": "Replacement",
+     "back": "A similar necklace at the Palais-Royal: 40,000 francs, sold for 36,000.",
+     "back_hi": "A similar necklace at the Palais-Royal: 40,000 francs, sold for 36,000.",
+     "example": "Loisel had 18,000 from his father.",
+     "example_hi": "Loisel had 18,000 from his father."
+    },
+    {
+     "front": "Ten years",
+     "front_hi": "Ten years",
+     "back": "They lived in an attic; Matilda did housework; Loisel copied at five sous a page.",
+     "back_hi": "They lived in an attic; Matilda did housework; Loisel copied at five sous a page.",
+     "example": "Matilda grew old and hard.",
+     "example_hi": "Matilda grew old and hard."
+    },
+    {
+     "front": "The twist",
+     "front_hi": "The twist",
+     "back": "\"Mine were false… not worth over five hundred francs!\"",
+     "back_hi": "\"Mine were false… not worth over five hundred francs!\"",
+     "example": "Told on the Champs-Elysées.",
+     "example_hi": "Told on the Champs-Elysées."
+    },
+    {
+     "front": "Themes",
+     "front_hi": "Themes",
+     "back": "False pride ruins; honesty and contentment matter.",
+     "back_hi": "False pride ruins; honesty and contentment matter.",
+     "example": "Irony of the ending.",
+     "example_hi": "Irony of the ending."
+    },
+    {
+     "front": "Writer",
+     "front_hi": "Writer",
+     "back": "Guy de Maupassant (French).",
+     "back_hi": "Guy de Maupassant (French).",
+     "example": "Known for twist endings.",
+     "example_hi": "Known for twist endings."
+    }
+   ]
+  },
+  {
+   "id": "g10-english-jefp1-ch8",
+   "class": 10,
+   "subject": "g10-english-jefp1",
+   "chapter": 8,
+   "title": "Footprints without Feet · Ch 8 Bholi",
+   "title_hi": "Footprints without Feet · Ch 8 Bholi",
+   "cards": [
+    {
+     "front": "Bholi's real name",
+     "front_hi": "Bholi's real name",
+     "back": "Sulekha.",
+     "back_hi": "Sulekha.",
+     "example": "Called Bholi (simpleton).",
+     "example_hi": "Called Bholi (simpleton)."
+    },
+    {
+     "front": "Her misfortunes",
+     "front_hi": "Her misfortunes",
+     "back": "Fell from a cot at ten months; small-pox at two left pock-marks; she stammered.",
+     "back_hi": "Fell from a cot at ten months; small-pox at two left pock-marks; she stammered.",
+     "example": "Neglected by the family.",
+     "example_hi": "Neglected by the family."
+    },
+    {
+     "front": "Ramlal",
+     "front_hi": "Ramlal",
+     "back": "Bholi's father, the village numberdar; she was his fourth daughter.",
+     "back_hi": "Bholi's father, the village numberdar; she was his fourth daughter.",
+     "example": "Prosperous farmer.",
+     "example_hi": "Prosperous farmer."
+    },
+    {
+     "front": "School",
+     "front_hi": "School",
+     "back": "The Tehsildar opened a girls' school; Bholi was sent there.",
+     "back_hi": "The Tehsildar opened a girls' school; Bholi was sent there.",
+     "example": "Mother: \"Let the teachers at school worry about her.\"",
+     "example_hi": "Mother: \"Let the teachers at school worry about her.\""
+    },
+    {
+     "front": "First day",
+     "front_hi": "First day",
+     "back": "Clean dress and oiled hair; she saw pictures and heard a soothing voice.",
+     "back_hi": "Clean dress and oiled hair; she saw pictures and heard a soothing voice.",
+     "example": "Teacher gave her a picture book.",
+     "example_hi": "Teacher gave her a picture book."
+    },
+    {
+     "front": "\"Put the fear out of your heart\"",
+     "front_hi": "\"Put the fear out of your heart\"",
+     "back": "The teacher's encouragement to Bholi.",
+     "back_hi": "The teacher's encouragement to Bholi.",
+     "example": "She began to speak.",
+     "example_hi": "She began to speak."
+    },
+    {
+     "front": "Bishamber Nath",
+     "front_hi": "Bishamber Nath",
+     "back": "Rich, old, lame grocer who agreed to marry Bholi.",
+     "back_hi": "Rich, old, lame grocer who agreed to marry Bholi.",
+     "example": "No dowry at first.",
+     "example_hi": "No dowry at first."
+    },
+    {
+     "front": "Dowry demand",
+     "front_hi": "Dowry demand",
+     "back": "Seeing the pock-marks he demanded 5,000 rupees.",
+     "back_hi": "Seeing the pock-marks he demanded 5,000 rupees.",
+     "example": "Ramlal put his turban at his feet.",
+     "example_hi": "Ramlal put his turban at his feet."
+    },
+    {
+     "front": "Bholi's stand",
+     "front_hi": "Bholi's stand",
+     "back": "Threw the garland in the fire and refused to marry the \"mean, greedy and contemptible coward\".",
+     "back_hi": "Threw the garland in the fire and refused to marry the \"mean, greedy and contemptible coward\".",
+     "example": "Spoke without stammering.",
+     "example_hi": "Spoke without stammering."
+    },
+    {
+     "front": "Her future",
+     "front_hi": "Her future",
+     "back": "Will serve her parents and teach at the school.",
+     "back_hi": "Will serve her parents and teach at the school.",
+     "example": "The teacher's masterpiece.",
+     "example_hi": "The teacher's masterpiece."
+    },
+    {
+     "front": "Themes",
+     "front_hi": "Themes",
+     "back": "Education, value of the girl child, dowry, self-respect.",
+     "back_hi": "Education, value of the girl child, dowry, self-respect.",
+     "example": "Education gave her a voice.",
+     "example_hi": "Education gave her a voice."
+    },
+    {
+     "front": "Writer",
+     "front_hi": "Writer",
+     "back": "K.A. Abbas.",
+     "back_hi": "K.A. Abbas.",
+     "example": "Story of social change.",
+     "example_hi": "Story of social change."
+    }
+   ]
+  },
+  {
+   "id": "g10-english-jefp1-ch9",
+   "class": 10,
+   "subject": "g10-english-jefp1",
+   "chapter": 9,
+   "title": "Footprints without Feet · Ch 9 The Book That Saved the Earth",
+   "title_hi": "Footprints without Feet · Ch 9 The Book That Saved the Earth",
+   "cards": [
+    {
+     "front": "Historian",
+     "front_hi": "Historian",
+     "back": "Narrator from the 25th century at the Museum of Ancient History.",
+     "back_hi": "Narrator from the 25th century at the Museum of Ancient History.",
+     "example": "Calls the 20th century the \"Era of the Book\".",
+     "example_hi": "Calls the 20th century the \"Era of the Book\"."
+    },
+    {
+     "front": "Year 2040",
+     "front_hi": "Year 2040",
+     "back": "When a Martian invasion was stopped by one book.",
+     "back_hi": "When a Martian invasion was stopped by one book.",
+     "example": "Mother Goose rhymes.",
+     "example_hi": "Mother Goose rhymes."
+    },
+    {
+     "front": "Think-Tank",
+     "front_hi": "Think-Tank",
+     "back": "Vain Martian leader with an egg-shaped head; called himself \"Great and Mighty\".",
+     "back_hi": "Vain Martian leader with an egg-shaped head; called himself \"Great and Mighty\".",
+     "example": "Kept a mirror to admire himself.",
+     "example_hi": "Kept a mirror to admire himself."
+    },
+    {
+     "front": "Noodle",
+     "front_hi": "Noodle",
+     "back": "Humble apprentice who often had the right ideas.",
+     "back_hi": "Humble apprentice who often had the right ideas.",
+     "example": "Later ruled Mars.",
+     "example_hi": "Later ruled Mars."
+    },
+    {
+     "front": "Crew on Earth",
+     "front_hi": "Crew on Earth",
+     "back": "Captain Omega, Lieutenant Iota and Sergeant Oop in Centerville Public Library.",
+     "back_hi": "Captain Omega, Lieutenant Iota and Sergeant Oop in Centerville Public Library.",
+     "example": "Iota thought it was a barn.",
+     "example_hi": "Iota thought it was a barn."
+    },
+    {
+     "front": "Wrong guesses",
+     "front_hi": "Wrong guesses",
+     "back": "Books were sandwiches, a communication device, a code.",
+     "back_hi": "Books were sandwiches, a communication device, a code.",
+     "example": "They even \"ate\" and \"listened\" to them.",
+     "example_hi": "They even \"ate\" and \"listened\" to them."
+    },
+    {
+     "front": "\"Mistress Mary, quite contrary\"",
+     "front_hi": "\"Mistress Mary, quite contrary\"",
+     "back": "Think-Tank thought the silver bells were explosives.",
+     "back_hi": "Think-Tank thought the silver bells were explosives.",
+     "example": "A sign of attack.",
+     "example_hi": "A sign of attack."
+    },
+    {
+     "front": "\"Hey diddle diddle\"",
+     "front_hi": "\"Hey diddle diddle\"",
+     "back": "He feared Earth's cows had reached the moon.",
+     "back_hi": "He feared Earth's cows had reached the moon.",
+     "example": "Strong Earthlings.",
+     "example_hi": "Strong Earthlings."
+    },
+    {
+     "front": "Humpty Dumpty",
+     "front_hi": "Humpty Dumpty",
+     "back": "Think-Tank saw himself in the egg-shaped man and panicked: \"It's me!\"",
+     "back_hi": "Think-Tank saw himself in the egg-shaped man and panicked: \"It's me!\"",
+     "example": "He ordered retreat.",
+     "example_hi": "He ordered retreat."
+    },
+    {
+     "front": "Escape",
+     "front_hi": "Escape",
+     "back": "The Martians fled to Alpha Centauri.",
+     "back_hi": "The Martians fled to Alpha Centauri.",
+     "example": "Earth was saved.",
+     "example_hi": "Earth was saved."
+    },
+    {
+     "front": "Ending",
+     "front_hi": "Ending",
+     "back": "Earth and Mars became friends; a library opened in Marsopolis.",
+     "back_hi": "Earth and Mars became friends; a library opened in Marsopolis.",
+     "example": "Martians never read Mother Goose again.",
+     "example_hi": "Martians never read Mother Goose again."
+    },
+    {
+     "front": "Writer",
+     "front_hi": "Writer",
+     "back": "Claire Boiko.",
+     "back_hi": "Claire Boiko.",
+     "example": "A comic play about reading.",
+     "example_hi": "A comic play about reading."
     }
    ]
   },
