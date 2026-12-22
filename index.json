@@ -4281,6 +4281,16 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/01-electric-charges-and-fields.pdf"
           },
           "number": 1
+        },
+        {
+          "id": "g12-physics-notes-02",
+          "title": "Electrostatic Potential and Capacitance",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/02-electrostatic-potential-and-capacitance.pdf"
+          },
+          "number": 2
         }
       ]
     },
@@ -4303,6 +4313,16 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/hindi-medium/01-electric-charges-and-fields.pdf"
           },
           "number": 1
+        },
+        {
+          "id": "g12-physics-notes-hindi-medium-02",
+          "title": "स्थिरवैद्युत विभव तथा धारिता",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/hindi-medium/02-electrostatic-potential-and-capacitance.pdf"
+          },
+          "number": 2
         }
       ]
     },
@@ -13808,6 +13828,36 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/03-matrices.pdf"
           },
           "number": 3
+        },
+        {
+          "id": "g12-mathematics-solutions-11",
+          "title": "Three Dimensional Geometry",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/11-three-dimensional-geometry.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g12-mathematics-solutions-12",
+          "title": "Linear Programming",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/12-linear-programming.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g12-mathematics-solutions-13",
+          "title": "Probability",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/13-probability.pdf"
+          },
+          "number": 13
         }
       ]
     },
@@ -13850,6 +13900,36 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/hindi-medium/03-matrices.pdf"
           },
           "number": 3
+        },
+        {
+          "id": "g12-mathematics-solutions-hindi-medium-11",
+          "title": "त्रि-विमीय ज्यामिति",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/hindi-medium/11-three-dimensional-geometry.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g12-mathematics-solutions-hindi-medium-12",
+          "title": "रैखिक प्रोग्रामन",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/hindi-medium/12-linear-programming.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g12-mathematics-solutions-hindi-medium-13",
+          "title": "प्रायिकता",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/hindi-medium/13-probability.pdf"
+          },
+          "number": 13
         }
       ]
     },
