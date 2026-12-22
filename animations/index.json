@@ -1,5 +1,5 @@
 {
-  "version": 11,
+  "version": 12,
   "base": "",
   "files": {
     "player.js": 3,
@@ -67,7 +67,24 @@
     "eclipses.html": 1,
     "magnets-compass.html": 1,
     "water-states.html": 1,
-    "separation-methods.html": 1
+    "separation-methods.html": 1,
+    "rotation-revolution.html": 1,
+    "monsoon.html": 1,
+    "seasons.html": 1,
+    "water-cycle.html": 1,
+    "mitosis-meiosis.html": 1,
+    "photosynthesis-light-calvin.html": 1,
+    "respiration-glycolysis-krebs.html": 1,
+    "breathing-mechanism.html": 1,
+    "cardiac-cycle-ecg.html": 1,
+    "nephron-urine-11.html": 1,
+    "sliding-filament.html": 1,
+    "nerve-impulse-11.html": 1,
+    "orbitals-vsepr.html": 1,
+    "earthquakes-plates.html": 1,
+    "projectile-circular.html": 1,
+    "shm-spring-pendulum.html": 1,
+    "waves-standing.html": 1
   },
   "items": [
     {
@@ -1348,6 +1365,346 @@
       ],
       "icon": "chemistry",
       "order": 64,
+      "new": true
+    },
+    {
+      "id": "rotation-revolution",
+      "grade": 6,
+      "subject": "social-science",
+      "chapter": 1,
+      "chapter_title": "Ch 1 Locating Places on the Earth",
+      "chapter_title_hi": "अध्याय 1 पृथ्वी पर स्थानों की स्थिति",
+      "title": "Rotation and revolution of the Earth",
+      "title_hi": "पृथ्वी का घूर्णन और परिक्रमण",
+      "summary": "Day and night, 15° every hour, and one year around the Sun.",
+      "summary_hi": "दिन और रात, हर घंटे 15° और सूर्य की एक परिक्रमा में एक वर्ष।",
+      "file": "rotation-revolution.html",
+      "colors": [
+        "#1565C0",
+        "#64B5F6"
+      ],
+      "icon": "earth",
+      "order": 65,
+      "new": true
+    },
+    {
+      "id": "monsoon",
+      "grade": 7,
+      "subject": "geography",
+      "chapter": 3,
+      "chapter_title": "Ch 3 Climates of India",
+      "chapter_title_hi": "अध्याय 3 भारत की जलवायु",
+      "title": "How the monsoon works",
+      "title_hi": "मानसून कैसे बनता है",
+      "summary": "Land heats faster, moist winds blow in; onset and winter reversal.",
+      "summary_hi": "भूमि शीघ्र गर्म, निम्न दाब नम पवनें खींचता है; आगमन और पवनों का उलटना।",
+      "file": "monsoon.html",
+      "colors": [
+        "#1565C0",
+        "#64B5F6"
+      ],
+      "icon": "geography",
+      "order": 66,
+      "new": true
+    },
+    {
+      "id": "seasons",
+      "grade": 7,
+      "subject": "geography",
+      "chapter": 3,
+      "chapter_title": "Ch 3 Climates of India",
+      "chapter_title_hi": "अध्याय 3 भारत की जलवायु",
+      "title": "Seasons on the Earth",
+      "title_hi": "पृथ्वी पर ऋतुएँ",
+      "summary": "Tilted axis, longer days and the six ṛitus of India.",
+      "summary_hi": "झुका हुआ अक्ष, लंबे दिन और भारत की छह ऋतुएँ।",
+      "file": "seasons.html",
+      "colors": [
+        "#E65100",
+        "#FFB74D"
+      ],
+      "icon": "sun",
+      "order": 67,
+      "new": true
+    },
+    {
+      "id": "water-cycle",
+      "grade": 7,
+      "subject": "science",
+      "chapter": 7,
+      "chapter_title": "Ch 7 Heat Transfer in Nature",
+      "chapter_title_hi": "अध्याय 7 प्रकृति में ऊष्मा का स्थानांतरण",
+      "title": "The water cycle",
+      "title_hi": "जल-चक्र",
+      "summary": "Evaporation, clouds, rain, rivers, infiltration and groundwater.",
+      "summary_hi": "वाष्पन, बादल, वर्षण, नदियाँ, अंतःस्यंदन और भौम जल।",
+      "file": "water-cycle.html",
+      "colors": [
+        "#0277BD",
+        "#4FC3F7"
+      ],
+      "icon": "water",
+      "order": 68,
+      "new": true
+    },
+    {
+      "id": "mitosis-meiosis",
+      "grade": 11,
+      "subject": "biology",
+      "chapter": 10,
+      "chapter_title": "Ch 10 Cell Cycle and Cell Division",
+      "chapter_title_hi": "अध्याय 10 कोशिका चक्र और कोशिका विभाजन",
+      "title": "Mitosis and meiosis",
+      "title_hi": "सूत्री और अर्धसूत्री विभाजन",
+      "summary": "Cell cycle, the phases of mitosis and meiosis I and II.",
+      "summary_hi": "कोशिका चक्र, सूत्री विभाजन और अर्धसूत्री विभाजन I व II की अवस्थाएँ।",
+      "file": "mitosis-meiosis.html",
+      "colors": [
+        "#00695C",
+        "#80CBC4"
+      ],
+      "icon": "atom",
+      "order": 69,
+      "new": true
+    },
+    {
+      "id": "photosynthesis-light-calvin",
+      "grade": 11,
+      "subject": "biology",
+      "chapter": 11,
+      "chapter_title": "Ch 11 Photosynthesis in Higher Plants",
+      "chapter_title_hi": "अध्याय 11 उच्च पादपों में प्रकाश-संश्लेषण",
+      "title": "Light reaction and Calvin cycle",
+      "title_hi": "प्रकाश अभिक्रिया और केल्विन चक्र",
+      "summary": "Z scheme, water splitting, chemiosmosis and the Calvin cycle.",
+      "summary_hi": "Z स्कीम, जल विघटन, रसोपरासरण और केल्विन चक्र।",
+      "file": "photosynthesis-light-calvin.html",
+      "colors": [
+        "#2E7D32",
+        "#81C784"
+      ],
+      "icon": "leaf",
+      "order": 70,
+      "new": true
+    },
+    {
+      "id": "respiration-glycolysis-krebs",
+      "grade": 11,
+      "subject": "biology",
+      "chapter": 12,
+      "chapter_title": "Ch 12 Respiration in Plants",
+      "chapter_title_hi": "अध्याय 12 पादप में श्वसन",
+      "title": "Glycolysis, Krebs cycle and ETS",
+      "title_hi": "ग्लाइकोलिसिस, क्रेब्स चक्र और इलेक्ट्रॉन परिवहन तंत्र",
+      "summary": "Glucose to pyruvate, Krebs cycle, ETS and the 38 ATP balance.",
+      "summary_hi": "ग्लूकोज से पायरुवेट, क्रेब्स चक्र, ETS और 38 एटीपी का हिसाब।",
+      "file": "respiration-glycolysis-krebs.html",
+      "colors": [
+        "#E64A19",
+        "#FFAB91"
+      ],
+      "icon": "plant",
+      "order": 71,
+      "new": true
+    },
+    {
+      "id": "breathing-mechanism",
+      "grade": 11,
+      "subject": "biology",
+      "chapter": 14,
+      "chapter_title": "Ch 14 Breathing and Exchange of Gases",
+      "chapter_title_hi": "अध्याय 14 श्वसन और गैसों का विनिमय",
+      "title": "Mechanism of breathing",
+      "title_hi": "श्वासन की क्रियाविधि",
+      "summary": "Diaphragm and ribs change chest volume and pressure; air volumes.",
+      "summary_hi": "डायाफ्राम व पसलियों से वक्ष आयतन और दाब में बदलाव; वायु आयतन।",
+      "file": "breathing-mechanism.html",
+      "colors": [
+        "#C62828",
+        "#EF9A9A"
+      ],
+      "icon": "lungs",
+      "order": 72,
+      "new": true
+    },
+    {
+      "id": "cardiac-cycle-ecg",
+      "grade": 11,
+      "subject": "biology",
+      "chapter": 15,
+      "chapter_title": "Ch 15 Body Fluids and Circulation",
+      "chapter_title_hi": "अध्याय 15 शरीर द्रव तथा परिसंचरण",
+      "title": "Cardiac cycle and ECG",
+      "title_hi": "हृद चक्र और ईसीजी",
+      "summary": "Heartbeat from SA node to lub-dub, with the P, QRS and T waves.",
+      "summary_hi": "शिराअलिंद पर्व से लब-डब तक हृदय स्पंदन, P, QRS और T तरंगों के साथ।",
+      "file": "cardiac-cycle-ecg.html",
+      "colors": [
+        "#C62828",
+        "#EF9A9A"
+      ],
+      "icon": "heart",
+      "order": 73,
+      "new": true
+    },
+    {
+      "id": "nephron-urine-11",
+      "grade": 11,
+      "subject": "biology",
+      "chapter": 16,
+      "chapter_title": "Ch 16 Excretory Products and their Elimination",
+      "chapter_title_hi": "अध्याय 16 उत्सर्जी उत्पाद एवं उनका निष्कासन",
+      "title": "Nephron and urine formation",
+      "title_hi": "वृक्काणु और मूत्र निर्माण",
+      "summary": "Filtration, reabsorption, secretion and the counter-current mechanism.",
+      "summary_hi": "निस्यंदन, पुनःअवशोषण, स्रवण और प्रतिधारा क्रियाविधि।",
+      "file": "nephron-urine-11.html",
+      "colors": [
+        "#8D6E63",
+        "#FFCC80"
+      ],
+      "icon": "kidney",
+      "order": 74,
+      "new": true
+    },
+    {
+      "id": "sliding-filament",
+      "grade": 11,
+      "subject": "biology",
+      "chapter": 17,
+      "chapter_title": "Ch 17 Locomotion and Movement",
+      "chapter_title_hi": "अध्याय 17 गमन एवं संचलन",
+      "title": "Sliding filament theory of muscle contraction",
+      "title_hi": "पेशी संकुचन का सर्पी तंतु सिद्धांत",
+      "summary": "Sarcomere bands, Ca²⁺, cross bridges and actin sliding over myosin.",
+      "summary_hi": "सार्कोमियर के बैंड, Ca²⁺, क्रॉस सेतु और मायोसिन पर सरकता एक्टिन।",
+      "file": "sliding-filament.html",
+      "colors": [
+        "#6A1B9A",
+        "#43A047"
+      ],
+      "icon": "nerve",
+      "order": 75,
+      "new": true
+    },
+    {
+      "id": "nerve-impulse-11",
+      "grade": 11,
+      "subject": "biology",
+      "chapter": 18,
+      "chapter_title": "Ch 18 Neural Control and Coordination",
+      "chapter_title_hi": "अध्याय 18 तंत्रिकीय नियंत्रण एवं समन्वय",
+      "title": "Nerve impulse and synaptic transmission",
+      "title_hi": "तंत्रिका आवेग और सिनेप्स पर संचरण",
+      "summary": "Resting potential, Na⁺ influx, the impulse wave and the synapse.",
+      "summary_hi": "विरामकला विभव, Na⁺ का प्रवेश, आवेग की तरंग और रासायनिक सिनेप्स।",
+      "file": "nerve-impulse-11.html",
+      "colors": [
+        "#F9A825",
+        "#7E57C2"
+      ],
+      "icon": "nerve",
+      "order": 76,
+      "new": true
+    },
+    {
+      "id": "orbitals-vsepr",
+      "grade": 11,
+      "subject": "chemistry",
+      "chapter": 4,
+      "chapter_title": "Ch 4 Chemical Bonding and Molecular Structure",
+      "chapter_title_hi": "अध्याय 4 रासायनिक आबंधन तथा आण्विक संरचना",
+      "title": "Orbital shapes and VSEPR shapes",
+      "title_hi": "कक्षकों की आकृतियाँ और VSEPR आकृतियाँ",
+      "summary": "s and p orbitals, nodes, then molecule shapes from electron pairs.",
+      "summary_hi": "s और p कक्षक, नोड, फिर इलेक्ट्रॉन युग्मों से अणुओं की आकृति।",
+      "file": "orbitals-vsepr.html",
+      "colors": [
+        "#C2185B",
+        "#3949AB"
+      ],
+      "icon": "atom",
+      "order": 77,
+      "new": true
+    },
+    {
+      "id": "earthquakes-plates",
+      "grade": 11,
+      "subject": "physical-geography",
+      "chapter": 3,
+      "chapter_title": "Ch 3 Interior of the Earth",
+      "chapter_title_hi": "अध्याय 3 पृथ्वी की आंतरिक संरचना",
+      "title": "Earthquakes and moving plates",
+      "title_hi": "भूकंप और खिसकती प्लेटें",
+      "summary": "Plates, fault slip, focus, epicentre and P, S, surface waves.",
+      "summary_hi": "प्लेटें, सीमाएँ, भ्रंश, उद्गम केंद्र, अधिकेंद्र और P, S, धरातलीय तरंगें।",
+      "file": "earthquakes-plates.html",
+      "colors": [
+        "#BF360C",
+        "#FF8A65"
+      ],
+      "icon": "earth",
+      "order": 78,
+      "new": true
+    },
+    {
+      "id": "projectile-circular",
+      "grade": 11,
+      "subject": "physics",
+      "chapter": 3,
+      "chapter_title": "Ch 3 Motion in a Plane",
+      "chapter_title_hi": "अध्याय 3 समतल में गति",
+      "title": "Projectile and uniform circular motion",
+      "title_hi": "प्रक्षेप्य और एकसमान वृत्तीय गति",
+      "summary": "Parabola, max height, range at 30°/45°/60°, centripetal acceleration.",
+      "summary_hi": "परवलय, अधिकतम ऊँचाई, 30°/45°/60° पर परास, अभिकेंद्र त्वरण।",
+      "file": "projectile-circular.html",
+      "colors": [
+        "#6A1B9A",
+        "#43A047"
+      ],
+      "icon": "atom",
+      "order": 79,
+      "new": true
+    },
+    {
+      "id": "shm-spring-pendulum",
+      "grade": 11,
+      "subject": "physics",
+      "chapter": 13,
+      "chapter_title": "Ch 13 Oscillations",
+      "chapter_title_hi": "अध्याय 13 दोलन",
+      "title": "SHM: spring and simple pendulum",
+      "title_hi": "सरल आवर्त गति: कमानी और सरल लोलक",
+      "summary": "x, v, a graphs, F = −kx, energy, T = 2π√(m/k) and 2π√(L/g).",
+      "summary_hi": "x, v, a ग्राफ़, F = −kx, ऊर्जा, T = 2π√(m/k) तथा 2π√(L/g)।",
+      "file": "shm-spring-pendulum.html",
+      "colors": [
+        "#E65100",
+        "#5C6BC0"
+      ],
+      "icon": "atom",
+      "order": 80,
+      "new": true
+    },
+    {
+      "id": "waves-standing",
+      "grade": 11,
+      "subject": "physics",
+      "chapter": 14,
+      "chapter_title": "Ch 14 Waves",
+      "chapter_title_hi": "अध्याय 14 तरंगें",
+      "title": "Transverse, longitudinal and standing waves",
+      "title_hi": "अनुप्रस्थ, अनुदैर्घ्य और अप्रगामी तरंगें",
+      "summary": "Pulse, v = λν, speed of sound, reflection, nodes, harmonics.",
+      "summary_hi": "स्पंद, v = λν, ध्वनि की चाल, परावर्तन, निस्पंद, गुणावृत्तियाँ।",
+      "file": "waves-standing.html",
+      "colors": [
+        "#1E88E5",
+        "#8E24AA"
+      ],
+      "icon": "light",
+      "order": 81,
       "new": true
     }
   ]
