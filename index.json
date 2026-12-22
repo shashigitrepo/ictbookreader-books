@@ -1173,6 +1173,128 @@
       ]
     },
     {
+      "id": "g9-sanskrit-notes-sharada",
+      "gradeId": "g9",
+      "subjectId": "g9-sanskrit",
+      "title": "शारदा – अध्याय नोट्स",
+      "order": 101,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g9-sanskrit-notes-sharada-01",
+          "title": "सत्यं शिवं सुन्दरं संस्कृतम्",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/sanskrit/sharada/01-satyam-shivam-sundaram-sanskritam.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g9-sanskrit-notes-sharada-02",
+          "title": "सुखस्य मूलं धर्मः धर्मस्य मूलम् अर्थः",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/sanskrit/sharada/02-sukhasya-moolam-dharmah.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g9-sanskrit-notes-sharada-03",
+          "title": "आत्मवत्सर्वभूतेषु यः पश्यति सः पण्डितः",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/sanskrit/sharada/03-atmavat-sarvabhuteshu.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g9-sanskrit-notes-sharada-04",
+          "title": "न खलु वयस्तेजसो हेतुः",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/sanskrit/sharada/04-na-khalu-vayas-tejaso-hetuh.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g9-sanskrit-notes-sharada-05",
+          "title": "एषा सा कृतकबुद्धिः मानवबुद्धेः सहकरी",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/sanskrit/sharada/05-esha-sa-kritakabuddhih.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g9-sanskrit-notes-sharada-06",
+          "title": "मनःपूतं समाचरेत्",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/sanskrit/sharada/06-manahputam-samacharet.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g9-sanskrit-notes-sharada-07",
+          "title": "उपायं चिन्तयेत् प्राज्ञस्तथापायं च चिन्तयेत्",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/sanskrit/sharada/07-upayam-chintayet-prajnah.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g9-sanskrit-notes-sharada-08",
+          "title": "अन्नाद् आनन्दं प्रति",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/sanskrit/sharada/08-annad-anandam-prati.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g9-sanskrit-notes-sharada-09",
+          "title": "कृतं प्रतिकृतं भूयादेष धर्मः सनातनः",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/sanskrit/sharada/09-kritam-pratikritam-bhuyat.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g9-sanskrit-notes-sharada-10",
+          "title": "णमो अरिहन्ताणम्",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/sanskrit/sharada/10-namo-arihantanam.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g9-sanskrit-notes-sharada-11",
+          "title": "वर्णोच्चारण-शिक्षा २",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/sanskrit/sharada/11-varnochcharana-shiksha-2.pdf"
+          },
+          "number": 11
+        }
+      ]
+    },
+    {
       "id": "g9-science-notes",
       "gradeId": "g9",
       "subjectId": "g9-science",
@@ -4135,6 +4257,50 @@
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-11/physics/hindi-medium/01-units-and-measurement.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "g12-physics-notes",
+      "gradeId": "g12",
+      "subjectId": "g12-physics",
+      "title": "Physics – Chapter Notes",
+      "order": 100,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g12-physics-notes-01",
+          "title": "Electric Charges and Fields",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/01-electric-charges-and-fields.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "g12-physics-notes-hindi-medium",
+      "gradeId": "g12",
+      "subjectId": "g12-physics",
+      "title": "भौतिकी – अध्याय नोट्स",
+      "order": 101,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g12-physics-notes-hindi-medium-01",
+          "title": "वैद्युत आवेश तथा क्षेत्र",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/hindi-medium/01-electric-charges-and-fields.pdf"
           },
           "number": 1
         }
@@ -12872,6 +13038,110 @@
       ]
     },
     {
+      "id": "g12-biology-solutions",
+      "gradeId": "g12",
+      "subjectId": "g12-biology",
+      "title": "Biology – NCERT Solutions",
+      "order": 50,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g12-biology-solutions-01",
+          "title": "Sexual Reproduction in Flowering Plants",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/biology/01-sexual-reproduction-in-flowering-plants.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g12-biology-solutions-02",
+          "title": "Human Reproduction",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/biology/02-human-reproduction.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g12-biology-solutions-03",
+          "title": "Reproductive Health",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/biology/03-reproductive-health.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g12-biology-solutions-04",
+          "title": "Principles of Inheritance and Variation",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/biology/04-principles-of-inheritance-and-variation.pdf"
+          },
+          "number": 4
+        }
+      ]
+    },
+    {
+      "id": "g12-biology-solutions-hindi-medium",
+      "gradeId": "g12",
+      "subjectId": "g12-biology",
+      "title": "जीव विज्ञान – NCERT समाधान",
+      "order": 51,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g12-biology-solutions-hindi-medium-01",
+          "title": "पुष्पी पादपों में लैंगिक प्रजनन",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/biology/hindi-medium/01-sexual-reproduction-in-flowering-plants.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g12-biology-solutions-hindi-medium-02",
+          "title": "मानव जनन",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/biology/hindi-medium/02-human-reproduction.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g12-biology-solutions-hindi-medium-03",
+          "title": "जनन स्वास्थ्य",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/biology/hindi-medium/03-reproductive-health.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g12-biology-solutions-hindi-medium-04",
+          "title": "वंशागति तथा विविधता के सिद्धांत",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/biology/hindi-medium/04-principles-of-inheritance-and-variation.pdf"
+          },
+          "number": 4
+        }
+      ]
+    },
+    {
       "id": "g12-chemistry-solutions",
       "gradeId": "g12",
       "subjectId": "g12-chemistry",
@@ -13408,7 +13678,7 @@
       "gradeId": "g12",
       "subjectId": "g12-physics",
       "title": "Physics – NCERT Solutions",
-      "order": 50,
+      "order": 52,
       "publisher": "Padhaku",
       "medium": "en",
       "type": "solutions",
@@ -13560,7 +13830,7 @@
       "gradeId": "g12",
       "subjectId": "g12-physics",
       "title": "भौतिकी – NCERT समाधान",
-      "order": 51,
+      "order": 53,
       "publisher": "Padhaku",
       "medium": "hi",
       "type": "solutions",
@@ -14262,6 +14532,226 @@
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-10/sqp-2026-27-social-science/01-sample-paper.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "papers-g12-pyq-2026-biology",
+      "gradeId": "papers",
+      "subjectId": "papers-g12",
+      "title": "Biology Board Exam 2026 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "pyq",
+        "grade": 12,
+        "year": 2026,
+        "exam": "main",
+        "subject": "Biology"
+      },
+      "chapters": [
+        {
+          "id": "papers-g12-pyq-2026-biology-01",
+          "title": "Class 12 Biology Board Paper 2026 (Set 57/1/1) – full solution with CBSE step marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-12/pyq-2026-biology/01-set-57-1-1.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "papers-g12-pyq-2026-chemistry",
+      "gradeId": "papers",
+      "subjectId": "papers-g12",
+      "title": "Chemistry Board Exam 2026 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "pyq",
+        "grade": 12,
+        "year": 2026,
+        "exam": "main",
+        "subject": "Chemistry"
+      },
+      "chapters": [
+        {
+          "id": "papers-g12-pyq-2026-chemistry-01",
+          "title": "Class 12 Chemistry Board Paper 2026 (Set 56/1/1) – full solution with CBSE step marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-12/pyq-2026-chemistry/01-set-56-1-1.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "papers-g12-pyq-2026-mathematics",
+      "gradeId": "papers",
+      "subjectId": "papers-g12",
+      "title": "Mathematics Board Exam 2026 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "pyq",
+        "grade": 12,
+        "year": 2026,
+        "exam": "main",
+        "subject": "Mathematics"
+      },
+      "chapters": [
+        {
+          "id": "papers-g12-pyq-2026-mathematics-01",
+          "title": "Class 12 Mathematics Board Paper 2026 (Set 65/1/1) – full solution with CBSE step marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-12/pyq-2026-mathematics/01-set-65-1-1.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "papers-g12-pyq-2026-physics",
+      "gradeId": "papers",
+      "subjectId": "papers-g12",
+      "title": "Physics Board Exam 2026 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "pyq",
+        "grade": 12,
+        "year": 2026,
+        "exam": "main",
+        "subject": "Physics"
+      },
+      "chapters": [
+        {
+          "id": "papers-g12-pyq-2026-physics-01",
+          "title": "Class 12 Physics Board Paper 2026 (Set 55/1/1) – full solution with CBSE step marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-12/pyq-2026-physics/01-set-55-1-1.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "papers-g12-sqp-2026-27-biology",
+      "gradeId": "papers",
+      "subjectId": "papers-g12",
+      "title": "Biology Sample Paper 2026-27 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "sqp",
+        "grade": 12,
+        "session": "2026-27",
+        "subject": "Biology"
+      },
+      "chapters": [
+        {
+          "id": "papers-g12-sqp-2026-27-biology-01",
+          "title": "Class 12 Biology Sample Paper 2026-27 – full solution with CBSE step marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-12/sqp-2026-27-biology/01-sample-paper.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "papers-g12-sqp-2026-27-chemistry",
+      "gradeId": "papers",
+      "subjectId": "papers-g12",
+      "title": "Chemistry Sample Paper 2026-27 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "sqp",
+        "grade": 12,
+        "session": "2026-27",
+        "subject": "Chemistry"
+      },
+      "chapters": [
+        {
+          "id": "papers-g12-sqp-2026-27-chemistry-01",
+          "title": "Class 12 Chemistry Sample Paper 2026-27 – full solution with CBSE step marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-12/sqp-2026-27-chemistry/01-sample-paper.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "papers-g12-sqp-2026-27-mathematics",
+      "gradeId": "papers",
+      "subjectId": "papers-g12",
+      "title": "Mathematics Sample Paper 2026-27 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "sqp",
+        "grade": 12,
+        "session": "2026-27",
+        "subject": "Mathematics"
+      },
+      "chapters": [
+        {
+          "id": "papers-g12-sqp-2026-27-mathematics-01",
+          "title": "Class 12 Mathematics Sample Paper 2026-27 – full solution with CBSE step marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-12/sqp-2026-27-mathematics/01-sample-paper.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "papers-g12-sqp-2026-27-physics",
+      "gradeId": "papers",
+      "subjectId": "papers-g12",
+      "title": "Physics Sample Paper 2026-27 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "sqp",
+        "grade": 12,
+        "session": "2026-27",
+        "subject": "Physics"
+      },
+      "chapters": [
+        {
+          "id": "papers-g12-sqp-2026-27-physics-01",
+          "title": "Class 12 Physics Sample Paper 2026-27 – full solution with CBSE step marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-12/sqp-2026-27-physics/01-sample-paper.pdf"
           }
         }
       ]
