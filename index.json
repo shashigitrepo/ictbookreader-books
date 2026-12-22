@@ -13830,9 +13830,39 @@
           "number": 3
         },
         {
+          "id": "g12-mathematics-solutions-04",
+          "title": "Determinants",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/04-determinants.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g12-mathematics-solutions-05",
+          "title": "Continuity and Differentiability",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/05-continuity-and-differentiability.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g12-mathematics-solutions-06",
+          "title": "Application of Derivatives",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/06-application-of-derivatives.pdf"
+          },
+          "number": 6
+        },
+        {
           "id": "g12-mathematics-solutions-07",
           "title": "Integrals",
-          "order": 4,
+          "order": 7,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/07-integrals.pdf"
@@ -13842,7 +13872,7 @@
         {
           "id": "g12-mathematics-solutions-08",
           "title": "Application of Integrals",
-          "order": 5,
+          "order": 8,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/08-application-of-integrals.pdf"
@@ -13852,7 +13882,7 @@
         {
           "id": "g12-mathematics-solutions-09",
           "title": "Differential Equations",
-          "order": 6,
+          "order": 9,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/09-differential-equations.pdf"
@@ -13862,7 +13892,7 @@
         {
           "id": "g12-mathematics-solutions-10",
           "title": "Vector Algebra",
-          "order": 7,
+          "order": 10,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/10-vector-algebra.pdf"
@@ -13872,7 +13902,7 @@
         {
           "id": "g12-mathematics-solutions-11",
           "title": "Three Dimensional Geometry",
-          "order": 8,
+          "order": 11,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/11-three-dimensional-geometry.pdf"
@@ -13882,7 +13912,7 @@
         {
           "id": "g12-mathematics-solutions-12",
           "title": "Linear Programming",
-          "order": 9,
+          "order": 12,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/12-linear-programming.pdf"
@@ -13892,7 +13922,7 @@
         {
           "id": "g12-mathematics-solutions-13",
           "title": "Probability",
-          "order": 10,
+          "order": 13,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/13-probability.pdf"
@@ -13942,9 +13972,39 @@
           "number": 3
         },
         {
+          "id": "g12-mathematics-solutions-hindi-medium-04",
+          "title": "सारणिक",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/hindi-medium/04-determinants.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g12-mathematics-solutions-hindi-medium-05",
+          "title": "सांतत्य तथा अवकलनीयता",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/hindi-medium/05-continuity-and-differentiability.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g12-mathematics-solutions-hindi-medium-06",
+          "title": "अवकलज के अनुप्रयोग",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/hindi-medium/06-application-of-derivatives.pdf"
+          },
+          "number": 6
+        },
+        {
           "id": "g12-mathematics-solutions-hindi-medium-07",
           "title": "समाकलन",
-          "order": 4,
+          "order": 7,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/hindi-medium/07-integrals.pdf"
@@ -13954,7 +14014,7 @@
         {
           "id": "g12-mathematics-solutions-hindi-medium-08",
           "title": "समाकलनों के अनुप्रयोग",
-          "order": 5,
+          "order": 8,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/hindi-medium/08-application-of-integrals.pdf"
@@ -13964,7 +14024,7 @@
         {
           "id": "g12-mathematics-solutions-hindi-medium-09",
           "title": "अवकल समीकरण",
-          "order": 6,
+          "order": 9,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/hindi-medium/09-differential-equations.pdf"
@@ -13974,7 +14034,7 @@
         {
           "id": "g12-mathematics-solutions-hindi-medium-10",
           "title": "सदिश बीजगणित",
-          "order": 7,
+          "order": 10,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/hindi-medium/10-vector-algebra.pdf"
@@ -13984,7 +14044,7 @@
         {
           "id": "g12-mathematics-solutions-hindi-medium-11",
           "title": "त्रि-विमीय ज्यामिति",
-          "order": 8,
+          "order": 11,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/hindi-medium/11-three-dimensional-geometry.pdf"
@@ -13994,7 +14054,7 @@
         {
           "id": "g12-mathematics-solutions-hindi-medium-12",
           "title": "रैखिक प्रोग्रामन",
-          "order": 9,
+          "order": 12,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/hindi-medium/12-linear-programming.pdf"
@@ -14004,7 +14064,7 @@
         {
           "id": "g12-mathematics-solutions-hindi-medium-13",
           "title": "प्रायिकता",
-          "order": 10,
+          "order": 13,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/hindi-medium/13-probability.pdf"
