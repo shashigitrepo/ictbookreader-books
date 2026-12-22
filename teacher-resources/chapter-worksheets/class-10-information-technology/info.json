@@ -1,0 +1,24 @@
+{
+  "subject": "Chapter Worksheets",
+  "title": "Class 10 Information Technology (402) – Worksheets",
+  "medium": "en",
+  "bookOrder": 17,
+  "order": 3,
+  "chapters": {
+    "01-introduction-to-styles.pdf": "Ch 1 Introduction to Styles",
+    "02-working-with-images.pdf": "Ch 2 Working with Images",
+    "03-advanced-features-of-writer.pdf": "Ch 3 Advanced Features of Writer",
+    "04-analyse-data-using-scenarios-and-goal-seek.pdf": "Ch 4 Analyse Data using Scenarios and Goal Seek",
+    "05-using-macros-in-spreadsheet.pdf": "Ch 5 Using Macros in Spreadsheet",
+    "06-linking-spreadsheet-data.pdf": "Ch 6 Linking Spreadsheet Data",
+    "07-share-and-review-a-spreadsheet.pdf": "Ch 7 Share and Review a Spreadsheet",
+    "08-introduction-to-database-management-system.pdf": "Ch 8 Introduction to Database Management System",
+    "09-starting-with-libreoffice-base.pdf": "Ch 9 Starting with LibreOffice Base",
+    "10-working-with-multiple-tables.pdf": "Ch 10 Working with Multiple Tables",
+    "11-queries-in-base.pdf": "Ch 11 Queries in Base",
+    "12-forms-and-reports.pdf": "Ch 12 Forms and Reports",
+    "13-health-safety-and-security-at-workplace.pdf": "Ch 13 Health, Safety and Security at Workplace",
+    "14-workplace-quality-measures.pdf": "Ch 14 Workplace Quality Measures",
+    "15-prevent-accidents-and-emergencies.pdf": "Ch 15 Prevent Accidents and Emergencies"
+  }
+}

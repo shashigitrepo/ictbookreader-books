@@ -1,0 +1,23 @@
+{
+  "subject": "Chapter Worksheets",
+  "title": "Class 10 Mathematics – Worksheets",
+  "medium": "en",
+  "bookOrder": 13,
+  "order": 3,
+  "chapters": {
+    "01-real-numbers.pdf": "Ch 1 Real Numbers",
+    "02-polynomials.pdf": "Ch 2 Polynomials",
+    "03-pair-of-linear-equations-in-two-variables.pdf": "Ch 3 Pair of Linear Equations in Two Variables",
+    "04-quadratic-equations.pdf": "Ch 4 Quadratic Equations",
+    "05-arithmetic-progressions.pdf": "Ch 5 Arithmetic Progressions",
+    "06-triangles.pdf": "Ch 6 Triangles",
+    "07-coordinate-geometry.pdf": "Ch 7 Coordinate Geometry",
+    "08-introduction-to-trigonometry.pdf": "Ch 8 Introduction to Trigonometry",
+    "09-some-applications-of-trigonometry.pdf": "Ch 9 Some Applications of Trigonometry",
+    "10-circles.pdf": "Ch 10 Circles",
+    "11-areas-related-to-circles.pdf": "Ch 11 Areas Related to Circles",
+    "12-surface-areas-and-volumes.pdf": "Ch 12 Surface Areas and Volumes",
+    "13-statistics.pdf": "Ch 13 Statistics",
+    "14-probability.pdf": "Ch 14 Probability"
+  }
+}

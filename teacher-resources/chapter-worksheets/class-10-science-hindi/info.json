@@ -5,6 +5,18 @@
   "bookOrder": 8,
   "order": 3,
   "chapters": {
-    "01-chemical-reactions-and-equations.pdf": "अध्याय 1 रासायनिक अभिक्रियाएँ एवं समीकरण"
+    "01-chemical-reactions-and-equations.pdf": "अध्याय 1 रासायनिक अभिक्रियाएँ एवं समीकरण",
+    "02-acids-bases-and-salts.pdf": "अध्याय 2 अम्ल, क्षारक एवं लवण",
+    "03-metals-and-non-metals.pdf": "अध्याय 3 धातु एवं अधातु",
+    "04-carbon-and-its-compounds.pdf": "अध्याय 4 कार्बन एवं उसके यौगिक",
+    "05-life-processes.pdf": "अध्याय 5 जैव प्रक्रम",
+    "06-control-and-coordination.pdf": "अध्याय 6 नियंत्रण एवं समन्वय",
+    "07-how-do-organisms-reproduce.pdf": "अध्याय 7 जीव जनन कैसे करते हैं",
+    "08-heredity.pdf": "अध्याय 8 आनुवंशिकता",
+    "09-light-reflection-and-refraction.pdf": "अध्याय 9 प्रकाश – परावर्तन तथा अपवर्तन",
+    "10-the-human-eye-and-the-colourful-world.pdf": "अध्याय 10 मानव नेत्र तथा रंग-बिरंगा संसार",
+    "11-electricity.pdf": "अध्याय 11 विद्युत",
+    "12-magnetic-effects-of-electric-current.pdf": "अध्याय 12 विद्युत धारा के चुंबकीय प्रभाव",
+    "13-our-environment.pdf": "अध्याय 13 हमारा पर्यावरण"
   }
 }

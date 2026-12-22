@@ -5,6 +5,18 @@
   "bookOrder": 7,
   "order": 3,
   "chapters": {
-    "01-chemical-reactions-and-equations.pdf": "Ch 1 Chemical Reactions and Equations"
+    "01-chemical-reactions-and-equations.pdf": "Ch 1 Chemical Reactions and Equations",
+    "02-acids-bases-and-salts.pdf": "Ch 2 Acids, Bases and Salts",
+    "03-metals-and-non-metals.pdf": "Ch 3 Metals and Non-metals",
+    "04-carbon-and-its-compounds.pdf": "Ch 4 Carbon and its Compounds",
+    "05-life-processes.pdf": "Ch 5 Life Processes",
+    "06-control-and-coordination.pdf": "Ch 6 Control and Coordination",
+    "07-how-do-organisms-reproduce.pdf": "Ch 7 How do Organisms Reproduce?",
+    "08-heredity.pdf": "Ch 8 Heredity",
+    "09-light-reflection-and-refraction.pdf": "Ch 9 Light – Reflection and Refraction",
+    "10-the-human-eye-and-the-colourful-world.pdf": "Ch 10 The Human Eye and the Colourful World",
+    "11-electricity.pdf": "Ch 11 Electricity",
+    "12-magnetic-effects-of-electric-current.pdf": "Ch 12 Magnetic Effects of Electric Current",
+    "13-our-environment.pdf": "Ch 13 Our Environment"
   }
 }

@@ -1,0 +1,24 @@
+{
+  "subject": "Chapter Worksheets",
+  "title": "कक्षा 10 सूचना प्रौद्योगिकी (402) – कार्यपत्रक",
+  "medium": "hi",
+  "bookOrder": 18,
+  "order": 3,
+  "chapters": {
+    "01-introduction-to-styles.pdf": "अध्याय 1 स्टाइल्स का परिचय",
+    "02-working-with-images.pdf": "अध्याय 2 चित्रों (इमेज) के साथ कार्य",
+    "03-advanced-features-of-writer.pdf": "अध्याय 3 Writer की उन्नत विशेषताएँ",
+    "04-analyse-data-using-scenarios-and-goal-seek.pdf": "अध्याय 4 सिनेरियो और गोल सीक से डेटा विश्लेषण",
+    "05-using-macros-in-spreadsheet.pdf": "अध्याय 5 स्प्रेडशीट में मैक्रो का उपयोग",
+    "06-linking-spreadsheet-data.pdf": "अध्याय 6 स्प्रेडशीट डेटा लिंक करना",
+    "07-share-and-review-a-spreadsheet.pdf": "अध्याय 7 स्प्रेडशीट साझा करना और समीक्षा करना",
+    "08-introduction-to-database-management-system.pdf": "अध्याय 8 डेटाबेस प्रबंधन प्रणाली का परिचय",
+    "09-starting-with-libreoffice-base.pdf": "अध्याय 9 LibreOffice Base की शुरुआत",
+    "10-working-with-multiple-tables.pdf": "अध्याय 10 कई तालिकाओं के साथ कार्य",
+    "11-queries-in-base.pdf": "अध्याय 11 Base में क्वेरी",
+    "12-forms-and-reports.pdf": "अध्याय 12 फ़ॉर्म और रिपोर्ट",
+    "13-health-safety-and-security-at-workplace.pdf": "अध्याय 13 कार्यस्थल पर स्वास्थ्य, सुरक्षा और संरक्षा",
+    "14-workplace-quality-measures.pdf": "अध्याय 14 कार्यस्थल गुणवत्ता उपाय",
+    "15-prevent-accidents-and-emergencies.pdf": "अध्याय 15 दुर्घटनाओं और आपात स्थितियों की रोकथाम"
+  }
+}

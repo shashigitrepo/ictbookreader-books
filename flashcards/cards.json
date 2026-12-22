@@ -1,5 +1,5 @@
 {
- "version": 11,
+ "version": 12,
  "decks": [
   {
    "id": "g9-science-ch1",
@@ -852,6 +852,1628 @@
      "back_hi": "शब्द का मूल्य देता है: TF × log10(N ÷ DF); हर दस्तावेज़ में आने वाले शब्द का मूल्य 0।",
      "example": "log(3 ÷ 2) = 0.176 and log 3 = 0.477.",
      "example_hi": "log(3 ÷ 2) = 0.176 और log 3 = 0.477।"
+    }
+   ]
+  },
+  {
+   "id": "g10-information-technology-ch1",
+   "class": 10,
+   "subject": "g10-information-technology",
+   "chapter": 1,
+   "title": "IT (402) · Ch 1 Introduction to Styles",
+   "title_hi": "IT (402) · अध्याय 1 Styles का परिचय",
+   "cards": [
+    {
+     "front": "Style",
+     "front_hi": "Style",
+     "back": "A collection of formatting information that is saved once and applied again and again.",
+     "back_hi": "फ़ॉर्मेटिंग जानकारी का संग्रह जिसे एक बार सहेजकर बार-बार लागू किया जाता है।",
+     "example": "A Title style: size 12, Bookman Old Style, bold, left aligned.",
+     "example_hi": "Title style: आकार 12, Bookman Old Style, बोल्ड, बाएँ संरेखित।"
+    },
+    {
+     "front": "Manual formatting",
+     "front_hi": "मैन्युअल फ़ॉर्मेटिंग",
+     "back": "Formatting each part by hand from the Formatting toolbar; the steps must be repeated for every similar part.",
+     "back_hi": "Formatting toolbar से हर भाग को अलग-अलग फ़ॉर्मेट करना; हर समान भाग के लिए चरण दोहराने पड़ते हैं।",
+     "example": "Making every heading bold and size 14 one by one.",
+     "example_hi": "हर शीर्षक को एक-एक करके बोल्ड और आकार 14 करना।"
+    },
+    {
+     "front": "Six style categories",
+     "front_hi": "छह style श्रेणियाँ",
+     "back": "Writer has six style categories: Page, Paragraph, Character, Frame, List and Table.",
+     "back_hi": "Writer में छह style श्रेणियाँ हैं: Page, Paragraph, Character, Frame, List और Table।",
+     "example": "Bullets and numbering use a List style.",
+     "example_hi": "बुलेट और क्रमांकन List style से होते हैं।"
+    },
+    {
+     "front": "Page style",
+     "front_hi": "Page style",
+     "back": "Formats the page layout: page size, margins, header and footer, footnote, borders and background.",
+     "back_hi": "पृष्ठ का लेआउट फ़ॉर्मेट करती है: पृष्ठ आकार, मार्जिन, हेडर-फ़ुटर, फ़ुटनोट, बॉर्डर और पृष्ठभूमि।",
+     "example": "If none is chosen, Writer uses the Default page style.",
+     "example_hi": "कोई न चुनने पर Writer, Default page style लगाता है।"
+    },
+    {
+     "front": "Paragraph style",
+     "front_hi": "Paragraph style",
+     "back": "Formats whole paragraphs: tab stops, alignment, line spacing and borders.",
+     "back_hi": "पूरे अनुच्छेद फ़ॉर्मेट करती है: टैब स्टॉप, संरेखण, पंक्ति अंतराल और बॉर्डर।",
+     "example": "A paragraph begins and ends when you press Enter.",
+     "example_hi": "Enter दबाने से अनुच्छेद शुरू और समाप्त होता है।"
+    },
+    {
+     "front": "Character style",
+     "front_hi": "Character style",
+     "back": "Formats a block of letters or words inside a paragraph without changing the rest.",
+     "back_hi": "अनुच्छेद के भीतर अक्षरों या शब्दों के खंड को फ़ॉर्मेट करती है, बाकी भाग नहीं बदलता।",
+     "example": "Making one word red and highlighted.",
+     "example_hi": "एक शब्द को लाल और हाइलाइट करना।"
+    },
+    {
+     "front": "Frame style",
+     "front_hi": "Frame style",
+     "back": "Formats frames, containers for text, graphics and lists: size, position, border and text wrap.",
+     "back_hi": "फ़्रेम (पाठ, चित्र और सूचियों के पात्र) फ़ॉर्मेट करती है: आकार, स्थिति, बॉर्डर और text wrap।",
+     "example": "Placing a picture with text flowing around it.",
+     "example_hi": "चित्र रखना जिसके चारों ओर पाठ बहे।"
+    },
+    {
+     "front": "F11",
+     "front_hi": "F11",
+     "back": "The keyboard shortcut that opens the Styles deck; styles can also be opened from the menu bar, the drop-down list and the Sidebar.",
+     "back_hi": "Styles खोलने का शॉर्टकट; styles मेनू बार, ड्रॉप-डाउन सूची और Sidebar से भी खुलती हैं।",
+     "example": "Press F11, choose a category icon, double-click a style.",
+     "example_hi": "F11 दबाएँ, श्रेणी आइकन चुनें, style पर डबल-क्लिक करें।"
+    },
+    {
+     "front": "Fill Format",
+     "front_hi": "Fill Format",
+     "back": "Applies one style to many scattered places one after another; press Esc to stop.",
+     "back_hi": "एक ही style को बिखरी हुई कई जगहों पर एक के बाद एक लगाता है; रोकने के लिए Esc दबाएँ।",
+     "example": "Making the key words on five pages one style.",
+     "example_hi": "पाँच पृष्ठों के मुख्य शब्दों पर एक ही style लगाना।"
+    },
+    {
+     "front": "New Style from Selection",
+     "front_hi": "New Style from Selection",
+     "back": "Creates a new style from the formatting of selected text.",
+     "back_hi": "चुने हुए पाठ के फ़ॉर्मेट से नई style बनाता है।",
+     "example": "Format a line, select it, Styles Action → New Style from Selection.",
+     "example_hi": "पंक्ति फ़ॉर्मेट करें, चुनें, Styles Action → New Style from Selection।"
+    },
+    {
+     "front": "Drag and Drop style",
+     "front_hi": "Drag and Drop style",
+     "back": "Creates a style by dragging formatted text into the Styles window; it cannot make a Page style.",
+     "back_hi": "फ़ॉर्मेट किया पाठ Styles विंडो में खींचकर style बनाना; इससे Page style नहीं बनती।",
+     "example": "Drag a formatted heading into the Paragraph styles list.",
+     "example_hi": "फ़ॉर्मेट किया शीर्षक Paragraph styles सूची में खींचें।"
+    },
+    {
+     "front": "Update Selected Style",
+     "front_hi": "Update Selected Style",
+     "back": "Changes a saved style to match the selected text, so every place using it changes.",
+     "back_hi": "सहेजी हुई style को चुने पाठ जैसा बदल देता है, जिससे उस style वाली हर जगह बदल जाती है।",
+     "example": "Change one heading to blue, then update the style: all headings turn blue.",
+     "example_hi": "एक शीर्षक नीला करें, style अपडेट करें: सभी शीर्षक नीले।"
+    },
+    {
+     "front": "Load Styles",
+     "front_hi": "Load Styles",
+     "back": "Copies styles from a template or another document; Overwrite replaces styles with the same name.",
+     "back_hi": "किसी template या दूसरे दस्तावेज़ से styles कॉपी करता है; Overwrite समान नाम वाली styles बदल देता है।",
+     "example": "Using the school report styles in a new file.",
+     "example_hi": "नई फ़ाइल में स्कूल रिपोर्ट की styles लेना।"
+    }
+   ]
+  },
+  {
+   "id": "g10-information-technology-ch2",
+   "class": 10,
+   "subject": "g10-information-technology",
+   "chapter": 2,
+   "title": "IT (402) · Ch 2 Working with Images",
+   "title_hi": "IT (402) · अध्याय 2 चित्रों के साथ काम",
+   "cards": [
+    {
+     "front": "Digital image",
+     "front_hi": "डिजिटल चित्र",
+     "back": "An image made of tiny dots called pixels.",
+     "back_hi": "पिक्सेल नाम के छोटे-छोटे बिंदुओं से बना चित्र।",
+     "example": "A phone photo is a grid of millions of pixels.",
+     "example_hi": "फ़ोन की फ़ोटो लाखों पिक्सेलों का ग्रिड है।"
+    },
+    {
+     "front": "Image formats",
+     "front_hi": "चित्र के फ़ॉर्मेट",
+     "back": "Common formats are GIF, JPG/JPEG, PNG and BMP.",
+     "back_hi": "सामान्य फ़ॉर्मेट GIF, JPG/JPEG, PNG और BMP हैं।",
+     "example": "photo.jpg, logo.png",
+     "example_hi": "photo.jpg, logo.png"
+    },
+    {
+     "front": "Ways to insert an image",
+     "front_hi": "चित्र डालने के तरीके",
+     "back": "Insert Image dialog, drag and drop, copy and paste, or as a link.",
+     "back_hi": "Insert Image डायलॉग, drag and drop, copy-paste, या link के रूप में।",
+     "example": "Insert > Image > choose the file > Open.",
+     "example_hi": "Insert > Image > फ़ाइल चुनें > Open।"
+    },
+    {
+     "front": "Embedding vs linking",
+     "front_hi": "Embed बनाम link",
+     "back": "Embedding stores a copy of the image inside the file; linking only stores its address, so the file stays small but the image must stay in place.",
+     "back_hi": "Embed करने पर चित्र की प्रति फ़ाइल के अंदर रहती है; link में केवल पता रहता है, फ़ाइल छोटी रहती है पर चित्र अपनी जगह रहना चाहिए।",
+     "example": "A linked photo disappears if it is moved or deleted.",
+     "example_hi": "link वाली फ़ोटो हटाने या खिसकाने पर दिखनी बंद हो जाती है।"
+    },
+    {
+     "front": "Image toolbar",
+     "front_hi": "Image toolbar",
+     "back": "Appears when an image is selected: Filter, Mode, Crop, Flip, Rotate, Transparency and Colour.",
+     "back_hi": "चित्र चुनने पर दिखता है: Filter, Mode, Crop, Flip, Rotate, Transparency और Colour।",
+     "example": "Mode → Grayscale turns a photo black and white.",
+     "example_hi": "Mode → Grayscale से फ़ोटो श्वेत-श्याम।"
+    },
+    {
+     "front": "Image filters",
+     "front_hi": "Image filters",
+     "back": "The Filter tool offers 11 effects to change the look of a picture.",
+     "back_hi": "Filter टूल चित्र का रूप बदलने के 11 प्रभाव देता है।",
+     "example": "Aging makes a photo look old.",
+     "example_hi": "Aging से फ़ोटो पुरानी दिखती है।"
+    },
+    {
+     "front": "Colour tool",
+     "front_hi": "Colour tool",
+     "back": "Adjusts Red, Green, Blue, Brightness, Contrast and Gamma of an image.",
+     "back_hi": "चित्र के Red, Green, Blue, Brightness, Contrast और Gamma बदलता है।",
+     "example": "Raise contrast for a dull photo.",
+     "example_hi": "धुँधली फ़ोटो का contrast बढ़ाएँ।"
+    },
+    {
+     "front": "Crop vs resize",
+     "front_hi": "Crop बनाम resize",
+     "back": "Cropping cuts away part of the picture; resizing changes its size while keeping the whole picture.",
+     "back_hi": "Crop चित्र का कुछ भाग काट देता है; resize पूरा चित्र रखते हुए उसका आकार बदलता है।",
+     "example": "Crop to remove an empty border; resize to fit a column.",
+     "example_hi": "खाली किनारा हटाने को crop; कॉलम में फ़िट करने को resize।"
+    },
+    {
+     "front": "Drawing toolbar",
+     "front_hi": "Drawing toolbar",
+     "back": "Opened by View > Toolbars > Drawing; used to draw shapes. Esc cancels the tool.",
+     "back_hi": "View > Toolbars > Drawing से खुलता है; आकृतियाँ बनाने के लिए। Esc से टूल रद्द।",
+     "example": "Drawing an arrow on a diagram.",
+     "example_hi": "चित्र पर तीर बनाना।"
+    },
+    {
+     "front": "Grouping objects",
+     "front_hi": "वस्तुओं को समूह बनाना",
+     "back": "Select several drawing objects (Shift + click) and Group them so they move together; Ungroup separates them.",
+     "back_hi": "कई ड्रॉइंग वस्तुएँ (Shift + click) चुनकर Group करें ताकि साथ खिसकें; Ungroup से अलग।",
+     "example": "A box and its label moved as one unit.",
+     "example_hi": "बॉक्स और उसका लेबल एक साथ खिसकाना।"
+    },
+    {
+     "front": "Anchor",
+     "front_hi": "Anchor",
+     "back": "Fixes an image to the Page, Paragraph, Character or Frame so it moves with that reference.",
+     "back_hi": "चित्र को Page, Paragraph, Character या Frame से जोड़ता है ताकि वह उसी के साथ खिसके।",
+     "example": "Anchored to a paragraph, the picture moves with that paragraph.",
+     "example_hi": "Paragraph से anchor किया चित्र उसी अनुच्छेद के साथ खिसकता है।"
+    },
+    {
+     "front": "Text wrapping",
+     "front_hi": "Text wrapping",
+     "back": "Decides how text flows around an image; Writer gives six wrapping options.",
+     "back_hi": "तय करता है कि पाठ चित्र के चारों ओर कैसे बहे; Writer में छह विकल्प हैं।",
+     "example": "Wrap off, Page Wrap, Optimal Page Wrap, Wrap left, Wrap right, Wrap through.",
+     "example_hi": "Wrap off, Page Wrap, Optimal Page Wrap, Wrap left, Wrap right, Wrap through।"
+    },
+    {
+     "front": "Arrangement",
+     "front_hi": "Arrangement",
+     "back": "Sets which object is in front when objects overlap, e.g. Bring to Front, Send to Back.",
+     "back_hi": "वस्तुएँ एक-दूसरे पर हों तो कौन आगे रहे, यह तय करता है, जैसे Bring to Front, Send to Back।",
+     "example": "Send a shape behind the text.",
+     "example_hi": "आकृति को पाठ के पीछे भेजना।"
+    }
+   ]
+  },
+  {
+   "id": "g10-information-technology-ch3",
+   "class": 10,
+   "subject": "g10-information-technology",
+   "chapter": 3,
+   "title": "IT (402) · Ch 3 Advanced Features of Writer",
+   "title_hi": "IT (402) · अध्याय 3 Writer की उन्नत विशेषताएँ",
+   "cards": [
+    {
+     "front": "Heading levels",
+     "front_hi": "Heading levels",
+     "back": "Writer offers 10 heading levels; they show the hierarchy of topics and subtopics.",
+     "back_hi": "Writer में 10 heading levels हैं; ये विषयों और उप-विषयों का क्रम दिखाते हैं।",
+     "example": "Heading 1 for chapters, Heading 2 for sections.",
+     "example_hi": "अध्याय के लिए Heading 1, खंड के लिए Heading 2।"
+    },
+    {
+     "front": "Table of Contents (ToC)",
+     "front_hi": "Table of Contents (ToC)",
+     "back": "An automatic list of topics and subtopics with page numbers, made from the headings; entries are hyperlinks.",
+     "back_hi": "शीर्षकों से बनी विषयों और उप-विषयों की पृष्ठ संख्या सहित स्वचालित सूची; प्रविष्टियाँ hyperlink होती हैं।",
+     "example": "Insert > Table of Contents and Index > Table of Contents, Index or Bibliography.",
+     "example_hi": "Insert > Table of Contents and Index से डालें।"
+    },
+    {
+     "front": "ToC dialog tabs",
+     "front_hi": "ToC डायलॉग के टैब",
+     "back": "The ToC dialog has five tabs: Type, Entries, Styles, Columns and Background.",
+     "back_hi": "ToC डायलॉग में पाँच टैब हैं: Type, Entries, Styles, Columns और Background।",
+     "example": "Background tab gives the ToC a colour.",
+     "example_hi": "Background टैब से ToC को रंग दें।"
+    },
+    {
+     "front": "Update Index",
+     "front_hi": "Update Index",
+     "back": "A ToC is not updated automatically; right-click it and choose Update Index after changes.",
+     "back_hi": "ToC अपने-आप अपडेट नहीं होती; बदलाव के बाद उस पर राइट-क्लिक करके Update Index चुनें।",
+     "example": "After adding a new chapter, update the ToC.",
+     "example_hi": "नया अध्याय जोड़ने के बाद ToC अपडेट करें।"
+    },
+    {
+     "front": "Delete Index",
+     "front_hi": "Delete Index",
+     "back": "Removes the Table of Contents from the document (right-click the ToC).",
+     "back_hi": "दस्तावेज़ से Table of Contents हटाता है (ToC पर राइट-क्लिक)।",
+     "example": "Removing a draft ToC.",
+     "example_hi": "मसौदे की ToC हटाना।"
+    },
+    {
+     "front": "Template",
+     "front_hi": "Template",
+     "back": "A preset layout for making professional documents easily; can hold text, logo, styles, headers and footers.",
+     "back_hi": "पेशेवर दस्तावेज़ आसानी से बनाने का पहले से बना लेआउट; इसमें पाठ, लोगो, styles, हेडर-फ़ुटर हो सकते हैं।",
+     "example": "A school letterhead template.",
+     "example_hi": "स्कूल का लेटरहेड template।"
+    },
+    {
+     "front": ".ott",
+     "front_hi": ".ott",
+     "back": "The file extension of a Writer template.",
+     "back_hi": "Writer template की फ़ाइल एक्सटेंशन।",
+     "example": "letterhead.ott",
+     "example_hi": "letterhead.ott"
+    },
+    {
+     "front": "Templates dialog",
+     "front_hi": "Templates dialog",
+     "back": "Opened with Ctrl+Shift+N; the default template is Blank Document.",
+     "back_hi": "Ctrl+Shift+N से खुलता है; डिफ़ॉल्ट template Blank Document है।",
+     "example": "Choose a template and click Open.",
+     "example_hi": "template चुनें और Open क्लिक करें।"
+    },
+    {
+     "front": "Import vs Export (templates)",
+     "front_hi": "Import बनाम Export (templates)",
+     "back": "Import brings a template file into the Templates dialog; Export saves a template out to a folder to share it.",
+     "back_hi": "Import, template फ़ाइल को Templates डायलॉग में लाता है; Export उसे फ़ोल्डर में बाहर सहेजता है ताकि साझा हो सके।",
+     "example": "Export the letterhead to give it to a colleague.",
+     "example_hi": "सहकर्मी को देने के लिए लेटरहेड Export करें।"
+    },
+    {
+     "front": "Set as Default",
+     "front_hi": "Set as Default",
+     "back": "Makes a template the one used for every new document.",
+     "back_hi": "किसी template को हर नए दस्तावेज़ के लिए उपयोग होने वाला बनाता है।",
+     "example": "Every new file opens with the school logo.",
+     "example_hi": "हर नई फ़ाइल स्कूल लोगो के साथ खुलती है।"
+    },
+    {
+     "front": "Track Changes",
+     "front_hi": "Track Changes",
+     "back": "Records every change made by different users so the author can accept or reject each one; shortcut Ctrl+Shift+C.",
+     "back_hi": "अलग-अलग उपयोगकर्ताओं के हर बदलाव को रिकॉर्ड करता है ताकि लेखक हर बदलाव स्वीकार या अस्वीकार कर सके; शॉर्टकट Ctrl+Shift+C।",
+     "example": "A teacher reviews changes made by two students.",
+     "example_hi": "शिक्षक दो विद्यार्थियों के बदलाव जाँचते हैं।"
+    },
+    {
+     "front": "Accept / Reject",
+     "front_hi": "Accept / Reject",
+     "back": "Edit > Track Changes > Manage lets you accept or reject one change or all changes.",
+     "back_hi": "Edit > Track Changes > Manage से एक या सभी बदलाव स्वीकार या अस्वीकार करें।",
+     "example": "Accept All after the review is over.",
+     "example_hi": "समीक्षा पूरी होने पर Accept All।"
+    },
+    {
+     "front": "Compare Documents",
+     "front_hi": "Compare Documents",
+     "back": "Compares an edited copy with the original and shows the differences as tracked changes.",
+     "back_hi": "संपादित प्रति को मूल से मिलाकर अंतर tracked changes के रूप में दिखाता है।",
+     "example": "Comparing a returned file without tracking switched on.",
+     "example_hi": "बिना tracking वाली लौटाई फ़ाइल की तुलना।"
+    }
+   ]
+  },
+  {
+   "id": "g10-information-technology-ch4",
+   "class": 10,
+   "subject": "g10-information-technology",
+   "chapter": 4,
+   "title": "IT (402) · Ch 4 Analyse Data using Scenarios and Goal Seek",
+   "title_hi": "IT (402) · अध्याय 4 Scenarios और Goal Seek से डेटा विश्लेषण",
+   "cards": [
+    {
+     "front": "Consolidate",
+     "front_hi": "Consolidate",
+     "back": "Combines data from several sheets into one place to summarise and compare it (Data > Consolidate).",
+     "back_hi": "कई शीटों का डेटा एक जगह मिलाकर सारांश और तुलना करता है (Data > Consolidate)।",
+     "example": "Totals of four branch sheets in one sheet.",
+     "example_hi": "चार शाखाओं की शीटों का योग एक शीट में।"
+    },
+    {
+     "front": "Default consolidate function",
+     "front_hi": "Consolidate का डिफ़ॉल्ट फ़ंक्शन",
+     "back": "Sum is the default function in the Consolidate dialog.",
+     "back_hi": "Consolidate डायलॉग में डिफ़ॉल्ट फ़ंक्शन Sum है।",
+     "example": "Change it to Average if needed.",
+     "example_hi": "ज़रूरत हो तो Average चुनें।"
+    },
+    {
+     "front": "Link to source data",
+     "front_hi": "Link to source data",
+     "back": "An option in Consolidate: the result updates when the source sheets change.",
+     "back_hi": "Consolidate का विकल्प: स्रोत शीट बदलने पर परिणाम भी बदलता है।",
+     "example": "January sheet edited → total changes.",
+     "example_hi": "जनवरी शीट बदली → योग बदला।"
+    },
+    {
+     "front": "Subtotals",
+     "front_hi": "Subtotals",
+     "back": "Data > Subtotals groups rows and calculates a total for each group (Group by, Calculate subtotals for, Use function).",
+     "back_hi": "Data > Subtotals पंक्तियों का समूह बनाकर हर समूह का योग निकालता है (Group by, Calculate subtotals for, Use function)।",
+     "example": "Total marks of each section of a class.",
+     "example_hi": "कक्षा के हर सेक्शन के कुल अंक।"
+    },
+    {
+     "front": "Outline + / –",
+     "front_hi": "Outline + / –",
+     "back": "After subtotals, the + and – buttons show or hide the detail rows of each group.",
+     "back_hi": "Subtotals के बाद + और – बटन हर समूह की विस्तृत पंक्तियाँ दिखाते या छिपाते हैं।",
+     "example": "Click – to see only group totals.",
+     "example_hi": "केवल समूह योग देखने को – दबाएँ।"
+    },
+    {
+     "front": "What-if scenario",
+     "front_hi": "What-if scenario",
+     "back": "A named set of input values on the same sheet used to compare alternatives (Tools > Scenarios).",
+     "back_hi": "एक ही शीट पर नामित इनपुट मानों का समूह, विकल्पों की तुलना के लिए (Tools > Scenarios)।",
+     "example": "Profit at 5 %, 10 % and 15 % discount.",
+     "example_hi": "5 %, 10 % और 15 % छूट पर लाभ।"
+    },
+    {
+     "front": "Multiple Operations",
+     "front_hi": "Multiple Operations",
+     "back": "The What-if analysis tool (Data > Multiple Operations) shows results for many values in a table using two arrays.",
+     "back_hi": "What-if analysis टूल (Data > Multiple Operations) दो arrays से कई मानों के परिणाम तालिका में दिखाता है।",
+     "example": "Total cost for quantities 10, 20, 30.",
+     "example_hi": "मात्रा 10, 20, 30 के लिए कुल लागत।"
+    },
+    {
+     "front": "Goal Seek",
+     "front_hi": "Goal Seek",
+     "back": "Works backwards: finds the input needed to reach a wanted result (Tools > Goal Seek).",
+     "back_hi": "उल्टा काम करता है: चाहा परिणाम पाने के लिए आवश्यक इनपुट खोजता है (Tools > Goal Seek)।",
+     "example": "Marks needed in the last test to get a 90 average.",
+     "example_hi": "90 औसत के लिए अंतिम परीक्षा में आवश्यक अंक।"
+    },
+    {
+     "front": "Formula cell",
+     "front_hi": "Formula cell",
+     "back": "In Goal Seek, the cell that contains the formula whose result you want to fix.",
+     "back_hi": "Goal Seek में वह सेल जिसमें सूत्र है और जिसका परिणाम तय करना है।",
+     "example": "Cell with =AVERAGE(B2:B5).",
+     "example_hi": "=AVERAGE(B2:B5) वाला सेल।"
+    },
+    {
+     "front": "Variable cell",
+     "front_hi": "Variable cell",
+     "back": "In Goal Seek, the input cell whose value Calc changes to reach the target.",
+     "back_hi": "Goal Seek में वह इनपुट सेल जिसका मान Calc लक्ष्य पाने के लिए बदलता है।",
+     "example": "The empty last-test cell.",
+     "example_hi": "अंतिम परीक्षा का खाली सेल।"
+    },
+    {
+     "front": "Target value",
+     "front_hi": "Target value",
+     "back": "In Goal Seek, the result you want the formula cell to show.",
+     "back_hi": "Goal Seek में वह परिणाम जो formula cell में चाहिए।",
+     "example": "90",
+     "example_hi": "90"
+    },
+    {
+     "front": "Scenario vs Goal Seek",
+     "front_hi": "Scenario बनाम Goal Seek",
+     "back": "Scenarios compare given inputs to see results; Goal Seek starts from the result and finds one input.",
+     "back_hi": "Scenario दिए इनपुट से परिणाम की तुलना करता है; Goal Seek परिणाम से शुरू करके एक इनपुट खोजता है।",
+     "example": "Compare three plans vs find the price for a target profit.",
+     "example_hi": "तीन योजनाओं की तुलना बनाम लक्ष्य लाभ के लिए मूल्य खोजना।"
+    }
+   ]
+  },
+  {
+   "id": "g10-information-technology-ch5",
+   "class": 10,
+   "subject": "g10-information-technology",
+   "chapter": 5,
+   "title": "IT (402) · Ch 5 Using Macros in Spreadsheet",
+   "title_hi": "IT (402) · अध्याय 5 Spreadsheet में Macros",
+   "cards": [
+    {
+     "front": "Macro",
+     "front_hi": "Macro",
+     "back": "A recorded set of commands or keystrokes that can be run again any number of times with one instruction.",
+     "back_hi": "रिकॉर्ड किए गए कमांड या कीस्ट्रोक का समूह, जिसे एक निर्देश से कितनी भी बार चलाया जा सकता है।",
+     "example": "Formatting a weekly report in one click.",
+     "example_hi": "साप्ताहिक रिपोर्ट को एक क्लिक में फ़ॉर्मेट करना।"
+    },
+    {
+     "front": "Enabling macro recording",
+     "front_hi": "Macro recording चालू करना",
+     "back": "Recording is off by default; turn it on in Tools > Options > LibreOffice > Advanced.",
+     "back_hi": "Recording डिफ़ॉल्ट रूप से बंद होती है; Tools > Options > LibreOffice > Advanced में चालू करें।",
+     "example": "Tick \"Enable macro recording\".",
+     "example_hi": "\"Enable macro recording\" पर टिक करें।"
+    },
+    {
+     "front": "Record Macro",
+     "front_hi": "Record Macro",
+     "back": "Tools > Macros > Record Macro starts recording; Stop Recording ends it and asks where to save.",
+     "back_hi": "Tools > Macros > Record Macro से रिकॉर्डिंग शुरू; Stop Recording से समाप्त और सहेजने की जगह पूछता है।",
+     "example": "Record making a header row bold and coloured.",
+     "example_hi": "हेडर पंक्ति को बोल्ड और रंगीन करने को रिकॉर्ड करना।"
+    },
+    {
+     "front": "Run Macro",
+     "front_hi": "Run Macro",
+     "back": "Tools > Macros > Run Macro runs a saved macro.",
+     "back_hi": "Tools > Macros > Run Macro सहेजा हुआ macro चलाता है।",
+     "example": "Run the header macro on a new sheet.",
+     "example_hi": "नई शीट पर हेडर macro चलाना।"
+    },
+    {
+     "front": "Library",
+     "front_hi": "Library",
+     "back": "A collection of modules; a module is a collection of macros.",
+     "back_hi": "modules का संग्रह; module, macros का संग्रह होता है।",
+     "example": "Standard library → Module1 → Main.",
+     "example_hi": "Standard library → Module1 → Main।"
+    },
+    {
+     "front": "Default macro names",
+     "front_hi": "डिफ़ॉल्ट नाम",
+     "back": "A new macro is named Main, saved in Module1 of the Standard library by default.",
+     "back_hi": "नया macro डिफ़ॉल्ट रूप से Main नाम से Standard library के Module1 में सहेजा जाता है।",
+     "example": "Rename Main to FormatHeader.",
+     "example_hi": "Main का नाम FormatHeader रखें।"
+    },
+    {
+     "front": "LibreOffice Basic",
+     "front_hi": "LibreOffice Basic",
+     "back": "The language in which macros are stored; a macro starts with Sub and ends with End Sub.",
+     "back_hi": "वह भाषा जिसमें macros सहेजे जाते हैं; macro Sub से शुरू और End Sub पर समाप्त होता है।",
+     "example": "Sub Main … End Sub",
+     "example_hi": "Sub Main … End Sub"
+    },
+    {
+     "front": "Edit Macros",
+     "front_hi": "Edit Macros",
+     "back": "Opens the Basic IDE to see and change the code of a macro.",
+     "back_hi": "macro का कोड देखने और बदलने के लिए Basic IDE खोलता है।",
+     "example": "Change a colour value inside the code.",
+     "example_hi": "कोड के अंदर रंग का मान बदलना।"
+    },
+    {
+     "front": "Organize Macros",
+     "front_hi": "Organize Macros",
+     "back": "Tools > Macros > Organize Macros > LibreOffice Basic > Organizer lets you create, rename and delete modules and libraries.",
+     "back_hi": "Tools > Macros > Organize Macros > LibreOffice Basic > Organizer से modules और libraries बनाएँ, नाम बदलें, हटाएँ।",
+     "example": "Make a new module for exam macros.",
+     "example_hi": "परीक्षा macros के लिए नया module।"
+    },
+    {
+     "front": "Macro as a function",
+     "front_hi": "Function के रूप में macro",
+     "back": "A macro written as Function … End Function returns a value and can be used in a cell like a formula.",
+     "back_hi": "Function … End Function के रूप में लिखा macro मान लौटाता है और सेल में सूत्र की तरह उपयोग होता है।",
+     "example": "=NUMBERFIVE() shows 5 in the cell.",
+     "example_hi": "=NUMBERFIVE() सेल में 5 दिखाता है।"
+    },
+    {
+     "front": "F5 in the Basic IDE",
+     "front_hi": "Basic IDE में F5",
+     "back": "Runs the macro in which the cursor is placed.",
+     "back_hi": "जिस macro में कर्सर है उसे चलाता है।",
+     "example": "Test a macro straight from the editor.",
+     "example_hi": "संपादक से ही macro जाँचना।"
+    },
+    {
+     "front": "Advantage of macros",
+     "front_hi": "Macros का लाभ",
+     "back": "Save time and avoid mistakes in tasks that are repeated often.",
+     "back_hi": "बार-बार होने वाले कामों में समय बचाते हैं और गलतियाँ कम करते हैं।",
+     "example": "Same formatting on 12 monthly sheets.",
+     "example_hi": "12 मासिक शीटों पर एक-सा फ़ॉर्मेट।"
+    }
+   ]
+  },
+  {
+   "id": "g10-information-technology-ch6",
+   "class": 10,
+   "subject": "g10-information-technology",
+   "chapter": 6,
+   "title": "IT (402) · Ch 6 Linking Spreadsheet Data",
+   "title_hi": "IT (402) · अध्याय 6 Spreadsheet डेटा को लिंक करना",
+   "cards": [
+    {
+     "front": "Insert Sheet",
+     "front_hi": "Insert Sheet",
+     "back": "A new sheet is added by Sheet > Insert Sheet, the (+) button, or right-clicking a sheet tab.",
+     "back_hi": "नई शीट Sheet > Insert Sheet, (+) बटन या शीट टैब पर राइट-क्लिक से जोड़ी जाती है।",
+     "example": "One sheet for each month.",
+     "example_hi": "हर महीने के लिए एक शीट।"
+    },
+    {
+     "front": "Insert sheet From File",
+     "front_hi": "From File से शीट",
+     "back": "Inserts a sheet copied from another file; with Link it stays connected to that file.",
+     "back_hi": "दूसरी फ़ाइल से शीट डालता है; Link चुनने पर उस फ़ाइल से जुड़ी रहती है।",
+     "example": "Bring in last year's marks sheet.",
+     "example_hi": "पिछले वर्ष की अंक-शीट लाना।"
+    },
+    {
+     "front": "Linking",
+     "front_hi": "Linking",
+     "back": "Making a cell refer to cells in another sheet or file so results update automatically.",
+     "back_hi": "सेल को दूसरी शीट या फ़ाइल के सेलों से जोड़ना ताकि परिणाम अपने-आप अपडेट हों।",
+     "example": "Summary sheet shows each month's total.",
+     "example_hi": "सारांश शीट में हर महीने का योग।"
+    },
+    {
+     "front": "Reference to another sheet",
+     "front_hi": "दूसरी शीट का संदर्भ",
+     "back": "Written as $'SheetName'.Cell.",
+     "back_hi": "$'SheetName'.Cell के रूप में लिखा जाता है।",
+     "example": "=$'January'.C4",
+     "example_hi": "=$'January'.C4"
+    },
+    {
+     "front": "Reference to another file",
+     "front_hi": "दूसरी फ़ाइल का संदर्भ",
+     "back": "Written as 'file:///path/file.ods'#$Sheet.Cell (note the three slashes).",
+     "back_hi": "'file:///path/file.ods'#$Sheet.Cell के रूप में (तीन स्लैश पर ध्यान दें)।",
+     "example": "'file:///home/a/fees.ods'#$Sheet1.B2",
+     "example_hi": "'file:///home/a/fees.ods'#$Sheet1.B2"
+    },
+    {
+     "front": "Hyperlink",
+     "front_hi": "Hyperlink",
+     "back": "Clickable text or button that jumps to a cell, file or web page (Insert > Hyperlink).",
+     "back_hi": "क्लिक करने योग्य पाठ या बटन जो किसी सेल, फ़ाइल या वेब पेज पर ले जाता है (Insert > Hyperlink)।",
+     "example": "A link to the school website.",
+     "example_hi": "स्कूल वेबसाइट का लिंक।"
+    },
+    {
+     "front": "Absolute hyperlink",
+     "front_hi": "Absolute hyperlink",
+     "back": "Stores the full path, so it breaks if the target file is moved.",
+     "back_hi": "पूरा पथ सहेजता है, इसलिए लक्ष्य फ़ाइल खिसकाने पर टूट जाता है।",
+     "example": "C:/Users/Ravi/marks.ods",
+     "example_hi": "C:/Users/Ravi/marks.ods"
+    },
+    {
+     "front": "Relative hyperlink",
+     "front_hi": "Relative hyperlink",
+     "back": "Stores the path from the current file's location, so it works if the whole folder is moved together.",
+     "back_hi": "वर्तमान फ़ाइल की जगह से पथ सहेजता है, इसलिए पूरा फ़ोल्डर साथ खिसकाने पर भी काम करता है।",
+     "example": "../reports/marks.ods",
+     "example_hi": "../reports/marks.ods"
+    },
+    {
+     "front": "Link to External Data",
+     "front_hi": "Link to External Data",
+     "back": "Sheet > Link to External Data brings tables from a web page or file into Calc.",
+     "back_hi": "Sheet > Link to External Data वेब पेज या फ़ाइल की तालिकाएँ Calc में लाता है।",
+     "example": "Import a currency-rate table.",
+     "example_hi": "मुद्रा दर तालिका लाना।"
+    },
+    {
+     "front": "HTML_all",
+     "front_hi": "HTML_all",
+     "back": "In Link to External Data, the option that imports all tables and text of the web page.",
+     "back_hi": "Link to External Data में वह विकल्प जो वेब पेज की सभी तालिकाएँ और पाठ लाता है।",
+     "example": "Pick HTML_all from the list of tables and ranges.",
+     "example_hi": "तालिकाओं और रेंज की सूची से HTML_all चुनें।"
+    },
+    {
+     "front": "Registered data source",
+     "front_hi": "Registered data source",
+     "back": "A database (such as a Base .odb file) registered in LibreOffice so Calc can use its data.",
+     "back_hi": "LibreOffice में पंजीकृत डेटाबेस (जैसे Base की .odb फ़ाइल) जिसका डेटा Calc उपयोग कर सके।",
+     "example": "A Base file of student records used in a Calc sheet.",
+     "example_hi": "विद्यार्थी रिकॉर्ड वाली Base फ़ाइल का Calc शीट में उपयोग।"
+    },
+    {
+     "front": "Why link data",
+     "front_hi": "डेटा क्यों लिंक करें",
+     "back": "Data is typed only once; linked results stay correct when the source changes.",
+     "back_hi": "डेटा एक ही बार टाइप होता है; स्रोत बदलने पर लिंक किए परिणाम सही रहते हैं।",
+     "example": "Annual total always matches the monthly sheets.",
+     "example_hi": "वार्षिक योग हमेशा मासिक शीटों से मेल खाता है।"
+    }
+   ]
+  },
+  {
+   "id": "g10-information-technology-ch7",
+   "class": 10,
+   "subject": "g10-information-technology",
+   "chapter": 7,
+   "title": "IT (402) · Ch 7 Share and Review a Spreadsheet",
+   "title_hi": "IT (402) · अध्याय 7 Spreadsheet साझा करना और समीक्षा",
+   "cards": [
+    {
+     "front": "Shared spreadsheet",
+     "front_hi": "Shared spreadsheet",
+     "back": "One spreadsheet used by more than one user at the same time.",
+     "back_hi": "एक ही spreadsheet जिसे एक साथ कई उपयोगकर्ता उपयोग करें।",
+     "example": "Class teachers fill marks in one file.",
+     "example_hi": "कक्षा अध्यापक एक ही फ़ाइल में अंक भरते हैं।"
+    },
+    {
+     "front": "Share Spreadsheet",
+     "front_hi": "Share Spreadsheet",
+     "back": "Tools > Share Spreadsheet turns sharing on; the title bar then shows (shared).",
+     "back_hi": "Tools > Share Spreadsheet से साझा करना चालू; शीर्षक पट्टी पर (shared) दिखता है।",
+     "example": "results.ods (shared)",
+     "example_hi": "results.ods (shared)"
+    },
+    {
+     "front": "Limits in shared mode",
+     "front_hi": "Shared mode की सीमाएँ",
+     "back": "Some features (such as recording changes) are not available while a sheet is shared.",
+     "back_hi": "साझा होने पर कुछ सुविधाएँ (जैसे बदलाव रिकॉर्ड करना) उपलब्ध नहीं होतीं।",
+     "example": "Turn sharing off before recording.",
+     "example_hi": "रिकॉर्ड करने से पहले sharing बंद करें।"
+    },
+    {
+     "front": "Record changes",
+     "front_hi": "Record changes",
+     "back": "Edit > Track Changes > Record keeps a record of every change and who made it.",
+     "back_hi": "Edit > Track Changes > Record हर बदलाव और उसे करने वाले का रिकॉर्ड रखता है।",
+     "example": "A cell changed by Asha is marked.",
+     "example_hi": "आशा द्वारा बदला सेल चिह्नित।"
+    },
+    {
+     "front": "Changed cell mark",
+     "front_hi": "बदले सेल का निशान",
+     "back": "A recorded change shows a coloured (red) border around the cell; hover to see who changed it.",
+     "back_hi": "रिकॉर्ड किए बदलाव वाले सेल के चारों ओर रंगीन (लाल) बॉर्डर; माउस रखने पर बदलने वाले का नाम।",
+     "example": "Red box around C5.",
+     "example_hi": "C5 के चारों ओर लाल बॉक्स।"
+    },
+    {
+     "front": "Comment",
+     "front_hi": "Comment",
+     "back": "A note attached to a cell (Insert > Comment) that can be edited, deleted, shown or hidden.",
+     "back_hi": "सेल से जुड़ी टिप्पणी (Insert > Comment) जिसे बदला, हटाया, दिखाया या छिपाया जा सकता है।",
+     "example": "\"Recheck this total.\"",
+     "example_hi": "\"यह योग फिर जाँचें।\""
+    },
+    {
+     "front": "Show changes",
+     "front_hi": "Show changes",
+     "back": "Edit > Track Changes > Show displays or hides the recorded changes.",
+     "back_hi": "Edit > Track Changes > Show रिकॉर्ड बदलाव दिखाता या छिपाता है।",
+     "example": "Hide changes to print a clean copy.",
+     "example_hi": "साफ़ प्रति छापने को बदलाव छिपाएँ।"
+    },
+    {
+     "front": "Manage changes",
+     "front_hi": "Manage changes",
+     "back": "Edit > Track Changes > Manage lists all changes to accept or reject one by one or all together.",
+     "back_hi": "Edit > Track Changes > Manage सभी बदलाव सूचीबद्ध करता है, एक-एक या सभी को स्वीकार/अस्वीकार करें।",
+     "example": "Reject a wrong entry.",
+     "example_hi": "गलत प्रविष्टि अस्वीकार करें।"
+    },
+    {
+     "front": "Merge documents",
+     "front_hi": "Merge documents",
+     "back": "Combines changes made in several copies of the same file into one file.",
+     "back_hi": "एक ही फ़ाइल की कई प्रतियों के बदलावों को एक फ़ाइल में मिलाता है।",
+     "example": "Three teachers' copies combined.",
+     "example_hi": "तीन शिक्षकों की प्रतियाँ मिलाना।"
+    },
+    {
+     "front": "Compare documents",
+     "front_hi": "Compare documents",
+     "back": "Compares an edited copy with the original when changes were not recorded.",
+     "back_hi": "बदलाव रिकॉर्ड न होने पर संपादित प्रति की मूल से तुलना करता है।",
+     "example": "Find what a colleague changed.",
+     "example_hi": "सहकर्मी ने क्या बदला, यह खोजना।"
+    },
+    {
+     "front": "Merge vs compare",
+     "front_hi": "Merge बनाम compare",
+     "back": "Merge needs copies with recorded changes; Compare works when changes were not recorded.",
+     "back_hi": "Merge के लिए रिकॉर्ड बदलाव वाली प्रतियाँ चाहिए; Compare बिना रिकॉर्ड के काम करता है।",
+     "example": "Choose by whether recording was on.",
+     "example_hi": "रिकॉर्डिंग चालू थी या नहीं, इस पर चुनें।"
+    },
+    {
+     "front": "Benefit of sharing",
+     "front_hi": "साझा करने का लाभ",
+     "back": "No need to keep many copies; people can work together (collaboration).",
+     "back_hi": "कई प्रतियाँ रखने की ज़रूरत नहीं; लोग साथ मिलकर काम कर सकते हैं।",
+     "example": "One fee register for the whole office.",
+     "example_hi": "पूरे कार्यालय के लिए एक शुल्क रजिस्टर।"
+    }
+   ]
+  },
+  {
+   "id": "g10-information-technology-ch8",
+   "class": 10,
+   "subject": "g10-information-technology",
+   "chapter": 8,
+   "title": "IT (402) · Ch 8 Introduction to Database Management System",
+   "title_hi": "IT (402) · अध्याय 8 DBMS का परिचय",
+   "cards": [
+    {
+     "front": "Data",
+     "front_hi": "Data (आँकड़े)",
+     "back": "Raw facts about a person, place, activity or thing.",
+     "back_hi": "किसी व्यक्ति, स्थान, गतिविधि या वस्तु के कच्चे तथ्य।",
+     "example": "45, \"Riya\", 12-05-2011",
+     "example_hi": "45, \"रिया\", 12-05-2011"
+    },
+    {
+     "front": "Information",
+     "front_hi": "Information (सूचना)",
+     "back": "Processed, organised data that is meaningful and useful.",
+     "back_hi": "संसाधित और व्यवस्थित डेटा जो अर्थपूर्ण और उपयोगी हो।",
+     "example": "Riya scored 45 out of 50 in Maths.",
+     "example_hi": "रिया ने गणित में 50 में से 45 अंक पाए।"
+    },
+    {
+     "front": "Database",
+     "front_hi": "Database",
+     "back": "A collection of logically related data stored in an organised way.",
+     "back_hi": "तार्किक रूप से संबंधित डेटा का व्यवस्थित संग्रह।",
+     "example": "A school's student records.",
+     "example_hi": "स्कूल के विद्यार्थियों का रिकॉर्ड।"
+    },
+    {
+     "front": "DBMS",
+     "front_hi": "DBMS",
+     "back": "Software to create, store, change and retrieve data in a database.",
+     "back_hi": "डेटाबेस में डेटा बनाने, सहेजने, बदलने और निकालने का सॉफ़्टवेयर।",
+     "example": "MySQL, Oracle, MS Access, LibreOffice Base.",
+     "example_hi": "MySQL, Oracle, MS Access, LibreOffice Base।"
+    },
+    {
+     "front": "Advantages of DBMS",
+     "front_hi": "DBMS के लाभ",
+     "back": "Less data redundancy, consistency, security and validity of data.",
+     "back_hi": "डेटा की कम पुनरावृत्ति, एकरूपता, सुरक्षा और वैधता।",
+     "example": "An address stored once, not in every file.",
+     "example_hi": "पता हर फ़ाइल में नहीं, एक ही बार।"
+    },
+    {
+     "front": "Relational model",
+     "front_hi": "Relational model",
+     "back": "Stores data in tables (relations) that are linked by common fields; proposed by E. F. Codd in 1970.",
+     "back_hi": "डेटा तालिकाओं (relations) में जो साझे फ़ील्ड से जुड़ी हों; 1970 में ई. एफ़. कॉड ने दिया।",
+     "example": "Students and Fees tables linked by Roll No.",
+     "example_hi": "Roll No से जुड़ी Students और Fees तालिकाएँ।"
+    },
+    {
+     "front": "Hierarchical and network models",
+     "front_hi": "Hierarchical और network models",
+     "back": "Hierarchical: data in a tree (one parent per record). Network: a record can have many parents (masters).",
+     "back_hi": "Hierarchical: डेटा पेड़ जैसा (हर रिकॉर्ड का एक parent)। Network: एक रिकॉर्ड के कई parent (master) हो सकते हैं।",
+     "example": "Folder tree = hierarchical.",
+     "example_hi": "फ़ोल्डर का पेड़ = hierarchical।"
+    },
+    {
+     "front": "Record and field",
+     "front_hi": "Record और field",
+     "back": "A record (tuple) is one row; a field (attribute) is one column.",
+     "back_hi": "Record (tuple) एक पंक्ति है; field (attribute) एक कॉलम है।",
+     "example": "Row of one student; column \"Name\".",
+     "example_hi": "एक विद्यार्थी की पंक्ति; \"Name\" कॉलम।"
+    },
+    {
+     "front": "Primary key",
+     "front_hi": "Primary key",
+     "back": "A field that uniquely identifies each record; it cannot be blank or repeated.",
+     "back_hi": "वह फ़ील्ड जो हर रिकॉर्ड को अलग पहचान दे; खाली या दोहराया नहीं हो सकता।",
+     "example": "Admission number.",
+     "example_hi": "प्रवेश संख्या।"
+    },
+    {
+     "front": "Composite key",
+     "front_hi": "Composite key",
+     "back": "A primary key made of two or more fields together.",
+     "back_hi": "दो या अधिक फ़ील्ड मिलाकर बनी primary key।",
+     "example": "Class + Roll No.",
+     "example_hi": "Class + Roll No।"
+    },
+    {
+     "front": "Foreign key",
+     "front_hi": "Foreign key",
+     "back": "A field in one table that refers to the primary key of another table.",
+     "back_hi": "एक तालिका का वह फ़ील्ड जो दूसरी तालिका की primary key से जुड़ता है।",
+     "example": "Roll No in the Fees table.",
+     "example_hi": "Fees तालिका में Roll No।"
+    },
+    {
+     "front": "Candidate and alternate key",
+     "front_hi": "Candidate और alternate key",
+     "back": "Candidate keys can each be a primary key; those not chosen are alternate keys.",
+     "back_hi": "Candidate keys में से हर एक primary key बन सकती है; जो न चुनी जाएँ वे alternate keys हैं।",
+     "example": "Admission no. chosen; Aadhaar no. = alternate.",
+     "example_hi": "प्रवेश संख्या चुनी; आधार संख्या = alternate।"
+    },
+    {
+     "front": "Objects of a database",
+     "front_hi": "डेटाबेस के objects",
+     "back": "Table, Form, Query and Report.",
+     "back_hi": "Table, Form, Query और Report।",
+     "example": "Form to enter data, Report to print it.",
+     "example_hi": "डेटा भरने को Form, छापने को Report।"
+    }
+   ]
+  },
+  {
+   "id": "g10-information-technology-ch9",
+   "class": 10,
+   "subject": "g10-information-technology",
+   "chapter": 9,
+   "title": "IT (402) · Ch 9 Starting with LibreOffice Base",
+   "title_hi": "IT (402) · अध्याय 9 LibreOffice Base की शुरुआत",
+   "cards": [
+    {
+     "front": ".odb",
+     "front_hi": ".odb",
+     "back": "The file extension of a LibreOffice Base database.",
+     "back_hi": "LibreOffice Base डेटाबेस की फ़ाइल एक्सटेंशन।",
+     "example": "school.odb",
+     "example_hi": "school.odb"
+    },
+    {
+     "front": "Database Wizard",
+     "front_hi": "Database Wizard",
+     "back": "Opens when Base starts; used to create a new database or open an existing one.",
+     "back_hi": "Base शुरू होने पर खुलता है; नया डेटाबेस बनाने या पुराना खोलने के लिए।",
+     "example": "Create a new database > Next > Finish.",
+     "example_hi": "Create a new database > Next > Finish।"
+    },
+    {
+     "front": "Database pane",
+     "front_hi": "Database pane",
+     "back": "Shows the four objects: Tables, Queries, Forms and Reports.",
+     "back_hi": "चार objects दिखाता है: Tables, Queries, Forms और Reports।",
+     "example": "Click Tables to see all tables.",
+     "example_hi": "सभी तालिकाएँ देखने को Tables क्लिक करें।"
+    },
+    {
+     "front": "Text data type",
+     "front_hi": "Text data type",
+     "back": "Stores letters, numbers and symbols; Memo is used for text longer than 255 characters.",
+     "back_hi": "अक्षर, अंक और चिह्न सहेजता है; 255 अक्षरों से लंबे पाठ के लिए Memo।",
+     "example": "Name, Address",
+     "example_hi": "Name, Address"
+    },
+    {
+     "front": "Numeric data type",
+     "front_hi": "Numeric data type",
+     "back": "Stores numbers used in calculations (Integer, Decimal and others).",
+     "back_hi": "गणना में उपयोग होने वाली संख्याएँ (Integer, Decimal आदि)।",
+     "example": "Marks, Age",
+     "example_hi": "Marks, Age"
+    },
+    {
+     "front": "Other data types",
+     "front_hi": "अन्य data types",
+     "back": "Currency (money), Date/Time, Boolean (Yes/No) and Binary (pictures, files).",
+     "back_hi": "Currency (धन), Date/Time, Boolean (Yes/No) और Binary (चित्र, फ़ाइलें)।",
+     "example": "Fee paid? → Boolean",
+     "example_hi": "शुल्क जमा? → Boolean"
+    },
+    {
+     "front": "Table Wizard",
+     "front_hi": "Table Wizard",
+     "back": "Creates a table from ready sample tables and fields step by step.",
+     "back_hi": "तैयार नमूना तालिकाओं और फ़ील्डों से चरण-दर-चरण तालिका बनाता है।",
+     "example": "Choose a sample \"Employees\" table.",
+     "example_hi": "नमूना \"Employees\" तालिका चुनें।"
+    },
+    {
+     "front": "Design View",
+     "front_hi": "Design View",
+     "back": "Creates a table by typing Field Name, Field Type and Description, with Field Properties below.",
+     "back_hi": "Field Name, Field Type और Description लिखकर तालिका बनाना, नीचे Field Properties।",
+     "example": "Field \"Roll\" – Integer.",
+     "example_hi": "फ़ील्ड \"Roll\" – Integer।"
+    },
+    {
+     "front": "Setting a primary key",
+     "front_hi": "Primary key लगाना",
+     "back": "In Design View, right-click the row selector of the field and choose Primary Key.",
+     "back_hi": "Design View में फ़ील्ड की row selector पर राइट-क्लिक करके Primary Key चुनें।",
+     "example": "A key symbol appears beside Roll.",
+     "example_hi": "Roll के पास चाबी का चिह्न।"
+    },
+    {
+     "front": "Datasheet view",
+     "front_hi": "Datasheet view",
+     "back": "Opens a table to enter and see records in rows and columns.",
+     "back_hi": "रिकॉर्ड पंक्तियों और कॉलमों में भरने और देखने के लिए तालिका खोलता है।",
+     "example": "Double-click the table name.",
+     "example_hi": "तालिका के नाम पर डबल-क्लिक।"
+    },
+    {
+     "front": "Record pointer and navigation",
+     "front_hi": "Record pointer और navigation",
+     "back": "The pointer marks the current record; the navigation box moves to first, previous, next and last records.",
+     "back_hi": "Pointer वर्तमान रिकॉर्ड दिखाता है; navigation बॉक्स पहले, पिछले, अगले और अंतिम रिकॉर्ड पर ले जाता है।",
+     "example": "Jump to the last record.",
+     "example_hi": "अंतिम रिकॉर्ड पर जाना।"
+    },
+    {
+     "front": "Sorting records",
+     "front_hi": "रिकॉर्ड sort करना",
+     "back": "Arranges records in ascending or descending order of a field.",
+     "back_hi": "किसी फ़ील्ड के आरोही या अवरोही क्रम में रिकॉर्ड लगाना।",
+     "example": "Names A to Z.",
+     "example_hi": "नाम A से Z।"
+    }
+   ]
+  },
+  {
+   "id": "g10-information-technology-ch10",
+   "class": 10,
+   "subject": "g10-information-technology",
+   "chapter": 10,
+   "title": "IT (402) · Ch 10 Working with Multiple Tables",
+   "title_hi": "IT (402) · अध्याय 10 कई तालिकाओं के साथ काम",
+   "cards": [
+    {
+     "front": "Editing a table",
+     "front_hi": "तालिका बदलना",
+     "back": "Right-click a table and choose Edit, Rename or Delete; changing the design does not change records already entered.",
+     "back_hi": "तालिका पर राइट-क्लिक करके Edit, Rename या Delete; डिज़ाइन बदलने से पहले भरे रिकॉर्ड नहीं बदलते।",
+     "example": "Add a Phone field later.",
+     "example_hi": "बाद में Phone फ़ील्ड जोड़ना।"
+    },
+    {
+     "front": "Relationship",
+     "front_hi": "Relationship",
+     "back": "A link between two tables through a common field.",
+     "back_hi": "साझे फ़ील्ड के माध्यम से दो तालिकाओं का जुड़ाव।",
+     "example": "Student and Marks tables joined by Roll No.",
+     "example_hi": "Roll No से जुड़ी Student और Marks तालिकाएँ।"
+    },
+    {
+     "front": "Common field rule",
+     "front_hi": "साझे फ़ील्ड का नियम",
+     "back": "The common field must have the same data type in both tables.",
+     "back_hi": "साझे फ़ील्ड का data type दोनों तालिकाओं में एक-सा होना चाहिए।",
+     "example": "Roll No Integer in both.",
+     "example_hi": "दोनों में Roll No Integer।"
+    },
+    {
+     "front": "Master and transaction table",
+     "front_hi": "Master और transaction तालिका",
+     "back": "Data goes first into the master (primary) table, then into the transaction table that refers to it.",
+     "back_hi": "डेटा पहले master (primary) तालिका में, फिर उससे जुड़ी transaction तालिका में।",
+     "example": "Students first, then Fees.",
+     "example_hi": "पहले Students, फिर Fees।"
+    },
+    {
+     "front": "One-to-one",
+     "front_hi": "One-to-one",
+     "back": "One record in table A matches only one record in table B.",
+     "back_hi": "तालिका A का एक रिकॉर्ड, तालिका B के केवल एक रिकॉर्ड से।",
+     "example": "One student – one ID card.",
+     "example_hi": "एक विद्यार्थी – एक पहचान पत्र।"
+    },
+    {
+     "front": "One-to-many",
+     "front_hi": "One-to-many",
+     "back": "One record in table A matches many records in table B.",
+     "back_hi": "तालिका A का एक रिकॉर्ड, तालिका B के कई रिकॉर्डों से।",
+     "example": "One class – many students.",
+     "example_hi": "एक कक्षा – कई विद्यार्थी।"
+    },
+    {
+     "front": "Many-to-many",
+     "front_hi": "Many-to-many",
+     "back": "Many records in A match many records in B.",
+     "back_hi": "A के कई रिकॉर्ड, B के कई रिकॉर्डों से।",
+     "example": "Students and clubs.",
+     "example_hi": "विद्यार्थी और क्लब।"
+    },
+    {
+     "front": "Creating a relationship",
+     "front_hi": "Relationship बनाना",
+     "back": "Tools > Relationships > Add Tables, then drag the common field from one table to the other.",
+     "back_hi": "Tools > Relationships > Add Tables, फिर साझा फ़ील्ड एक तालिका से दूसरी पर खींचें।",
+     "example": "The line shows 1 … n.",
+     "example_hi": "रेखा पर 1 … n दिखता है।"
+    },
+    {
+     "front": "Referential integrity",
+     "front_hi": "Referential integrity",
+     "back": "Rules that keep linked records correct when a key in the master table is changed or deleted.",
+     "back_hi": "master तालिका की key बदलने या हटाने पर जुड़े रिकॉर्ड सही रखने के नियम।",
+     "example": "No marks for a roll number that does not exist.",
+     "example_hi": "जो रोल नंबर है ही नहीं, उसके अंक नहीं।"
+    },
+    {
+     "front": "No action",
+     "front_hi": "No action",
+     "back": "The default option: a change or delete in the master table is not allowed if linked records exist.",
+     "back_hi": "डिफ़ॉल्ट विकल्प: जुड़े रिकॉर्ड हों तो master तालिका में बदलाव या हटाना नहीं होता।",
+     "example": "Cannot delete a student who has fee records.",
+     "example_hi": "शुल्क रिकॉर्ड वाले विद्यार्थी को हटा नहीं सकते।"
+    },
+    {
+     "front": "Update cascade",
+     "front_hi": "Update cascade",
+     "back": "A changed key in the master table is changed in the linked table too.",
+     "back_hi": "master तालिका में बदली key, जुड़ी तालिका में भी बदल जाती है।",
+     "example": "Roll 12 → 21 everywhere.",
+     "example_hi": "हर जगह रोल 12 → 21।"
+    },
+    {
+     "front": "Set NULL / Set default",
+     "front_hi": "Set NULL / Set default",
+     "back": "When the master key changes or is deleted, the linked field becomes empty (NULL) or its default value.",
+     "back_hi": "master key बदलने या हटने पर जुड़ा फ़ील्ड खाली (NULL) या डिफ़ॉल्ट मान हो जाता है।",
+     "example": "Class teacher left → field set to NULL.",
+     "example_hi": "कक्षा अध्यापक गए → फ़ील्ड NULL।"
+    }
+   ]
+  },
+  {
+   "id": "g10-information-technology-ch11",
+   "class": 10,
+   "subject": "g10-information-technology",
+   "chapter": 11,
+   "title": "IT (402) · Ch 11 Queries in Base",
+   "title_hi": "IT (402) · अध्याय 11 Base में Queries",
+   "cards": [
+    {
+     "front": "Query",
+     "front_hi": "Query",
+     "back": "A question asked to the database; the answer comes as a table and the query can be saved and run again.",
+     "back_hi": "डेटाबेस से पूछा गया प्रश्न; उत्तर तालिका के रूप में आता है और query सहेजकर फिर चलाई जा सकती है।",
+     "example": "Students who scored above 90.",
+     "example_hi": "90 से अधिक अंक वाले विद्यार्थी।"
+    },
+    {
+     "front": "Three ways to create a query",
+     "front_hi": "Query बनाने के तीन तरीके",
+     "back": "Query Wizard, Design View and SQL View.",
+     "back_hi": "Query Wizard, Design View और SQL View।",
+     "example": "Beginners use the Wizard.",
+     "example_hi": "शुरुआती Wizard उपयोग करें।"
+    },
+    {
+     "front": "Query Wizard limit",
+     "front_hi": "Query Wizard की सीमा",
+     "back": "The wizard allows at most three search conditions.",
+     "back_hi": "Wizard में अधिकतम तीन शर्तें दी जा सकती हैं।",
+     "example": "Use Design View for more conditions.",
+     "example_hi": "अधिक शर्तों के लिए Design View।"
+    },
+    {
+     "front": "Design grid",
+     "front_hi": "Design grid",
+     "back": "The lower part of Design View with rows Field, Alias, Table, Sort, Visible, Function and Criterion.",
+     "back_hi": "Design View का निचला भाग: Field, Alias, Table, Sort, Visible, Function, Criterion पंक्तियाँ।",
+     "example": "Criterion > 90 under Marks.",
+     "example_hi": "Marks के नीचे Criterion > 90।"
+    },
+    {
+     "front": "Alias",
+     "front_hi": "Alias",
+     "back": "A different heading shown for a field in the query result.",
+     "back_hi": "query परिणाम में फ़ील्ड के लिए दिखाया जाने वाला दूसरा शीर्षक।",
+     "example": "stu_nm shown as \"Student Name\".",
+     "example_hi": "stu_nm को \"Student Name\" दिखाना।"
+    },
+    {
+     "front": "Visible",
+     "front_hi": "Visible",
+     "back": "Untick it to use a field in a condition without showing it in the result.",
+     "back_hi": "फ़ील्ड को शर्त में उपयोग पर परिणाम में न दिखाने के लिए टिक हटाएँ।",
+     "example": "Filter by Class but hide the column.",
+     "example_hi": "Class से छाँटें पर कॉलम छिपाएँ।"
+    },
+    {
+     "front": "Criterion",
+     "front_hi": "Criterion",
+     "back": "The condition records must meet to appear in the result.",
+     "back_hi": "वह शर्त जो रिकॉर्ड को परिणाम में आने के लिए पूरी करनी है।",
+     "example": "= 'Delhi'",
+     "example_hi": "= 'Delhi'"
+    },
+    {
+     "front": "Relational operators",
+     "front_hi": "Relational operators",
+     "back": "<, >, <=, >=, = and != are used in criteria.",
+     "back_hi": "शर्तों में <, >, <=, >=, = और != उपयोग होते हैं।",
+     "example": "Age >= 15",
+     "example_hi": "Age >= 15"
+    },
+    {
+     "front": "Sort in a query",
+     "front_hi": "Query में sort",
+     "back": "The Sort row arranges the result in ascending or descending order.",
+     "back_hi": "Sort पंक्ति परिणाम को आरोही या अवरोही क्रम में लगाती है।",
+     "example": "Marks descending to see toppers first.",
+     "example_hi": "टॉपर पहले देखने को Marks अवरोही।"
+    },
+    {
+     "front": "Aggregate functions",
+     "front_hi": "Aggregate functions",
+     "back": "Average, Sum, Minimum, Maximum and Count work on a group of records (with Group).",
+     "back_hi": "Average, Sum, Minimum, Maximum और Count रिकॉर्डों के समूह पर काम करते हैं (Group के साथ)।",
+     "example": "Average marks of each class.",
+     "example_hi": "हर कक्षा के औसत अंक।"
+    },
+    {
+     "front": "F5 in a query",
+     "front_hi": "Query में F5",
+     "back": "Runs the query and shows its result.",
+     "back_hi": "query चलाकर परिणाम दिखाता है।",
+     "example": "Run before saving.",
+     "example_hi": "सहेजने से पहले चलाएँ।"
+    },
+    {
+     "front": "SQL View",
+     "front_hi": "SQL View",
+     "back": "Write the query directly as an SQL command.",
+     "back_hi": "query सीधे SQL कमांड के रूप में लिखें।",
+     "example": "SELECT Name FROM Student WHERE Marks > 90",
+     "example_hi": "SELECT Name FROM Student WHERE Marks > 90"
+    }
+   ]
+  },
+  {
+   "id": "g10-information-technology-ch12",
+   "class": 10,
+   "subject": "g10-information-technology",
+   "chapter": 12,
+   "title": "IT (402) · Ch 12 Forms and Reports",
+   "title_hi": "IT (402) · अध्याय 12 Forms और Reports",
+   "cards": [
+    {
+     "front": "Form",
+     "front_hi": "Form",
+     "back": "A screen for entering, changing and viewing data one record at a time.",
+     "back_hi": "एक बार में एक रिकॉर्ड भरने, बदलने और देखने की स्क्रीन।",
+     "example": "Admission form on screen.",
+     "example_hi": "स्क्रीन पर प्रवेश फ़ॉर्म।"
+    },
+    {
+     "front": "Ways to create a form",
+     "front_hi": "Form बनाने के तरीके",
+     "back": "Form Wizard or Design View.",
+     "back_hi": "Form Wizard या Design View।",
+     "example": "Wizard for a quick form.",
+     "example_hi": "जल्दी फ़ॉर्म के लिए Wizard।"
+    },
+    {
+     "front": "Control",
+     "front_hi": "Control",
+     "back": "An item on a form; each field has a label (its name) and a text box (its value).",
+     "back_hi": "फ़ॉर्म पर एक वस्तु; हर फ़ील्ड का एक label (नाम) और text box (मान) होता है।",
+     "example": "Label \"Name\" + its text box.",
+     "example_hi": "लेबल \"Name\" + उसका text box।"
+    },
+    {
+     "front": "Ctrl + click",
+     "front_hi": "Ctrl + click",
+     "back": "Selects only one part of a control (the label or the text box) to move it alone.",
+     "back_hi": "control का केवल एक भाग (label या text box) चुनता है ताकि वह अकेला खिसके।",
+     "example": "Move a label above its box.",
+     "example_hi": "लेबल को बॉक्स के ऊपर खिसकाना।"
+    },
+    {
+     "front": "Help Text",
+     "front_hi": "Help Text",
+     "back": "A control property shown as a tool tip when the mouse rests on the field.",
+     "back_hi": "control का गुण जो माउस रखने पर tool tip के रूप में दिखता है।",
+     "example": "\"Enter 10-digit mobile number\"",
+     "example_hi": "\"10 अंकों का मोबाइल नंबर भरें\""
+    },
+    {
+     "front": "Design Mode",
+     "front_hi": "Design Mode",
+     "back": "Switches a form between editing its design and entering data.",
+     "back_hi": "फ़ॉर्म को डिज़ाइन बदलने और डेटा भरने के बीच बदलता है।",
+     "example": "Turn it off to type records.",
+     "example_hi": "रिकॉर्ड भरने को इसे बंद करें।"
+    },
+    {
+     "front": "Calendar in a date field",
+     "front_hi": "Date field में कैलेंडर",
+     "back": "Set Date Format to Standard (long) and DropDown to Yes to show a calendar.",
+     "back_hi": "कैलेंडर दिखाने के लिए Date Format को Standard (long) और DropDown को Yes करें।",
+     "example": "Pick the date of birth from a calendar.",
+     "example_hi": "जन्मतिथि कैलेंडर से चुनना।"
+    },
+    {
+     "front": "Report",
+     "front_hi": "Report",
+     "back": "A formatted output of data from a table, a query or both, ready to print.",
+     "back_hi": "तालिका, query या दोनों से डेटा का फ़ॉर्मेट किया आउटपुट, छापने योग्य।",
+     "example": "Class-wise result list.",
+     "example_hi": "कक्षा-वार परिणाम सूची।"
+    },
+    {
+     "front": "Report Wizard",
+     "front_hi": "Report Wizard",
+     "back": "Makes a report in six steps: fields, labels, grouping, sort options, layout, and name and type.",
+     "back_hi": "छह चरणों में report बनाता है: फ़ील्ड, लेबल, समूह, sort, लेआउट, तथा नाम और प्रकार।",
+     "example": "Group by Class, sort by Name.",
+     "example_hi": "Class से समूह, Name से sort।"
+    },
+    {
+     "front": "Dynamic report",
+     "front_hi": "Dynamic report",
+     "back": "Shows the latest data every time it is opened.",
+     "back_hi": "हर बार खोलने पर नवीनतम डेटा दिखाती है।",
+     "example": "New admissions appear automatically.",
+     "example_hi": "नए प्रवेश अपने-आप दिखते हैं।"
+    },
+    {
+     "front": "Static report",
+     "front_hi": "Static report",
+     "back": "Keeps the data as it was when the report was created.",
+     "back_hi": "report बनाते समय का डेटा ही रखती है।",
+     "example": "A record of last month's result.",
+     "example_hi": "पिछले महीने के परिणाम का रिकॉर्ड।"
+    },
+    {
+     "front": "Date in a report",
+     "front_hi": "Report में तारीख",
+     "back": "Insert > Date and Time in the Page Header prints the date on every page.",
+     "back_hi": "Page Header में Insert > Date and Time से हर पृष्ठ पर तारीख छपती है।",
+     "example": "Printed on: 22/12/2026",
+     "example_hi": "छापा गया: 22/12/2026"
+    }
+   ]
+  },
+  {
+   "id": "g10-information-technology-ch13",
+   "class": 10,
+   "subject": "g10-information-technology",
+   "chapter": 13,
+   "title": "IT (402) · Ch 13 Health, Safety and Security at the Workplace",
+   "title_hi": "IT (402) · अध्याय 13 कार्यस्थल पर स्वास्थ्य, सुरक्षा और संरक्षा",
+   "cards": [
+    {
+     "front": "Health",
+     "front_hi": "स्वास्थ्य",
+     "back": "Physical, mental and social well-being, not only being free from disease.",
+     "back_hi": "शारीरिक, मानसिक और सामाजिक भलाई, केवल रोग न होना नहीं।",
+     "example": "Regular breaks and a good chair at work.",
+     "example_hi": "काम पर नियमित विराम और अच्छी कुर्सी।"
+    },
+    {
+     "front": "Safety",
+     "front_hi": "सुरक्षा (Safety)",
+     "back": "Being free from hazards and risk of harm.",
+     "back_hi": "खतरों और हानि के जोखिम से मुक्त होना।",
+     "example": "Covered electric wires.",
+     "example_hi": "ढके हुए बिजली के तार।"
+    },
+    {
+     "front": "Security",
+     "front_hi": "संरक्षा (Security)",
+     "back": "Freedom from harm to people, data and property.",
+     "back_hi": "लोगों, डेटा और संपत्ति को हानि से मुक्ति।",
+     "example": "ID card entry and passwords.",
+     "example_hi": "पहचान पत्र से प्रवेश और पासवर्ड।"
+    },
+    {
+     "front": "Hazard",
+     "front_hi": "खतरा (Hazard)",
+     "back": "Anything that can cause harm.",
+     "back_hi": "कोई भी चीज़ जो हानि पहुँचा सकती है।",
+     "example": "A wet floor.",
+     "example_hi": "गीला फ़र्श।"
+    },
+    {
+     "front": "Risk",
+     "front_hi": "जोखिम (Risk)",
+     "back": "The chance (probability) that a hazard will actually cause harm.",
+     "back_hi": "संभावना कि कोई खतरा सच में हानि पहुँचाएगा।",
+     "example": "Many people walking on the wet floor = high risk.",
+     "example_hi": "गीले फ़र्श पर बहुत लोग चलें = अधिक जोखिम।"
+    },
+    {
+     "front": "Electrical hazard",
+     "front_hi": "विद्युत खतरा",
+     "back": "Danger from faulty wires, overloaded sockets or water near electricity.",
+     "back_hi": "खराब तार, अधिक भार वाले सॉकेट या बिजली के पास पानी से खतरा।",
+     "example": "Many plugs in one socket.",
+     "example_hi": "एक सॉकेट में कई प्लग।"
+    },
+    {
+     "front": "Ergonomic hazard",
+     "front_hi": "Ergonomic खतरा",
+     "back": "Strain on the body from poor posture, badly placed equipment or repeated movements.",
+     "back_hi": "गलत मुद्रा, गलत जगह रखे उपकरण या बार-बार की गति से शरीर पर ज़ोर।",
+     "example": "Back pain from a low monitor.",
+     "example_hi": "नीचे रखे मॉनिटर से कमर दर्द।"
+    },
+    {
+     "front": "Biological and chemical hazards",
+     "front_hi": "जैविक और रासायनिक खतरे",
+     "back": "Biological: germs, mould, insects. Chemical: harmful liquids, gases and dust.",
+     "back_hi": "जैविक: रोगाणु, फफूँद, कीड़े। रासायनिक: हानिकारक द्रव, गैसें और धूल।",
+     "example": "Toner dust from a printer.",
+     "example_hi": "प्रिंटर का टोनर धूल।"
+    },
+    {
+     "front": "Fire hazard",
+     "front_hi": "अग्नि खतरा",
+     "back": "Anything that can start or spread a fire.",
+     "back_hi": "कोई भी चीज़ जो आग लगा या फैला सके।",
+     "example": "Paper stacked near a heater.",
+     "example_hi": "हीटर के पास रखे कागज़।"
+    },
+    {
+     "front": "Hazard control order",
+     "front_hi": "खतरा नियंत्रण का क्रम",
+     "back": "Eliminate the hazard, else isolate it, else minimise it (for example with PPE).",
+     "back_hi": "खतरे को हटाएँ, न हो सके तो अलग करें, फिर भी न हो तो कम करें (जैसे PPE से)।",
+     "example": "Remove a broken cable; fence a machine; wear gloves.",
+     "example_hi": "टूटी केबल हटाएँ; मशीन घेरें; दस्ताने पहनें।"
+    },
+    {
+     "front": "PPE",
+     "front_hi": "PPE",
+     "back": "Personal Protective Equipment such as gloves, masks, goggles and helmets.",
+     "back_hi": "व्यक्तिगत सुरक्षा उपकरण जैसे दस्ताने, मास्क, चश्मा और हेलमेट।",
+     "example": "Goggles while soldering.",
+     "example_hi": "सोल्डरिंग करते समय चश्मा।"
+    },
+    {
+     "front": "Safety policy",
+     "front_hi": "सुरक्षा नीति",
+     "back": "A written statement of an organisation's commitment to health and safety (OH&S).",
+     "back_hi": "स्वास्थ्य और सुरक्षा (OH&S) के प्रति संस्था की लिखित प्रतिबद्धता।",
+     "example": "Posted on the office notice board.",
+     "example_hi": "कार्यालय के सूचना पट पर लगी।"
+    }
+   ]
+  },
+  {
+   "id": "g10-information-technology-ch14",
+   "class": 10,
+   "subject": "g10-information-technology",
+   "chapter": 14,
+   "title": "IT (402) · Ch 14 Workplace Quality Measures",
+   "title_hi": "IT (402) · अध्याय 14 कार्यस्थल गुणवत्ता उपाय",
+   "cards": [
+    {
+     "front": "Air and water analysis",
+     "front_hi": "वायु और जल विश्लेषण",
+     "back": "Testing air and water for physical, chemical and biological quality.",
+     "back_hi": "वायु और जल की भौतिक, रासायनिक और जैविक गुणवत्ता की जाँच।",
+     "example": "Checking drinking water for germs.",
+     "example_hi": "पीने के पानी में रोगाणु जाँचना।"
+    },
+    {
+     "front": "Ergonomics",
+     "front_hi": "Ergonomics",
+     "back": "Designing the workplace and equipment so that they are easy and safe to use.",
+     "back_hi": "कार्यस्थल और उपकरण ऐसे बनाना कि उपयोग आसान और सुरक्षित हो।",
+     "example": "An adjustable chair and keyboard tray.",
+     "example_hi": "समायोज्य कुर्सी और कीबोर्ड ट्रे।"
+    },
+    {
+     "front": "Monitor position",
+     "front_hi": "मॉनिटर की स्थिति",
+     "back": "Keep the monitor about an arm's length (18–30 inches) away with its top at eye level.",
+     "back_hi": "मॉनिटर लगभग एक बाँह (18–30 इंच) दूर, उसका ऊपरी भाग आँखों के स्तर पर।",
+     "example": "Neck stays straight, not bent down.",
+     "example_hi": "गर्दन सीधी रहे, नीचे न झुके।"
+    },
+    {
+     "front": "Repetitive Strain Injury (RSI)",
+     "front_hi": "Repetitive Strain Injury (RSI)",
+     "back": "Pain in muscles and joints from the same movement repeated for long, also called OOS.",
+     "back_hi": "एक ही गति लंबे समय तक दोहराने से मांसपेशियों और जोड़ों में दर्द, इसे OOS भी कहते हैं।",
+     "example": "Wrist pain from long typing.",
+     "example_hi": "लंबी टाइपिंग से कलाई दर्द।"
+    },
+    {
+     "front": "Carpal tunnel syndrome",
+     "front_hi": "Carpal tunnel syndrome",
+     "back": "Numbness and pain in the hand from pressure on a nerve in the wrist.",
+     "back_hi": "कलाई की नस पर दबाव से हाथ में सुन्नपन और दर्द।",
+     "example": "Keep wrists straight while typing.",
+     "example_hi": "टाइप करते समय कलाई सीधी रखें।"
+    },
+    {
+     "front": "Eye strain",
+     "front_hi": "आँखों पर ज़ोर",
+     "back": "Tired, dry eyes from long screen use; follow the 30-30-30 habit of regular breaks.",
+     "back_hi": "लंबे समय स्क्रीन देखने से थकी, सूखी आँखें; नियमित विराम की 30-30-30 आदत अपनाएँ।",
+     "example": "Look far away during breaks.",
+     "example_hi": "विराम में दूर देखें।"
+    },
+    {
+     "front": "Surge protector",
+     "front_hi": "Surge protector",
+     "back": "Protects equipment from sudden rises in voltage.",
+     "back_hi": "वोल्टेज के अचानक बढ़ने से उपकरण बचाता है।",
+     "example": "Computer plugged through a surge protector.",
+     "example_hi": "कंप्यूटर surge protector से जुड़ा।"
+    },
+    {
+     "front": "UPS",
+     "front_hi": "UPS",
+     "back": "Uninterruptible Power Supply: gives backup power so work can be saved during a power cut.",
+     "back_hi": "Uninterruptible Power Supply: बिजली जाने पर बैकअप देता है ताकि काम सहेजा जा सके।",
+     "example": "Save and shut down on UPS power.",
+     "example_hi": "UPS बिजली पर सहेजें और बंद करें।"
+    },
+    {
+     "front": "Unplug before cleaning",
+     "front_hi": "सफ़ाई से पहले प्लग निकालें",
+     "back": "Switch off and unplug a device before opening or cleaning it.",
+     "back_hi": "कोई उपकरण खोलने या साफ़ करने से पहले बंद करके प्लग निकालें।",
+     "example": "Unplug before wiping the keyboard.",
+     "example_hi": "कीबोर्ड पोंछने से पहले प्लग निकालें।"
+    },
+    {
+     "front": "No jewellery near machines",
+     "front_hi": "मशीनों के पास गहने नहीं",
+     "back": "Metal jewellery can conduct electricity or get caught in moving parts.",
+     "back_hi": "धातु के गहने बिजली चला सकते हैं या चलते पुर्ज़ों में फँस सकते हैं।",
+     "example": "Remove a ring before repairing a CPU.",
+     "example_hi": "CPU ठीक करने से पहले अँगूठी उतारें।"
+    },
+    {
+     "front": "Hazard tape",
+     "front_hi": "Hazard tape",
+     "back": "Striped warning tape that marks a dangerous area.",
+     "back_hi": "धारीदार चेतावनी टेप जो खतरनाक क्षेत्र दर्शाता है।",
+     "example": "Around an open floor cable.",
+     "example_hi": "फ़र्श पर खुली केबल के चारों ओर।"
+    },
+    {
+     "front": "Warning signs",
+     "front_hi": "चेतावनी चिह्न",
+     "back": "Standard symbols that warn about dangers such as high voltage, fire or slippery floors.",
+     "back_hi": "मानक चिह्न जो हाई वोल्टेज, आग या फिसलन जैसे खतरों की चेतावनी देते हैं।",
+     "example": "Yellow triangle with a lightning bolt.",
+     "example_hi": "बिजली के निशान वाला पीला त्रिभुज।"
+    }
+   ]
+  },
+  {
+   "id": "g10-information-technology-ch15",
+   "class": 10,
+   "subject": "g10-information-technology",
+   "chapter": 15,
+   "title": "IT (402) · Ch 15 Prevent Accidents and Emergencies",
+   "title_hi": "IT (402) · अध्याय 15 दुर्घटनाओं और आपात स्थितियों से बचाव",
+   "cards": [
+    {
+     "front": "Accident",
+     "front_hi": "दुर्घटना",
+     "back": "An unplanned event that causes injury, damage or loss.",
+     "back_hi": "अनियोजित घटना जिससे चोट, क्षति या हानि हो।",
+     "example": "Tripping over a loose cable.",
+     "example_hi": "ढीली केबल में फँसकर गिरना।"
+    },
+    {
+     "front": "Emergency",
+     "front_hi": "आपात स्थिति",
+     "back": "A serious situation that needs immediate action.",
+     "back_hi": "गंभीर स्थिति जिसमें तुरंत कार्रवाई चाहिए।",
+     "example": "A fire in the server room.",
+     "example_hi": "सर्वर कक्ष में आग।"
+    },
+    {
+     "front": "Act within authority",
+     "front_hi": "अधिकार के भीतर काम",
+     "back": "Handle an accident only as far as you are trained and allowed; follow policy and report to the supervisor.",
+     "back_hi": "जितना प्रशिक्षण और अनुमति हो उतना ही करें; नीति का पालन करें और पर्यवेक्षक को बताएँ।",
+     "example": "Call the first-aider; inform the supervisor.",
+     "example_hi": "प्राथमिक उपचारक बुलाएँ; पर्यवेक्षक को बताएँ।"
+    },
+    {
+     "front": "Evacuation",
+     "front_hi": "Evacuation (निकासी)",
+     "back": "Leaving the building safely by the nearest exit, without using lifts, and gathering at the assembly area.",
+     "back_hi": "निकटतम निकास से सुरक्षित बाहर निकलना, लिफ़्ट का उपयोग नहीं, और assembly area में इकट्ठा होना।",
+     "example": "Report missing colleagues to the fire warden.",
+     "example_hi": "लापता सहकर्मियों की सूचना fire warden को दें।"
+    },
+    {
+     "front": "Class A fire",
+     "front_hi": "Class A आग",
+     "back": "Fire of ordinary solids: wood, cloth, paper.",
+     "back_hi": "साधारण ठोसों की आग: लकड़ी, कपड़ा, कागज़।",
+     "example": "Burning waste paper.",
+     "example_hi": "जलता हुआ रद्दी कागज़।"
+    },
+    {
+     "front": "Class B fire",
+     "front_hi": "Class B आग",
+     "back": "Fire of flammable liquids and gases.",
+     "back_hi": "ज्वलनशील द्रवों और गैसों की आग।",
+     "example": "Petrol or LPG fire.",
+     "example_hi": "पेट्रोल या LPG की आग।"
+    },
+    {
+     "front": "Class C fire",
+     "front_hi": "Class C आग",
+     "back": "Fire in electrical equipment; never use water on it.",
+     "back_hi": "विद्युत उपकरणों में आग; इस पर कभी पानी न डालें।",
+     "example": "A burning computer socket.",
+     "example_hi": "जलता कंप्यूटर सॉकेट।"
+    },
+    {
+     "front": "Class D fire",
+     "front_hi": "Class D आग",
+     "back": "Fire of metals such as magnesium, potassium and sodium.",
+     "back_hi": "मैग्नीशियम, पोटैशियम और सोडियम जैसी धातुओं की आग।",
+     "example": "Lab fire with sodium.",
+     "example_hi": "प्रयोगशाला में सोडियम की आग।"
+    },
+    {
+     "front": "ABC powder extinguisher",
+     "front_hi": "ABC पाउडर अग्निशामक",
+     "back": "A dry-powder extinguisher that the book says suits all four fire classes; water suits only Class A.",
+     "back_hi": "सूखे पाउडर वाला अग्निशामक जो पुस्तक के अनुसार चारों श्रेणियों की आग के लिए उपयुक्त है; पानी केवल Class A के लिए।",
+     "example": "Kept in offices and school labs.",
+     "example_hi": "कार्यालयों और स्कूल प्रयोगशालाओं में रखा जाता है।"
+    },
+    {
+     "front": "Using an extinguisher",
+     "front_hi": "अग्निशामक का उपयोग",
+     "back": "Pull the pin, break the seal, squeeze the handle and sweep at the base of the fire.",
+     "back_hi": "पिन खींचें, सील तोड़ें, हैंडल दबाएँ और आग के आधार पर घुमाकर छिड़कें।",
+     "example": "Aim at the base, not the flames.",
+     "example_hi": "लपटों पर नहीं, आधार पर निशाना।"
+    },
+    {
+     "front": "Electric shock first aid",
+     "front_hi": "बिजली के झटके का प्राथमिक उपचार",
+     "back": "Switch off the power, use dry hands and a non-conductive object to free the person, call 108, give CPR if needed.",
+     "back_hi": "बिजली बंद करें, सूखे हाथ और कुचालक वस्तु से व्यक्ति को अलग करें, 108 पर कॉल करें, ज़रूरत हो तो CPR दें।",
+     "example": "Push the wire away with a dry wooden stick.",
+     "example_hi": "सूखी लकड़ी से तार हटाएँ।"
+    },
+    {
+     "front": "Never use water on electrical fire",
+     "front_hi": "बिजली की आग पर पानी नहीं",
+     "back": "Water conducts electricity and can give a deadly shock.",
+     "back_hi": "पानी बिजली का चालक है और घातक झटका दे सकता है।",
+     "example": "Use a CO₂ or ABC extinguisher instead.",
+     "example_hi": "इसके बजाय CO₂ या ABC अग्निशामक।"
     }
    ]
   },
