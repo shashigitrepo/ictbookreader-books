@@ -1231,6 +1231,66 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/sanskrit/sharada/05-esha-sa-kritakabuddhih.pdf"
           },
           "number": 5
+        },
+        {
+          "id": "g9-sanskrit-notes-sharada-06",
+          "title": "मनःपूतं समाचरेत्",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/sanskrit/sharada/06-manahputam-samacharet.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g9-sanskrit-notes-sharada-07",
+          "title": "उपायं चिन्तयेत् प्राज्ञस्तथापायं च चिन्तयेत्",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/sanskrit/sharada/07-upayam-chintayet-prajnah.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g9-sanskrit-notes-sharada-08",
+          "title": "अन्नाद् आनन्दं प्रति",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/sanskrit/sharada/08-annad-anandam-prati.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g9-sanskrit-notes-sharada-09",
+          "title": "कृतं प्रतिकृतं भूयादेष धर्मः सनातनः",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/sanskrit/sharada/09-kritam-pratikritam-bhuyat.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g9-sanskrit-notes-sharada-10",
+          "title": "णमो अरिहन्ताणम्",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/sanskrit/sharada/10-namo-arihantanam.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g9-sanskrit-notes-sharada-11",
+          "title": "वर्णोच्चारण-शिक्षा २",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/sanskrit/sharada/11-varnochcharana-shiksha-2.pdf"
+          },
+          "number": 11
         }
       ]
     },
@@ -14477,6 +14537,34 @@
       ]
     },
     {
+      "id": "papers-g12-pyq-2026-biology",
+      "gradeId": "papers",
+      "subjectId": "papers-g12",
+      "title": "Biology Board Exam 2026 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "pyq",
+        "grade": 12,
+        "year": 2026,
+        "exam": "main",
+        "subject": "Biology"
+      },
+      "chapters": [
+        {
+          "id": "papers-g12-pyq-2026-biology-01",
+          "title": "Class 12 Biology Board Paper 2026 (Set 57/1/1) – full solution with CBSE step marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-12/pyq-2026-biology/01-set-57-1-1.pdf"
+          }
+        }
+      ]
+    },
+    {
       "id": "papers-g12-pyq-2026-chemistry",
       "gradeId": "papers",
       "subjectId": "papers-g12",
@@ -14556,6 +14644,33 @@
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-12/pyq-2026-physics/01-set-55-1-1.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "papers-g12-sqp-2026-27-biology",
+      "gradeId": "papers",
+      "subjectId": "papers-g12",
+      "title": "Biology Sample Paper 2026-27 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "sqp",
+        "grade": 12,
+        "session": "2026-27",
+        "subject": "Biology"
+      },
+      "chapters": [
+        {
+          "id": "papers-g12-sqp-2026-27-biology-01",
+          "title": "Class 12 Biology Sample Paper 2026-27 – full solution with CBSE step marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-12/sqp-2026-27-biology/01-sample-paper.pdf"
           }
         }
       ]
