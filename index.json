@@ -13830,9 +13830,19 @@
           "number": 3
         },
         {
+          "id": "g12-mathematics-solutions-07",
+          "title": "Integrals",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/07-integrals.pdf"
+          },
+          "number": 7
+        },
+        {
           "id": "g12-mathematics-solutions-11",
           "title": "Three Dimensional Geometry",
-          "order": 4,
+          "order": 5,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/11-three-dimensional-geometry.pdf"
@@ -13842,7 +13852,7 @@
         {
           "id": "g12-mathematics-solutions-12",
           "title": "Linear Programming",
-          "order": 5,
+          "order": 6,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/12-linear-programming.pdf"
@@ -13852,7 +13862,7 @@
         {
           "id": "g12-mathematics-solutions-13",
           "title": "Probability",
-          "order": 6,
+          "order": 7,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/13-probability.pdf"
@@ -13902,9 +13912,19 @@
           "number": 3
         },
         {
+          "id": "g12-mathematics-solutions-hindi-medium-07",
+          "title": "समाकलन",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/hindi-medium/07-integrals.pdf"
+          },
+          "number": 7
+        },
+        {
           "id": "g12-mathematics-solutions-hindi-medium-11",
           "title": "त्रि-विमीय ज्यामिति",
-          "order": 4,
+          "order": 5,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/hindi-medium/11-three-dimensional-geometry.pdf"
@@ -13914,7 +13934,7 @@
         {
           "id": "g12-mathematics-solutions-hindi-medium-12",
           "title": "रैखिक प्रोग्रामन",
-          "order": 5,
+          "order": 6,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/hindi-medium/12-linear-programming.pdf"
@@ -13924,7 +13944,7 @@
         {
           "id": "g12-mathematics-solutions-hindi-medium-13",
           "title": "प्रायिकता",
-          "order": 6,
+          "order": 7,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/mathematics/hindi-medium/13-probability.pdf"
