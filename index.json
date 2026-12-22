@@ -1221,6 +1221,16 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/sanskrit/sharada/04-na-khalu-vayas-tejaso-hetuh.pdf"
           },
           "number": 4
+        },
+        {
+          "id": "g9-sanskrit-notes-sharada-05",
+          "title": "एषा सा कृतकबुद्धिः मानवबुद्धेः सहकरी",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-9/sanskrit/sharada/05-esha-sa-kritakabuddhih.pdf"
+          },
+          "number": 5
         }
       ]
     },
@@ -14467,6 +14477,62 @@
       ]
     },
     {
+      "id": "papers-g12-pyq-2026-chemistry",
+      "gradeId": "papers",
+      "subjectId": "papers-g12",
+      "title": "Chemistry Board Exam 2026 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "pyq",
+        "grade": 12,
+        "year": 2026,
+        "exam": "main",
+        "subject": "Chemistry"
+      },
+      "chapters": [
+        {
+          "id": "papers-g12-pyq-2026-chemistry-01",
+          "title": "Class 12 Chemistry Board Paper 2026 (Set 56/1/1) – full solution with CBSE step marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-12/pyq-2026-chemistry/01-set-56-1-1.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "papers-g12-pyq-2026-mathematics",
+      "gradeId": "papers",
+      "subjectId": "papers-g12",
+      "title": "Mathematics Board Exam 2026 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "pyq",
+        "grade": 12,
+        "year": 2026,
+        "exam": "main",
+        "subject": "Mathematics"
+      },
+      "chapters": [
+        {
+          "id": "papers-g12-pyq-2026-mathematics-01",
+          "title": "Class 12 Mathematics Board Paper 2026 (Set 65/1/1) – full solution with CBSE step marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-12/pyq-2026-mathematics/01-set-65-1-1.pdf"
+          }
+        }
+      ]
+    },
+    {
       "id": "papers-g12-pyq-2026-physics",
       "gradeId": "papers",
       "subjectId": "papers-g12",
@@ -14490,6 +14556,60 @@
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-12/pyq-2026-physics/01-set-55-1-1.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "papers-g12-sqp-2026-27-chemistry",
+      "gradeId": "papers",
+      "subjectId": "papers-g12",
+      "title": "Chemistry Sample Paper 2026-27 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "sqp",
+        "grade": 12,
+        "session": "2026-27",
+        "subject": "Chemistry"
+      },
+      "chapters": [
+        {
+          "id": "papers-g12-sqp-2026-27-chemistry-01",
+          "title": "Class 12 Chemistry Sample Paper 2026-27 – full solution with CBSE step marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-12/sqp-2026-27-chemistry/01-sample-paper.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "papers-g12-sqp-2026-27-mathematics",
+      "gradeId": "papers",
+      "subjectId": "papers-g12",
+      "title": "Mathematics Sample Paper 2026-27 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "sqp",
+        "grade": 12,
+        "session": "2026-27",
+        "subject": "Mathematics"
+      },
+      "chapters": [
+        {
+          "id": "papers-g12-sqp-2026-27-mathematics-01",
+          "title": "Class 12 Mathematics Sample Paper 2026-27 – full solution with CBSE step marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-12/sqp-2026-27-mathematics/01-sample-paper.pdf"
           }
         }
       ]
