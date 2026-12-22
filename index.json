@@ -4173,6 +4173,50 @@
       ]
     },
     {
+      "id": "g12-physics-notes",
+      "gradeId": "g12",
+      "subjectId": "g12-physics",
+      "title": "Physics – Chapter Notes",
+      "order": 100,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g12-physics-notes-01",
+          "title": "Electric Charges and Fields",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/01-electric-charges-and-fields.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "g12-physics-notes-hindi-medium",
+      "gradeId": "g12",
+      "subjectId": "g12-physics",
+      "title": "भौतिकी – अध्याय नोट्स",
+      "order": 101,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g12-physics-notes-hindi-medium-01",
+          "title": "वैद्युत आवेश तथा क्षेत्र",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/hindi-medium/01-electric-charges-and-fields.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
       "id": "teacher-resources-cbse-circulars",
       "gradeId": "teacher-resources",
       "subjectId": "teacher-resources-cbse-circulars",
@@ -13440,7 +13484,7 @@
       "gradeId": "g12",
       "subjectId": "g12-physics",
       "title": "Physics – NCERT Solutions",
-      "order": 50,
+      "order": 52,
       "publisher": "Padhaku",
       "medium": "en",
       "type": "solutions",
@@ -13592,7 +13636,7 @@
       "gradeId": "g12",
       "subjectId": "g12-physics",
       "title": "भौतिकी – NCERT समाधान",
-      "order": 51,
+      "order": 53,
       "publisher": "Padhaku",
       "medium": "hi",
       "type": "solutions",
