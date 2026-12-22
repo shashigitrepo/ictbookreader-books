@@ -13086,6 +13086,96 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/biology/04-principles-of-inheritance-and-variation.pdf"
           },
           "number": 4
+        },
+        {
+          "id": "g12-biology-solutions-05",
+          "title": "Molecular Basis of Inheritance",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/biology/05-molecular-basis-of-inheritance.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g12-biology-solutions-06",
+          "title": "Evolution",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/biology/06-evolution.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g12-biology-solutions-07",
+          "title": "Human Health and Disease",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/biology/07-human-health-and-disease.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g12-biology-solutions-08",
+          "title": "Microbes in Human Welfare",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/biology/08-microbes-in-human-welfare.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g12-biology-solutions-09",
+          "title": "Biotechnology: Principles and Processes",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/biology/09-biotechnology-principles-and-processes.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g12-biology-solutions-10",
+          "title": "Biotechnology and its Applications",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/biology/10-biotechnology-and-its-applications.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g12-biology-solutions-11",
+          "title": "Organisms and Populations",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/biology/11-organisms-and-populations.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g12-biology-solutions-12",
+          "title": "Ecosystem",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/biology/12-ecosystem.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g12-biology-solutions-13",
+          "title": "Biodiversity and Conservation",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/biology/13-biodiversity-and-conservation.pdf"
+          },
+          "number": 13
         }
       ]
     },
@@ -13138,6 +13228,96 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/biology/hindi-medium/04-principles-of-inheritance-and-variation.pdf"
           },
           "number": 4
+        },
+        {
+          "id": "g12-biology-solutions-hindi-medium-05",
+          "title": "वंशागति का आणविक आधार",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/biology/hindi-medium/05-molecular-basis-of-inheritance.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g12-biology-solutions-hindi-medium-06",
+          "title": "विकास",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/biology/hindi-medium/06-evolution.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g12-biology-solutions-hindi-medium-07",
+          "title": "मानव स्वास्थ्य तथा रोग",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/biology/hindi-medium/07-human-health-and-disease.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g12-biology-solutions-hindi-medium-08",
+          "title": "मानव कल्याण में सूक्ष्मजीव",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/biology/hindi-medium/08-microbes-in-human-welfare.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g12-biology-solutions-hindi-medium-09",
+          "title": "जैव प्रौद्योगिकी- सिद्धांत व प्रक्रम",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/biology/hindi-medium/09-biotechnology-principles-and-processes.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g12-biology-solutions-hindi-medium-10",
+          "title": "जैव प्रौद्योगिकी एवं उसके उपयोग",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/biology/hindi-medium/10-biotechnology-and-its-applications.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g12-biology-solutions-hindi-medium-11",
+          "title": "जीव और समष्टियाँ",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/biology/hindi-medium/11-organisms-and-populations.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g12-biology-solutions-hindi-medium-12",
+          "title": "पारितंत्र",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/biology/hindi-medium/12-ecosystem.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g12-biology-solutions-hindi-medium-13",
+          "title": "जैव-विविधता एवं संरक्षण",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/biology/hindi-medium/13-biodiversity-and-conservation.pdf"
+          },
+          "number": 13
         }
       ]
     },
