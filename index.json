@@ -4323,9 +4323,19 @@
           "number": 5
         },
         {
+          "id": "g12-chemistry-notes-07",
+          "title": "Alcohols, Phenols and Ethers",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/chemistry/07-alcohols-phenols-and-ethers.pdf"
+          },
+          "number": 7
+        },
+        {
           "id": "g12-chemistry-notes-09",
           "title": "Amines",
-          "order": 6,
+          "order": 7,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/chemistry/09-amines.pdf"
@@ -4395,9 +4405,19 @@
           "number": 5
         },
         {
+          "id": "g12-chemistry-notes-hindi-medium-07",
+          "title": "ऐल्कोहॉल, फ़ीनॉल एवं ईथर",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/chemistry/hindi-medium/07-alcohols-phenols-and-ethers.pdf"
+          },
+          "number": 7
+        },
+        {
           "id": "g12-chemistry-notes-hindi-medium-09",
           "title": "ऐमीन",
-          "order": 6,
+          "order": 7,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/chemistry/hindi-medium/09-amines.pdf"
