@@ -4323,9 +4323,19 @@
           "number": 5
         },
         {
+          "id": "g12-chemistry-notes-06",
+          "title": "Haloalkanes and Haloarenes",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/chemistry/06-haloalkanes-and-haloarenes.pdf"
+          },
+          "number": 6
+        },
+        {
           "id": "g12-chemistry-notes-07",
           "title": "Alcohols, Phenols and Ethers",
-          "order": 6,
+          "order": 7,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/chemistry/07-alcohols-phenols-and-ethers.pdf"
@@ -4333,9 +4343,19 @@
           "number": 7
         },
         {
+          "id": "g12-chemistry-notes-08",
+          "title": "Aldehydes, Ketones and Carboxylic Acids",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/chemistry/08-aldehydes-ketones-and-carboxylic-acids.pdf"
+          },
+          "number": 8
+        },
+        {
           "id": "g12-chemistry-notes-09",
           "title": "Amines",
-          "order": 7,
+          "order": 9,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/chemistry/09-amines.pdf"
@@ -4345,7 +4365,7 @@
         {
           "id": "g12-chemistry-notes-10",
           "title": "Biomolecules",
-          "order": 8,
+          "order": 10,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/chemistry/10-biomolecules.pdf"
@@ -4415,9 +4435,19 @@
           "number": 5
         },
         {
+          "id": "g12-chemistry-notes-hindi-medium-06",
+          "title": "हैलोऐल्केन तथा हैलोऐरीन",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/chemistry/hindi-medium/06-haloalkanes-and-haloarenes.pdf"
+          },
+          "number": 6
+        },
+        {
           "id": "g12-chemistry-notes-hindi-medium-07",
           "title": "ऐल्कोहॉल, फ़ीनॉल एवं ईथर",
-          "order": 6,
+          "order": 7,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/chemistry/hindi-medium/07-alcohols-phenols-and-ethers.pdf"
@@ -4425,9 +4455,19 @@
           "number": 7
         },
         {
+          "id": "g12-chemistry-notes-hindi-medium-08",
+          "title": "ऐल्डिहाइड, कीटोन एवं कार्बोक्सिलिक अम्ल",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/chemistry/hindi-medium/08-aldehydes-ketones-and-carboxylic-acids.pdf"
+          },
+          "number": 8
+        },
+        {
           "id": "g12-chemistry-notes-hindi-medium-09",
           "title": "ऐमीन",
-          "order": 7,
+          "order": 9,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/chemistry/hindi-medium/09-amines.pdf"
@@ -4437,7 +4477,7 @@
         {
           "id": "g12-chemistry-notes-hindi-medium-10",
           "title": "जैव-अणु",
-          "order": 8,
+          "order": 10,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/chemistry/hindi-medium/10-biomolecules.pdf"
