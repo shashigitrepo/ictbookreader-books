@@ -4311,6 +4311,16 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/chemistry/04-the-d-and-f-block-elements.pdf"
           },
           "number": 4
+        },
+        {
+          "id": "g12-chemistry-notes-05",
+          "title": "Coordination Compounds",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/chemistry/05-coordination-compounds.pdf"
+          },
+          "number": 5
         }
       ]
     },
@@ -4363,6 +4373,16 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/chemistry/hindi-medium/04-the-d-and-f-block-elements.pdf"
           },
           "number": 4
+        },
+        {
+          "id": "g12-chemistry-notes-hindi-medium-05",
+          "title": "उपसहसंयोजन यौगिक",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/chemistry/hindi-medium/05-coordination-compounds.pdf"
+          },
+          "number": 5
         }
       ]
     },
