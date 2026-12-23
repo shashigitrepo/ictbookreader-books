@@ -4283,9 +4283,19 @@
           "number": 1
         },
         {
+          "id": "g12-chemistry-notes-02",
+          "title": "Electrochemistry",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/chemistry/02-electrochemistry.pdf"
+          },
+          "number": 2
+        },
+        {
           "id": "g12-chemistry-notes-03",
           "title": "Chemical Kinetics",
-          "order": 2,
+          "order": 3,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/chemistry/03-chemical-kinetics.pdf"
@@ -4315,9 +4325,19 @@
           "number": 1
         },
         {
+          "id": "g12-chemistry-notes-hindi-medium-02",
+          "title": "वैद्युत रसायन",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/chemistry/hindi-medium/02-electrochemistry.pdf"
+          },
+          "number": 2
+        },
+        {
           "id": "g12-chemistry-notes-hindi-medium-03",
           "title": "रासायनिक बलगतिकी",
-          "order": 2,
+          "order": 3,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/chemistry/hindi-medium/03-chemical-kinetics.pdf"
