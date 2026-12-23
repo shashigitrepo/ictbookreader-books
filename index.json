@@ -4321,6 +4321,26 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/chemistry/05-coordination-compounds.pdf"
           },
           "number": 5
+        },
+        {
+          "id": "g12-chemistry-notes-07",
+          "title": "Alcohols, Phenols and Ethers",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/chemistry/07-alcohols-phenols-and-ethers.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g12-chemistry-notes-09",
+          "title": "Amines",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/chemistry/09-amines.pdf"
+          },
+          "number": 9
         }
       ]
     },
@@ -4383,6 +4403,26 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/chemistry/hindi-medium/05-coordination-compounds.pdf"
           },
           "number": 5
+        },
+        {
+          "id": "g12-chemistry-notes-hindi-medium-07",
+          "title": "ऐल्कोहॉल, फ़ीनॉल एवं ईथर",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/chemistry/hindi-medium/07-alcohols-phenols-and-ethers.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g12-chemistry-notes-hindi-medium-09",
+          "title": "ऐमीन",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/chemistry/hindi-medium/09-amines.pdf"
+          },
+          "number": 9
         }
       ]
     },
@@ -4435,6 +4475,96 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/04-moving-charges-and-magnetism.pdf"
           },
           "number": 4
+        },
+        {
+          "id": "g12-physics-notes-05",
+          "title": "Magnetism and Matter",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/05-magnetism-and-matter.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g12-physics-notes-06",
+          "title": "Electromagnetic Induction",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/06-electromagnetic-induction.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g12-physics-notes-07",
+          "title": "Alternating Current",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/07-alternating-current.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g12-physics-notes-08",
+          "title": "Electromagnetic Waves",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/08-electromagnetic-waves.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g12-physics-notes-09",
+          "title": "Ray Optics and Optical Instruments",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/09-ray-optics-and-optical-instruments.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g12-physics-notes-10",
+          "title": "Wave Optics",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/10-wave-optics.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g12-physics-notes-11",
+          "title": "Dual Nature of Radiation and Matter",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/11-dual-nature-of-radiation-and-matter.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g12-physics-notes-12",
+          "title": "Atoms",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/12-atoms.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g12-physics-notes-13",
+          "title": "Nuclei",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/13-nuclei.pdf"
+          },
+          "number": 13
         }
       ]
     },
@@ -4487,6 +4617,96 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/hindi-medium/04-moving-charges-and-magnetism.pdf"
           },
           "number": 4
+        },
+        {
+          "id": "g12-physics-notes-hindi-medium-05",
+          "title": "चुंबकत्व एवं द्रव्य",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/hindi-medium/05-magnetism-and-matter.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g12-physics-notes-hindi-medium-06",
+          "title": "वैद्युतचुंबकीय प्रेरण",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/hindi-medium/06-electromagnetic-induction.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g12-physics-notes-hindi-medium-07",
+          "title": "प्रत्यावर्ती धारा",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/hindi-medium/07-alternating-current.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g12-physics-notes-hindi-medium-08",
+          "title": "वैद्युतचुंबकीय तरंगें",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/hindi-medium/08-electromagnetic-waves.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g12-physics-notes-hindi-medium-09",
+          "title": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/hindi-medium/09-ray-optics-and-optical-instruments.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g12-physics-notes-hindi-medium-10",
+          "title": "तरंग-प्रकाशिकी",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/hindi-medium/10-wave-optics.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g12-physics-notes-hindi-medium-11",
+          "title": "विकिरण तथा द्रव्य की द्वैत प्रकृति",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/hindi-medium/11-dual-nature-of-radiation-and-matter.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g12-physics-notes-hindi-medium-12",
+          "title": "परमाणु",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/hindi-medium/12-atoms.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g12-physics-notes-hindi-medium-13",
+          "title": "नाभिक",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/hindi-medium/13-nuclei.pdf"
+          },
+          "number": 13
         }
       ]
     },
