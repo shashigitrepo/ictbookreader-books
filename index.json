@@ -4291,6 +4291,26 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/02-electrostatic-potential-and-capacitance.pdf"
           },
           "number": 2
+        },
+        {
+          "id": "g12-physics-notes-03",
+          "title": "Current Electricity",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/03-current-electricity.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g12-physics-notes-04",
+          "title": "Moving Charges and Magnetism",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/04-moving-charges-and-magnetism.pdf"
+          },
+          "number": 4
         }
       ]
     },
@@ -4323,6 +4343,26 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/hindi-medium/02-electrostatic-potential-and-capacitance.pdf"
           },
           "number": 2
+        },
+        {
+          "id": "g12-physics-notes-hindi-medium-03",
+          "title": "विद्युत धारा",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/hindi-medium/03-current-electricity.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g12-physics-notes-hindi-medium-04",
+          "title": "गतिमान आवेश और चुंबकत्व",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/hindi-medium/04-moving-charges-and-magnetism.pdf"
+          },
+          "number": 4
         }
       ]
     },
