@@ -4435,6 +4435,56 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/04-moving-charges-and-magnetism.pdf"
           },
           "number": 4
+        },
+        {
+          "id": "g12-physics-notes-05",
+          "title": "Magnetism and Matter",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/05-magnetism-and-matter.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g12-physics-notes-06",
+          "title": "Electromagnetic Induction",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/06-electromagnetic-induction.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g12-physics-notes-07",
+          "title": "Alternating Current",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/07-alternating-current.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g12-physics-notes-08",
+          "title": "Electromagnetic Waves",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/08-electromagnetic-waves.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g12-physics-notes-09",
+          "title": "Ray Optics and Optical Instruments",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/09-ray-optics-and-optical-instruments.pdf"
+          },
+          "number": 9
         }
       ]
     },
@@ -4487,6 +4537,56 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/hindi-medium/04-moving-charges-and-magnetism.pdf"
           },
           "number": 4
+        },
+        {
+          "id": "g12-physics-notes-hindi-medium-05",
+          "title": "चुंबकत्व एवं द्रव्य",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/hindi-medium/05-magnetism-and-matter.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g12-physics-notes-hindi-medium-06",
+          "title": "वैद्युतचुंबकीय प्रेरण",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/hindi-medium/06-electromagnetic-induction.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g12-physics-notes-hindi-medium-07",
+          "title": "प्रत्यावर्ती धारा",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/hindi-medium/07-alternating-current.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g12-physics-notes-hindi-medium-08",
+          "title": "वैद्युतचुंबकीय तरंगें",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/hindi-medium/08-electromagnetic-waves.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g12-physics-notes-hindi-medium-09",
+          "title": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/hindi-medium/09-ray-optics-and-optical-instruments.pdf"
+          },
+          "number": 9
         }
       ]
     },
