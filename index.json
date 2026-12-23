@@ -4263,6 +4263,130 @@
       ]
     },
     {
+      "id": "g12-chemistry-notes",
+      "gradeId": "g12",
+      "subjectId": "g12-chemistry",
+      "title": "Chemistry – Chapter Notes",
+      "order": 100,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g12-chemistry-notes-01",
+          "title": "Solutions",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/chemistry/01-solutions.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g12-chemistry-notes-02",
+          "title": "Electrochemistry",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/chemistry/02-electrochemistry.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g12-chemistry-notes-03",
+          "title": "Chemical Kinetics",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/chemistry/03-chemical-kinetics.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g12-chemistry-notes-04",
+          "title": "The d- and f-Block Elements",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/chemistry/04-the-d-and-f-block-elements.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g12-chemistry-notes-05",
+          "title": "Coordination Compounds",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/chemistry/05-coordination-compounds.pdf"
+          },
+          "number": 5
+        }
+      ]
+    },
+    {
+      "id": "g12-chemistry-notes-hindi-medium",
+      "gradeId": "g12",
+      "subjectId": "g12-chemistry",
+      "title": "रसायन – अध्याय नोट्स",
+      "order": 101,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g12-chemistry-notes-hindi-medium-01",
+          "title": "विलयन",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/chemistry/hindi-medium/01-solutions.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g12-chemistry-notes-hindi-medium-02",
+          "title": "वैद्युत रसायन",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/chemistry/hindi-medium/02-electrochemistry.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g12-chemistry-notes-hindi-medium-03",
+          "title": "रासायनिक बलगतिकी",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/chemistry/hindi-medium/03-chemical-kinetics.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g12-chemistry-notes-hindi-medium-04",
+          "title": "d- एवं f-ब्लॉक के तत्व",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/chemistry/hindi-medium/04-the-d-and-f-block-elements.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g12-chemistry-notes-hindi-medium-05",
+          "title": "उपसहसंयोजन यौगिक",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/chemistry/hindi-medium/05-coordination-compounds.pdf"
+          },
+          "number": 5
+        }
+      ]
+    },
+    {
       "id": "g12-physics-notes",
       "gradeId": "g12",
       "subjectId": "g12-physics",
@@ -4291,6 +4415,26 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/02-electrostatic-potential-and-capacitance.pdf"
           },
           "number": 2
+        },
+        {
+          "id": "g12-physics-notes-03",
+          "title": "Current Electricity",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/03-current-electricity.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g12-physics-notes-04",
+          "title": "Moving Charges and Magnetism",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/04-moving-charges-and-magnetism.pdf"
+          },
+          "number": 4
         }
       ]
     },
@@ -4323,6 +4467,26 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/hindi-medium/02-electrostatic-potential-and-capacitance.pdf"
           },
           "number": 2
+        },
+        {
+          "id": "g12-physics-notes-hindi-medium-03",
+          "title": "विद्युत धारा",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/hindi-medium/03-current-electricity.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g12-physics-notes-hindi-medium-04",
+          "title": "गतिमान आवेश और चुंबकत्व",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/physics/hindi-medium/04-moving-charges-and-magnetism.pdf"
+          },
+          "number": 4
         }
       ]
     },
@@ -13346,7 +13510,7 @@
       "gradeId": "g12",
       "subjectId": "g12-chemistry",
       "title": "Chemistry – NCERT Solutions",
-      "order": 50,
+      "order": 52,
       "publisher": "Padhaku",
       "medium": "en",
       "type": "solutions",
@@ -13458,7 +13622,7 @@
       "gradeId": "g12",
       "subjectId": "g12-chemistry",
       "title": "रसायन विज्ञान – NCERT समाधान",
-      "order": 51,
+      "order": 53,
       "publisher": "Padhaku",
       "medium": "hi",
       "type": "solutions",
