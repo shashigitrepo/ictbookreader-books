@@ -4371,6 +4371,16 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/10-biotechnology-and-its-applications.pdf"
           },
           "number": 10
+        },
+        {
+          "id": "g12-biology-notes-12",
+          "title": "Ecosystem",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/12-ecosystem.pdf"
+          },
+          "number": 12
         }
       ]
     },
@@ -4483,6 +4493,16 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/hindi-medium/10-biotechnology-and-its-applications.pdf"
           },
           "number": 10
+        },
+        {
+          "id": "g12-biology-notes-hindi-medium-12",
+          "title": "पारितंत्र",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/hindi-medium/12-ecosystem.pdf"
+          },
+          "number": 12
         }
       ]
     },
