@@ -4273,9 +4273,19 @@
       "type": "notes",
       "chapters": [
         {
+          "id": "g12-biology-notes-02",
+          "title": "Human Reproduction",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/02-human-reproduction.pdf"
+          },
+          "number": 2
+        },
+        {
           "id": "g12-biology-notes-03",
           "title": "Reproductive Health",
-          "order": 1,
+          "order": 2,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/03-reproductive-health.pdf"
@@ -4295,9 +4305,19 @@
       "type": "notes",
       "chapters": [
         {
+          "id": "g12-biology-notes-hindi-medium-02",
+          "title": "मानव जनन",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/hindi-medium/02-human-reproduction.pdf"
+          },
+          "number": 2
+        },
+        {
           "id": "g12-biology-notes-hindi-medium-03",
           "title": "जनन स्वास्थ्य",
-          "order": 1,
+          "order": 2,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/hindi-medium/03-reproductive-health.pdf"
