@@ -4333,9 +4333,19 @@
           "number": 6
         },
         {
+          "id": "g12-biology-notes-07",
+          "title": "Human Health and Disease",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/07-human-health-and-disease.pdf"
+          },
+          "number": 7
+        },
+        {
           "id": "g12-biology-notes-08",
           "title": "Microbes in Human Welfare",
-          "order": 7,
+          "order": 8,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/08-microbes-in-human-welfare.pdf"
@@ -4345,7 +4355,7 @@
         {
           "id": "g12-biology-notes-09",
           "title": "Biotechnology: Principles and Processes",
-          "order": 8,
+          "order": 9,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/09-biotechnology-principles-and-processes.pdf"
@@ -4425,9 +4435,19 @@
           "number": 6
         },
         {
+          "id": "g12-biology-notes-hindi-medium-07",
+          "title": "मानव स्वास्थ्य तथा रोग",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/hindi-medium/07-human-health-and-disease.pdf"
+          },
+          "number": 7
+        },
+        {
           "id": "g12-biology-notes-hindi-medium-08",
           "title": "मानव कल्याण में सूक्ष्मजीव",
-          "order": 7,
+          "order": 8,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/hindi-medium/08-microbes-in-human-welfare.pdf"
@@ -4437,7 +4457,7 @@
         {
           "id": "g12-biology-notes-hindi-medium-09",
           "title": "जैव प्रौद्योगिकी- सिद्धांत व प्रक्रम",
-          "order": 8,
+          "order": 9,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/hindi-medium/09-biotechnology-principles-and-processes.pdf"
