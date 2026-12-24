@@ -4769,6 +4769,16 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/mathematics/11-three-dimensional-geometry.pdf"
           },
           "number": 11
+        },
+        {
+          "id": "g12-mathematics-notes-12",
+          "title": "Linear Programming",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/mathematics/12-linear-programming.pdf"
+          },
+          "number": 12
         }
       ]
     },
@@ -4891,6 +4901,16 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/mathematics/hindi-medium/11-three-dimensional-geometry.pdf"
           },
           "number": 11
+        },
+        {
+          "id": "g12-mathematics-notes-hindi-medium-12",
+          "title": "रैखिक प्रोग्रामन",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/mathematics/hindi-medium/12-linear-programming.pdf"
+          },
+          "number": 12
         }
       ]
     },
