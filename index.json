@@ -4373,9 +4373,19 @@
           "number": 10
         },
         {
+          "id": "g12-biology-notes-11",
+          "title": "Organisms and Populations",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/11-organisms-and-populations.pdf"
+          },
+          "number": 11
+        },
+        {
           "id": "g12-biology-notes-12",
           "title": "Ecosystem",
-          "order": 11,
+          "order": 12,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/12-ecosystem.pdf"
@@ -4385,7 +4395,7 @@
         {
           "id": "g12-biology-notes-13",
           "title": "Biodiversity and Conservation",
-          "order": 12,
+          "order": 13,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/13-biodiversity-and-conservation.pdf"
@@ -4505,9 +4515,19 @@
           "number": 10
         },
         {
+          "id": "g12-biology-notes-hindi-medium-11",
+          "title": "जीव और समष्टियाँ",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/hindi-medium/11-organisms-and-populations.pdf"
+          },
+          "number": 11
+        },
+        {
           "id": "g12-biology-notes-hindi-medium-12",
           "title": "पारितंत्र",
-          "order": 11,
+          "order": 12,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/hindi-medium/12-ecosystem.pdf"
@@ -4517,7 +4537,7 @@
         {
           "id": "g12-biology-notes-hindi-medium-13",
           "title": "जैव-विविधता एवं संरक्षण",
-          "order": 12,
+          "order": 13,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/hindi-medium/13-biodiversity-and-conservation.pdf"
