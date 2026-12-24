@@ -4749,6 +4749,46 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/mathematics/09-differential-equations.pdf"
           },
           "number": 9
+        },
+        {
+          "id": "g12-mathematics-notes-10",
+          "title": "Vector Algebra",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/mathematics/10-vector-algebra.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g12-mathematics-notes-11",
+          "title": "Three Dimensional Geometry",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/mathematics/11-three-dimensional-geometry.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g12-mathematics-notes-12",
+          "title": "Linear Programming",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/mathematics/12-linear-programming.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g12-mathematics-notes-13",
+          "title": "Probability",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/mathematics/13-probability.pdf"
+          },
+          "number": 13
         }
       ]
     },
@@ -4851,6 +4891,46 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/mathematics/hindi-medium/09-differential-equations.pdf"
           },
           "number": 9
+        },
+        {
+          "id": "g12-mathematics-notes-hindi-medium-10",
+          "title": "सदिश बीजगणित",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/mathematics/hindi-medium/10-vector-algebra.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g12-mathematics-notes-hindi-medium-11",
+          "title": "त्रि-विमीय ज्यामिति",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/mathematics/hindi-medium/11-three-dimensional-geometry.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g12-mathematics-notes-hindi-medium-12",
+          "title": "रैखिक प्रोग्रामन",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/mathematics/hindi-medium/12-linear-programming.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g12-mathematics-notes-hindi-medium-13",
+          "title": "प्रायिकता",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/mathematics/hindi-medium/13-probability.pdf"
+          },
+          "number": 13
         }
       ]
     },
