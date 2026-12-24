@@ -4273,9 +4273,19 @@
       "type": "notes",
       "chapters": [
         {
+          "id": "g12-biology-notes-01",
+          "title": "Sexual Reproduction in Flowering Plants",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/01-sexual-reproduction-in-flowering-plants.pdf"
+          },
+          "number": 1
+        },
+        {
           "id": "g12-biology-notes-02",
           "title": "Human Reproduction",
-          "order": 1,
+          "order": 2,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/02-human-reproduction.pdf"
@@ -4285,7 +4295,7 @@
         {
           "id": "g12-biology-notes-03",
           "title": "Reproductive Health",
-          "order": 2,
+          "order": 3,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/03-reproductive-health.pdf"
@@ -4305,9 +4315,19 @@
       "type": "notes",
       "chapters": [
         {
+          "id": "g12-biology-notes-hindi-medium-01",
+          "title": "पुष्पी पादपों में लैंगिक प्रजनन",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/hindi-medium/01-sexual-reproduction-in-flowering-plants.pdf"
+          },
+          "number": 1
+        },
+        {
           "id": "g12-biology-notes-hindi-medium-02",
           "title": "मानव जनन",
-          "order": 1,
+          "order": 2,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/hindi-medium/02-human-reproduction.pdf"
@@ -4317,7 +4337,7 @@
         {
           "id": "g12-biology-notes-hindi-medium-03",
           "title": "जनन स्वास्थ्य",
-          "order": 2,
+          "order": 3,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/hindi-medium/03-reproductive-health.pdf"
