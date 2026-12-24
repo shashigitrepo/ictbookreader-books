@@ -4361,6 +4361,16 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/09-biotechnology-principles-and-processes.pdf"
           },
           "number": 9
+        },
+        {
+          "id": "g12-biology-notes-10",
+          "title": "Biotechnology and its Applications",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/10-biotechnology-and-its-applications.pdf"
+          },
+          "number": 10
         }
       ]
     },
@@ -4463,6 +4473,16 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/hindi-medium/09-biotechnology-principles-and-processes.pdf"
           },
           "number": 9
+        },
+        {
+          "id": "g12-biology-notes-hindi-medium-10",
+          "title": "जैव प्रौद्योगिकी एवं उसके उपयोग",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/hindi-medium/10-biotechnology-and-its-applications.pdf"
+          },
+          "number": 10
         }
       ]
     },
