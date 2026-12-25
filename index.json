@@ -4985,6 +4985,28 @@
       ]
     },
     {
+      "id": "g12-hindi-notes-aroh",
+      "gradeId": "g12",
+      "subjectId": "g12-hindi",
+      "title": "आरोह भाग 2 – अध्याय नोट्स",
+      "order": 101,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g12-hindi-notes-aroh-01",
+          "title": "आत्मपरिचय, एक गीत",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/hindi/aroh/01-aatmaparichay-ek-geet.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
       "id": "g12-mathematics-notes",
       "gradeId": "g12",
       "subjectId": "g12-mathematics",
