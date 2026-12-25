@@ -14954,6 +14954,220 @@
       ]
     },
     {
+      "id": "g12-english-solutions-flamingo",
+      "gradeId": "g12",
+      "subjectId": "g12-english",
+      "title": "Flamingo – NCERT Solutions",
+      "order": 51,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g12-english-solutions-flamingo-01",
+          "title": "The Last Lesson",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/english/flamingo/01-the-last-lesson.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g12-english-solutions-flamingo-02",
+          "title": "Lost Spring",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/english/flamingo/02-lost-spring.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g12-english-solutions-flamingo-03",
+          "title": "Deep Water",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/english/flamingo/03-deep-water.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g12-english-solutions-flamingo-04",
+          "title": "The Rattrap",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/english/flamingo/04-the-rattrap.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g12-english-solutions-flamingo-05",
+          "title": "Indigo",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/english/flamingo/05-indigo.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g12-english-solutions-flamingo-06",
+          "title": "Poets and Pancakes",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/english/flamingo/06-poets-and-pancakes.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g12-english-solutions-flamingo-07",
+          "title": "The Interview",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/english/flamingo/07-the-interview.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g12-english-solutions-flamingo-08",
+          "title": "Going Places",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/english/flamingo/08-going-places.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g12-english-solutions-flamingo-11",
+          "title": "My Mother at Sixty-six",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/english/flamingo/11-my-mother-at-sixty-six.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g12-english-solutions-flamingo-12",
+          "title": "Keeping Quiet",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/english/flamingo/12-keeping-quiet.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g12-english-solutions-flamingo-13",
+          "title": "A Thing of Beauty",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/english/flamingo/13-a-thing-of-beauty.pdf"
+          },
+          "number": 13
+        },
+        {
+          "id": "g12-english-solutions-flamingo-14",
+          "title": "A Roadside Stand",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/english/flamingo/14-a-roadside-stand.pdf"
+          },
+          "number": 14
+        },
+        {
+          "id": "g12-english-solutions-flamingo-15",
+          "title": "Aunt Jennifer’s Tigers",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/english/flamingo/15-aunt-jennifers-tigers.pdf"
+          },
+          "number": 15
+        }
+      ]
+    },
+    {
+      "id": "g12-english-solutions-vistas",
+      "gradeId": "g12",
+      "subjectId": "g12-english",
+      "title": "Vistas – NCERT Solutions",
+      "order": 52,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g12-english-solutions-vistas-01",
+          "title": "The Third Level",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/english/vistas/01-the-third-level.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g12-english-solutions-vistas-02",
+          "title": "The Tiger King",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/english/vistas/02-the-tiger-king.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g12-english-solutions-vistas-03",
+          "title": "Journey to the End of the Earth",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/english/vistas/03-journey-to-the-end-of-the-earth.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g12-english-solutions-vistas-04",
+          "title": "The Enemy",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/english/vistas/04-the-enemy.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g12-english-solutions-vistas-05",
+          "title": "On the Face of It",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/english/vistas/05-on-the-face-of-it.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g12-english-solutions-vistas-06",
+          "title": "Memories of Childhood",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/english/vistas/06-memories-of-childhood.pdf"
+          },
+          "number": 6
+        }
+      ]
+    },
+    {
       "id": "g12-informatics-practices-solutions",
       "gradeId": "g12",
       "subjectId": "g12-informatics-practices",
