@@ -4771,6 +4771,28 @@
       ]
     },
     {
+      "id": "g12-english-notes-flamingo",
+      "gradeId": "g12",
+      "subjectId": "g12-english",
+      "title": "Flamingo – Chapter Notes",
+      "order": 101,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g12-english-notes-flamingo-01",
+          "title": "The Last Lesson",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/english/flamingo/01-the-last-lesson.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
       "id": "g12-mathematics-notes",
       "gradeId": "g12",
       "subjectId": "g12-mathematics",
