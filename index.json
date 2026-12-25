@@ -4333,14 +4333,74 @@
           "number": 6
         },
         {
+          "id": "g12-biology-notes-07",
+          "title": "Human Health and Disease",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/07-human-health-and-disease.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g12-biology-notes-08",
+          "title": "Microbes in Human Welfare",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/08-microbes-in-human-welfare.pdf"
+          },
+          "number": 8
+        },
+        {
           "id": "g12-biology-notes-09",
           "title": "Biotechnology: Principles and Processes",
-          "order": 7,
+          "order": 9,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/09-biotechnology-principles-and-processes.pdf"
           },
           "number": 9
+        },
+        {
+          "id": "g12-biology-notes-10",
+          "title": "Biotechnology and its Applications",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/10-biotechnology-and-its-applications.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g12-biology-notes-11",
+          "title": "Organisms and Populations",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/11-organisms-and-populations.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g12-biology-notes-12",
+          "title": "Ecosystem",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/12-ecosystem.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g12-biology-notes-13",
+          "title": "Biodiversity and Conservation",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/13-biodiversity-and-conservation.pdf"
+          },
+          "number": 13
         }
       ]
     },
@@ -4415,14 +4475,74 @@
           "number": 6
         },
         {
+          "id": "g12-biology-notes-hindi-medium-07",
+          "title": "मानव स्वास्थ्य तथा रोग",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/hindi-medium/07-human-health-and-disease.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g12-biology-notes-hindi-medium-08",
+          "title": "मानव कल्याण में सूक्ष्मजीव",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/hindi-medium/08-microbes-in-human-welfare.pdf"
+          },
+          "number": 8
+        },
+        {
           "id": "g12-biology-notes-hindi-medium-09",
           "title": "जैव प्रौद्योगिकी- सिद्धांत व प्रक्रम",
-          "order": 7,
+          "order": 9,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/hindi-medium/09-biotechnology-principles-and-processes.pdf"
           },
           "number": 9
+        },
+        {
+          "id": "g12-biology-notes-hindi-medium-10",
+          "title": "जैव प्रौद्योगिकी एवं उसके उपयोग",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/hindi-medium/10-biotechnology-and-its-applications.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g12-biology-notes-hindi-medium-11",
+          "title": "जीव और समष्टियाँ",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/hindi-medium/11-organisms-and-populations.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g12-biology-notes-hindi-medium-12",
+          "title": "पारितंत्र",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/hindi-medium/12-ecosystem.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g12-biology-notes-hindi-medium-13",
+          "title": "जैव-विविधता एवं संरक्षण",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/biology/hindi-medium/13-biodiversity-and-conservation.pdf"
+          },
+          "number": 13
         }
       ]
     },
@@ -15905,6 +16025,62 @@
       ]
     },
     {
+      "id": "papers-g12-pyq-2026-computer-science",
+      "gradeId": "papers",
+      "subjectId": "papers-g12",
+      "title": "Computer Science Board Exam 2026 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "pyq",
+        "grade": 12,
+        "year": 2026,
+        "exam": "main",
+        "subject": "Computer Science"
+      },
+      "chapters": [
+        {
+          "id": "papers-g12-pyq-2026-computer-science-01",
+          "title": "Class 12 Computer Science Board Paper 2026 (Q.P. Code 91) – full solution with CBSE step marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-12/pyq-2026-computer-science/01-qp-code-91.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "papers-g12-pyq-2026-informatics-practices",
+      "gradeId": "papers",
+      "subjectId": "papers-g12",
+      "title": "Informatics Practices Board Exam 2026 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "pyq",
+        "grade": 12,
+        "year": 2026,
+        "exam": "main",
+        "subject": "Informatics Practice"
+      },
+      "chapters": [
+        {
+          "id": "papers-g12-pyq-2026-informatics-practices-01",
+          "title": "Class 12 Informatics Practices Board Paper 2026 (Q.P. Code 90) – full solution with CBSE step marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-12/pyq-2026-informatics-practices/01-qp-code-90.pdf"
+          }
+        }
+      ]
+    },
+    {
       "id": "papers-g12-pyq-2026-mathematics",
       "gradeId": "papers",
       "subjectId": "papers-g12",
@@ -16010,6 +16186,60 @@
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-12/sqp-2026-27-chemistry/01-sample-paper.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "papers-g12-sqp-2026-27-computer-science",
+      "gradeId": "papers",
+      "subjectId": "papers-g12",
+      "title": "Computer Science Sample Paper 2026-27 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "sqp",
+        "grade": 12,
+        "session": "2026-27",
+        "subject": "Computer Science"
+      },
+      "chapters": [
+        {
+          "id": "papers-g12-sqp-2026-27-computer-science-01",
+          "title": "Class 12 Computer Science Sample Paper 2026-27 – full solution with CBSE step marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-12/sqp-2026-27-computer-science/01-sample-paper.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "papers-g12-sqp-2026-27-informatics-practices",
+      "gradeId": "papers",
+      "subjectId": "papers-g12",
+      "title": "Informatics Practices Sample Paper 2026-27 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "sqp",
+        "grade": 12,
+        "session": "2026-27",
+        "subject": "Informatics Practices"
+      },
+      "chapters": [
+        {
+          "id": "papers-g12-sqp-2026-27-informatics-practices-01",
+          "title": "Class 12 Informatics Practices Sample Paper 2026-27 – full solution with CBSE step marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-12/sqp-2026-27-informatics-practices/01-sample-paper.pdf"
           }
         }
       ]
