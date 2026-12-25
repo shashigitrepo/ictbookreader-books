@@ -4951,6 +4951,16 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/english/vistas/03-journey-to-the-end-of-the-earth.pdf"
           },
           "number": 3
+        },
+        {
+          "id": "g12-english-notes-vistas-04",
+          "title": "The Enemy",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/english/vistas/04-the-enemy.pdf"
+          },
+          "number": 4
         }
       ]
     },
