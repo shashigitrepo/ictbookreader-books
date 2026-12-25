@@ -1,5 +1,5 @@
 {
- "version": 10,
+ "version": 11,
  "patterns": [
   {
    "subject": "g10-science",
@@ -3868,7 +3868,236 @@
       }
      ]
     }
-   ]
+   ],
+   "course": "English R1",
+   "course_hi": "English R1"
+  },
+  {
+   "subject": "g9-english",
+   "title": "English (R2)",
+   "title_hi": "English (R2)",
+   "marks": 80,
+   "minutes": 180,
+   "session": "2026-27",
+   "instructions": [
+    "This question paper has four sections: A Reading, B Grammar, C Creative Writing, D Literature (Kaveri). All questions are compulsory.",
+    "Section A: 20 marks. Section B: 10 marks. Section C: 20 marks. Section D: 30 marks.",
+    "This paper follows the Class 9 design for English as Language R2.",
+    "Where an alternative is given after OR, attempt only one of the two. Keep to the word limits."
+   ],
+   "instructions_hi": [
+    "This question paper has four sections: A Reading, B Grammar, C Creative Writing, D Literature (Kaveri). All questions are compulsory.",
+    "Section A: 20 marks. Section B: 10 marks. Section C: 20 marks. Section D: 30 marks.",
+    "This paper follows the Class 9 design for English as Language R2.",
+    "Where an alternative is given after OR, attempt only one of the two. Keep to the word limits."
+   ],
+   "sections": [
+    {
+     "name": "Section A – Reading",
+     "name_hi": "Section A – Reading",
+     "chapters": [
+      11
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 12,
+       "count": 1
+      },
+      {
+       "type": "case_based",
+       "marks": 8,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "Section B – Grammar: Paragraph Completion",
+     "name_hi": "Section B – Grammar: Paragraph Completion",
+     "chapters": [
+      9
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 4,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "Section B – Grammar: Sentence Rearrangement",
+     "name_hi": "Section B – Grammar: Sentence Rearrangement",
+     "chapters": [
+      9
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 3,
+       "topic": "rearrangement"
+      }
+     ]
+    },
+    {
+     "name": "Section B – Grammar: Sentence Transformation",
+     "name_hi": "Section B – Grammar: Sentence Transformation",
+     "chapters": [
+      9
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 3,
+       "topic": "Reported|Conditional|Clauses"
+      }
+     ]
+    },
+    {
+     "name": "Section C – Creative Writing",
+     "name_hi": "Section C – Creative Writing",
+     "chapters": [
+      10
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 4,
+       "count": 1,
+       "choice": 1
+      },
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1,
+       "topic": "Letter"
+      },
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1,
+       "topic": "Speech"
+      },
+      {
+       "type": "long",
+       "marks": 6,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section D – Literature: Prose Extract",
+     "name_hi": "Section D – Literature: Prose Extract",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 5,
+       "count": 1,
+       "choice": 1,
+       "topic": "The grandmother's tears and her life story|The decision to learn: independence and determination|The lessons and the Dassara day|Sentila's dream and Arenla's objection|Learning from Arenla and Onula|The last day: a new pot maker is born|The village council: skills belong to the community|The pankha: its name and history|Pankhas of Rajasthan and Gujarat|Decline and preservation of the craft|Chess, the newspaper and Grandpa's outing|Ravi trails Grandpa: park, tea stall, barber shop, bus|Back home: the birthday and the twist|Dr. Deepa Malik's journey: tragedy to triumph|Challenges, perceptions and \"ability beyond disability\"|Advocacy and advice|Khetaram and his route in the Thar|Heat, sand and the weight of the mailbag|Good news, bad news and the future|Gramin Dak Sewaks and India Post|How dreams are realised: passion, conviction, cost, effort|Changing dreams: the mother's own example|Why dreams remain dreams"
+      }
+     ]
+    },
+    {
+     "name": "Section D – Literature: Drama Extract",
+     "name_hi": "Section D – Literature: Drama Extract",
+     "chapters": [
+      6
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 5,
+       "count": 1,
+       "choice": 1,
+       "topic": "Act I"
+      }
+     ]
+    },
+    {
+     "name": "Section D – Literature: Poetry Extract",
+     "name_hi": "Section D – Literature: Poetry Extract",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 5,
+       "count": 1,
+       "choice": 1,
+       "topic": "Poem"
+      }
+     ]
+    },
+    {
+     "name": "Section D – Literature: Short Answers",
+     "name_hi": "Section D – Literature: Short Answers",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 5,
+       "choice": 2
+      }
+     ]
+    },
+    {
+     "name": "Section D – Literature: Long Answer",
+     "name_hi": "Section D – Literature: Long Answer",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    }
+   ],
+   "course": "English R2",
+   "course_hi": "English R2"
   },
   {
    "subject": "g9-hindi",
