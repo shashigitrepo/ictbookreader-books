@@ -5063,6 +5063,16 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/hindi/aroh/07-kavitavali-lakshman-moorchha.pdf"
           },
           "number": 7
+        },
+        {
+          "id": "g12-hindi-notes-aroh-08",
+          "title": "रुबाइयाँ",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/hindi/aroh/08-rubaiyan.pdf"
+          },
+          "number": 8
         }
       ]
     },
