@@ -1,5 +1,5 @@
 {
- "version": 11,
+ "version": 12,
  "patterns": [
   {
    "subject": "g10-science",
@@ -3623,7 +3623,8 @@
      "chapters": [
       8,
       9,
-      14
+      14,
+      15
      ],
      "items": [
       {
