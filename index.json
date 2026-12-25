@@ -16163,6 +16163,33 @@
       ]
     },
     {
+      "id": "papers-g12-sqp-2026-27-informatics-practices",
+      "gradeId": "papers",
+      "subjectId": "papers-g12",
+      "title": "Informatics Practices Sample Paper 2026-27 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "sqp",
+        "grade": 12,
+        "session": "2026-27",
+        "subject": "Informatics Practices"
+      },
+      "chapters": [
+        {
+          "id": "papers-g12-sqp-2026-27-informatics-practices-01",
+          "title": "Class 12 Informatics Practices Sample Paper 2026-27 – full solution with CBSE step marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-12/sqp-2026-27-informatics-practices/01-sample-paper.pdf"
+          }
+        }
+      ]
+    },
+    {
       "id": "papers-g12-sqp-2026-27-mathematics",
       "gradeId": "papers",
       "subjectId": "papers-g12",
