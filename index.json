@@ -4819,6 +4819,16 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/english/flamingo/04-the-rattrap.pdf"
           },
           "number": 4
+        },
+        {
+          "id": "g12-english-notes-flamingo-05",
+          "title": "Indigo",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/english/flamingo/05-indigo.pdf"
+          },
+          "number": 5
         }
       ]
     },
