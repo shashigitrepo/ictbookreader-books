@@ -15372,6 +15372,210 @@
       ]
     },
     {
+      "id": "g12-hindi-solutions-aroh",
+      "gradeId": "g12",
+      "subjectId": "g12-hindi",
+      "title": "आरोह भाग 2 – NCERT समाधान",
+      "order": 51,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g12-hindi-solutions-aroh-01",
+          "title": "आत्मपरिचय, एक गीत",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/hindi/aroh/01-aatmaparichay-ek-geet.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g12-hindi-solutions-aroh-02",
+          "title": "पतंग",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/hindi/aroh/02-patang.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g12-hindi-solutions-aroh-03",
+          "title": "कविता के बहाने, बात सीधी थी पर",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/hindi/aroh/03-kavita-ke-bahane-baat-seedhi-thi-par.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g12-hindi-solutions-aroh-04",
+          "title": "कैमरे में बंद अपाहिज",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/hindi/aroh/04-kaimre-mein-band-apahij.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g12-hindi-solutions-aroh-05",
+          "title": "उषा",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/hindi/aroh/05-usha.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g12-hindi-solutions-aroh-06",
+          "title": "बादल राग",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/hindi/aroh/06-badal-raag.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g12-hindi-solutions-aroh-07",
+          "title": "कवितावली (उत्तर कांड से), लक्ष्मण-मूर्च्छा और राम का विलाप",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/hindi/aroh/07-kavitavali-lakshman-moorchha.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g12-hindi-solutions-aroh-08",
+          "title": "रुबाइयाँ",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/hindi/aroh/08-rubaiyan.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g12-hindi-solutions-aroh-09",
+          "title": "छोटा मेरा खेत, बगुलों के पंख",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/hindi/aroh/09-chhota-mera-khet-bagulon-ke-pankh.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g12-hindi-solutions-aroh-10",
+          "title": "भक्तिन",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/hindi/aroh/10-bhaktin.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g12-hindi-solutions-aroh-11",
+          "title": "बाज़ार दर्शन",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/hindi/aroh/11-bazaar-darshan.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g12-hindi-solutions-aroh-12",
+          "title": "काले मेघा पानी दे",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/hindi/aroh/12-kale-megha-paani-de.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g12-hindi-solutions-aroh-13",
+          "title": "पहलवान की ढोलक",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/hindi/aroh/13-pahalwan-ki-dholak.pdf"
+          },
+          "number": 13
+        },
+        {
+          "id": "g12-hindi-solutions-aroh-14",
+          "title": "शिरीष के फूल",
+          "order": 14,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/hindi/aroh/14-shirish-ke-phool.pdf"
+          },
+          "number": 14
+        },
+        {
+          "id": "g12-hindi-solutions-aroh-15",
+          "title": "श्रम विभाजन और जाति-प्रथा, मेरी कल्पना का आदर्श समाज",
+          "order": 15,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/hindi/aroh/15-shram-vibhajan-aur-jati-pratha.pdf"
+          },
+          "number": 15
+        }
+      ]
+    },
+    {
+      "id": "g12-hindi-solutions-vitan",
+      "gradeId": "g12",
+      "subjectId": "g12-hindi",
+      "title": "वितान भाग 2 – NCERT समाधान",
+      "order": 52,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "solutions",
+      "chapters": [
+        {
+          "id": "g12-hindi-solutions-vitan-01",
+          "title": "सिल्वर वैडिंग",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/hindi/vitan/01-silver-wedding.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g12-hindi-solutions-vitan-02",
+          "title": "जूझ",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/hindi/vitan/02-joojh.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g12-hindi-solutions-vitan-03",
+          "title": "अतीत में दबे पाँव",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/class-12/hindi/vitan/03-ateet-mein-dabe-paon.pdf"
+          },
+          "number": 3
+        }
+      ]
+    },
+    {
       "id": "g12-informatics-practices-solutions",
       "gradeId": "g12",
       "subjectId": "g12-informatics-practices",
