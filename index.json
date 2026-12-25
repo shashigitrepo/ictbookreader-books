@@ -5147,6 +5147,28 @@
       ]
     },
     {
+      "id": "g12-hindi-notes-vitan",
+      "gradeId": "g12",
+      "subjectId": "g12-hindi",
+      "title": "वितान भाग 2 – अध्याय नोट्स",
+      "order": 102,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g12-hindi-notes-vitan-01",
+          "title": "सिल्वर वैडिंग",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/hindi/vitan/01-silver-wedding.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
       "id": "g12-mathematics-notes",
       "gradeId": "g12",
       "subjectId": "g12-mathematics",
