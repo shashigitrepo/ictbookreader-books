@@ -5389,6 +5389,16 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/informatics-practices/05-internet-and-web.pdf"
           },
           "number": 5
+        },
+        {
+          "id": "g12-informatics-practices-notes-06",
+          "title": "Societal Impacts",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/informatics-practices/06-societal-impacts.pdf"
+          },
+          "number": 6
         }
       ]
     },
@@ -17009,6 +17019,34 @@
       ]
     },
     {
+      "id": "papers-g12-pyq-2026-accountancy",
+      "gradeId": "papers",
+      "subjectId": "papers-g12",
+      "title": "Accountancy Board Exam 2026 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "pyq",
+        "grade": 12,
+        "year": 2026,
+        "exam": "main",
+        "subject": "Accountancy"
+      },
+      "chapters": [
+        {
+          "id": "papers-g12-pyq-2026-accountancy-01",
+          "title": "Class 12 Accountancy Board Paper 2026 (Q.P. Code 67/3/1) – full solution with CBSE step marks (both Part B options)",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-12/pyq-2026-accountancy/01-qp-code-67-3-1.pdf"
+          }
+        }
+      ]
+    },
+    {
       "id": "papers-g12-pyq-2026-biology",
       "gradeId": "papers",
       "subjectId": "papers-g12",
@@ -17336,6 +17374,33 @@
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-12/sqp-2026-27-computer-science/01-sample-paper.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "papers-g12-sqp-2026-27-economics",
+      "gradeId": "papers",
+      "subjectId": "papers-g12",
+      "title": "Economics Sample Paper 2026-27 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "sqp",
+        "grade": 12,
+        "session": "2026-27",
+        "subject": "Economics"
+      },
+      "chapters": [
+        {
+          "id": "papers-g12-sqp-2026-27-economics-01",
+          "title": "Class 12 Economics Sample Paper 2026-27 – full solution with CBSE step marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-12/sqp-2026-27-economics/01-sample-paper.pdf"
           }
         }
       ]
