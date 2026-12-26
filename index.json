@@ -4771,6 +4771,148 @@
       ]
     },
     {
+      "id": "g12-computer-science-notes",
+      "gradeId": "g12",
+      "subjectId": "g12-computer-science",
+      "title": "Computer Science – Chapter Notes",
+      "order": 100,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g12-computer-science-notes-01",
+          "title": "Exception Handling in Python",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/computer-science/01-exception-handling-in-python.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g12-computer-science-notes-02",
+          "title": "File Handling in Python",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/computer-science/02-file-handling-in-python.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g12-computer-science-notes-03",
+          "title": "Stack",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/computer-science/03-stack.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g12-computer-science-notes-04",
+          "title": "Queue",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/computer-science/04-queue.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g12-computer-science-notes-05",
+          "title": "Sorting",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/computer-science/05-sorting.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g12-computer-science-notes-06",
+          "title": "Searching",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/computer-science/06-searching.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g12-computer-science-notes-07",
+          "title": "Understanding Data",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/computer-science/07-understanding-data.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g12-computer-science-notes-08",
+          "title": "Database Concepts",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/computer-science/08-database-concepts.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g12-computer-science-notes-09",
+          "title": "Structured Query Language (SQL)",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/computer-science/09-structured-query-language-sql.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g12-computer-science-notes-10",
+          "title": "Computer Networks",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/computer-science/10-computer-networks.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g12-computer-science-notes-11",
+          "title": "Data Communication",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/computer-science/11-data-communication.pdf"
+          },
+          "number": 11
+        },
+        {
+          "id": "g12-computer-science-notes-12",
+          "title": "Security Aspects",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/computer-science/12-security-aspects.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g12-computer-science-notes-13",
+          "title": "Project Based Learning",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/computer-science/13-project-based-learning.pdf"
+          },
+          "number": 13
+        }
+      ]
+    },
+    {
       "id": "g12-english-notes-flamingo",
       "gradeId": "g12",
       "subjectId": "g12-english",
@@ -5185,6 +5327,68 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/hindi/vitan/03-ateet-mein-dabe-paon.pdf"
           },
           "number": 3
+        }
+      ]
+    },
+    {
+      "id": "g12-informatics-practices-notes",
+      "gradeId": "g12",
+      "subjectId": "g12-informatics-practices",
+      "title": "Informatics Practices – Chapter Notes",
+      "order": 100,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g12-informatics-practices-notes-01",
+          "title": "Querying and SQL Functions",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/informatics-practices/01-querying-and-sql-functions.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g12-informatics-practices-notes-02",
+          "title": "Data Handling Using Pandas – I",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/informatics-practices/02-data-handling-using-pandas-i.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g12-informatics-practices-notes-03",
+          "title": "Data Handling Using Pandas – II",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/informatics-practices/03-data-handling-using-pandas-ii.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g12-informatics-practices-notes-04",
+          "title": "Plotting Data using Matplotlib",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/informatics-practices/04-plotting-data-using-matplotlib.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g12-informatics-practices-notes-05",
+          "title": "Internet and Web",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/informatics-practices/05-internet-and-web.pdf"
+          },
+          "number": 5
         }
       ]
     },
@@ -15020,7 +15224,7 @@
       "gradeId": "g12",
       "subjectId": "g12-computer-science",
       "title": "Computer Science",
-      "order": 50,
+      "order": 51,
       "publisher": "Padhaku",
       "medium": "en",
       "type": "solutions",
@@ -15580,7 +15784,7 @@
       "gradeId": "g12",
       "subjectId": "g12-informatics-practices",
       "title": "Informatics Practices",
-      "order": 50,
+      "order": 51,
       "publisher": "Padhaku",
       "medium": "en",
       "type": "solutions",
@@ -16833,6 +17037,34 @@
       ]
     },
     {
+      "id": "papers-g12-pyq-2026-business-studies",
+      "gradeId": "papers",
+      "subjectId": "papers-g12",
+      "title": "Business Studies Board Exam 2026 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "pyq",
+        "grade": 12,
+        "year": 2026,
+        "exam": "main",
+        "subject": "Business Studies"
+      },
+      "chapters": [
+        {
+          "id": "papers-g12-pyq-2026-business-studies-01",
+          "title": "Class 12 Business Studies Board Paper 2026 (Q.P. Code 66/1/1) – full solution with CBSE step marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-12/pyq-2026-business-studies/01-qp-code-66-1-1.pdf"
+          }
+        }
+      ]
+    },
+    {
       "id": "papers-g12-pyq-2026-chemistry",
       "gradeId": "papers",
       "subjectId": "papers-g12",
@@ -16884,6 +17116,34 @@
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-12/pyq-2026-computer-science/01-qp-code-91.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "papers-g12-pyq-2026-economics",
+      "gradeId": "papers",
+      "subjectId": "papers-g12",
+      "title": "Economics Board Exam 2026 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "pyq",
+        "grade": 12,
+        "year": 2026,
+        "exam": "main",
+        "subject": "Economics"
+      },
+      "chapters": [
+        {
+          "id": "papers-g12-pyq-2026-economics-01",
+          "title": "Class 12 Economics Board Paper 2026 (Q.P. Code 58/1/1) – full solution with CBSE step marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-12/pyq-2026-economics/01-qp-code-58-1-1.pdf"
           }
         }
       ]
@@ -16995,6 +17255,33 @@
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-12/sqp-2026-27-biology/01-sample-paper.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "papers-g12-sqp-2026-27-business-studies",
+      "gradeId": "papers",
+      "subjectId": "papers-g12",
+      "title": "Business Studies Sample Paper 2026-27 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "sqp",
+        "grade": 12,
+        "session": "2026-27",
+        "subject": "Business Studies"
+      },
+      "chapters": [
+        {
+          "id": "papers-g12-sqp-2026-27-business-studies-01",
+          "title": "Class 12 Business Studies Sample Paper 2026-27 – full solution with CBSE step marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-12/sqp-2026-27-business-studies/01-sample-paper.pdf"
           }
         }
       ]
