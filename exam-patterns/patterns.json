@@ -1,5 +1,5 @@
 {
- "version": 8,
+ "version": 12,
  "patterns": [
   {
    "subject": "g10-science",
@@ -1979,6 +1979,3002 @@
        "marks": 5,
        "count": 3,
        "choice": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "g12-english",
+   "title": "English Core (301)",
+   "title_hi": "English Core (301)",
+   "marks": 80,
+   "minutes": 180,
+   "session": "2026-27",
+   "instructions": [
+    "This question paper has 13 questions in three sections: A Reading Skills, B Creative Writing Skills, C Literature. All questions are compulsory.",
+    "Section A: two unseen passages of 12 and 10 marks. Section B: a notice and an invitation or reply of 4 marks each, and a letter and an article or report of 5 marks each.",
+    "Section C: extracts of 6, 4 and 6 marks, short answers of 2 marks (40–50 words) and two long answers of 5 marks (120–150 words).",
+    "Where an alternative is given after OR, attempt only one of the two. Keep to the word limits."
+   ],
+   "instructions_hi": [
+    "This question paper has 13 questions in three sections: A Reading Skills, B Creative Writing Skills, C Literature. All questions are compulsory.",
+    "Section A: two unseen passages of 12 and 10 marks. Section B: a notice and an invitation or reply of 4 marks each, and a letter and an article or report of 5 marks each.",
+    "Section C: extracts of 6, 4 and 6 marks, short answers of 2 marks (40–50 words) and two long answers of 5 marks (120–150 words).",
+    "Where an alternative is given after OR, attempt only one of the two. Keep to the word limits."
+   ],
+   "sections": [
+    {
+     "name": "Section A – Reading Skills",
+     "name_hi": "Section A – Reading Skills",
+     "chapters": [
+      21
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 12,
+       "count": 1
+      },
+      {
+       "type": "case_based",
+       "marks": 10,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "Section B – Creative Writing Skills",
+     "name_hi": "Section B – Creative Writing Skills",
+     "chapters": [
+      20
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 4,
+       "count": 1,
+       "choice": 1,
+       "topic": "Notice"
+      },
+      {
+       "type": "long",
+       "marks": 4,
+       "count": 1,
+       "choice": 1,
+       "topic": "Invitation"
+      },
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1,
+       "topic": "Letter|Job application"
+      },
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1,
+       "topic": "Article|Report"
+      }
+     ]
+    },
+    {
+     "name": "Section C – Extract: Flamingo (Poetry)",
+     "name_hi": "Section C – Extract: Flamingo (Poetry)",
+     "chapters": [
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 6,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section C – Extract: Vistas",
+     "name_hi": "Section C – Extract: Vistas",
+     "chapters": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 4,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section C – Extract: Flamingo (Prose)",
+     "name_hi": "Section C – Extract: Flamingo (Prose)",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 6,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section C – Flamingo: Short Answers",
+     "name_hi": "Section C – Flamingo: Short Answers",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 5,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section C – Vistas: Short Answers",
+     "name_hi": "Section C – Vistas: Short Answers",
+     "chapters": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 2,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section C – Flamingo: Long Answer",
+     "name_hi": "Section C – Flamingo: Long Answer",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section C – Vistas: Long Answer",
+     "name_hi": "Section C – Vistas: Long Answer",
+     "chapters": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "g12-hindi",
+   "title": "हिंदी आधार (302)",
+   "title_hi": "हिंदी आधार (302)",
+   "marks": 80,
+   "minutes": 180,
+   "session": "2026-27",
+   "instructions": [
+    "इस प्रश्न पत्र में तीन खंड हैं – क (अपठित बोध), ख (अभिव्यक्ति और माध्यम पाठ्यपुस्तक के आधार पर) और ग (आरोह भाग 2 तथा वितान भाग 2 के आधार पर)। सभी प्रश्न अनिवार्य हैं।",
+    "खंड क 18 अंक, खंड ख 22 अंक और खंड ग 40 अंक का है।",
+    "उत्तर लगभग इन शब्द-सीमाओं में लिखिए: 2 अंक – 40 शब्द, 3 अंक – 60 शब्द, 4 अंक – 80 शब्द, 5 अंक – 100 शब्द, 6 अंक – 120 शब्द।",
+    "जहाँ ‘अथवा’ के साथ दूसरा प्रश्न दिया है, वहाँ दोनों में से केवल एक का उत्तर दीजिए।"
+   ],
+   "instructions_hi": [
+    "इस प्रश्न पत्र में तीन खंड हैं – क (अपठित बोध), ख (अभिव्यक्ति और माध्यम पाठ्यपुस्तक के आधार पर) और ग (आरोह भाग 2 तथा वितान भाग 2 के आधार पर)। सभी प्रश्न अनिवार्य हैं।",
+    "खंड क 18 अंक, खंड ख 22 अंक और खंड ग 40 अंक का है।",
+    "उत्तर लगभग इन शब्द-सीमाओं में लिखिए: 2 अंक – 40 शब्द, 3 अंक – 60 शब्द, 4 अंक – 80 शब्द, 5 अंक – 100 शब्द, 6 अंक – 120 शब्द।",
+    "जहाँ ‘अथवा’ के साथ दूसरा प्रश्न दिया है, वहाँ दोनों में से केवल एक का उत्तर दीजिए।"
+   ],
+   "sections": [
+    {
+     "name": "खंड क – अपठित बोध",
+     "name_hi": "खंड क – अपठित बोध",
+     "chapters": [
+      24
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 10,
+       "count": 1
+      },
+      {
+       "type": "case_based",
+       "marks": 8,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "खंड ख – अप्रत्याशित विषय पर लेखन",
+     "name_hi": "खंड ख – अप्रत्याशित विषय पर लेखन",
+     "chapters": [
+      24
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 6,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "खंड ख – अभिव्यक्ति और माध्यम",
+     "name_hi": "खंड ख – अभिव्यक्ति और माध्यम",
+     "chapters": [
+      19,
+      20,
+      21,
+      22,
+      23
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 2,
+       "count": 4,
+       "choice": 1
+      },
+      {
+       "type": "long",
+       "marks": 4,
+       "count": 2,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "खंड ग – आरोह (काव्य खंड)",
+     "name_hi": "खंड ग – आरोह (काव्य खंड)",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 5,
+       "count": 1
+      },
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 2,
+       "choice": 1
+      },
+      {
+       "type": "short",
+       "marks": 2,
+       "count": 2,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "खंड ग – आरोह (गद्य खंड)",
+     "name_hi": "खंड ग – आरोह (गद्य खंड)",
+     "chapters": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 5,
+       "count": 1
+      },
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 2,
+       "choice": 1
+      },
+      {
+       "type": "short",
+       "marks": 2,
+       "count": 2,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "खंड ग – वितान",
+     "name_hi": "खंड ग – वितान",
+     "chapters": [
+      16,
+      17,
+      18
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 2,
+       "choice": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "g12-computer-science",
+   "title": "Computer Science (083)",
+   "title_hi": "कंप्यूटर विज्ञान (083)",
+   "marks": 70,
+   "minutes": 180,
+   "session": "2026-27",
+   "instructions": [
+    "This question paper has 37 questions in five sections A–E. All questions are compulsory.",
+    "Section A: 21 questions of 1 mark. Section B: 7 questions of 2 marks. Section C: 3 questions of 3 marks. Section D: 4 questions of 4 marks. Section E: 2 questions of 5 marks.",
+    "There is an internal choice in some questions; attempt only one of the alternatives.",
+    "All programming questions are to be answered using Python only. In a multiple-choice question write the text of the correct answer also."
+   ],
+   "instructions_hi": [
+    "इस प्रश्न पत्र में पाँच खंडों क–ङ में 37 प्रश्न हैं। सभी प्रश्न अनिवार्य हैं।",
+    "खंड क: 1-1 अंक के 21 प्रश्न। खंड ख: 2-2 अंक के 7 प्रश्न। खंड ग: 3-3 अंक के 3 प्रश्न। खंड घ: 4-4 अंक के 4 प्रश्न। खंड ङ: 5-5 अंक के 2 प्रश्न।",
+    "कुछ प्रश्नों में आंतरिक विकल्प है; केवल एक विकल्प का उत्तर दीजिए।",
+    "प्रोग्रामिंग के सभी प्रश्नों के उत्तर केवल Python में लिखिए। बहुविकल्पीय प्रश्न में सही उत्तर का पाठ भी लिखिए।"
+   ],
+   "sections": [
+    {
+     "name": "Section A – Programming in Python",
+     "name_hi": "खंड क – Python प्रोग्रामिंग",
+     "chapters": [
+      1,
+      2,
+      3,
+      14
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 11
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "Section A – Computer Networks",
+     "name_hi": "खंड क – कंप्यूटर नेटवर्क",
+     "chapters": [
+      10,
+      11
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 3
+      }
+     ]
+    },
+    {
+     "name": "Section A – Database Management",
+     "name_hi": "खंड क – डेटाबेस प्रबंधन",
+     "chapters": [
+      8,
+      9
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 5
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "Section B – Programming in Python",
+     "name_hi": "खंड ख – Python प्रोग्रामिंग",
+     "chapters": [
+      1,
+      2,
+      3,
+      14
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 5,
+       "choice": 3
+      }
+     ]
+    },
+    {
+     "name": "Section B – Computer Networks",
+     "name_hi": "खंड ख – कंप्यूटर नेटवर्क",
+     "chapters": [
+      10,
+      11
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section B – Database Management",
+     "name_hi": "खंड ख – डेटाबेस प्रबंधन",
+     "chapters": [
+      8,
+      9
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section C – Text Files",
+     "name_hi": "खंड ग – टेक्स्ट फ़ाइल",
+     "chapters": [
+      2
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section C – Stack",
+     "name_hi": "खंड ग – स्टैक",
+     "chapters": [
+      3
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section C – Functions and Output",
+     "name_hi": "खंड ग – फ़ंक्शन और आउटपुट",
+     "chapters": [
+      14
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section D – SQL",
+     "name_hi": "खंड घ – SQL",
+     "chapters": [
+      9
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 4,
+       "count": 1,
+       "choice": 1,
+       "topic": "SELECT|Aggregate"
+      }
+     ]
+    },
+    {
+     "name": "Section D – CSV Files",
+     "name_hi": "खंड घ – CSV फ़ाइल",
+     "chapters": [
+      2
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 4,
+       "count": 1,
+       "topic": "CSV"
+      }
+     ]
+    },
+    {
+     "name": "Section D – SQL on Two Tables",
+     "name_hi": "खंड घ – दो तालिकाओं पर SQL",
+     "chapters": [
+      9
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 4,
+       "count": 1,
+       "topic": "Cartesian"
+      }
+     ]
+    },
+    {
+     "name": "Section D – Python and MySQL",
+     "name_hi": "खंड घ – Python और MySQL",
+     "chapters": [
+      9
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 4,
+       "count": 1,
+       "topic": "Python-MySQL"
+      }
+     ]
+    },
+    {
+     "name": "Section E – Binary Files",
+     "name_hi": "खंड ङ – बाइनरी फ़ाइल",
+     "chapters": [
+      2
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "Section E – Computer Networks",
+     "name_hi": "खंड ङ – कंप्यूटर नेटवर्क",
+     "chapters": [
+      10
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "g12-informatics-practices",
+   "title": "Informatics Practices (065)",
+   "title_hi": "इंफ़ॉर्मेटिक्स प्रैक्टिसेज़ (065)",
+   "marks": 70,
+   "minutes": 180,
+   "session": "2026-27",
+   "instructions": [
+    "This question paper has 37 questions in five sections A–E. All questions are compulsory.",
+    "Section A: 21 questions of 1 mark. Section B: 7 questions of 2 marks. Section C: 4 questions of 3 marks. Section D: 2 questions of 4 marks. Section E: 3 questions of 5 marks.",
+    "There is an internal choice in some questions; attempt only one of the alternatives.",
+    "All programming questions are to be answered using Python only. In a multiple-choice question write the text of the correct answer also."
+   ],
+   "instructions_hi": [
+    "इस प्रश्न पत्र में पाँच खंडों क–ङ में 37 प्रश्न हैं। सभी प्रश्न अनिवार्य हैं।",
+    "खंड क: 1-1 अंक के 21 प्रश्न। खंड ख: 2-2 अंक के 7 प्रश्न। खंड ग: 3-3 अंक के 4 प्रश्न। खंड घ: 4-4 अंक के 2 प्रश्न। खंड ङ: 5-5 अंक के 3 प्रश्न।",
+    "कुछ प्रश्नों में आंतरिक विकल्प है; केवल एक विकल्प का उत्तर दीजिए।",
+    "प्रोग्रामिंग के सभी प्रश्नों के उत्तर केवल Python में लिखिए। बहुविकल्पीय प्रश्न में सही उत्तर का पाठ भी लिखिए।"
+   ],
+   "sections": [
+    {
+     "name": "Section A – Pandas and Data Visualisation",
+     "name_hi": "खंड क – Pandas और डेटा विज़ुअलाइज़ेशन",
+     "chapters": [
+      2,
+      4
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 6
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "Section A – Database Query using SQL",
+     "name_hi": "खंड क – SQL द्वारा डेटाबेस क्वेरी",
+     "chapters": [
+      1
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 7
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "Section A – Computer Networks",
+     "name_hi": "खंड क – कंप्यूटर नेटवर्क",
+     "chapters": [
+      5
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 3
+      }
+     ]
+    },
+    {
+     "name": "Section A – Societal Impacts",
+     "name_hi": "खंड क – सामाजिक प्रभाव",
+     "chapters": [
+      6
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 3
+      }
+     ]
+    },
+    {
+     "name": "Section B – Pandas",
+     "name_hi": "खंड ख – Pandas",
+     "chapters": [
+      2
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 2,
+       "choice": 2
+      }
+     ]
+    },
+    {
+     "name": "Section B – Data Visualisation",
+     "name_hi": "खंड ख – डेटा विज़ुअलाइज़ेशन",
+     "chapters": [
+      4
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "Section B – SQL",
+     "name_hi": "खंड ख – SQL",
+     "chapters": [
+      1
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "Section B – Computer Networks",
+     "name_hi": "खंड ख – कंप्यूटर नेटवर्क",
+     "chapters": [
+      5
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section B – Societal Impacts",
+     "name_hi": "खंड ख – सामाजिक प्रभाव",
+     "chapters": [
+      6
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 2
+      }
+     ]
+    },
+    {
+     "name": "Section C – Societal Impacts",
+     "name_hi": "खंड ग – सामाजिक प्रभाव",
+     "chapters": [
+      6
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "Section C – Pandas",
+     "name_hi": "खंड ग – Pandas",
+     "chapters": [
+      2
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section C – SQL",
+     "name_hi": "खंड ग – SQL",
+     "chapters": [
+      1
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 2,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section D – Data Visualisation",
+     "name_hi": "खंड घ – डेटा विज़ुअलाइज़ेशन",
+     "chapters": [
+      4
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 4,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "Section D – SQL",
+     "name_hi": "खंड घ – SQL",
+     "chapters": [
+      1
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 4,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section E – Computer Networks",
+     "name_hi": "खंड ङ – कंप्यूटर नेटवर्क",
+     "chapters": [
+      5
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "topic": "Network Topologies"
+      }
+     ]
+    },
+    {
+     "name": "Section E – Pandas",
+     "name_hi": "खंड ङ – Pandas",
+     "chapters": [
+      2
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "Section E – SQL",
+     "name_hi": "खंड ङ – SQL",
+     "chapters": [
+      1
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "g9-science",
+   "title": "Science",
+   "title_hi": "विज्ञान",
+   "marks": 80,
+   "minutes": 180,
+   "session": "2026-27",
+   "instructions": [
+    "This question paper has 39 questions in four sections, one for each unit of the syllabus. All questions are compulsory.",
+    "MCQs and assertion–reason questions carry 1 mark; very short answers 2 marks; short answers 3 marks; case/source-based questions 4 marks; long answers 5 marks.",
+    "There is an internal choice in some questions; attempt only one of the alternatives.",
+    "Draw neat, labelled diagrams wherever needed."
+   ],
+   "instructions_hi": [
+    "इस प्रश्न पत्र में पाठ्यक्रम की इकाइयों के अनुसार चार खंडों में 39 प्रश्न हैं। सभी प्रश्न अनिवार्य हैं।",
+    "बहुविकल्पीय और अभिकथन–कारण प्रश्न 1 अंक; अति लघु उत्तर 2 अंक; लघु उत्तर 3 अंक; प्रकरण/स्रोत आधारित प्रश्न 4 अंक; दीर्घ उत्तर 5 अंक के हैं।",
+    "कुछ प्रश्नों में आंतरिक विकल्प है; केवल एक विकल्प का उत्तर दीजिए।",
+    "जहाँ आवश्यक हो, स्वच्छ नामांकित चित्र बनाइए।"
+   ],
+   "sections": [
+    {
+     "name": "Section A – World of Living",
+     "name_hi": "खंड क – सजीव जगत",
+     "chapters": [
+      2,
+      3,
+      11,
+      12
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 5
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 2
+      },
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 1
+      },
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 3,
+       "choice": 1
+      },
+      {
+       "type": "case_based",
+       "marks": 4,
+       "count": 1
+      },
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section B – Matter: Its Nature and Behaviour",
+     "name_hi": "खंड ख – द्रव्य: प्रकृति और व्यवहार",
+     "chapters": [
+      5,
+      8,
+      9
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 5
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 1
+      },
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 2,
+       "choice": 1
+      },
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 2,
+       "choice": 1
+      },
+      {
+       "type": "case_based",
+       "marks": 4,
+       "count": 1
+      },
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section C – Motion, Force, Work and Sound",
+     "name_hi": "खंड ग – गति, बल, कार्य और ध्वनि",
+     "chapters": [
+      4,
+      6,
+      7,
+      10
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 3
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 1
+      },
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 2,
+       "choice": 1
+      },
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 2
+      },
+      {
+       "type": "case_based",
+       "marks": 4,
+       "count": 1
+      },
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section D – Earth as a System",
+     "name_hi": "खंड घ – पृथ्वी एक तंत्र के रूप में",
+     "chapters": [
+      13
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 3
+      },
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "g9-mathematics",
+   "title": "Mathematics",
+   "title_hi": "गणित",
+   "marks": 80,
+   "minutes": 180,
+   "session": "2026-27",
+   "instructions": [
+    "This question paper has 38 questions in five sections A–E. All questions are compulsory.",
+    "Section A: 20 questions of 1 mark. Section B: 5 questions of 2 marks. Section C: 6 questions of 3 marks. Section D: 4 questions of 5 marks. Section E: 3 case-based questions of 4 marks.",
+    "There is an internal choice in some questions; attempt only one of the alternatives.",
+    "Draw neat figures wherever needed. Use of calculators is not allowed."
+   ],
+   "instructions_hi": [
+    "इस प्रश्न पत्र में पाँच खंडों क–ङ में 38 प्रश्न हैं। सभी प्रश्न अनिवार्य हैं।",
+    "खंड क: 1-1 अंक के 20 प्रश्न। खंड ख: 2-2 अंक के 5 प्रश्न। खंड ग: 3-3 अंक के 6 प्रश्न। खंड घ: 5-5 अंक के 4 प्रश्न। खंड ङ: 4-4 अंक के 3 प्रकरण आधारित प्रश्न।",
+    "कुछ प्रश्नों में आंतरिक विकल्प है; केवल एक विकल्प का उत्तर दीजिए।",
+    "जहाँ आवश्यक हो, स्वच्छ आकृतियाँ बनाइए। कैलकुलेटर का उपयोग वर्जित है।"
+   ],
+   "sections": [
+    {
+     "name": "Section A – Number System",
+     "name_hi": "खंड क – संख्या पद्धति",
+     "chapters": [
+      3
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 2
+      }
+     ]
+    },
+    {
+     "name": "Section A – Algebra",
+     "name_hi": "खंड क – बीजगणित",
+     "chapters": [
+      2,
+      4,
+      8,
+      13
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 5
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "Section A – Coordinate Geometry",
+     "name_hi": "खंड क – निर्देशांक ज्यामिति",
+     "chapters": [
+      1
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "Section A – Geometry",
+     "name_hi": "खंड क – ज्यामिति",
+     "chapters": [
+      5,
+      9,
+      12
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 5
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "Section A – Mensuration",
+     "name_hi": "खंड क – क्षेत्रमिति",
+     "chapters": [
+      6,
+      14
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 2
+      }
+     ]
+    },
+    {
+     "name": "Section A – Statistics and Probability",
+     "name_hi": "खंड क – सांख्यिकी और प्रायिकता",
+     "chapters": [
+      7,
+      10
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 3
+      }
+     ]
+    },
+    {
+     "name": "Section B – Number System",
+     "name_hi": "खंड ख – संख्या पद्धति",
+     "chapters": [
+      3
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "Section B – Algebra",
+     "name_hi": "खंड ख – बीजगणित",
+     "chapters": [
+      2,
+      4,
+      8,
+      13
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section B – Geometry",
+     "name_hi": "खंड ख – ज्यामिति",
+     "chapters": [
+      5,
+      9,
+      12
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 2,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section B – Statistics and Probability",
+     "name_hi": "खंड ख – सांख्यिकी और प्रायिकता",
+     "chapters": [
+      7,
+      10
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "Section C – Number System",
+     "name_hi": "खंड ग – संख्या पद्धति",
+     "chapters": [
+      3
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "Section C – Algebra",
+     "name_hi": "खंड ग – बीजगणित",
+     "chapters": [
+      2,
+      4,
+      8,
+      13
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section C – Coordinate Geometry",
+     "name_hi": "खंड ग – निर्देशांक ज्यामिति",
+     "chapters": [
+      1
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "Section C – Geometry",
+     "name_hi": "खंड ग – ज्यामिति",
+     "chapters": [
+      5,
+      9,
+      12
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 2,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section C – Mensuration",
+     "name_hi": "खंड ग – क्षेत्रमिति",
+     "chapters": [
+      6,
+      14
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "Section D – Algebra",
+     "name_hi": "खंड घ – बीजगणित",
+     "chapters": [
+      2,
+      4,
+      8,
+      13
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section D – Geometry",
+     "name_hi": "खंड घ – ज्यामिति",
+     "chapters": [
+      5,
+      9,
+      12
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section D – Mensuration",
+     "name_hi": "खंड घ – क्षेत्रमिति",
+     "chapters": [
+      6,
+      14
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "Section D – Statistics and Probability",
+     "name_hi": "खंड घ – सांख्यिकी और प्रायिकता",
+     "chapters": [
+      7,
+      10
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "Section E – Algebra",
+     "name_hi": "खंड ङ – बीजगणित",
+     "chapters": [
+      2,
+      4,
+      8,
+      13
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 4,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "Section E – Geometry",
+     "name_hi": "खंड ङ – ज्यामिति",
+     "chapters": [
+      5,
+      9,
+      12
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 4,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "Section E – Mensuration",
+     "name_hi": "खंड ङ – क्षेत्रमिति",
+     "chapters": [
+      6,
+      14
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 4,
+       "count": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "g9-social-science",
+   "title": "Social Science",
+   "title_hi": "सामाजिक विज्ञान",
+   "marks": 80,
+   "minutes": 180,
+   "session": "2026-27",
+   "instructions": [
+    "This question paper has 38 questions in four sections: A History, B Geography, C Political Science, D Economics. All questions are compulsory.",
+    "MCQs and assertion–reason questions carry 1 mark; very short answers 2 marks; short answers 3 marks; case/source-based questions 4 marks; long answers 5 marks.",
+    "There is an internal choice in some questions; attempt only one of the alternatives.",
+    "Answers must be written section-wise."
+   ],
+   "instructions_hi": [
+    "इस प्रश्न पत्र में चार खंडों में 38 प्रश्न हैं: क इतिहास, ख भूगोल, ग राजनीति विज्ञान, घ अर्थशास्त्र। सभी प्रश्न अनिवार्य हैं।",
+    "बहुविकल्पीय और अभिकथन–कारण प्रश्न 1 अंक; अति लघु उत्तर 2 अंक; लघु उत्तर 3 अंक; प्रकरण/स्रोत आधारित प्रश्न 4 अंक; दीर्घ उत्तर 5 अंक के हैं।",
+    "कुछ प्रश्नों में आंतरिक विकल्प है; केवल एक विकल्प का उत्तर दीजिए।",
+    "उत्तर खंड-वार लिखिए।"
+   ],
+   "sections": [
+    {
+     "name": "Section A – History",
+     "name_hi": "खंड क – इतिहास",
+     "chapters": [
+      4,
+      5,
+      12
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 5
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 1
+      },
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 1,
+       "choice": 1
+      },
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 1
+      },
+      {
+       "type": "case_based",
+       "marks": 4,
+       "count": 1
+      },
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section B – Geography",
+     "name_hi": "खंड ख – भूगोल",
+     "chapters": [
+      2,
+      3,
+      10,
+      11
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 4
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 1
+      },
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 2,
+       "choice": 1
+      },
+      {
+       "type": "case_based",
+       "marks": 4,
+       "count": 1
+      },
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section C – Political Science",
+     "name_hi": "खंड ग – राजनीति विज्ञान",
+     "chapters": [
+      6,
+      7,
+      13
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 3
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 1
+      },
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 2,
+       "choice": 1
+      },
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 1
+      },
+      {
+       "type": "case_based",
+       "marks": 4,
+       "count": 1
+      },
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section D – Economics",
+     "name_hi": "खंड घ – अर्थशास्त्र",
+     "chapters": [
+      8,
+      9,
+      14,
+      15
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 4
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 1
+      },
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 2
+      },
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 2,
+       "choice": 1
+      },
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "g9-english",
+   "title": "English (R1)",
+   "title_hi": "English (R1)",
+   "marks": 80,
+   "minutes": 180,
+   "session": "2026-27",
+   "instructions": [
+    "This question paper has four sections: A Reading, B Grammar, C Creative Writing, D Literature (Kaveri). All questions are compulsory.",
+    "Section A: 20 marks. Section B: 10 marks. Section C: 20 marks. Section D: 30 marks.",
+    "This paper follows the Class 9 design for English as Language R1.",
+    "Where an alternative is given after OR, attempt only one of the two. Keep to the word limits."
+   ],
+   "instructions_hi": [
+    "This question paper has four sections: A Reading, B Grammar, C Creative Writing, D Literature (Kaveri). All questions are compulsory.",
+    "Section A: 20 marks. Section B: 10 marks. Section C: 20 marks. Section D: 30 marks.",
+    "This paper follows the Class 9 design for English as Language R1.",
+    "Where an alternative is given after OR, attempt only one of the two. Keep to the word limits."
+   ],
+   "sections": [
+    {
+     "name": "Section A – Reading",
+     "name_hi": "Section A – Reading",
+     "chapters": [
+      11
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 10,
+       "count": 1,
+       "topic": "Descriptive"
+      },
+      {
+       "type": "case_based",
+       "marks": 10,
+       "count": 1,
+       "topic": "Case-based"
+      }
+     ]
+    },
+    {
+     "name": "Section B – Grammar: Editing and Omission",
+     "name_hi": "Section B – Grammar: Editing and Omission",
+     "chapters": [
+      9
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 4,
+       "topic": "Editing"
+      }
+     ]
+    },
+    {
+     "name": "Section B – Grammar: Sentence Rearrangement",
+     "name_hi": "Section B – Grammar: Sentence Rearrangement",
+     "chapters": [
+      9
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 3,
+       "topic": "rearrangement"
+      }
+     ]
+    },
+    {
+     "name": "Section B – Grammar: Sentence Transformation",
+     "name_hi": "Section B – Grammar: Sentence Transformation",
+     "chapters": [
+      9
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 3,
+       "topic": "Reported|Conditional|Clauses"
+      }
+     ]
+    },
+    {
+     "name": "Section C – Creative Writing",
+     "name_hi": "Section C – Creative Writing",
+     "chapters": [
+      10
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 1,
+       "choice": 1
+      },
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1,
+       "topic": "Letter"
+      },
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1,
+       "topic": "Factual"
+      },
+      {
+       "type": "long",
+       "marks": 7,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section D – Literature: Prose Extract",
+     "name_hi": "Section D – Literature: Prose Extract",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 5,
+       "count": 1,
+       "choice": 1,
+       "topic": "The grandmother's tears and her life story|The decision to learn: independence and determination|The lessons and the Dassara day|Sentila's dream and Arenla's objection|Learning from Arenla and Onula|The last day: a new pot maker is born|The village council: skills belong to the community|The pankha: its name and history|Pankhas of Rajasthan and Gujarat|Decline and preservation of the craft|Chess, the newspaper and Grandpa's outing|Ravi trails Grandpa: park, tea stall, barber shop, bus|Back home: the birthday and the twist|Dr. Deepa Malik's journey: tragedy to triumph|Challenges, perceptions and \"ability beyond disability\"|Advocacy and advice|Act I: the rehearsal and Shruti's worry|Act II: the dinner-table conversation|Act III: the surprise and the reconciliation|Khetaram and his route in the Thar|Heat, sand and the weight of the mailbag|Good news, bad news and the future|Gramin Dak Sewaks and India Post|How dreams are realised: passion, conviction, cost, effort|Changing dreams: the mother's own example|Why dreams remain dreams"
+      }
+     ]
+    },
+    {
+     "name": "Section D – Literature: Poetry Extract",
+     "name_hi": "Section D – Literature: Poetry Extract",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 5,
+       "count": 1,
+       "choice": 1,
+       "topic": "Poem"
+      }
+     ]
+    },
+    {
+     "name": "Section D – Literature: Short Answers",
+     "name_hi": "Section D – Literature: Short Answers",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 5,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section D – Literature: Long Answers",
+     "name_hi": "Section D – Literature: Long Answers",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 2,
+       "choice": 2
+      }
+     ]
+    }
+   ],
+   "course": "English R1",
+   "course_hi": "English R1"
+  },
+  {
+   "subject": "g9-english",
+   "title": "English (R2)",
+   "title_hi": "English (R2)",
+   "marks": 80,
+   "minutes": 180,
+   "session": "2026-27",
+   "instructions": [
+    "This question paper has four sections: A Reading, B Grammar, C Creative Writing, D Literature (Kaveri). All questions are compulsory.",
+    "Section A: 20 marks. Section B: 10 marks. Section C: 20 marks. Section D: 30 marks.",
+    "This paper follows the Class 9 design for English as Language R2.",
+    "Where an alternative is given after OR, attempt only one of the two. Keep to the word limits."
+   ],
+   "instructions_hi": [
+    "This question paper has four sections: A Reading, B Grammar, C Creative Writing, D Literature (Kaveri). All questions are compulsory.",
+    "Section A: 20 marks. Section B: 10 marks. Section C: 20 marks. Section D: 30 marks.",
+    "This paper follows the Class 9 design for English as Language R2.",
+    "Where an alternative is given after OR, attempt only one of the two. Keep to the word limits."
+   ],
+   "sections": [
+    {
+     "name": "Section A – Reading",
+     "name_hi": "Section A – Reading",
+     "chapters": [
+      11
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 12,
+       "count": 1
+      },
+      {
+       "type": "case_based",
+       "marks": 8,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "Section B – Grammar: Paragraph Completion",
+     "name_hi": "Section B – Grammar: Paragraph Completion",
+     "chapters": [
+      9
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 4,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "Section B – Grammar: Sentence Rearrangement",
+     "name_hi": "Section B – Grammar: Sentence Rearrangement",
+     "chapters": [
+      9
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 3,
+       "topic": "rearrangement"
+      }
+     ]
+    },
+    {
+     "name": "Section B – Grammar: Sentence Transformation",
+     "name_hi": "Section B – Grammar: Sentence Transformation",
+     "chapters": [
+      9
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 3,
+       "topic": "Reported|Conditional|Clauses"
+      }
+     ]
+    },
+    {
+     "name": "Section C – Creative Writing",
+     "name_hi": "Section C – Creative Writing",
+     "chapters": [
+      10
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 4,
+       "count": 1,
+       "choice": 1
+      },
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1,
+       "topic": "Letter"
+      },
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1,
+       "topic": "Speech"
+      },
+      {
+       "type": "long",
+       "marks": 6,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section D – Literature: Prose Extract",
+     "name_hi": "Section D – Literature: Prose Extract",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 5,
+       "count": 1,
+       "choice": 1,
+       "topic": "The grandmother's tears and her life story|The decision to learn: independence and determination|The lessons and the Dassara day|Sentila's dream and Arenla's objection|Learning from Arenla and Onula|The last day: a new pot maker is born|The village council: skills belong to the community|The pankha: its name and history|Pankhas of Rajasthan and Gujarat|Decline and preservation of the craft|Chess, the newspaper and Grandpa's outing|Ravi trails Grandpa: park, tea stall, barber shop, bus|Back home: the birthday and the twist|Dr. Deepa Malik's journey: tragedy to triumph|Challenges, perceptions and \"ability beyond disability\"|Advocacy and advice|Khetaram and his route in the Thar|Heat, sand and the weight of the mailbag|Good news, bad news and the future|Gramin Dak Sewaks and India Post|How dreams are realised: passion, conviction, cost, effort|Changing dreams: the mother's own example|Why dreams remain dreams"
+      }
+     ]
+    },
+    {
+     "name": "Section D – Literature: Drama Extract",
+     "name_hi": "Section D – Literature: Drama Extract",
+     "chapters": [
+      6
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 5,
+       "count": 1,
+       "choice": 1,
+       "topic": "Act I"
+      }
+     ]
+    },
+    {
+     "name": "Section D – Literature: Poetry Extract",
+     "name_hi": "Section D – Literature: Poetry Extract",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 5,
+       "count": 1,
+       "choice": 1,
+       "topic": "Poem"
+      }
+     ]
+    },
+    {
+     "name": "Section D – Literature: Short Answers",
+     "name_hi": "Section D – Literature: Short Answers",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 5,
+       "choice": 2
+      }
+     ]
+    },
+    {
+     "name": "Section D – Literature: Long Answer",
+     "name_hi": "Section D – Literature: Long Answer",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    }
+   ],
+   "course": "English R2",
+   "course_hi": "English R2"
+  },
+  {
+   "subject": "g9-hindi",
+   "title": "हिंदी आर-1",
+   "title_hi": "हिंदी आर-1",
+   "marks": 80,
+   "minutes": 180,
+   "session": "2026-27",
+   "instructions": [
+    "इस प्रश्न पत्र में चार खंड हैं – क (अपठित बोध, 14 अंक), ख (व्याकरण, 16 अंक), ग (पाठ्यपुस्तक गंगा, 30 अंक) और घ (रचनात्मक लेखन, 20 अंक)। सभी प्रश्न अनिवार्य हैं।",
+    "यह प्रश्न पत्र हिंदी आर-1 के अनुसार है।",
+    "प्रश्नों के उत्तर दिए गए निर्देशों का पालन करते हुए लिखिए। कुछ प्रश्नों में आंतरिक विकल्प है; केवल एक विकल्प का उत्तर दीजिए।"
+   ],
+   "instructions_hi": [
+    "इस प्रश्न पत्र में चार खंड हैं – क (अपठित बोध, 14 अंक), ख (व्याकरण, 16 अंक), ग (पाठ्यपुस्तक गंगा, 30 अंक) और घ (रचनात्मक लेखन, 20 अंक)। सभी प्रश्न अनिवार्य हैं।",
+    "यह प्रश्न पत्र हिंदी आर-1 के अनुसार है।",
+    "प्रश्नों के उत्तर दिए गए निर्देशों का पालन करते हुए लिखिए। कुछ प्रश्नों में आंतरिक विकल्प है; केवल एक विकल्प का उत्तर दीजिए।"
+   ],
+   "sections": [
+    {
+     "name": "खंड क – अपठित बोध",
+     "name_hi": "खंड क – अपठित बोध",
+     "chapters": [
+      18
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 7,
+       "count": 1,
+       "topic": "गद्यांश"
+      },
+      {
+       "type": "case_based",
+       "marks": 7,
+       "count": 1,
+       "topic": "काव्यांश"
+      }
+     ]
+    },
+    {
+     "name": "खंड ख – शब्द-निर्माण",
+     "name_hi": "खंड ख – शब्द-निर्माण",
+     "chapters": [
+      13
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 4
+      }
+     ]
+    },
+    {
+     "name": "खंड ख – पद-भेद",
+     "name_hi": "खंड ख – पद-भेद",
+     "chapters": [
+      14
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 1,
+       "topic": "संज्ञा"
+      },
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 1,
+       "topic": "सर्वनाम"
+      },
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 1,
+       "topic": "विशेषण"
+      },
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 1,
+       "topic": "क्रिया"
+      }
+     ]
+    },
+    {
+     "name": "खंड ख – वाक्य-भेद",
+     "name_hi": "खंड ख – वाक्य-भेद",
+     "chapters": [
+      15
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 4
+      }
+     ]
+    },
+    {
+     "name": "खंड ख – अलंकार",
+     "name_hi": "खंड ख – अलंकार",
+     "chapters": [
+      16
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 4
+      }
+     ]
+    },
+    {
+     "name": "खंड ग – गंगा (गद्य खंड)",
+     "name_hi": "खंड ग – गंगा (गद्य खंड)",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 5,
+       "count": 1
+      },
+      {
+       "type": "short",
+       "marks": 2,
+       "count": 3
+      }
+     ]
+    },
+    {
+     "name": "खंड ग – गंगा (काव्य खंड)",
+     "name_hi": "खंड ग – गंगा (काव्य खंड)",
+     "chapters": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 5,
+       "count": 1
+      },
+      {
+       "type": "short",
+       "marks": 2,
+       "count": 3
+      }
+     ]
+    },
+    {
+     "name": "खंड ग – गंगा: दीर्घ उत्तर",
+     "name_hi": "खंड ग – गंगा: दीर्घ उत्तर",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 4,
+       "count": 2,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "खंड घ – अनुच्छेद लेखन",
+     "name_hi": "खंड घ – अनुच्छेद लेखन",
+     "chapters": [
+      18
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1,
+       "topic": "अनुच्छेद"
+      }
+     ]
+    },
+    {
+     "name": "खंड घ – अनौपचारिक पत्र",
+     "name_hi": "खंड घ – अनौपचारिक पत्र",
+     "chapters": [
+      18
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1,
+       "topic": "पत्र"
+      }
+     ]
+    },
+    {
+     "name": "खंड घ – संवाद लेखन",
+     "name_hi": "खंड घ – संवाद लेखन",
+     "chapters": [
+      18
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1,
+       "topic": "संवाद"
+      }
+     ]
+    },
+    {
+     "name": "खंड घ – सूचना लेखन",
+     "name_hi": "खंड घ – सूचना लेखन",
+     "chapters": [
+      18
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1,
+       "topic": "सूचना"
+      }
+     ]
+    }
+   ],
+   "course": "Hindi R-1",
+   "course_hi": "हिंदी आर-1"
+  },
+  {
+   "subject": "g9-hindi",
+   "title": "हिंदी आर-2",
+   "title_hi": "हिंदी आर-2",
+   "marks": 80,
+   "minutes": 180,
+   "session": "2026-27",
+   "instructions": [
+    "इस प्रश्न पत्र में चार खंड हैं – क (अपठित बोध, 14 अंक), ख (व्याकरण, 16 अंक), ग (पाठ्यपुस्तक गंगा, 30 अंक) और घ (रचनात्मक लेखन, 20 अंक)। सभी प्रश्न अनिवार्य हैं।",
+    "यह प्रश्न पत्र हिंदी आर-2 के अनुसार है।",
+    "प्रश्नों के उत्तर दिए गए निर्देशों का पालन करते हुए लिखिए। कुछ प्रश्नों में आंतरिक विकल्प है; केवल एक विकल्प का उत्तर दीजिए।"
+   ],
+   "instructions_hi": [
+    "इस प्रश्न पत्र में चार खंड हैं – क (अपठित बोध, 14 अंक), ख (व्याकरण, 16 अंक), ग (पाठ्यपुस्तक गंगा, 30 अंक) और घ (रचनात्मक लेखन, 20 अंक)। सभी प्रश्न अनिवार्य हैं।",
+    "यह प्रश्न पत्र हिंदी आर-2 के अनुसार है।",
+    "प्रश्नों के उत्तर दिए गए निर्देशों का पालन करते हुए लिखिए। कुछ प्रश्नों में आंतरिक विकल्प है; केवल एक विकल्प का उत्तर दीजिए।"
+   ],
+   "sections": [
+    {
+     "name": "खंड क – अपठित बोध",
+     "name_hi": "खंड क – अपठित बोध",
+     "chapters": [
+      18
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 7,
+       "count": 2,
+       "topic": "गद्यांश"
+      }
+     ]
+    },
+    {
+     "name": "खंड ख – समानार्थी शब्द और मुहावरे",
+     "name_hi": "खंड ख – समानार्थी शब्द और मुहावरे",
+     "chapters": [
+      17
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 2,
+       "topic": "समानार्थी"
+      },
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 2,
+       "topic": "मुहावरों"
+      }
+     ]
+    },
+    {
+     "name": "खंड ख – शब्द-निर्माण",
+     "name_hi": "खंड ख – शब्द-निर्माण",
+     "chapters": [
+      13
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 4
+      }
+     ]
+    },
+    {
+     "name": "खंड ख – विराम चिह्न",
+     "name_hi": "खंड ख – विराम चिह्न",
+     "chapters": [
+      17
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 2,
+       "topic": "विराम"
+      }
+     ]
+    },
+    {
+     "name": "खंड ख – पद-भेद",
+     "name_hi": "खंड ख – पद-भेद",
+     "chapters": [
+      14
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 2,
+       "topic": "संज्ञा"
+      },
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 2,
+       "topic": "सर्वनाम"
+      },
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 2,
+       "topic": "निपात"
+      }
+     ]
+    },
+    {
+     "name": "खंड ग – गंगा (गद्य खंड)",
+     "name_hi": "खंड ग – गंगा (गद्य खंड)",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 5,
+       "count": 1
+      },
+      {
+       "type": "short",
+       "marks": 2,
+       "count": 3
+      }
+     ]
+    },
+    {
+     "name": "खंड ग – गंगा (काव्य खंड)",
+     "name_hi": "खंड ग – गंगा (काव्य खंड)",
+     "chapters": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 5,
+       "count": 1
+      },
+      {
+       "type": "short",
+       "marks": 2,
+       "count": 3
+      }
+     ]
+    },
+    {
+     "name": "खंड ग – गंगा: दीर्घ उत्तर",
+     "name_hi": "खंड ग – गंगा: दीर्घ उत्तर",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 4,
+       "count": 2,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "खंड घ – अनुच्छेद लेखन",
+     "name_hi": "खंड घ – अनुच्छेद लेखन",
+     "chapters": [
+      18
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1,
+       "topic": "अनुच्छेद"
+      }
+     ]
+    },
+    {
+     "name": "खंड घ – अनौपचारिक पत्र",
+     "name_hi": "खंड घ – अनौपचारिक पत्र",
+     "chapters": [
+      18
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1,
+       "topic": "पत्र"
+      }
+     ]
+    },
+    {
+     "name": "खंड घ – संवाद लेखन",
+     "name_hi": "खंड घ – संवाद लेखन",
+     "chapters": [
+      18
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1,
+       "topic": "संवाद"
+      }
+     ]
+    },
+    {
+     "name": "खंड घ – चित्र पर आधारित लेखन",
+     "name_hi": "खंड घ – चित्र पर आधारित लेखन",
+     "chapters": [
+      18
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1,
+       "topic": "चित्र"
+      }
+     ]
+    }
+   ],
+   "course": "Hindi R-2",
+   "course_hi": "हिंदी आर-2"
+  },
+  {
+   "subject": "g9-sanskrit",
+   "title": "संस्कृतम्",
+   "title_hi": "संस्कृतम्",
+   "marks": 80,
+   "minutes": 180,
+   "session": "2026-27",
+   "instructions": [
+    "अस्मिन् प्रश्नपत्रे चत्वारः खण्डाः (क, ख, ग, घ) सन्ति। सर्वे प्रश्नाः अनिवार्याः।",
+    "खण्डः क – अपठितावबोधनम् (10 अङ्काः); खण्डः ख – रचनात्मककार्यम् (15 अङ्काः); खण्डः ग – अनुप्रयुक्तव्याकरणम् (25 अङ्काः); खण्डः घ – पठितावबोधनम् (30 अङ्काः)।",
+    "उत्तराणि संस्कृतेन एव लेखनीयानि। प्रश्नसङ्ख्या उत्तरपुस्तिकायाम् अवश्यं लेखनीया।",
+    "केषुचित् प्रश्नेषु आन्तरिकः विकल्पः अस्ति; तत्र एकस्य एव उत्तरं लिखत।"
+   ],
+   "instructions_hi": [
+    "अस्मिन् प्रश्नपत्रे चत्वारः खण्डाः (क, ख, ग, घ) सन्ति। सर्वे प्रश्नाः अनिवार्याः।",
+    "खण्डः क – अपठितावबोधनम् (10 अङ्काः); खण्डः ख – रचनात्मककार्यम् (15 अङ्काः); खण्डः ग – अनुप्रयुक्तव्याकरणम् (25 अङ्काः); खण्डः घ – पठितावबोधनम् (30 अङ्काः)।",
+    "उत्तराणि संस्कृतेन एव लेखनीयानि। प्रश्नसङ्ख्या उत्तरपुस्तिकायाम् अवश्यं लेखनीया।",
+    "केषुचित् प्रश्नेषु आन्तरिकः विकल्पः अस्ति; तत्र एकस्य एव उत्तरं लिखत।"
+   ],
+   "sections": [
+    {
+     "name": "खण्डः क – अपठितावबोधनम्",
+     "name_hi": "खण्डः क – अपठितावबोधनम्",
+     "chapters": [
+      23
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 10,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "खण्डः ख – पत्रलेखनम्",
+     "name_hi": "खण्डः ख – पत्रलेखनम्",
+     "chapters": [
+      20
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "खण्डः ख – चित्रवर्णनम् / अनुच्छेदलेखनम्",
+     "name_hi": "खण्डः ख – चित्रवर्णनम् / अनुच्छेदलेखनम्",
+     "chapters": [
+      21
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "खण्डः ख – संवादपूर्तिः / कथापूर्तिः",
+     "name_hi": "खण्डः ख – संवादपूर्तिः / कथापूर्तिः",
+     "chapters": [
+      22
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "खण्डः ग – सन्धिकार्यम्",
+     "name_hi": "खण्डः ग – सन्धिकार्यम्",
+     "chapters": [
+      12
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 1,
+       "topic": "स्वरसन्धिः"
+      },
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 1,
+       "topic": "व्यञ्जनसन्धिः"
+      },
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 1,
+       "topic": "विसर्गसन्धिः"
+      }
+     ]
+    },
+    {
+     "name": "खण्डः ग – कारक-उपपदविभक्तयः",
+     "name_hi": "खण्डः ग – कारक-उपपदविभक्तयः",
+     "chapters": [
+      13
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 3
+      }
+     ]
+    },
+    {
+     "name": "खण्डः ग – शब्दरूपाणि",
+     "name_hi": "खण्डः ग – शब्दरूपाणि",
+     "chapters": [
+      14
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 3
+      }
+     ]
+    },
+    {
+     "name": "खण्डः ग – धातुरूपाणि",
+     "name_hi": "खण्डः ग – धातुरूपाणि",
+     "chapters": [
+      15
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 3
+      }
+     ]
+    },
+    {
+     "name": "खण्डः ग – प्रत्ययाः",
+     "name_hi": "खण्डः ग – प्रत्ययाः",
+     "chapters": [
+      16
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 3
+      }
+     ]
+    },
+    {
+     "name": "खण्डः ग – समासः",
+     "name_hi": "खण्डः ग – समासः",
+     "chapters": [
+      17
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 3
+      }
+     ]
+    },
+    {
+     "name": "खण्डः ग – सङ्ख्या",
+     "name_hi": "खण्डः ग – सङ्ख्या",
+     "chapters": [
+      18
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 1,
+       "topic": "लिङ्गानुसारम्"
+      },
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 2,
+       "topic": "५-१००"
+      }
+     ]
+    },
+    {
+     "name": "खण्डः ग – उच्चारणस्थानानि",
+     "name_hi": "खण्डः ग – उच्चारणस्थानानि",
+     "chapters": [
+      11
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 2,
+       "count": 1,
+       "topic": "उच्चारणस्थानानि"
+      }
+     ]
+    },
+    {
+     "name": "खण्डः ग – अव्ययानि",
+     "name_hi": "खण्डः ग – अव्ययानि",
+     "chapters": [
+      19
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 2,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "खण्डः घ – गद्यांशः",
+     "name_hi": "खण्डः घ – गद्यांशः",
+     "chapters": [
+      2,
+      4,
+      7,
+      10
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 5,
+       "count": 1,
+       "topic": "धर्मः अर्थः सुखं|त्रिविधः आर्थिक|सञ्चयः निवेशः|खुदीराम|सत्येन्द्रनाथः|किङ्ग्ज़फोर्ड्|बङ्गभङ्गः|देशान्तरगमनं|वैराग्यं"
+      }
+     ]
+    },
+    {
+     "name": "खण्डः घ – पद्यांशः",
+     "name_hi": "खण्डः घ – पद्यांशः",
+     "chapters": [
+      1,
+      6
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 5,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "खण्डः घ – नाट्यांशः",
+     "name_hi": "खण्डः घ – नाट्यांशः",
+     "chapters": [
+      3,
+      5,
+      7,
+      8,
+      9
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 5,
+       "count": 1,
+       "topic": "कपिलः माधवी|नामदेवः|यन्त्राधिगमः|उपयोगक्षेत्राणि|भयम्|माता पुत्रः|वनदेवता|ब्रह्म|विज्ञानम् आनन्दः|कुन्ती|पाण्डवानां"
+      }
+     ]
+    },
+    {
+     "name": "खण्डः घ – प्रश्ननिर्माणम्",
+     "name_hi": "खण्डः घ – प्रश्ननिर्माणम्",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 5,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "खण्डः घ – अन्वयः / भावार्थः",
+     "name_hi": "खण्डः घ – अन्वयः / भावार्थः",
+     "chapters": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 4,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "खण्डः घ – कथापूर्तिः",
+     "name_hi": "खण्डः घ – कथापूर्तिः",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 3,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "खण्डः घ – अर्थचयनम्",
+     "name_hi": "खण्डः घ – अर्थचयनम्",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 3
       }
      ]
     }
