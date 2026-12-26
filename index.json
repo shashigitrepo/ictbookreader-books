@@ -4811,9 +4811,49 @@
           "number": 3
         },
         {
+          "id": "g12-computer-science-notes-04",
+          "title": "Queue",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/computer-science/04-queue.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g12-computer-science-notes-05",
+          "title": "Sorting",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/computer-science/05-sorting.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g12-computer-science-notes-06",
+          "title": "Searching",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/computer-science/06-searching.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g12-computer-science-notes-07",
+          "title": "Understanding Data",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/computer-science/07-understanding-data.pdf"
+          },
+          "number": 7
+        },
+        {
           "id": "g12-computer-science-notes-08",
           "title": "Database Concepts",
-          "order": 4,
+          "order": 8,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/computer-science/08-database-concepts.pdf"
@@ -4823,7 +4863,7 @@
         {
           "id": "g12-computer-science-notes-09",
           "title": "Structured Query Language (SQL)",
-          "order": 5,
+          "order": 9,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/computer-science/09-structured-query-language-sql.pdf"
@@ -4833,7 +4873,7 @@
         {
           "id": "g12-computer-science-notes-10",
           "title": "Computer Networks",
-          "order": 6,
+          "order": 10,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/computer-science/10-computer-networks.pdf"
@@ -4843,12 +4883,32 @@
         {
           "id": "g12-computer-science-notes-11",
           "title": "Data Communication",
-          "order": 7,
+          "order": 11,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/computer-science/11-data-communication.pdf"
           },
           "number": 11
+        },
+        {
+          "id": "g12-computer-science-notes-12",
+          "title": "Security Aspects",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/computer-science/12-security-aspects.pdf"
+          },
+          "number": 12
+        },
+        {
+          "id": "g12-computer-science-notes-13",
+          "title": "Project Based Learning",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/computer-science/13-project-based-learning.pdf"
+          },
+          "number": 13
         }
       ]
     },
