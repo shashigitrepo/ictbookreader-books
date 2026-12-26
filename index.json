@@ -17271,6 +17271,33 @@
       ]
     },
     {
+      "id": "papers-g12-sqp-2026-27-accountancy",
+      "gradeId": "papers",
+      "subjectId": "papers-g12",
+      "title": "Accountancy Sample Paper 2026-27 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "sqp",
+        "grade": 12,
+        "session": "2026-27",
+        "subject": "Accountancy"
+      },
+      "chapters": [
+        {
+          "id": "papers-g12-sqp-2026-27-accountancy-01",
+          "title": "Class 12 Accountancy Sample Paper 2026-27 – full solution with CBSE step marks (both Part B options)",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-12/sqp-2026-27-accountancy/01-sample-paper.pdf"
+          }
+        }
+      ]
+    },
+    {
       "id": "papers-g12-sqp-2026-27-biology",
       "gradeId": "papers",
       "subjectId": "papers-g12",
