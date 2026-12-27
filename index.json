@@ -645,6 +645,170 @@
       ]
     },
     {
+      "id": "g6-science-notes",
+      "gradeId": "g6",
+      "subjectId": "g6-science",
+      "title": "Science – Chapter Notes",
+      "order": 100,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g6-science-notes-01",
+          "title": "The Wonderful World of Science",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/01-the-wonderful-world-of-science.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g6-science-notes-02",
+          "title": "Diversity in the Living World",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/02-diversity-in-the-living-world.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g6-science-notes-03",
+          "title": "Mindful Eating: A Path to a Healthy Body",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/03-mindful-eating-a-path-to-a-healthy-body.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g6-science-notes-04",
+          "title": "Exploring Magnets",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/04-exploring-magnets.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g6-science-notes-05",
+          "title": "Measurement of Length and Motion",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/05-measurement-of-length-and-motion.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g6-science-notes-06",
+          "title": "Materials Around Us",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/06-materials-around-us.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g6-science-notes-07",
+          "title": "Temperature and its Measurement",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/07-temperature-and-its-measurement.pdf"
+          },
+          "number": 7
+        }
+      ]
+    },
+    {
+      "id": "g6-science-notes-hindi-medium",
+      "gradeId": "g6",
+      "subjectId": "g6-science",
+      "title": "विज्ञान – अध्याय नोट्स",
+      "order": 101,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g6-science-notes-hindi-medium-01",
+          "title": "विज्ञान का अनूठा संसार",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/hindi-medium/01-the-wonderful-world-of-science.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g6-science-notes-hindi-medium-02",
+          "title": "सजीव जगत में विविधता",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/hindi-medium/02-diversity-in-the-living-world.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g6-science-notes-hindi-medium-03",
+          "title": "उचित आहार— स्वस्थ शरीर का आधार",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/hindi-medium/03-mindful-eating-a-path-to-a-healthy-body.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g6-science-notes-hindi-medium-04",
+          "title": "चुंबकों को जानें",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/hindi-medium/04-exploring-magnets.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g6-science-notes-hindi-medium-05",
+          "title": "लंबाई एवं गति का मापन",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/hindi-medium/05-measurement-of-length-and-motion.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g6-science-notes-hindi-medium-06",
+          "title": "हमारे आस-पास की सामग्री",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/hindi-medium/06-materials-around-us.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g6-science-notes-hindi-medium-07",
+          "title": "ताप एवं उसका मापन",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/hindi-medium/07-temperature-and-its-measurement.pdf"
+          },
+          "number": 7
+        }
+      ]
+    },
+    {
       "id": "g9-english-notes",
       "gradeId": "g9",
       "subjectId": "g9-english",
@@ -9252,7 +9416,7 @@
       "gradeId": "g6",
       "subjectId": "g6-science",
       "title": "Science – NCERT Solutions",
-      "order": 50,
+      "order": 52,
       "publisher": "Padhaku",
       "medium": "en",
       "type": "solutions",
@@ -9384,7 +9548,7 @@
       "gradeId": "g6",
       "subjectId": "g6-science",
       "title": "विज्ञान – NCERT समाधान",
-      "order": 51,
+      "order": 53,
       "publisher": "Padhaku",
       "medium": "hi",
       "type": "solutions",
