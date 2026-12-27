@@ -695,9 +695,19 @@
           "number": 4
         },
         {
+          "id": "g6-science-notes-05",
+          "title": "Measurement of Length and Motion",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/05-measurement-of-length-and-motion.pdf"
+          },
+          "number": 5
+        },
+        {
           "id": "g6-science-notes-06",
           "title": "Materials Around Us",
-          "order": 5,
+          "order": 6,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/06-materials-around-us.pdf"
@@ -707,7 +717,7 @@
         {
           "id": "g6-science-notes-07",
           "title": "Temperature and its Measurement",
-          "order": 6,
+          "order": 7,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/07-temperature-and-its-measurement.pdf"
@@ -767,9 +777,19 @@
           "number": 4
         },
         {
+          "id": "g6-science-notes-hindi-medium-05",
+          "title": "लंबाई एवं गति का मापन",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/hindi-medium/05-measurement-of-length-and-motion.pdf"
+          },
+          "number": 5
+        },
+        {
           "id": "g6-science-notes-hindi-medium-06",
           "title": "हमारे आस-पास की सामग्री",
-          "order": 5,
+          "order": 6,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/hindi-medium/06-materials-around-us.pdf"
@@ -779,7 +799,7 @@
         {
           "id": "g6-science-notes-hindi-medium-07",
           "title": "ताप एवं उसका मापन",
-          "order": 6,
+          "order": 7,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/hindi-medium/07-temperature-and-its-measurement.pdf"
