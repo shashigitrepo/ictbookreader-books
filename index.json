@@ -655,9 +655,19 @@
       "type": "notes",
       "chapters": [
         {
+          "id": "g6-science-notes-01",
+          "title": "The Wonderful World of Science",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/01-the-wonderful-world-of-science.pdf"
+          },
+          "number": 1
+        },
+        {
           "id": "g6-science-notes-02",
           "title": "Diversity in the Living World",
-          "order": 1,
+          "order": 2,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/02-diversity-in-the-living-world.pdf"
@@ -665,9 +675,19 @@
           "number": 2
         },
         {
+          "id": "g6-science-notes-03",
+          "title": "Mindful Eating: A Path to a Healthy Body",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/03-mindful-eating-a-path-to-a-healthy-body.pdf"
+          },
+          "number": 3
+        },
+        {
           "id": "g6-science-notes-04",
           "title": "Exploring Magnets",
-          "order": 2,
+          "order": 4,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/04-exploring-magnets.pdf"
@@ -687,9 +707,19 @@
       "type": "notes",
       "chapters": [
         {
+          "id": "g6-science-notes-hindi-medium-01",
+          "title": "विज्ञान का अनूठा संसार",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/hindi-medium/01-the-wonderful-world-of-science.pdf"
+          },
+          "number": 1
+        },
+        {
           "id": "g6-science-notes-hindi-medium-02",
           "title": "सजीव जगत में विविधता",
-          "order": 1,
+          "order": 2,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/hindi-medium/02-diversity-in-the-living-world.pdf"
@@ -697,9 +727,19 @@
           "number": 2
         },
         {
+          "id": "g6-science-notes-hindi-medium-03",
+          "title": "उचित आहार— स्वस्थ शरीर का आधार",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/hindi-medium/03-mindful-eating-a-path-to-a-healthy-body.pdf"
+          },
+          "number": 3
+        },
+        {
           "id": "g6-science-notes-hindi-medium-04",
           "title": "चुंबकों को जानें",
-          "order": 2,
+          "order": 4,
           "source": {
             "type": "remote",
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/hindi-medium/04-exploring-magnets.pdf"
