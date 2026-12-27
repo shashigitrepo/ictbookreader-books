@@ -703,6 +703,16 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/06-materials-around-us.pdf"
           },
           "number": 6
+        },
+        {
+          "id": "g6-science-notes-07",
+          "title": "Temperature and its Measurement",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/07-temperature-and-its-measurement.pdf"
+          },
+          "number": 7
         }
       ]
     },
@@ -765,6 +775,16 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/hindi-medium/06-materials-around-us.pdf"
           },
           "number": 6
+        },
+        {
+          "id": "g6-science-notes-hindi-medium-07",
+          "title": "ताप एवं उसका मापन",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/hindi-medium/07-temperature-and-its-measurement.pdf"
+          },
+          "number": 7
         }
       ]
     },
