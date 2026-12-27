@@ -645,6 +645,50 @@
       ]
     },
     {
+      "id": "g6-science-notes",
+      "gradeId": "g6",
+      "subjectId": "g6-science",
+      "title": "Science – Chapter Notes",
+      "order": 100,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g6-science-notes-02",
+          "title": "Diversity in the Living World",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/02-diversity-in-the-living-world.pdf"
+          },
+          "number": 2
+        }
+      ]
+    },
+    {
+      "id": "g6-science-notes-hindi-medium",
+      "gradeId": "g6",
+      "subjectId": "g6-science",
+      "title": "विज्ञान – अध्याय नोट्स",
+      "order": 101,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g6-science-notes-hindi-medium-02",
+          "title": "सजीव जगत में विविधता",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/hindi-medium/02-diversity-in-the-living-world.pdf"
+          },
+          "number": 2
+        }
+      ]
+    },
+    {
       "id": "g9-english-notes",
       "gradeId": "g9",
       "subjectId": "g9-english",
@@ -9252,7 +9296,7 @@
       "gradeId": "g6",
       "subjectId": "g6-science",
       "title": "Science – NCERT Solutions",
-      "order": 50,
+      "order": 52,
       "publisher": "Padhaku",
       "medium": "en",
       "type": "solutions",
@@ -9384,7 +9428,7 @@
       "gradeId": "g6",
       "subjectId": "g6-science",
       "title": "विज्ञान – NCERT समाधान",
-      "order": 51,
+      "order": 53,
       "publisher": "Padhaku",
       "medium": "hi",
       "type": "solutions",
