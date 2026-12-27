@@ -1,5 +1,5 @@
 {
- "version": 12,
+ "version": 13,
  "patterns": [
   {
    "subject": "g10-science",
@@ -4975,6 +4975,344 @@
        "type": "mcq",
        "marks": 1,
        "count": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "g12-accountancy",
+   "title": "Accountancy",
+   "title_hi": "लेखाशास्त्र",
+   "marks": 80,
+   "minutes": 180,
+   "session": "2026-27",
+   "course": "Part B: Analysis of Financial Statements",
+   "course_hi": "भाग ख: वित्तीय विवरणों का विश्लेषण",
+   "instructions": [
+    "This question paper has 34 questions in two parts, A and B. All questions are compulsory.",
+    "Part A (60 marks) is compulsory for all: Accounting for Partnership Firms and Companies. Part B (20 marks): Analysis of Financial Statements.",
+    "Questions 1–16 and 27–30 carry 1 mark each; 17–20 and 31–32 carry 3 marks; 21–22 and 33 carry 4 marks; 23–26 and 34 carry 6 marks.",
+    "There is an internal choice in 2 three-mark, 2 four-mark and 2 six-mark questions. Show working notes clearly."
+   ],
+   "instructions_hi": [
+    "इस प्रश्न पत्र में दो भागों, क और ख, में 34 प्रश्न हैं। सभी प्रश्न अनिवार्य हैं।",
+    "भाग क (60 अंक) सभी के लिए अनिवार्य है: साझेदारी फर्मों और कंपनियों के लिए लेखांकन। भाग ख (20 अंक): वित्तीय विवरणों का विश्लेषण।",
+    "प्रश्न 1–16 और 27–30 एक-एक अंक के हैं; 17–20 और 31–32 तीन-तीन अंक के; 21–22 और 33 चार-चार अंक के; 23–26 और 34 छह-छह अंक के हैं।",
+    "तीन अंक के 2, चार अंक के 2 और छह अंक के 2 प्रश्नों में आंतरिक विकल्प है। कार्यकारी टिप्पणियाँ स्पष्ट दिखाइए।"
+   ],
+   "sections": [
+    {
+     "name": "Part A – Multiple choice questions",
+     "name_hi": "भाग क – बहुविकल्पीय प्रश्न",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 13
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 3
+      }
+     ]
+    },
+    {
+     "name": "Part A – Short answer questions",
+     "name_hi": "भाग क – लघु उत्तरीय प्रश्न",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 4,
+       "choice": 1
+      },
+      {
+       "type": "short",
+       "marks": 4,
+       "count": 2,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Part A – Long answer and case-based questions",
+     "name_hi": "भाग क – दीर्घ उत्तरीय और प्रकरण-आधारित प्रश्न",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 6,
+       "count": 1
+      },
+      {
+       "type": "long",
+       "marks": 6,
+       "count": 3,
+       "choice": 2
+      }
+     ]
+    },
+    {
+     "name": "Part B – Multiple choice questions",
+     "name_hi": "भाग ख – बहुविकल्पीय प्रश्न",
+     "chapters": [
+      7,
+      8
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 3
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "Part B – Short answer questions",
+     "name_hi": "भाग ख – लघु उत्तरीय प्रश्न",
+     "chapters": [
+      7,
+      8
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 2,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Part B – Four-mark question",
+     "name_hi": "भाग ख – चार अंक का प्रश्न",
+     "chapters": [
+      9
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 4,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Part B – Long answer question",
+     "name_hi": "भाग ख – दीर्घ उत्तरीय प्रश्न",
+     "chapters": [
+      10
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 6,
+       "count": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "g12-accountancy",
+   "title": "Accountancy",
+   "title_hi": "लेखाशास्त्र",
+   "marks": 80,
+   "minutes": 180,
+   "session": "2026-27",
+   "course": "Part B: Computerised Accounting",
+   "course_hi": "भाग ख: कंप्यूटरीकृत लेखांकन",
+   "instructions": [
+    "This question paper has 34 questions in two parts, A and B. All questions are compulsory.",
+    "Part A (60 marks) is compulsory for all: Accounting for Partnership Firms and Companies. Part B (20 marks): Computerised Accounting.",
+    "Questions 1–16 and 27–30 carry 1 mark each; 17–20 and 31–32 carry 3 marks; 21–22 and 33 carry 4 marks; 23–26 and 34 carry 6 marks.",
+    "There is an internal choice in 2 three-mark, 2 four-mark and 2 six-mark questions. Show working notes clearly."
+   ],
+   "instructions_hi": [
+    "इस प्रश्न पत्र में दो भागों, क और ख, में 34 प्रश्न हैं। सभी प्रश्न अनिवार्य हैं।",
+    "भाग क (60 अंक) सभी के लिए अनिवार्य है: साझेदारी फर्मों और कंपनियों के लिए लेखांकन। भाग ख (20 अंक): कंप्यूटरीकृत लेखांकन।",
+    "प्रश्न 1–16 और 27–30 एक-एक अंक के हैं; 17–20 और 31–32 तीन-तीन अंक के; 21–22 और 33 चार-चार अंक के; 23–26 और 34 छह-छह अंक के हैं।",
+    "तीन अंक के 2, चार अंक के 2 और छह अंक के 2 प्रश्नों में आंतरिक विकल्प है। कार्यकारी टिप्पणियाँ स्पष्ट दिखाइए।"
+   ],
+   "sections": [
+    {
+     "name": "Part A – Multiple choice questions",
+     "name_hi": "भाग क – बहुविकल्पीय प्रश्न",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 13
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 3
+      }
+     ]
+    },
+    {
+     "name": "Part A – Short answer questions",
+     "name_hi": "भाग क – लघु उत्तरीय प्रश्न",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 4,
+       "choice": 1
+      },
+      {
+       "type": "short",
+       "marks": 4,
+       "count": 2,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Part A – Long answer and case-based questions",
+     "name_hi": "भाग क – दीर्घ उत्तरीय और प्रकरण-आधारित प्रश्न",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 6,
+       "count": 1
+      },
+      {
+       "type": "long",
+       "marks": 6,
+       "count": 3,
+       "choice": 2
+      }
+     ]
+    },
+    {
+     "name": "Part B – Multiple choice questions",
+     "name_hi": "भाग ख – बहुविकल्पीय प्रश्न",
+     "chapters": [
+      11,
+      12,
+      13,
+      14
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 3
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "Part B – Short answer questions",
+     "name_hi": "भाग ख – लघु उत्तरीय प्रश्न",
+     "chapters": [
+      11,
+      12,
+      13,
+      14
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 2,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Part B – Four-mark question",
+     "name_hi": "भाग ख – चार अंक का प्रश्न",
+     "chapters": [
+      11,
+      12,
+      13,
+      14
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 4,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Part B – Long answer question",
+     "name_hi": "भाग ख – दीर्घ उत्तरीय प्रश्न",
+     "chapters": [
+      11,
+      12,
+      13,
+      14
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 6,
+       "count": 1
       }
      ]
     }
