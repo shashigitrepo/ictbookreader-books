@@ -693,6 +693,16 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/04-exploring-magnets.pdf"
           },
           "number": 4
+        },
+        {
+          "id": "g6-science-notes-06",
+          "title": "Materials Around Us",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/06-materials-around-us.pdf"
+          },
+          "number": 6
         }
       ]
     },
@@ -745,6 +755,16 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/hindi-medium/04-exploring-magnets.pdf"
           },
           "number": 4
+        },
+        {
+          "id": "g6-science-notes-hindi-medium-06",
+          "title": "हमारे आस-पास की सामग्री",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/hindi-medium/06-materials-around-us.pdf"
+          },
+          "number": 6
         }
       ]
     },
