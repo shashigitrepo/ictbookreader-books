@@ -743,6 +743,16 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/09-methods-of-separation-in-everyday-life.pdf"
           },
           "number": 9
+        },
+        {
+          "id": "g6-science-notes-10",
+          "title": "Living Creatures: Exploring their Characteristics",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/10-living-creatures-exploring-their-characteristics.pdf"
+          },
+          "number": 10
         }
       ]
     },
@@ -845,6 +855,16 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/hindi-medium/09-methods-of-separation-in-everyday-life.pdf"
           },
           "number": 9
+        },
+        {
+          "id": "g6-science-notes-hindi-medium-10",
+          "title": "सजीव— विशेषताओं का अन्वेषण",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/hindi-medium/10-living-creatures-exploring-their-characteristics.pdf"
+          },
+          "number": 10
         }
       ]
     },
