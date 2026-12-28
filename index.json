@@ -753,6 +753,16 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/10-living-creatures-exploring-their-characteristics.pdf"
           },
           "number": 10
+        },
+        {
+          "id": "g6-science-notes-11",
+          "title": "Nature's Treasures",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/11-nature-s-treasures.pdf"
+          },
+          "number": 11
         }
       ]
     },
@@ -865,6 +875,16 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/hindi-medium/10-living-creatures-exploring-their-characteristics.pdf"
           },
           "number": 10
+        },
+        {
+          "id": "g6-science-notes-hindi-medium-11",
+          "title": "प्रकृति की अमूल्य संपदा",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/hindi-medium/11-nature-s-treasures.pdf"
+          },
+          "number": 11
         }
       ]
     },
