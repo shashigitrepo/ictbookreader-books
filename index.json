@@ -1133,6 +1133,50 @@
       ]
     },
     {
+      "id": "g6-social-science-notes",
+      "gradeId": "g6",
+      "subjectId": "g6-social-science",
+      "title": "Social Science – Chapter Notes",
+      "order": 100,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g6-social-science-notes-01",
+          "title": "Locating Places on the Earth",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/social-science/01-locating-places-on-the-earth.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
+      "id": "g6-social-science-notes-hindi-medium",
+      "gradeId": "g6",
+      "subjectId": "g6-social-science",
+      "title": "सामाजिक विज्ञान – अध्याय नोट्स",
+      "order": 101,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g6-social-science-notes-hindi-medium-01",
+          "title": "पृथ्वी पर स्थानों की स्थिति",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/social-science/hindi-medium/01-locating-places-on-the-earth.pdf"
+          },
+          "number": 1
+        }
+      ]
+    },
+    {
       "id": "g9-english-notes",
       "gradeId": "g9",
       "subjectId": "g9-english",
@@ -10014,7 +10058,7 @@
       "gradeId": "g6",
       "subjectId": "g6-social-science",
       "title": "Social Science – NCERT Solutions",
-      "order": 50,
+      "order": 52,
       "publisher": "Padhaku",
       "medium": "en",
       "type": "solutions",
@@ -10166,7 +10210,7 @@
       "gradeId": "g6",
       "subjectId": "g6-social-science",
       "title": "सामाजिक विज्ञान – NCERT समाधान",
-      "order": 51,
+      "order": 53,
       "publisher": "Padhaku",
       "medium": "hi",
       "type": "solutions",
