@@ -1181,6 +1181,16 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/social-science/04-timeline-and-sources-of-history.pdf"
           },
           "number": 4
+        },
+        {
+          "id": "g6-social-science-notes-05",
+          "title": "India, That Is Bharat",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/social-science/05-india-that-is-bharat.pdf"
+          },
+          "number": 5
         }
       ]
     },
@@ -1233,6 +1243,16 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/social-science/hindi-medium/04-timeline-and-sources-of-history.pdf"
           },
           "number": 4
+        },
+        {
+          "id": "g6-social-science-notes-hindi-medium-05",
+          "title": "भारत, अर्थात इंडिया",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/social-science/hindi-medium/05-india-that-is-bharat.pdf"
+          },
+          "number": 5
         }
       ]
     },
