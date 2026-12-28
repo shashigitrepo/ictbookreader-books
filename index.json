@@ -723,6 +723,16 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/07-temperature-and-its-measurement.pdf"
           },
           "number": 7
+        },
+        {
+          "id": "g6-science-notes-08",
+          "title": "A Journey through States of Water",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/08-a-journey-through-states-of-water.pdf"
+          },
+          "number": 8
         }
       ]
     },
@@ -805,6 +815,16 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/hindi-medium/07-temperature-and-its-measurement.pdf"
           },
           "number": 7
+        },
+        {
+          "id": "g6-science-notes-hindi-medium-08",
+          "title": "जल की विविध अवस्थाओं की यात्रा",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/hindi-medium/08-a-journey-through-states-of-water.pdf"
+          },
+          "number": 8
         }
       ]
     },
