@@ -645,6 +645,250 @@
       ]
     },
     {
+      "id": "g6-science-notes",
+      "gradeId": "g6",
+      "subjectId": "g6-science",
+      "title": "Science – Chapter Notes",
+      "order": 100,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g6-science-notes-01",
+          "title": "The Wonderful World of Science",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/01-the-wonderful-world-of-science.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g6-science-notes-02",
+          "title": "Diversity in the Living World",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/02-diversity-in-the-living-world.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g6-science-notes-03",
+          "title": "Mindful Eating: A Path to a Healthy Body",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/03-mindful-eating-a-path-to-a-healthy-body.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g6-science-notes-04",
+          "title": "Exploring Magnets",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/04-exploring-magnets.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g6-science-notes-05",
+          "title": "Measurement of Length and Motion",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/05-measurement-of-length-and-motion.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g6-science-notes-06",
+          "title": "Materials Around Us",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/06-materials-around-us.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g6-science-notes-07",
+          "title": "Temperature and its Measurement",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/07-temperature-and-its-measurement.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g6-science-notes-08",
+          "title": "A Journey through States of Water",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/08-a-journey-through-states-of-water.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g6-science-notes-09",
+          "title": "Methods of Separation in Everyday Life",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/09-methods-of-separation-in-everyday-life.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g6-science-notes-10",
+          "title": "Living Creatures: Exploring their Characteristics",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/10-living-creatures-exploring-their-characteristics.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g6-science-notes-11",
+          "title": "Nature's Treasures",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/11-nature-s-treasures.pdf"
+          },
+          "number": 11
+        }
+      ]
+    },
+    {
+      "id": "g6-science-notes-hindi-medium",
+      "gradeId": "g6",
+      "subjectId": "g6-science",
+      "title": "विज्ञान – अध्याय नोट्स",
+      "order": 101,
+      "publisher": "Padhaku",
+      "medium": "hi",
+      "type": "notes",
+      "chapters": [
+        {
+          "id": "g6-science-notes-hindi-medium-01",
+          "title": "विज्ञान का अनूठा संसार",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/hindi-medium/01-the-wonderful-world-of-science.pdf"
+          },
+          "number": 1
+        },
+        {
+          "id": "g6-science-notes-hindi-medium-02",
+          "title": "सजीव जगत में विविधता",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/hindi-medium/02-diversity-in-the-living-world.pdf"
+          },
+          "number": 2
+        },
+        {
+          "id": "g6-science-notes-hindi-medium-03",
+          "title": "उचित आहार— स्वस्थ शरीर का आधार",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/hindi-medium/03-mindful-eating-a-path-to-a-healthy-body.pdf"
+          },
+          "number": 3
+        },
+        {
+          "id": "g6-science-notes-hindi-medium-04",
+          "title": "चुंबकों को जानें",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/hindi-medium/04-exploring-magnets.pdf"
+          },
+          "number": 4
+        },
+        {
+          "id": "g6-science-notes-hindi-medium-05",
+          "title": "लंबाई एवं गति का मापन",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/hindi-medium/05-measurement-of-length-and-motion.pdf"
+          },
+          "number": 5
+        },
+        {
+          "id": "g6-science-notes-hindi-medium-06",
+          "title": "हमारे आस-पास की सामग्री",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/hindi-medium/06-materials-around-us.pdf"
+          },
+          "number": 6
+        },
+        {
+          "id": "g6-science-notes-hindi-medium-07",
+          "title": "ताप एवं उसका मापन",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/hindi-medium/07-temperature-and-its-measurement.pdf"
+          },
+          "number": 7
+        },
+        {
+          "id": "g6-science-notes-hindi-medium-08",
+          "title": "जल की विविध अवस्थाओं की यात्रा",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/hindi-medium/08-a-journey-through-states-of-water.pdf"
+          },
+          "number": 8
+        },
+        {
+          "id": "g6-science-notes-hindi-medium-09",
+          "title": "दैनिक जीवन में पृथक्करण विधियाँ",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/hindi-medium/09-methods-of-separation-in-everyday-life.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g6-science-notes-hindi-medium-10",
+          "title": "सजीव— विशेषताओं का अन्वेषण",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/hindi-medium/10-living-creatures-exploring-their-characteristics.pdf"
+          },
+          "number": 10
+        },
+        {
+          "id": "g6-science-notes-hindi-medium-11",
+          "title": "प्रकृति की अमूल्य संपदा",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/hindi-medium/11-nature-s-treasures.pdf"
+          },
+          "number": 11
+        }
+      ]
+    },
+    {
       "id": "g9-english-notes",
       "gradeId": "g9",
       "subjectId": "g9-english",
@@ -5389,6 +5633,16 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/informatics-practices/05-internet-and-web.pdf"
           },
           "number": 5
+        },
+        {
+          "id": "g12-informatics-practices-notes-06",
+          "title": "Societal Impacts",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-12/informatics-practices/06-societal-impacts.pdf"
+          },
+          "number": 6
         }
       ]
     },
@@ -9242,7 +9496,7 @@
       "gradeId": "g6",
       "subjectId": "g6-science",
       "title": "Science – NCERT Solutions",
-      "order": 50,
+      "order": 52,
       "publisher": "Padhaku",
       "medium": "en",
       "type": "solutions",
@@ -9374,7 +9628,7 @@
       "gradeId": "g6",
       "subjectId": "g6-science",
       "title": "विज्ञान – NCERT समाधान",
-      "order": 51,
+      "order": 53,
       "publisher": "Padhaku",
       "medium": "hi",
       "type": "solutions",
@@ -17009,6 +17263,34 @@
       ]
     },
     {
+      "id": "papers-g12-pyq-2026-accountancy",
+      "gradeId": "papers",
+      "subjectId": "papers-g12",
+      "title": "Accountancy Board Exam 2026 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "pyq",
+        "grade": 12,
+        "year": 2026,
+        "exam": "main",
+        "subject": "Accountancy"
+      },
+      "chapters": [
+        {
+          "id": "papers-g12-pyq-2026-accountancy-01",
+          "title": "Class 12 Accountancy Board Paper 2026 (Q.P. Code 67/3/1) – full solution with CBSE step marks (both Part B options)",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-12/pyq-2026-accountancy/01-qp-code-67-3-1.pdf"
+          }
+        }
+      ]
+    },
+    {
       "id": "papers-g12-pyq-2026-biology",
       "gradeId": "papers",
       "subjectId": "papers-g12",
@@ -17233,6 +17515,33 @@
       ]
     },
     {
+      "id": "papers-g12-sqp-2026-27-accountancy",
+      "gradeId": "papers",
+      "subjectId": "papers-g12",
+      "title": "Accountancy Sample Paper 2026-27 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "sqp",
+        "grade": 12,
+        "session": "2026-27",
+        "subject": "Accountancy"
+      },
+      "chapters": [
+        {
+          "id": "papers-g12-sqp-2026-27-accountancy-01",
+          "title": "Class 12 Accountancy Sample Paper 2026-27 – full solution with CBSE step marks (both Part B options)",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-12/sqp-2026-27-accountancy/01-sample-paper.pdf"
+          }
+        }
+      ]
+    },
+    {
       "id": "papers-g12-sqp-2026-27-biology",
       "gradeId": "papers",
       "subjectId": "papers-g12",
@@ -17341,6 +17650,33 @@
       ]
     },
     {
+      "id": "papers-g12-sqp-2026-27-economics",
+      "gradeId": "papers",
+      "subjectId": "papers-g12",
+      "title": "Economics Sample Paper 2026-27 – Solution",
+      "order": 1,
+      "publisher": "Padhaku",
+      "medium": "en",
+      "type": "solutions",
+      "paper": {
+        "kind": "sqp",
+        "grade": 12,
+        "session": "2026-27",
+        "subject": "Economics"
+      },
+      "chapters": [
+        {
+          "id": "papers-g12-sqp-2026-27-economics-01",
+          "title": "Class 12 Economics Sample Paper 2026-27 – full solution with CBSE step marks",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/solutions/papers/class-12/sqp-2026-27-economics/01-sample-paper.pdf"
+          }
+        }
+      ]
+    },
+    {
       "id": "papers-g12-sqp-2026-27-informatics-practices",
       "gradeId": "papers",
       "subjectId": "papers-g12",
@@ -17434,8 +17770,22 @@
       "gradeId": "g10",
       "subjectId": "g10-science",
       "chapter": 5,
-      "title": "Life Processes NCERT और CBSE",
+      "title": "Life Processes Part 1 – Nutrition & Digestion (Hindi + English)",
+      "url": "https://youtu.be/763oJ_m6zB8"
+    },
+    {
+      "gradeId": "g10",
+      "subjectId": "g10-science",
+      "chapter": 5,
+      "title": "Life Processes Part 2 – Respiration (Hindi + English)",
       "url": "https://youtu.be/YgLNYuMqrpY"
+    },
+    {
+      "gradeId": "g10",
+      "subjectId": "g10-science",
+      "chapter": 5,
+      "title": "Life Processes Part 3 – Transportation (Hindi + English)",
+      "url": "https://youtu.be/AQ7nG2PM-EY"
     }
   ]
 }
