@@ -733,6 +733,26 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/mathematics/08-playing-with-constructions.pdf"
           },
           "number": 8
+        },
+        {
+          "id": "g6-mathematics-notes-09",
+          "title": "Symmetry",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/mathematics/09-symmetry.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g6-mathematics-notes-10",
+          "title": "The Other Side of Zero",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/mathematics/10-the-other-side-of-zero.pdf"
+          },
+          "number": 10
         }
       ]
     },
@@ -825,6 +845,26 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/mathematics/hindi-medium/08-playing-with-constructions.pdf"
           },
           "number": 8
+        },
+        {
+          "id": "g6-mathematics-notes-hindi-medium-09",
+          "title": "सममिति",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/mathematics/hindi-medium/09-symmetry.pdf"
+          },
+          "number": 9
+        },
+        {
+          "id": "g6-mathematics-notes-hindi-medium-10",
+          "title": "शून्य के दूसरी ओर",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/mathematics/hindi-medium/10-the-other-side-of-zero.pdf"
+          },
+          "number": 10
         }
       ]
     },
