@@ -733,6 +733,16 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/08-a-journey-through-states-of-water.pdf"
           },
           "number": 8
+        },
+        {
+          "id": "g6-science-notes-09",
+          "title": "Methods of Separation in Everyday Life",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/09-methods-of-separation-in-everyday-life.pdf"
+          },
+          "number": 9
         }
       ]
     },
@@ -825,6 +835,16 @@
             "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/hindi-medium/08-a-journey-through-states-of-water.pdf"
           },
           "number": 8
+        },
+        {
+          "id": "g6-science-notes-hindi-medium-09",
+          "title": "दैनिक जीवन में पृथक्करण विधियाँ",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/class-6/science/hindi-medium/09-methods-of-separation-in-everyday-life.pdf"
+          },
+          "number": 9
         }
       ]
     },
