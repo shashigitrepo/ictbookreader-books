@@ -1,0 +1,139 @@
+{
+ "version": 1,
+ "hide_subjects": [
+  "teacher-resources-cbse-circulars"
+ ],
+ "classes": {
+  "9": [
+   {
+    "use": "g9-science"
+   },
+   {
+    "use": "g9-mathematics"
+   },
+   {
+    "use": "g9-social-science"
+   },
+   {
+    "use": "g9-english"
+   },
+   {
+    "use": "g9-hindi"
+   },
+   {
+    "use": "g9-sanskrit"
+   }
+  ],
+  "10": [
+   {
+    "use": "g10-science"
+   },
+   {
+    "use": "g10-mathematics"
+   },
+   {
+    "use": "g10-social-science"
+   },
+   {
+    "use": "g10-english"
+   },
+   {
+    "use": "g10-hindi"
+   },
+   {
+    "use": "g10-sanskrit"
+   }
+  ],
+  "11": [
+   {
+    "use": "g11-physics"
+   },
+   {
+    "use": "g11-chemistry"
+   },
+   {
+    "use": "g11-mathematics"
+   },
+   {
+    "use": "g11-biology"
+   },
+   {
+    "use": "g11-english"
+   },
+   {
+    "use": "g11-hindi"
+   },
+   {
+    "use": "g11-accountancy"
+   },
+   {
+    "use": "g11-business-studies"
+   },
+   {
+    "use": "g11-economics"
+   },
+   {
+    "use": "g11-history"
+   },
+   {
+    "use": "g11-geography"
+   },
+   {
+    "use": "g11-political-science"
+   },
+   {
+    "use": "g11-psychology"
+   },
+   {
+    "use": "g11-sociology"
+   }
+  ],
+  "12": [
+   {
+    "use": "g12-physics"
+   },
+   {
+    "use": "g12-chemistry"
+   },
+   {
+    "use": "g12-mathematics"
+   },
+   {
+    "use": "g12-biology"
+   },
+   {
+    "use": "g12-english"
+   },
+   {
+    "use": "g12-hindi"
+   },
+   {
+    "use": "g12-accountancy"
+   },
+   {
+    "use": "g12-business-studies"
+   },
+   {
+    "use": "g12-economics"
+   },
+   {
+    "use": "g12-history"
+   },
+   {
+    "use": "g12-geography"
+   },
+   {
+    "use": "g12-political-science"
+   },
+   {
+    "use": "g12-psychology"
+   },
+   {
+    "use": "g12-sociology"
+   },
+   {
+    "use": "g12-home-science"
+   }
+  ]
+ }
+}
