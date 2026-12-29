@@ -1,23 +1,9 @@
 {
- "version": 1,
+ "version": 2,
  "hide_subjects": [
   "teacher-resources-cbse-circulars"
  ],
  "classes": {
-  "9": [
-   {
-    "use": "g9-science"
-   },
-   {
-    "use": "g9-mathematics"
-   },
-   {
-    "use": "g9-social-science"
-   },
-   {
-    "use": "g9-english"
-   }
-  ],
   "10": [
    {
     "use": "g10-science"
@@ -64,7 +50,8 @@
     "use": "g11-geography"
    },
    {
-    "use": "g11-political-science"
+    "use": "g11-political-science",
+    "name": "Civics (Political Science)"
    },
    {
     "use": "g11-psychology"
@@ -90,7 +77,24 @@
     "use": "g12-english"
    },
    {
-    "use": "g12-accountancy"
+    "use": "g12-accountancy",
+    "books": [
+     "g12-accountancy-leac1",
+     "g12-accountancy-leac2",
+     "g12-accountancy-lhac1",
+     "g12-accountancy-lhac2"
+    ],
+    "skip": [
+     "g12-accountancy-leac2:4",
+     "g12-accountancy-lhac2:4"
+    ],
+    "skip_questions": [
+     8,
+     11,
+     12,
+     13,
+     14
+    ]
    },
    {
     "use": "g12-business-studies"
@@ -105,7 +109,8 @@
     "use": "g12-geography"
    },
    {
-    "use": "g12-political-science"
+    "use": "g12-political-science",
+    "name": "Civics (Political Science)"
    },
    {
     "use": "g12-psychology"

@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "common": {
   "settings": {
    "mock_free_per_subject": "2",
@@ -161,7 +161,6 @@
   "hide": {
    "all": [
     "pyq",
-    "sample-papers",
     "toppers-sheets",
     "board-analysis",
     "papers",
@@ -202,14 +201,56 @@
    "color": "#B4461B",
    "order": 1,
    "classes": [
-    9,
     10,
     11,
     12
    ],
    "visible": false,
    "min_app": 114,
-   "index": "boards/up/index.json"
+   "index": "boards/up/index.json",
+   "hide": {
+    "11": [
+     "sample-papers"
+    ]
+   },
+   "texts": {
+    "home_class_range": {
+     "en": "Class 10–12 (UP Board)",
+     "hi": "कक्षा 10–12 (यूपी बोर्ड)"
+    },
+    "launch_tagline_highlight": {
+     "en": "Class 10 to 12 UP Board studies",
+     "hi": "यूपी बोर्ड की पढ़ाई, कक्षा 10 से 12"
+    },
+    "hub_sample_papers_title": {
+     "en": "UP Board Model Papers",
+     "hi": "यूपी बोर्ड मॉडल पेपर"
+    },
+    "hub_sample_papers_subtitle": {
+     "en": "Official model papers of this session",
+     "hi": "इस सत्र के आधिकारिक मॉडल पेपर"
+    },
+    "sqp_paper": {
+     "en": "Model Paper",
+     "hi": "मॉडल पेपर"
+    },
+    "sqp_hero_session": {
+     "en": "Official UP Board model papers for %1$s.",
+     "hi": "%1$s के आधिकारिक यूपी बोर्ड मॉडल पेपर।"
+    },
+    "sqp_point_official": {
+     "en": "Official UP Board papers",
+     "hi": "आधिकारिक यूपी बोर्ड पेपर"
+    },
+    "sqp_point_scheme": {
+     "en": "For Class 10 and 12",
+     "hi": "कक्षा 10 और 12 के लिए"
+    },
+    "sqp_source": {
+     "en": "Source: UP Board (upmsp.edu.in).",
+     "hi": "स्रोत: यूपी बोर्ड (upmsp.edu.in)।"
+    }
+   }
   },
   {
    "id": "rajasthan",
@@ -229,7 +270,12 @@
    ],
    "visible": false,
    "min_app": 114,
-   "index": "boards/rajasthan/index.json"
+   "index": "boards/rajasthan/index.json",
+   "hide": {
+    "all": [
+     "sample-papers"
+    ]
+   }
   },
   {
    "id": "mp",
@@ -249,7 +295,12 @@
    ],
    "visible": false,
    "min_app": 114,
-   "index": "boards/mp/index.json"
+   "index": "boards/mp/index.json",
+   "hide": {
+    "all": [
+     "sample-papers"
+    ]
+   }
   },
   {
    "id": "bihar",
@@ -269,7 +320,12 @@
    ],
    "visible": false,
    "min_app": 114,
-   "index": "boards/bihar/index.json"
+   "index": "boards/bihar/index.json",
+   "hide": {
+    "all": [
+     "sample-papers"
+    ]
+   }
   }
  ]
 }
