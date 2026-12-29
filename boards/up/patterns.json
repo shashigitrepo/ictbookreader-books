@@ -1,4 +1,1241 @@
 {
- "version": 1,
- "patterns": []
+ "version": 2,
+ "patterns": [
+  {
+   "subject": "g10-science",
+   "title": "Science",
+   "title_hi": "विज्ञान",
+   "marks": 70,
+   "minutes": 195,
+   "session": "2026-27",
+   "instructions": [
+    "The time includes 15 minutes to read the paper.",
+    "Section A has 20 multiple choice questions of 1 mark each. In the board examination they are marked on an OMR sheet. Section B has written questions of 50 marks.",
+    "All questions are compulsory. Where OR is given, answer only one of the two.",
+    "Marks are printed beside every part of a question."
+   ],
+   "instructions_hi": [
+    "पेपर के समय में प्रश्न पत्र पढ़ने के 15 मिनट भी शामिल हैं।",
+    "खण्ड अ में 1-1 अंक के 20 बहुविकल्पीय प्रश्न हैं। बोर्ड परीक्षा में इनके उत्तर ओ.एम.आर. शीट पर भरे जाते हैं। खण्ड ब में 50 अंक के लिखित प्रश्न हैं।",
+    "सभी प्रश्न अनिवार्य हैं। जहाँ \"अथवा\" दिया है, वहाँ दोनों में से केवल एक का उत्तर दें।",
+    "प्रश्न के हर भाग के अंक उसके सामने लिखे हैं।"
+   ],
+   "sections": [
+    {
+     "name": "Section A – Physics: multiple choice",
+     "name_hi": "खण्ड अ – भौतिक विज्ञान: बहुविकल्पीय",
+     "chapters": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 7
+      }
+     ]
+    },
+    {
+     "name": "Section A – Chemistry: multiple choice",
+     "name_hi": "खण्ड अ – रसायन विज्ञान: बहुविकल्पीय",
+     "chapters": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 6
+      }
+     ]
+    },
+    {
+     "name": "Section A – Biology: multiple choice",
+     "name_hi": "खण्ड अ – जीव विज्ञान: बहुविकल्पीय",
+     "chapters": [
+      5,
+      6,
+      7,
+      8,
+      13
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 7
+      }
+     ]
+    },
+    {
+     "name": "Section B – Physics",
+     "name_hi": "खण्ड ब – भौतिक विज्ञान",
+     "chapters": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 6,
+       "parts": 2
+      },
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 2,
+       "parts": 2,
+       "choice": 2
+      }
+     ]
+    },
+    {
+     "name": "Section B – Chemistry",
+     "name_hi": "खण्ड ब – रसायन विज्ञान",
+     "chapters": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 4,
+       "parts": 2
+      },
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 2,
+       "parts": 2,
+       "choice": 2
+      }
+     ]
+    },
+    {
+     "name": "Section B – Biology",
+     "name_hi": "खण्ड ब – जीव विज्ञान",
+     "chapters": [
+      5,
+      6,
+      7,
+      8,
+      13
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 6,
+       "parts": 2
+      },
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 2,
+       "parts": 2,
+       "choice": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "g10-mathematics",
+   "title": "Mathematics",
+   "title_hi": "गणित",
+   "marks": 70,
+   "minutes": 195,
+   "session": "2026-27",
+   "instructions": [
+    "The time includes 15 minutes to read the paper.",
+    "Section A has 20 multiple choice questions of 1 mark each. In the board examination they are marked on an OMR sheet. Section B has written questions of 50 marks.",
+    "In Section B, answer all parts of the first question and any five parts of the second one.",
+    "All questions are compulsory. Where OR is given, answer only one of the two."
+   ],
+   "instructions_hi": [
+    "पेपर के समय में प्रश्न पत्र पढ़ने के 15 मिनट भी शामिल हैं।",
+    "खण्ड अ में 1-1 अंक के 20 बहुविकल्पीय प्रश्न हैं। बोर्ड परीक्षा में इनके उत्तर ओ.एम.आर. शीट पर भरे जाते हैं। खण्ड ब में 50 अंक के लिखित प्रश्न हैं।",
+    "खण्ड ब में पहले प्रश्न के सभी भाग और दूसरे प्रश्न के किन्हीं पाँच भागों के उत्तर दें।",
+    "सभी प्रश्न अनिवार्य हैं। जहाँ \"अथवा\" दिया है, वहाँ दोनों में से केवल एक का उत्तर दें।"
+   ],
+   "sections": [
+    {
+     "name": "Section A – Multiple choice",
+     "name_hi": "खण्ड अ – बहुविकल्पीय",
+     "chapters": [],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 20
+      }
+     ]
+    },
+    {
+     "name": "Section B – Written questions",
+     "name_hi": "खण्ड ब – वर्णनात्मक प्रश्न",
+     "chapters": [],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 6,
+       "parts": 6
+      },
+      {
+       "type": "case_based",
+       "marks": 4,
+       "count": 6,
+       "parts": 6,
+       "attempt": 5
+      },
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 6,
+       "parts": 2,
+       "choice": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "g10-social-science",
+   "title": "Social Science",
+   "title_hi": "सामाजिक विज्ञान",
+   "marks": 70,
+   "minutes": 195,
+   "session": "2026-27",
+   "instructions": [
+    "The time includes 15 minutes to read the paper.",
+    "Section A has 20 multiple choice questions of 1 mark each. In the board examination they are marked on an OMR sheet. Section B has written questions of 50 marks.",
+    "All questions are compulsory. Where OR is given, answer only one of the two.",
+    "Map questions are given in words: name the place, or say where it is."
+   ],
+   "instructions_hi": [
+    "पेपर के समय में प्रश्न पत्र पढ़ने के 15 मिनट भी शामिल हैं।",
+    "खण्ड अ में 1-1 अंक के 20 बहुविकल्पीय प्रश्न हैं। बोर्ड परीक्षा में इनके उत्तर ओ.एम.आर. शीट पर भरे जाते हैं। खण्ड ब में 50 अंक के लिखित प्रश्न हैं।",
+    "सभी प्रश्न अनिवार्य हैं। जहाँ \"अथवा\" दिया है, वहाँ दोनों में से केवल एक का उत्तर दें।",
+    "मानचित्र के प्रश्न शब्दों में दिए गए हैं: स्थान का नाम या उसकी स्थिति लिखें।"
+   ],
+   "sections": [
+    {
+     "name": "Section A – History: multiple choice",
+     "name_hi": "खण्ड अ – इतिहास: बहुविकल्पीय",
+     "chapters": [
+      1,
+      2,
+      3,
+      5
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 5
+      }
+     ]
+    },
+    {
+     "name": "Section A – Geography: multiple choice",
+     "name_hi": "खण्ड अ – भूगोल: बहुविकल्पीय",
+     "chapters": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 5
+      }
+     ]
+    },
+    {
+     "name": "Section A – Civics: multiple choice",
+     "name_hi": "खण्ड अ – नागरिक शास्त्र: बहुविकल्पीय",
+     "chapters": [
+      13,
+      14,
+      15,
+      16,
+      17
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 5
+      }
+     ]
+    },
+    {
+     "name": "Section A – Economics: multiple choice",
+     "name_hi": "खण्ड अ – अर्थशास्त्र: बहुविकल्पीय",
+     "chapters": [
+      18,
+      19,
+      20,
+      21
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 5
+      }
+     ]
+    },
+    {
+     "name": "Section B, Descriptive I – History",
+     "name_hi": "खण्ड ब, वर्णनात्मक-1 – इतिहास",
+     "chapters": [
+      1,
+      2,
+      3,
+      5
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 2,
+       "parts": 2,
+       "choice": 2
+      }
+     ]
+    },
+    {
+     "name": "Section B, Descriptive I – Civics",
+     "name_hi": "खण्ड ब, वर्णनात्मक-1 – नागरिक शास्त्र",
+     "chapters": [
+      13,
+      14,
+      15,
+      16,
+      17
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 2,
+       "parts": 2,
+       "choice": 2
+      }
+     ]
+    },
+    {
+     "name": "Section B, Descriptive I – Geography",
+     "name_hi": "खण्ड ब, वर्णनात्मक-1 – भूगोल",
+     "chapters": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 2,
+       "parts": 2,
+       "choice": 2
+      }
+     ]
+    },
+    {
+     "name": "Section B, Descriptive I – Economics",
+     "name_hi": "खण्ड ब, वर्णनात्मक-1 – अर्थशास्त्र",
+     "chapters": [
+      18,
+      19,
+      20,
+      21
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 2,
+       "parts": 2,
+       "choice": 2
+      }
+     ]
+    },
+    {
+     "name": "Section B, Descriptive II – History",
+     "name_hi": "खण्ड ब, वर्णनात्मक-2 – इतिहास",
+     "chapters": [
+      1,
+      2,
+      3,
+      5
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 2,
+       "parts": 2,
+       "choice": 2
+      }
+     ]
+    },
+    {
+     "name": "Section B, Descriptive II – Civics",
+     "name_hi": "खण्ड ब, वर्णनात्मक-2 – नागरिक शास्त्र",
+     "chapters": [
+      13,
+      14,
+      15,
+      16,
+      17
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 2,
+       "parts": 2,
+       "choice": 2
+      }
+     ]
+    },
+    {
+     "name": "Section B, Descriptive II – Geography",
+     "name_hi": "खण्ड ब, वर्णनात्मक-2 – भूगोल",
+     "chapters": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 2,
+       "parts": 2,
+       "choice": 2
+      }
+     ]
+    },
+    {
+     "name": "Section B, Descriptive II – Economics",
+     "name_hi": "खण्ड ब, वर्णनात्मक-2 – अर्थशास्त्र",
+     "chapters": [
+      18,
+      19,
+      20,
+      21
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 2,
+       "parts": 2,
+       "choice": 2
+      }
+     ]
+    },
+    {
+     "name": "Section B – Map work: History",
+     "name_hi": "खण्ड ब – मानचित्र कार्य: इतिहास",
+     "chapters": [
+      2
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 5,
+       "parts": 5
+      }
+     ]
+    },
+    {
+     "name": "Section B – Map work: Geography",
+     "name_hi": "खण्ड ब – मानचित्र कार्य: भूगोल",
+     "chapters": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 5,
+       "parts": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "g10-english",
+   "title": "English",
+   "title_hi": "अंग्रेज़ी",
+   "marks": 70,
+   "minutes": 195,
+   "session": "2026-27",
+   "instructions": [
+    "The time includes 15 minutes to read the paper.",
+    "Section A has 20 multiple choice questions of 1 mark each. In the board examination they are marked on an OMR sheet. Section B has written questions of 50 marks.",
+    "All questions are compulsory. Where OR is given, answer only one of the two.",
+    "Different from the board paper: here the passage has 10 marks and there is no translation question. Practise Hindi to English translation (4 marks) separately."
+   ],
+   "instructions_hi": [
+    "पेपर के समय में प्रश्न पत्र पढ़ने के 15 मिनट भी शामिल हैं।",
+    "खण्ड अ में 1-1 अंक के 20 बहुविकल्पीय प्रश्न हैं। बोर्ड परीक्षा में इनके उत्तर ओ.एम.आर. शीट पर भरे जाते हैं। खण्ड ब में 50 अंक के लिखित प्रश्न हैं।",
+    "सभी प्रश्न अनिवार्य हैं। जहाँ \"अथवा\" दिया है, वहाँ दोनों में से केवल एक का उत्तर दें।",
+    "बोर्ड के पेपर से अंतर: यहाँ गद्यांश 10 अंक का है और अनुवाद का प्रश्न नहीं है। हिंदी से अंग्रेज़ी अनुवाद (4 अंक) का अभ्यास अलग से करें।"
+   ],
+   "sections": [
+    {
+     "name": "Part A – Grammar: multiple choice",
+     "name_hi": "भाग अ – व्याकरण: बहुविकल्पीय",
+     "chapters": [
+      19
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 5
+      }
+     ]
+    },
+    {
+     "name": "Part A – First Flight: multiple choice",
+     "name_hi": "भाग अ – First Flight: बहुविकल्पीय",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 9
+      }
+     ]
+    },
+    {
+     "name": "Part A – Footprints without Feet: multiple choice",
+     "name_hi": "भाग अ – Footprints without Feet: बहुविकल्पीय",
+     "chapters": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 6
+      }
+     ]
+    },
+    {
+     "name": "Part B – Reading",
+     "name_hi": "भाग ब – पठन",
+     "chapters": [
+      21
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 10,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "Part B – Writing",
+     "name_hi": "भाग ब – लेखन",
+     "chapters": [
+      20
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "topic": "Formal letter",
+       "choice": 1
+      },
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "topic": "Analytical paragraph",
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Part B – Grammar",
+     "name_hi": "भाग ब – व्याकरण",
+     "chapters": [
+      19
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 3,
+       "parts": 3
+      },
+      {
+       "type": "fill_blank",
+       "marks": 1,
+       "count": 3,
+       "parts": 3
+      }
+     ]
+    },
+    {
+     "name": "Part B – First Flight",
+     "name_hi": "भाग ब – First Flight",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 3,
+       "choice": 1
+      },
+      {
+       "type": "long",
+       "marks": 6,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Part B – Footprints without Feet",
+     "name_hi": "भाग ब – Footprints without Feet",
+     "chapters": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 1,
+       "choice": 1
+      },
+      {
+       "type": "long",
+       "marks": 6,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "g12-physics",
+   "title": "Physics",
+   "title_hi": "भौतिक विज्ञान",
+   "marks": 70,
+   "minutes": 195,
+   "session": "2026-27",
+   "instructions": [
+    "The time includes 15 minutes to read the paper.",
+    "All questions are compulsory. Where OR is given, answer only one of the two.",
+    "The board paper asks six very short questions of 1 mark. Here the 1-mark questions are fill in the blanks.",
+    "A calculator is not allowed."
+   ],
+   "instructions_hi": [
+    "पेपर के समय में प्रश्न पत्र पढ़ने के 15 मिनट भी शामिल हैं।",
+    "सभी प्रश्न अनिवार्य हैं। जहाँ \"अथवा\" दिया है, वहाँ दोनों में से केवल एक का उत्तर दें।",
+    "बोर्ड के पेपर में 1 अंक के छह अति लघु उत्तरीय प्रश्न होते हैं। यहाँ 1 अंक वाले प्रश्न रिक्त स्थान के रूप में हैं।",
+    "कैलकुलेटर का प्रयोग वर्जित है।"
+   ],
+   "sections": [
+    {
+     "name": "Section A – Multiple choice",
+     "name_hi": "खण्ड अ – बहुविकल्पीय",
+     "chapters": [],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 6,
+       "parts": 6
+      }
+     ]
+    },
+    {
+     "name": "Section B – Very short answer",
+     "name_hi": "खण्ड ब – अति लघु उत्तरीय",
+     "chapters": [],
+     "items": [
+      {
+       "type": "fill_blank",
+       "marks": 1,
+       "count": 6,
+       "bank": "student",
+       "parts": 6
+      }
+     ]
+    },
+    {
+     "name": "Section C – Short answer I",
+     "name_hi": "खण्ड स – लघु उत्तरीय-1",
+     "chapters": [],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 4,
+       "parts": 4
+      }
+     ]
+    },
+    {
+     "name": "Section D – Short answer II",
+     "name_hi": "खण्ड द – लघु उत्तरीय-2",
+     "chapters": [],
+     "items": [
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 10,
+       "parts": 5,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section E – Long answer",
+     "name_hi": "खण्ड य – विस्तृत उत्तरीय",
+     "chapters": [],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 4,
+       "choice": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "g12-chemistry",
+   "title": "Chemistry",
+   "title_hi": "रसायन विज्ञान",
+   "marks": 70,
+   "minutes": 195,
+   "session": "2026-27",
+   "instructions": [
+    "The time includes 15 minutes to read the paper.",
+    "All questions are compulsory. Where OR is given, answer only one of the two.",
+    "Marks are printed beside every part of a question.",
+    "The 4-mark questions are based on a short passage here."
+   ],
+   "instructions_hi": [
+    "पेपर के समय में प्रश्न पत्र पढ़ने के 15 मिनट भी शामिल हैं।",
+    "सभी प्रश्न अनिवार्य हैं। जहाँ \"अथवा\" दिया है, वहाँ दोनों में से केवल एक का उत्तर दें।",
+    "प्रश्न के हर भाग के अंक उसके सामने लिखे हैं।",
+    "यहाँ 4 अंक वाले प्रश्न एक छोटे गद्यांश पर आधारित हैं।"
+   ],
+   "sections": [
+    {
+     "name": "Multiple choice questions",
+     "name_hi": "बहुविकल्पीय प्रश्न",
+     "chapters": [],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 6,
+       "parts": 6
+      }
+     ]
+    },
+    {
+     "name": "Very short answer",
+     "name_hi": "अति लघु उत्तरीय",
+     "chapters": [],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 8,
+       "parts": 4
+      }
+     ]
+    },
+    {
+     "name": "Short answer I",
+     "name_hi": "लघु उत्तरीय-1",
+     "chapters": [],
+     "items": [
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 4,
+       "parts": 4
+      }
+     ]
+    },
+    {
+     "name": "Short answer II",
+     "name_hi": "लघु उत्तरीय-2",
+     "chapters": [],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 4,
+       "count": 4,
+       "parts": 4
+      }
+     ]
+    },
+    {
+     "name": "Long answer",
+     "name_hi": "विस्तृत उत्तरीय",
+     "chapters": [],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 4,
+       "parts": 2,
+       "choice": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "g12-biology",
+   "title": "Biology",
+   "title_hi": "जीव विज्ञान",
+   "marks": 70,
+   "minutes": 195,
+   "session": "2026-27",
+   "instructions": [
+    "The time includes 15 minutes to read the paper.",
+    "All questions are compulsory. Where OR is given, answer only one of the two.",
+    "The board paper asks five very short questions of 1 mark. Here the 1-mark questions are fill in the blanks."
+   ],
+   "instructions_hi": [
+    "पेपर के समय में प्रश्न पत्र पढ़ने के 15 मिनट भी शामिल हैं।",
+    "सभी प्रश्न अनिवार्य हैं। जहाँ \"अथवा\" दिया है, वहाँ दोनों में से केवल एक का उत्तर दें।",
+    "बोर्ड के पेपर में 1 अंक के पाँच अति लघु उत्तरीय प्रश्न होते हैं। यहाँ 1 अंक वाले प्रश्न रिक्त स्थान के रूप में हैं।"
+   ],
+   "sections": [
+    {
+     "name": "Multiple choice questions",
+     "name_hi": "बहुविकल्पीय प्रश्न",
+     "chapters": [],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 4,
+       "parts": 4
+      }
+     ]
+    },
+    {
+     "name": "Very short answer",
+     "name_hi": "अति लघु उत्तरीय",
+     "chapters": [],
+     "items": [
+      {
+       "type": "fill_blank",
+       "marks": 1,
+       "count": 5,
+       "bank": "student",
+       "parts": 5
+      }
+     ]
+    },
+    {
+     "name": "Short answer I",
+     "name_hi": "लघु उत्तरीय-1",
+     "chapters": [],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 5,
+       "parts": 5
+      }
+     ]
+    },
+    {
+     "name": "Short answer II",
+     "name_hi": "लघु उत्तरीय-2",
+     "chapters": [],
+     "items": [
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 12,
+       "parts": 4
+      }
+     ]
+    },
+    {
+     "name": "Long answer",
+     "name_hi": "विस्तृत उत्तरीय",
+     "chapters": [],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 3,
+       "choice": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "g12-mathematics",
+   "title": "Mathematics",
+   "title_hi": "गणित",
+   "marks": 100,
+   "minutes": 195,
+   "session": "2026-27",
+   "instructions": [
+    "The time includes 15 minutes to read the paper.",
+    "All questions are compulsory. Where OR is given, answer only one of the two.",
+    "Marks are printed beside every part of a question.",
+    "The board paper asks five short questions of 1 mark in its second question. Here the 1-mark questions are fill in the blanks."
+   ],
+   "instructions_hi": [
+    "पेपर के समय में प्रश्न पत्र पढ़ने के 15 मिनट भी शामिल हैं।",
+    "सभी प्रश्न अनिवार्य हैं। जहाँ \"अथवा\" दिया है, वहाँ दोनों में से केवल एक का उत्तर दें।",
+    "प्रश्न के हर भाग के अंक उसके सामने लिखे हैं।",
+    "बोर्ड के पेपर में दूसरे प्रश्न में 1 अंक के पाँच छोटे प्रश्न होते हैं। यहाँ 1 अंक वाले प्रश्न रिक्त स्थान के रूप में हैं।"
+   ],
+   "sections": [
+    {
+     "name": "Multiple choice questions",
+     "name_hi": "बहुविकल्पीय प्रश्न",
+     "chapters": [],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 5,
+       "parts": 5
+      }
+     ]
+    },
+    {
+     "name": "Questions of 1 mark",
+     "name_hi": "1 अंक के प्रश्न",
+     "chapters": [],
+     "items": [
+      {
+       "type": "fill_blank",
+       "marks": 1,
+       "count": 5,
+       "bank": "student",
+       "parts": 5
+      }
+     ]
+    },
+    {
+     "name": "Questions of 2 marks",
+     "name_hi": "2 अंक के प्रश्न",
+     "chapters": [],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 8,
+       "parts": 4
+      }
+     ]
+    },
+    {
+     "name": "Questions of 5 marks",
+     "name_hi": "5 अंक के प्रश्न",
+     "chapters": [],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 10,
+       "parts": 5
+      }
+     ]
+    },
+    {
+     "name": "Questions of 8 marks",
+     "name_hi": "8 अंक के प्रश्न",
+     "chapters": [],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1
+      },
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 1,
+       "choice": 1,
+       "join": true
+      },
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1
+      },
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 1,
+       "choice": 1,
+       "join": true
+      },
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1
+      },
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 1,
+       "choice": 1,
+       "join": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "g12-accountancy",
+   "title": "Accountancy",
+   "title_hi": "लेखाशास्त्र",
+   "marks": 100,
+   "minutes": 195,
+   "session": "2026-27",
+   "instructions": [
+    "The time includes 15 minutes to read the paper.",
+    "All questions are compulsory. Where OR is given, answer only one of the two.",
+    "Marks are printed beside every part of a question.",
+    "Different from the board paper: its short questions have 2 and 5 marks; here they have 3 and 4 marks. The total is the same."
+   ],
+   "instructions_hi": [
+    "पेपर के समय में प्रश्न पत्र पढ़ने के 15 मिनट भी शामिल हैं।",
+    "सभी प्रश्न अनिवार्य हैं। जहाँ \"अथवा\" दिया है, वहाँ दोनों में से केवल एक का उत्तर दें।",
+    "प्रश्न के हर भाग के अंक उसके सामने लिखे हैं।",
+    "बोर्ड के पेपर से अंतर: वहाँ लघु प्रश्न 2 और 5 अंक के होते हैं, यहाँ 3 और 4 अंक के हैं। कुल अंक समान हैं।"
+   ],
+   "sections": [
+    {
+     "name": "Multiple choice questions",
+     "name_hi": "बहुविकल्पीय प्रश्न",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 10
+      }
+     ]
+    },
+    {
+     "name": "Very short answer",
+     "name_hi": "अति लघु उत्तरीय प्रश्न",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 10
+      }
+     ]
+    },
+    {
+     "name": "Short answer",
+     "name_hi": "लघु उत्तरीय प्रश्न",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 4,
+       "count": 5
+      }
+     ]
+    },
+    {
+     "name": "Long answer",
+     "name_hi": "विस्तृत उत्तरीय प्रश्न",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 6,
+       "count": 1,
+       "choice": 1
+      },
+      {
+       "type": "short",
+       "marks": 4,
+       "count": 1,
+       "choice": 1,
+       "join": true
+      },
+      {
+       "type": "long",
+       "marks": 6,
+       "count": 1,
+       "choice": 1
+      },
+      {
+       "type": "short",
+       "marks": 4,
+       "count": 1,
+       "choice": 1,
+       "join": true
+      },
+      {
+       "type": "long",
+       "marks": 6,
+       "count": 1,
+       "choice": 1
+      },
+      {
+       "type": "short",
+       "marks": 4,
+       "count": 1,
+       "choice": 1,
+       "join": true
+      },
+      {
+       "type": "long",
+       "marks": 6,
+       "count": 1,
+       "choice": 1
+      },
+      {
+       "type": "short",
+       "marks": 4,
+       "count": 1,
+       "choice": 1,
+       "join": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }
