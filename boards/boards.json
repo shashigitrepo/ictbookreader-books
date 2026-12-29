@@ -208,7 +208,7 @@
     12
    ],
    "visible": false,
-   "min_app": 115,
+   "min_app": 114,
    "index": "boards/up/index.json"
   },
   {
@@ -228,7 +228,7 @@
     12
    ],
    "visible": false,
-   "min_app": 115,
+   "min_app": 114,
    "index": "boards/rajasthan/index.json"
   },
   {
@@ -248,7 +248,7 @@
     12
    ],
    "visible": false,
-   "min_app": 115,
+   "min_app": 114,
    "index": "boards/mp/index.json"
   },
   {
@@ -268,7 +268,7 @@
     12
    ],
    "visible": false,
-   "min_app": 115,
+   "min_app": 114,
    "index": "boards/bihar/index.json"
   }
  ]

@@ -332,7 +332,7 @@ if (errors.length) {
   process.exit(1);
 }
 
-// State boards (boards/, used by app 115+): a broken file fails this Action (GitHub emails the owner); the app ignores it.
+// State boards (boards/, used by app 114+): a broken file fails this Action (GitHub emails the owner); the app ignores it.
 if (existsSync(join(ROOT, 'boards', 'boards.json'))) {
   const parse = (path) => {
     try { return JSON.parse(readFileSync(join(ROOT, path), 'utf8')); } catch (e) { errors.push(`${path}: ${e.message}`); return null; }
