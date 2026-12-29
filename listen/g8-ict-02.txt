@@ -1,0 +1,147 @@
+Learn to Code-03.
+Learning Outcomes.
+Authorized email account ब्नया्नया सीखेंगे| Different type of apps के बयािे में समझेंगे| App inventor की मदद से mobile app ब्नया पयाएँगे । Layout, Label, Textbox, Button औि Media के प्र्ोग से app के डडज़याइ्न को उ्च्त ्तिीके से प्रस्तु्त ऐप को मोबयाइल से एकज़ीक्कू् (execute) कि्नया सीखेंगे| मोबयाइल एमकूले्ि (Emulator) कया OFFLINE version download किके उप्ोग कि्नया सीखेंगे। ऐप को मोबयाइल पि लपॉनच कि्ने के भलए.apk ़ियाइल ब्नया्नया सीखेंगे।.
+1. MIT app inventor ONLINE or OFFLINEversion.
+2. Android Mobile or Mobile Emulator for testing the appबचचो! आजकल कोई िी आसया्नी से App ब्नया सक्तया है औि आप सिी ्ने ्तो सया्तिीं कक्षया में Scratch Programming (सरिैच प्रोग्याभमंग) िी पढ़ी है|्त ो आप सब आसया्नी से समझ जयाओगे| ्तो किि देि ककस बया्त की! आज हम App Inventor software कक मदद से App ब्नया्नया सीखेंगे| लेकक्न उसके भलए आपकया Authorised email login credentials हो्नया चयाटहए | ्तो आइ्े, देखें gmail account कैसे ब्नयाएँगे?Steps to create gmail account.
+1. Google Chrome browser.
+2. Create account पि Click किें |3. अप्नया First name, last name, user name and password fields डयालें |.
+4. अप्ने account में phone number add किें औि उसे verify किें | Next पि Click किें औि verification code ्याइप किके verify हो्ने दें |5. अप्ने personal details िरिए औि Click Yes I’m किें |.
+6. Privacy and Terms ध्या्नपकूि्गक पढ़ें औि I Agree पि Click किें |7. ् टद आप Sync कि्नया चयाह्ते हैं ्तो हयाँ पि जकलक किें, अन््.
+8. Congrats! आप्ने खया्तया ब्नया भल्या है। इसे बुद्धमया्नी से औि सुिक्क्ष्त रूप से उप्ोग किें ।.
+बचचो, आप सिी ्ने अप्नया gmail account ब्नया्नया सीखया । अब हम App inventor से App ब्नया्नया सीखेंगे | लेकक्न App ब्नया्ने से पहले आप मुझे ब्तयाएँ जक App क्या हो्ते हैं? इनहें क्यों ब्नया्या जया्तया है? औि ्े कक्त्ने.
+App एक software program है, जजसे specific task के भलए ब्नया्या जया्तया है ।सही कहया बचचो, आइए देखें app ब्नया्ने के कुछ औि ़िया्दे । अब मैं आपको ्नीचे टदए गए Flow chart की मदद से ब्तयाऊँगी कक Apps कक्त्ने प्रकयाि के हो्ते हैं ।.
+आइए, अब हम App inventor के बयािे मे पढ़ेंगे, उसके benefits जया्नेंगे । किि अं्त में उसकी मदद से Apps ब्नया्नया औि उसे मोबयाइल पि ्या बब्नया मोबयाइल के execute कि्नया सीखेंगे ।Introduction to MIT app inventor.
+MIT app inventor एक visual blocks-based programming environment है जो प्रत्ेक बचचे को Android phones, iPhones, and tablets के भलए पकूिी ्तिह कया्या्गतमक app (fully functional app) ब्नया्ने की अ्नुमत्त दे्तया है। ् ह Google दियािया प्रदया्न कक्या ग्या है, Massachusetts Institute of Technology इसे maintain कि्ती है| इसकया ्ने्तृ के staff members औि छयात्रयों की ्ीम कि्ती है।.
+ति Professor Hal Abelson (हयाल एबेलस्न), Mark Friedman (मयाक्ग फ्ऱीडमै्न), MIT CSAIL.
+Benefits of MIT app inventor:
+बचचो देखख्े! MIT app inventor के इ्न ि़या्दयों की िजह से आजकल बचचे िी पकूिी ्तिह कया्या्गतमक App ब्नया सक्ते हैं।.
+बचचो, ककसी िी App को ब्नया्ने के भलए इस Methodology कया ध्या्न िखें। इसी की मदद से आप सिी fully functional App ब्नया पयाएँगे ।Fully functional App ब्नया्ने से पहले, मै आपको MIT app inventor के interface से जुड़ी महतिपकूण्ग चीज़ें ब्तया्ती हकूँ | इसमें सबसे ऊपि Menu Bar हो्तया है औि उसके ्नीचे ियाले Bar मे right side पि Designer view औि Blocks Editor हो्तया है|.
+1. DESIGNER VIEW:
+Designer view चयाि ियागयों में विियाजज्त है | पैले् (palette), व्कूअि (viewer), कंपो्नेंटस (components), प्रपॉप्टीज (properties).
+1. Palette– ्ह ियाग left सयाइड पि हो्तया है| इसमें 13 drawers (user interface, layout, media, drawings, maps, etc.) हैं | हि drawer में कुछ components हो्ते हैं जैसे- User interface (buttons, labels, images, etc.), layout (horizontal/vertical alignments) etc.
+DRAWERS of the paletteजजनहें हम drag किके phone screen पि लया्ते हैं । ्ही components आपके app कया डडज़याइ्न ्तै् कि्ने मे मदद कि्ते हैं ।.
+है। Button से form को submit कि्ते है, अप्नया ्नयाम भलख्ने के भलए text box कया उप्ोग कि्ते हैं औि कुछ choose कि्ने के भलए checkbox कया उप्ोग कि्ते है।.
+ियाह बचचो! ्तुमहें ्तो सयािे components के बयािे मे मयालकूम है | आइए, कुछ components संक्षेप में देख्ते हैं|. button; ब््न जकलक कया प्तया लगया्ने की क्षम्तया िख्तया है ।. text box; User textbox में text भलख्ते हैं ।. checkbox; Checkbox से options select कि सक्ते है |. image; User कोई िी इमेज अपलोड कि सक्तया है |. label; User text को show कि सक्तया है |.Designer view की मदद से आप अप्ने मोबयाइल App कया रूप आकवष्ग्त ब्नया सक्ते हैं। ो्न सरिी्न हो्ती है| जजस पि हम app कया design.
+2. Viewer - इस ियाग में ़ि ब्नया्ते हैं औि ्ह सुत्नजशच्त कि सक्ते हैं, कक App कैसया टदखेगया?
+3. Components - इस ियाग में िे सयािे components टदख्ते हैं, जो Viewer ियाग में ़ि.
+4. Properties - ्ह ियाग right सयाइड पि हो्तया है| इससे हम components की properties जैसे उ्नकया color, size, height, width, background etc. बदल सक्ते हैं| मैडम, ़िो्न सरिी्न पि ्तो बहु्त सयािे components हैं, ्त ो सबकी properties अलग- अलग कैसे change किेंगे? बचचो, अगि आप ककसी component पि click किोगे, ्तो उसकी properties आपको right side पि टदख्ने लगेगी। जैसे अिी text box पि click है, ्तो Text Box की properties टदखयाई दे िही हैं |
+बेह्ति App डडज़याइ्न के भलए हमें App पि components को ठीक से arrange (व्िजस््त किें |
+) औि align (संिेखख्त) कि्नया होगया | इसके भलए हमें palette (पैले्) के दकूसिे drawer - LAYOUT पि जयाएँ औि आिश्क्तया अ्नुसयाि Layout कया च््न आइए, LAYOUT के बयािे में समझें ्त याकक आप अप्ने components को सही ्तिह arrange कि पयाएँ |LAYOUT - Screen Arrangement Components.
+1. Horizontal Arrangement.
+2. Vertical Arrangement.
+3. Table Arrangement.
+बचचो, अब आप देखखए जक Vertical layout को कैसे use कि्ते हैं | Mouse को vertical arrangement पि ले जयाएँ औि उसे drag किके phone screen पि ले आएँ |Vertical layout को पकूिी screen पि से् कि्ने के भलए, आपको height औि width properties को बदल्नया होगया। ्न ीचे टदए गए ्तिीके से Vertical layout की height औि width को पकूिी screen पि से् किेंगे ।.
+2. BLOCK EDITOR:
+Blocks Editor App इनिें्ि सरिी्न के right side पि हो्तया है। इस जगह पि मोबयाइल App की प्रोग्याभमंग की जया्ती है|.
+App कया डडज़याइ्न ्तै् है उसकया code भलख्ने की | बचचो! अब हम App की coding कि्नया सीखेंगे|Block editor screen के दो भयाग होते हैं – Blocks और Viewer.
+1. Blocks भयाग में तीन categories होती हैं.
+Category 1-: Built-in blocks.
+Category 2: Screen-1.
+Category 1: Built-in Block.
+इसमें हि category के basic code blocks हो्ते हैं। जैसे ही आप इ्न पि जकलक किेंगे, िैसे ही blocks टदखेंगे।.
+जैसे ्हयाँ TEXT - Built-in box पि जकलक है, ्तो उसके ही code blocks show हुए हैं। अयािश्क्तया अ्नुसयाि आप ककसी िी code block को drag किके viewer screen पि drop कि दें । बस इसी ्तिह code puzzles को जोड़्ते जयाएँ ।Category- 2: Screen-1 Category- 3: Any Component.
+इ्न दो्नयों categories में आपको िे सब components टदखेंगे, जो अप्ने App के डडज़याइ्न में इस्तेमयाल ककए गए हैं। प्रत्ेक component के पयास अप्ने सि्ं के event handlers, methods औि properties कया से् हो्तया है।.
+2. Viewer भयाग में आप code/program blocks को assemble करते हैं।.
+Block Editor window, Designer view के सया् interlinked हैं, Designer में ककए गए कोई िी बदलयाि ्तुिं्त Block Editor के components में टदखयाई दे्ते हैं ।.
+बचचो! अब activities की मदद से आप सब mobile app ब्नयाएँगे । पिन्तु आपको MIT App inventor को इस्तेमयाल कि्ने के भलए gmail account से login कि्नया होगया औि आपको ध्या्नपकूि्गक सयािे steps सया्-सया् App inventor पि कि्ने हयोंगे |.
+CODING - A - Fun.
+Coding-a-Fun एक सिल App है जजसे आप बहु्त कम सम् में ब्नया सक्ते हैं। आपको Designer View पि एक Layout, button औि label ब्नया्नया होगया, किि Button पि coding किेंगे ्तयाकक, जब इसे click कक्या जयाए ्तो mobile पि text message आए।MIT App inventor को ONLINE open करने के Steps.
+STEP- 1: App inventor खोल्ने के भलए, टदए गए URL ( को Browser में ् याइप किें | STEP- 2: ''Create Apps'' ्ैब पि जकलक किें |.
+STEP- 3: Password के सया् अप्ने Google account में Sign In किें औि terms of services को ध्या्न से पढ़कि accept किें |STEP-4: इसके बयाद Online MIT App inventor platform शुरू हो जयाएगया | CONTINUE to “Start a new project” पि जकलक किें
+STEP-5: "Project Name'' ्याइप किें औि OK पि click किें।.
+STEP-6: MIT App inventor कया Design view open हो जयाएगया |.
+STEP-7: Palette के user interface से components (Layout, Label, Button) चु्नें औि किि उनहें drag and drop किके Phone viewer पि ले आएँ ।STEP-8: Properties pane से selected components को change किें। Properties to be changed are: Background color, Font size, Font Bold, Alignments, Height, Width, text color and text.
+Congratulations बचचो! आप्ने बहु्त बटढ़्या App design ब्नया्या है | कीिी! ्ह अिी कयाम कैसे किेगया? इसकया code भलख्नया ्तो अिी बयाकी है । आपको Block Editor मे coding शुरू कि्नी होगी।.
+Programming with the Blocks Editor.
+Block Editor पि जया्ने के भलए अप्नी screen के right side में BLOCK button पि click किें । आपके सयाम्ने coding screen खुल जयाएगी |कोडडंग के भलए आपको खयाली जगह टदखेगी, बयाईं ओि Built-in or Screen blocks हो्ते हैं ।.
+िी components अप्ने designer view पि डयाले हैं, िे सब िहयाँ पि टदखेंगे । प्रत्ेक component के पयास अप्ने सि्ं के event handlers, methods औि properties कया अप्नया से् हो्तया है। आपको इनहें Drag and drop किके coding area पि लया्नया है | ्े सयािे blocks एक पहेली के ्ुकड़े टदखेंगे, जजनहें आपको coding के अ्नुसयाि कि़् कि्नया होगया | STEP-9: Screen-1 में Button पि जकलक कि्ते ही बहु्त सयािे Button के Event handlers खुल जयाएंगे।
+Built-in blocks के ्नीचे Screen-1 के बयाद जज्त्ने.
+ियालया event block, work area में drag किें | ह Events, components को ब्तया्ते हैं कक क्या किें औि कैसे किें ।b. अब Label-1 से.
+ियालया block, Button Event Handler के अंदि fix किें |
+c. Built-in Blocks से Text.
+ियालया block, Label1 के सया् puzzle की ्तिह fix किें |.
+अब हमयािया App, coding के सया् complete हो ग्या है। अब आप इसे अप्ने मोबयाइल पि Test कि सक्ते हैं।.
+Mobile App को run करने के म्ए आप तनमन तरीकयों कया उप्ोग कर सकते हैं ।.
+Android (phone or tablet) or ios device and Wi-Fi.
+On-screen emulator.
+Chromebook.
+Android device (phone or tablet) and a USB cable (Resources:TEST YOUR APP.
+Requirements for testing the App: Android phone & a Wi-Fi connection.
+STEP-1: आपको अप्ने ि़ो्न पि MIT App Inventor companion App को play store से Install कि्नया होगया औि Wi-Fi क्नेकश्न के मयाध्म से अप्ने App कया पिीक्षण कि्नया होगया।.
+STEP-2: ियावपस MIT App पि जयाएँ to Connect पि जकलक किें to AI companion to QR code ज्निे् होगया to QR code Mobile से scan किें औि App को mobile पि execute किें|.
+STEP-3: Mobile पि देखें, आपकया App अब execute हो ग्या है, परिणयाम देख्ने के भलए button (CLICK.
+Your App is ready to workSTEP-4: अप्ने दोस्तयों को अप्नया App िेज्ने के भलए मोबयाइल पि अप्नया App लपॉनच कि्ने के भलए.apk file ब्नयाएँ | MIT app inventor के top menu से to Build पि जकलक किें to Android App (.apk) पि जकलक किें
+अब, आप अप्ने ्नए ब्नयाए गए App कया QR code scan किके भमत्रयों के सया् share कि सक्ते हैं | आपकया भमत्र shared ि़याइल पि जकलक किके download किेगया औि non-market apps को “allow” किेगया ्तिी आपकया App install हो्नया शुरू होगया | Installation के बयाद एक Icon मोबयाइल की Home screen पि आ जयाएगया |.
+MOBILE VIEW.
+PRACTICE-1.
+Message to my Teacher.
+एक fully functional App ब्नयाएँ, जजसमें button पि जकलक किके आपके ्ीचि कया ्नयाम आए औि एक thanks giving संदेश प्रदभश्ग्त किें।बचचो, आप App testing बब्नया मोबयाइल के िी कि सक्ते हैं, लेकक्न उसके भलए Mobile Emulator run कि्नया होगया। जजसे हम Next activity के मयाध्म से सीखेंगे।.
+READ - ME - ALOUD.
+READ-ME-ALOUD एक सिल App है जजसे आप Designer View पि एक button, textbox, label औि text-to-speech लगया्ते हैं, किि button को प्रोग्याम कि्ते हैं ्तयाकक जब इसे click कक्या जयाए, ्तो mobile पि भलखख्त पयाठ को ज़ोि से पढ़या जया सके। Note: ध्या्न िहे बब्नया speaker के voice ्नहीं आएगी |.
+STEP-1:
+A. App inventor खोल्ने के भलए, टदए गए URL ( को Browser में ्याइप किें|.
+B. Click on CREATE APPS to PROJECTS to START NEW PROJECTSSTEP-2: App कया Designer view ब्नयाएँ |.
+PALETTE में जयाएँ to सबसे पहले Vertical Layout को Screen पि drag and drop किें औि full
+screen पि stretch किें, किि सयािे Components जैसे label, Text Box औि Button, layout पि drag and drop किें। (Note: आिश्क्तया के अ्नुसयाि properties को बदलें।).
+PALETTE (पैले्) में जयाएँ to MEDIA पि click किें to Text-To-speech option को viewer screen.
+STEP-3: BLOCK area पर CODING start करें.
+BUTTON बलपॉक पि mouse ले जयाएँ to Button के coding blocks टदखयाई देंगे,
+उसमें से to “When Button1 clicked” ियाले code block को drag औि drop किें।.
+इसी प्रकयाि, TEXT-TO-SPEECH block में से to “callTextToSpeech1.speak message” block औि.
+“Textbox1.text ‹› block Built-in TEXT menu में से code block को drag औि drop किें |से App RUN कि सक्ते हैं । बचचो! अगि Mobile phone ्न हो ्तो, Mobile Emulator की मदद से आप app को execute कि सक्ते हैं। लेकक्न उससे पहले Emulator download कि्नया होगया|.
+मुझे ्तो ्ह App ही बहु्त अचछया लगया, इससे हम मुजशकल शबदयों कया सही उचचयािण सीख सक्ते प्यािे बचचो! आइए देखें कक Mobile Emulator को download औि उसकया उप्ोग कैसे कि्ते है|.
+मोबयाइल Emulator को download औि Use कि्ने के Step.
+STEP-1: Emulator के Offline version को download कि्ने के भलए browser window पि टदए गए URL ्याइप किें| STEP-2: Start menu पि जकलक किें to All Programs to Startup Folder to shortcut to aiStarter पि जकलक किें.
+STEP-3: “AI starter”icon दे, ्तो आपको प्तया चल जयाएगया कक आप्ने सिल्तयापकूि्गक aiStarter लपॉनच कि टद्या है ।STEP-4: MIT App inventor की window पि जयाएँ । Menu Bar में से Connect पि जकलक किें to EmulatorPRACTICE-2.
+TALKING APP.
+वप्र् बचचो, अप्नी History की कक्तयाब के पयाठ-5 (When people rebel) से TALKING APP ब्नयाएँ, जजसमें आपकया App उ्न महया्न लोगयों के ्नयामयों कया सही उचचयािण किेगया जो 1857 मे अंग्ेज़ों कया वििोध कि्ने कया सयाहस िख्ते ्े औि ियाि्त को अंग्ेज़ों से मुक्त कि्नया चयाह्ते ्े।.
+Do′s and Don′ts.
+Do′s; Don′ts. App ब्नया्ने के भलए लक्् त्नधया्गरि्त किें। बेह्ति औि आसया्न App ब्नया्ने के भलए न्कू्न्त म डडज़याइ्न कया प्र्यास किें। प्रत्त सरिी्न 1 ्या 2 event handlers (buttons) पि ध्या्न केंटद्र्त कि्ने कया प्र्यास किें।; अप्ने मोबयाइल ऐप को content से ्नहीं ििें।. Block editor को random codes से ्न ििें।. किी िी ऐसया data ्न लें जजसकी ज़रूि्त ्न हो |. Headings औि text को संक्क्षप्त औि सपष् िखें।. समया्न code blocks की Copy-pasting किें ।. Media (sounds and images) को अप्ने कंप्कू्ि से ही upload किें।.
+REMEMBER.
+Email account औि password ध्या्नपकूि्गक ब्नयाएँ ।.
+App ्ती्न प्रकयाि के हो्ते हैं – desktop app, web app, mobile app.
+MIT App inventor एक visual blocks-based programming environment है|.
+MIT App inventor मकूल रूप से Google दियािया प्रदया्न कक्या ग्या एक web application integrated development environment है, औि अब Massachusetts (मैसयाचुसेटस) Institute of Technology दियािया इसकया maintenance कक्या जया्तया है।.
+App inventor खोल्ने के भलए ्याइप किें |.
+App inventor में Designer view औि Blocks Editor हो्तया है।Designer View में palette में User interface (buttons, labels, images, and so on), layouts (horizontal/vertical alignments), Media, Animation आटद जैसे विभिन्न drawers हैं, जज्नमें सिी components हो्ते हैं।.
+Designer view के दयाईं ओि components organizer, media upload औि properties हो्तया है ।.
+मोबयाइल ऐप कया interface ब्नया्ते सम् designer view में से अलग-अलग components को भल्या जया्तया है। Components को चु्नकि phone display screen पि drag कि्ते हैं| User ्तब इ्न components की properties like color, font, style को बदल सक्तया है।.
+Block editor में विभिन्न प्रकयाि के blocks हो्ते हैं जैसे built-in, event handlers औि command blocks. आपको इनहें drag and drop किके coding area पि लया्नया हो्तया है |.
+App को run/execute किके mobile ्या emulator की मदद से ्ेस् किें|.
+QR code scan किके अप्ने दोस्तयों को share किें|.
+Basic Shortcut Keys used in MIT app inventor.
+Operations; Shortcut Keys. Selecting multiple Components together (When you select multiple components, the properties panel will update to only show common properties among the selected components.); Ctrl + components. CUT the components & code blocks; Ctrl+X. COPY the components & code blocks to duplicate; Ctrl+C. PASTE the cut components & code blocks; Ctrl+V.
+PROJECT WORK.
+TEACHERS DAY SPECIAL.
+भशक्षक टदिस के टद्न, अप्ने Teachers को fully functional App ्तै् किें | इस App मे जैसे ही teacher अप्ने subject कया ्नयाम भलखे, िैसे ही उसकया ्नयाम एक message के सया् प्रस्तु्तSELF ASSESSMENT.
+Fill the following assessment sheet with the activity and grades awarded by the student (self) and peer group according to the grade scheme mentioned below. Note: Teachers shall supervise the completion of activities by all students and ensure that all activities are self and peer-assessed. Peer assessment must be done by one peer from the student’s group.
+S.No; Activity & Practice; Student Assessment; Peer Assessment. Name of the Peer; Grade. 1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17.Grade; Remedial Remarks. D; Need Teacher’s Help. C; Requires occasional peers’ help. B; Can work independently. A; Is able to help others.
+1. Coding के भलए App Inventor programming environment के ककस ियाग कया उप्ोग कक्या जया्तया है?
+a. Android Mobiles
+b. Viewer
+c. Block Editor
+d. AI Companion.
+2. Designer view के ककस section में सिी components हो्ते हैं?
+a. Palette
+b. Media
+c. Components
+d. Viewer.
+3. ककस user interface में Text-to-speech component हो्तया है?
+a. Media
+b. User interface
+c. Layout
+d. Sensors.
+4. image component पि image से् कि्ने के भलए ककस block कया प्र्ोग कक्या जया्तया है?5. त्नम्नभलखख्त में से कौ्न-सया built-in-blocks मोबयाइल डडियाइस पि संदेश प्रदभश्ग्त कि्ने के भलए उप्ोग कक्या जया्तया है?
+a. Text
+b. Math
+c. Logic
+d. Control
+a. blank औि blank दो user interfaces हैं।
+b. Text को बो्ड कि्ने के भलए blank property कया उप्ोग कक्या जया्तया है।
+c. Code कया पिीक्षण कि्ने के भलए blank कया उप्ोग कक्या जया सक्तया है, अगि Android मोबयाइल उपलबध ्नहीं है।
+d. MIT App खोल्ने के भलए Browser में blank blank URL ्याइप किें |
+a. Label के कोई दो properties ब्तयाएँ? blank
+b. Layout डयाल्ने कया क्या महति है? blank
+c. MIT App inventor में New project ब्नया्ने के Steps भलखें? blank.
+8. त्नम्नभलखख्त code blocks कया उददेश् भलखें:9. टदए गए Apps में से Desktop App, Web App औि Mobile App छयाँट्ए | उनहें उ्च्त शीष्गक के अं्तग्ग्त भलखें:
+Google docs, facebook, Candy crush game App, file explorer, yahoo mail App, VLC Media Player, Microsoft Office, google maps, twitter, amazon App, Uber, Blinkit, Apollo 24X7 medicine App, Netflix App

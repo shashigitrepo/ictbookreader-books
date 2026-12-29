@@ -1,27 +1,342 @@
-Tools and equipment are the backbone for commissioning the installation of Optical Fibre Cable (OFC). They play an important role in setting up the cable as per the plan. Handling the tools and equipment in the correct way ensures the correct installation and repairing of the OFC. The equipment helps to identify the faults occurred in the OFC. It is recommended to keep the complete set of tools required for digging, installation, splicing, connecting, testing, and troubleshooting. The toolkit primarily consists of a splicing machine, test equipment, cable-handling tools, termination/splicing tools, and consumables. In this chapter, you will understand the various tools and equipment used in the installation of OFCs.
+Chapter.
+Optical Fibre Tools and Equipment.
+Tools and equipment are the backbone for commissioning the installation of Optical Fibre Cable (OFC). They play an important role in setting up the cable as per the plan. Handling the tools and equipment in the correct way ensures the correct installation and repairing of the.
+OFC. The equipment helps to identify the faults occurred in the OFC. It is recommended to keep the complete set of tools required for digging, installation, splicing, connecting, testing, and troubleshooting. The toolkit primarily consists of a splicing machine, test equipment, cable-handling tools, termination/splicing tools, and consumables. In this chapter, you will understand the various tools and equipment used in the installation of OFCs.
+Toolkit and Equipment.
+Fig.3.1: Optical fibre tool kit and testing equipment.
 Tools and equipment are essential for cable laying, installation, testing, and splicing of OFCs. Tools are the same for different cables, but may vary in size and shape as per their brands. Refer to the manual for the appropriate size of tool for OFC installation. Keep the toolkit clean. It contains essential tools for carrying out the termination, and polishing of OFC at the work sites. It is portable and equipped with various tools and accessories used for termination work. Some of the tools are: Kevlar cutter, round cable stripper, polishing products, connector cleaner and wipes, epoxy products and test equipment, such as Compact 200X Microscope with 2.5 mm and 1.25 mm universal adapter. In addition, it also includes accessories used to clean and polish theST/SC/FC/LC/MU connectors. A typical optical fibre termination toolbox is shown in Figure 3.2.
 Cable Cutting and Stripping Tools.
-Rotary Cable Slitter: It is used to cut the outer jacket of the cable. The blade of the jacket slitter can be adjusted from 0.187–2.75 inches. Adjust the blade of the slitter according to the thickness of the outer jacket of the cable. Then, place it on the mark point. Rotate the slitter around the cable, and then, slide it towards the end point of the cable. A typical rotary cable slitter is shown in Figure 3.3.Fibre Cleaver or Precision Cleaver: It is used to cut.
-optical fibre to provide a clean and precise end face for optical splicing to minimise optical loss. It is equipped with a high-quality durable blade, which can provide cleaving up to 48,000 times before the replacement blade. A typical fibre cleaver is shown in Figure 3.12.Optical Fibre Crimp Tool: It is used to perform the.
-crimping at the terminal of the cable. The crimping tool provides the proper compression force on the crimp sleeve required to ensure the retention of the connector on the cable.  A typical crimping tool is shown in Figure 3.17.Aramid Yarn (Kevlar) Scissors: Super sharp scissors.
-are specially made for cutting the tough Kevlar fibres used as strength members in OFC. They are made up of hard stainless steel or ceramic to stand at the time of repetitively cutting the Kevlar fibres. These scissors should be used only for cutting aramid yarn (Kevlar). To use the Kevlar scissors, you should make a bunch of all the aramid yarn together, twist them to give the shape of rope, and then cut all the fibres at once. The scissors blades should cut through in 1 to 2 snips. A typical Kevlar scissors are shown in Figure 3.25.Optical Fibre Connector.
+Rotary Cable Slitter: It is used to cut the outer jacket of the cable. The blade of the jacket slitter can be adjusted from 0.187–2.75 inches. Adjust the blade of the slitter according to the thickness of the outer jacket of the cable. Then, place it on the mark point. Rotate the slitter around the cable, and then, slide it towards the end point of the cable. A typical rotary cable slitter is shown in Figure 3.3.
+Fig.3.2: Optical fibre termination toolbox.
+Fig. 3.3: Rotary cable slitter.
+Practical Exercises.
+Demonstrate cable stripping using rotary cable slitter.
+Rotary cable slitter, OFC.
+1. Take a piece of an OFC and rotary cable slitter.
+2. Set the blade of rotary cable slitter in accordance with the thickness of the jacket of OFC.
+3. Place the OFC in the slot of rotary cable slitter and then tighten the slitter knob.
+4. Rotate the slitter in circular direction in such a way that only jacket of OFC should be cut.
+5. Move the slitter in the outward direction.
+6. After removing the jacket, inspect the fibre for any damage.
+Armoured Cable Cutter: It is used with larger-diameter, metallic-armoured cables for cutting the outer jacket and armour of the cable. The depth of the cutting blade is generally correct for cutting the outer jacket and armour without harming the inner jacket or fibres in a metallic-armoured cable. Cut the armour just like tubing, making several revolutions around the cable, and tightening the cutters with each revolution (Figure 3.4).
+Fig. 3.4: Armoured cable cutterPractical Exercises.
+Demonstrate the cable stripping using armoured cable jacket stripper.
+Material Required.
+Armoured cable cutter, OFC.
+Procedure.
+1. Take a piece of OFC and armoured cable cutter.
+2. Open the universal cable jacket stripper and adjust its blade, according to the diameter of the OFC.
+3. Place the OFC in the slot of universal cable jacket stripper and then close the universal cable jacket stripper.
+4. Move the stripper in the outward direction in such a way that only jacket of OFC is strip down.
+5. After removing the jacket, inspect the fibre for any damage.
+Fibre Stripper: It is a tool used to strip the cladding, and buffer coating of the optical fibres and remove the jacket of the fibre. It can be used for fusion splicing and direct termination works. It has three slots namely large, medium, and small used to strip the jacket, buffer, and cladding layer, respectively (Figure 3.5).
+Fig.3.5: Optical fibre stripper.
+Practical Exercises.
+Demonstrate OFC stripping using optical fibre stripper.
+Material Required.
+Optical fibre stripper, OFC.
+Procedure.
+1. Take an optical fibre stripper. Firstly, place the fibre in the large slot of stripper in order to remove the jacket of fibre.
+2. Place the optical fibre in the middle slot of stripper, as shown in Figure 3.6(c). It will strip the buffer layers, left with cladding layer.
+Fig. 3.6: (a) Three slots of optical fibre stripper (b) Buffer layers of OFC (c) Stripped fibre is placed in middle slot of optical fibre stripperFig.3.9: Buffer tube stripper; 3. Clean the cladding of an optical fibre using tissue paper poured into isopropyl solution, as shown in Figure 3.7. 4. Again, place the same fibre in the small slot. This will remove the cladding of the Fig. 3.7: Cleaning the optical optical fibre, as shown in fibre using tissue paper Figure 3.8. (a) (b) (c) (d) Fig. 3.8: (a) Placing cladding portion of OFC in little slot (b) Side view of placing the OFC in small slot (c) Squeeze the stripper removes the cladding (d) Side view of cladding removable in stripper 5. Observe the core and cladding layers. Visualise the difference in diameter of core and cladding. Practical Exercises. Activity 4 Demonstrate cable stripping using buffer tube stripper. Material Required Buffer tube stripper, OFC. Procedure 1. Take an OFC and buffer tube stripper.
+Buffer Tube Stripper: It is used to strip the jacket and buffer coating of the OFC. It can support OFC with up to 1/8 inch in diameter. In addition, it is equipped with adjustable blades, which can be adjusted to strip the jacket or buffer coating of the OFC to provide nick-free stripping. A typical buffer tube stripper is shown in Figure 3.9.2. Open the buffer tube stripper according to the diameter of OFC.
+Fig. 3.10: Open the buffer tube stripper.
+3. Place the OFC in the slot of buffer tube stripper and then close the buffer tube stripper.
+Fig. 3.11: Placing the cable in the buffer tube stripper.
+4. Move the stripper in the outward direction in such a way that only buffer of OFC is strip down.
+5. After removing the jacket, inspect the fibre for any damage.
+Fibre Cleaver or Precision Cleaver: It is used to cut
+optical fibre to provide a clean and precise end face for optical splicing to minimise optical loss. It is equipped with a high-quality durable blade, which can provide cleaving up to 48,000 times before the replacement blade. A typical fibre cleaver is shown in Figure 3.12.
+Practical Exercises.
+Demonstrate the use of precision cleaver.
+1. Strip of its outer layer of sample OFC using optical fibre stripper.
+2. Clean the stripped fibre using tissue paper dipped in isopropyl alcohol.
+3. Now, take the precision cleaver and open its cap as shown in Figure 3.13.Fig. 3.13: Precision cleaver.
+4. Horizontally, place the stripped optical fibre inside the precision cleaver slot as shown in Figure 3.14.
+Fig. 3.14: Fibre placed in the slot of precision cleaver.
+5. Adjust the blade of the precision cleaver to cut the stripped fibre cable.
+6. Close the cap of precision cleaver, as soon as one closes the cap of precision cleaver, it will cut the stripped optical fibre in a direction perpendicular to the axis of fibre.
+Fig. 3.15: Closing the cap of cleaver.
+7. Again, open the cap of precision cleaver. Check the end terminal of stripped fibre.
+8. Similarly, repeat the same procedure for the other end of the fibre cable to perform its cleaving.
+Scribe: It is a sharp, hard crystal used to scratch or mark the point on the fibre for cleaving. It is used in the termination of fibre to remove the excess fibre from the connector ferrule before polishing. A typical scribe is shown in Figure 3.16.
+Optical Fibre Crimp Tool: It is used to perform the
+crimping at the terminal of the cable. The crimping tool provides the proper compression force on the crimp sleeve required to ensure the retention of the connector on the cable. A typical crimping tool is shown in Figure 3.17.Practical Exercises.
+Demonstrate crimping of OFC using a crimping tool.
+Material Required.
+Optical fibre crimper, OFC, SC connector, crimp.
+Procedure.
+1. Take a piece of OFC, and insert the boot of the SC connector. Then, insert the crimp into the cable as shown in Figure 3.18.
+Fig. 3.18: (a) Insert the boot in the OFC (b) Insert the crimp in the OFC.
+2. Now, make a mark on the cable and strip its jacket, buffer and cladding using an OFC stripper as shown in Figure 3.19.
+Fig. 3.19: (a) Placing the buffer layers for stripping in the stripper’s middle slot (b) Place the cladding layers for stripping in the stripper’s little slot.
+3. Clean the fibre using isopropyl solution.
+4. Take the bare fibre and insert it inside the ferrule as shown in Figure 3.20.
+Fig. 3.20: Inserting the bare fibre inside the ferrule.
+5. Slide and fit the stripped fibre end inside the ferrule as shown in Figure 3.21.
+Fig. 3.21: Inserting stripped fibre inside a ferrule.
+6. Using a crimper, perform the crimping on the ferrule as shown in Figure 3.22.Fig 3.24: Nose plier Fig 3.25: Kevlar scissors; Fig. 3.22: Crimping using the crimper 7. Slide the boot over the crimped portion. 8. Now, cut the extra Kevlar of fibre around the ferrule. 9. Cover the ferrule using outer housing as shown in Figure 3.23. Fig. 3.23: Connecting outer housing to the inner body 10. Observe and check the functionality of the connector. Practical Exercises. Activity 7 Demonstrate the use of optical fibre Kevlar scissors. Material Required Optical fibre Kevlar scissors, OFC. Procedure 1. Take an OFC, hold it properly in such a way that some of the portion of cable is left as shown in Figure 3.26.
+Nose Plier: It is used for grabbing and pulling pullcords, or ripcords. Grab the pull cord firmly with the pliers, roll the cord around the jaws, and pull back along the cable to slit the cable open. Do not pull at 90 degrees to the cable. This will break the pull cord. A typical nose plier is shown in Figure 3.24.
+Aramid Yarn (Kevlar) Scissors: Super sharp scissors
+are specially made for cutting the tough Kevlar fibres used as strength members in OFC. They are made up of hard stainless steel or ceramic to stand at the time of repetitively cutting the Kevlar fibres. These scissors should be used only for cutting aramid yarn (Kevlar). To use the Kevlar scissors, you should make a bunch of all the aramid yarn together, twist them to give the shape of rope, and then cut all the fibres at once. The scissors blades should cut through in 1 to 2 snips. A typical Kevlar scissors are shown in Figure 3.25.Fig. 3.26: Optical fibre cable.
+2. Take a Kevlar scissors carefully, cut the fibre as shown in Figure 3.27.
+Fig. 3.27: Cutting the fibre using Kevlar scissors.
+3. Check sharpness of terminals (Figure 3.28).
+Fig. 3.28: Check sharpness of terminals.
+4. Use the Kevlar scissors to cut the Kevlar of the fibre as shown in Figure 3.29.
+Fig. 3.29: Cutting the Kevlar of fibre using the Kevlar scissors.
+Optical Fibre Polishing Tools.
+These tools are used to facilitate the termination of the optical fibre connectors. Optical fibre polishing tools are used in the final stage of the optical fibre connector termination. To achieve the optimal result, the newly terminated optical fibre connector will require polishing to avoid high attenuation loss and low return loss.
+Optical Fibre Polishing Film: It is used to polish
+the end face of the optical fibre connectors for better optical fibre connection and low optical loss. These are available in different sizes and with two types of materials: aluminium oxide or silicon carbide material as shown in Figure 3.30. The polishing plates, padsand mats provide the necessary surface support for the optical fibre connector polishing work to be carried out. Polishing Plate: It provides a work surface for the polishing work of the optical fibre connector. Polishing Pad: It can provide a cushioned surface support to carry out the polishing works and to prevent the polishing film from being stripped off. Polishing Mat: It is used as a working mat for the optical fibre connector to polishing work and as a working surface for optical fibre stripping. As the polishing mat is black in colour, the fibre scraps can be easily spotted and picked up. Polishing Puck: Insert the connector into this polishing tool, lay on polishing paper. Need one for 2.5mm ferrule connectors (ST/SC/FC) and one for 1.25mm ferrule connectors (LC).
+Optical Fibre Polishing Disc: It is a tool made of highly
+precise machined metal or plastic material to carry out polishing work to the optical fibre connector. It comes with different types to support optical fibre connector types, such as FC, LC, SC, and ST. It can support the polishing of the optical fibre connectors with the end faces types, such as the physical contact and angled physical contact. A typical optical fibre polishing disc is shown in Figure 3.31.
+Fig.3.30: Optical fibre polishing film.
+Fig. 3.31: Optical fibre polishing disc.
+Optical Fibre Cleaning Tools.
+For an optimal optical fibre connection, the optical fibre connectors and other optical accessories to be used must be free from dust particles or other impurities. The optical fibre cleaning tools and supplies are designed to be deployed in the cleaning of these accessories to prevent scratching. Connector Cleaner: It is a cleaning media used to remove impurities from the end face of the optical fibre connector. A rubber pad is located under the cleaning media to prevent scratching. A typical connector cleaner is shown in Figure 3.32. Optical Fibre Swabs: These are optical fibre cleaning tools used to remove impurities, such as dirt or oil from the ferrules of the optical fibre connectors. There are optical fibre swabs, which are 1.25mm and 2.5mm, respectively, to provide more targeted cleaning to remove contamination. It can be used wet or dry to clean up impurities. A typical optical fibre swab is shown in Figure 3.33.
+Fig. 3.32: Connector cleaner.
+Fig.3.33: Optical fibre swabsFig. 3.34: One-click ferrule mate cleaner.
+Fig. 3.35: Isopropyl alcohol.
+One-Click Ferrule Mate Cleaner: It can be deployed to
+remove contamination at the ferrules of the optical fibre connectors as well as the alignment sleeves of the optical fibre adapters. Cleaning can be done by inserting the nozzle of the one-click ferrule mate cleaner into the optical fibre adapters. If the area is hard to reach, the nozzle can be extended. The cleaning reel is rotated automatically to ensure a new cleaning surface is available for each cleaning to prevent contamination. A typical one-click ferrule mate cleaner is shown in Figure 3.34. Isopropyl Alcohol: It is used to clean fibres and connectors during splicing, termination and testing. A typical isopropyl alcohol is shown in Figure 3.35. Wipes: It is used to clean up and dry off optical fibres. It is very cheap and is used to clean the jelly, which is around the core and cladding. Dry wipes are taken with a few drops of isopropyl alcohol above it and then it will clean up the fibre. A typical wipe is shown in Figure 3.36.
+Fig. 3.36: Wipes.
+Note: Do not touch the wipes with dirty hands or wet hands. Dispose of the used wipes in bin and do not reuse it.
+Fig. 3.37: Hand gloves.
+Gloves: They are used to provide protection to the hand at the time of performing the splicing. Figure 3.37 shows the hand gloves holding the OFC. Trash Bin: It is like a dustbin as shown in Figure 3.38, used to dispose of the scraps of OFC and used wipes.
+Optical Fibre Epoxy Adhesive Tools.
+Fig. 3.39: Epoxy for connectorisation.
+It comprises adhesive tools that are deployed in the termination of the optical cable with an optical fibre connector.
+Epoxy for Connectorisation: Epoxy is used in the
+curing process. The curing is a process in which the optical fibre is glued onto the ferrule of the optical fibre connector. Thus, there will be no movement of the optical fibre, once it is terminated onto the optical fibre connector. Each package can be used to prepare about 25 to 35 optical fibre connectors.
+Epoxy Application Syringe: It comes with both a
+syringe body and needle dispenser. It is designed toinject the epoxy for connectorisation into the optical fibre connectors. A needle dispenser is available together with the syringe body. A typical epoxy application syringe is shown in Figure 3.40.
+Fibre Splicing Equipment.
+Fusion Splice Machine: It is used for joining two optical fibres end-to-end, using heat to fuse the two fibres in such a way that light passing through the fibres is not scattered or reflected by the splice. Fusion splicers are used to connect optical fibres with high precision to ensure data is transmitted reliably anywhere. It supports multimode and single-mode optical fibres. An LCD touch screen, which provides a highly clear graphical interface, is incorporated in the fusion splicer machine. A fusion splicer machine is shown in Figure 3.41.
+Fig. 3.40: Epoxy application syringe.
+Practical Exercises.
+Fig.3.41: Fusion splicer machine.
+Demonstrate the fusion splicing using electric arc.
+Material Required.
+OFC, splice machine, optical fibre cleaver, tissue paper, alcohol, protection sleeves, round tube cutter, fibre stripper.
+Procedure.
+1. Consider a damaged OFC as shown in Figure 3.42 to splice.
+Fig. 3.42: Damaged OFC.
+Note: Read the specification printed on the outer coating of OFC, if it is single-mode or multimode. Customise the splice machine setting as per the mode.
+2. Cut and remove damaged part of fibre using a cable cutter. Now, you will have two pieces of cable.
+3. Now, prepare end of each piece. These two pieces can be spliced perfectly without any loss. Figure 3.43 shows two pieces of cable, which needs to be prepared for splicing.
+Fig. 3.43: Two ends of fibre cable which is to be splice4. Place of
+cable round tube cutter, as shown in Figure.
+3.44 and adjust the blade
+knob to remove its jacket and buffer tube.
+5. Take a tissue paper with some alcohol poured on it to clean the jelly coming out of.
+The process is shown in Figure 3.45.
+Fig. 3.44: Removing the jacket of the optical fibre cable using round tube cutter.
+Fig. 3.45: Cleaning the jelly using tissue paper.
+6. Select any one fibre to perform the splicing.
+As you know the procedure of fusion splicing, consider only single fibre. Otherwise, in actual practice all the fibres need to be spliced.
+7. Take
+protection sleeve and place a fibre inside it. Slide it around 5 inches backward from the end of the fibre as shown 3.46.
+Fig. 3.46: Placing protection sleeve inside the fibre.
+8. Take the stripping tool and place fibre in its large slot. This will remove the buffer and now, left with cladding. The process is shown in Figure 3.47.
+Fig. 3.47: (a) Stripping the buffer of OFC using optical fibre stripper, (b) Stripped fibre, (c) Cleaning the cladding using tissue paper9. Now, cut the edge of cladding using precision cleaver.
+Do not place your finger inside the cleaver. Caution!
+10. Repeat the above procedure to prepare one more piece of fibre.
+11. Now, bring the fusion splice machine, open its cap to place both the fibres in the dedicated slots as shown in Figure 3.48.
+Fig. 3.48: (a) Fusion splicing machine, (b) Placing the first fibre in fusion splice machine, (c) Placing the second fibre in fusion splice machine.
+12. The machine has two steps of operation. Firstly, it aligns the cores of the two fibres and then the two electrodes of fusion splice machine. Secondly, it performs splicing of the fibres. The splicing process is shown on the display unit as shown in Figure 3.49.
+Fig. 3.49: Display unit shows the splicing operation going inside the fusion splice machine.
+13. Now, open the wind protector and place the spliced fibre with protection sleeve in it. Close the cap of the wind protector and press the heat button. Display will show the operation inside the machine. In this way, protection sleeve is fixed on the spliced fibre joint.
+Mechanical Splices: It is used to provide the mechanical splicing. Mechanical splicing creates temporary joints and can be disconnected. This type of splicing is less accurate than fusion splicing. A typical mechanical splice is shown in Figure 3.50.Practical Exercises.
+Demonstrate the mechanical splicing in OFC.
+Material Required.
+OFC, optical fibre mechanical splicer connector, optical fibre cleaver, tissue paper, alcohol, protection sleeves, round tube cutter, fibre cutter/stripper.
+Procedure.
+1. Repeat the procedure of practical activity 8 from steps 1 to 5. In mechanical splicing, protection sleeve and electric arc heating are not used.
+2. Take a stripped optical fibre and place it in a ferrule. Ferrule is a capillary glass tube under compression with the help of compressing springs.
+3. Insert the two fibres inside the glass ferrules. Place these glass ferrules in the alignment sleeve.
+Fig. 3.51: Mechanical splicing housing.
+4. Index matching gel is present inside the mechanical splice. This gel helps to couple the light from one fibre end to the other.
+Index Matching Gel Reservoir.
+Fig. 3.52: Mechanical connector.
+Fig 3.53: Fusion splice protector.
+Fusion Splice Protector: It is used to protect the optical fibre joint from atmospheric impacts, such as air, moisture, and water. The typical fusion splice protector is shown in Figure 3.53.Optical Fibre Connector.
 Optical fibre cables can be terminated in two ways, either by joining the optical fibres with the optical fibre connectors or splicing the optical fibres together. The optical fibre connectors are used to connect and align the optical fibres so that the optical light signals can be transmitted without any interference. They are widely used in telecommunication and data communication networks. Some of the commonly used connectors are given in the following table: FC Connector: It is designed to work with screw type mating mechanism.
+Fig. 3.54: FC connector.
 LC Connector: It is designed to work with the snap-in coupling mechanism.
+Fig. 3.55: LC connector.
 SC Connector: It is designed with a push-pull coupling mechanism.
+Fig. 3.56: SC connector.
 ST Connector: It is designed to work with the thread coupling mechanism.
+Fig. 3.57: ST connector.
 Optical Fibre Adapter.
 They are utilised in the optical fibre network connection by connecting with the optical fibre connectors. They are designed for both single-mode and multimode OFCs. Optical fibre adapters are usually used to connect with optical fibre connectors of similar kinds. The common adapters are shown in Figure 3.58.
+Fig. 3.58: Optical fibre adapters.
 Optical Fibre Pigtail.
-It is used to terminate the optical fibre cable. At one end of the optical fibre pigtail a connector is pre-installed and at the other end, it is open. This open end can be connected to the other OFC, which is to be terminated. This connection of optical fibre pigtail and OFC can bedone via fusion or mechanical splicing. The optical fibre pigtails are available with various kinds of optical fibre connectors and the most common types are FC, LC, SC and ST.
+It is used to terminate the optical fibre cable. At one end of the optical fibre pigtail a connector is pre-installed and at the other end, it is open. This open end can be connected to the other OFC, which is to be terminated. This connection of optical fibre pigtail and OFC can be.
+Fig. 3.59: Optical fibre pigtaildone via fusion or mechanical splicing. The optical fibre pigtails are available with various kinds of optical fibre connectors and the most common types are FC, LC, SC and ST.
 Optical Patch Cord.
+Fig. 3.60: Optical fibre patch cord.
 Optical fibre patch cable, often called optical fibre patch cord or fibre jumper cable, shown in Figure 3.60, is an OFC terminated with optical fibre connectors on both ends. They are used in optical fibre networking.
 Optical Fibre Attenuator.
-Sometimes, the optical signals may be too strong for an optical fibre receiver to accept in optical fibre network transmission and this will cause damage to the receiving device. The optical fibre attenuator shown in Figure 3.61 can be utilised in this situation by reducing the transmission signal power level to a certain level.
+Fig. 3.61: Optical fibre attenuator.
+Sometimes, the optical signals may be too strong for an optical fibre receiver to accept in optical fibre network transmission and this will cause damage to the receiving device. The optical fibre attenuator shown in Figure.
+3.61 can be utilised in this situation by reducing the transmission signal power level to a certain level.
 Direct Termination Kit.
+Fig. 3.62: Direct termination kit.
 It is used to house bare optical fibres. The direct termination kits also provide protection to the optical fibres for termination with the optical fibre connectors. A breakout kit is used to directly terminate the bare optical fibre. Figure 3.62 shows the direct termination kit.
 Splice Enclosure.
 It is used to protect stripped optical fibre cables and optical fibre splices from the environment. Outdoor optical fibre enclosures are usually weatherproof with watertight seals. A typical splice enclosure is shown in Figure 3.63.
+Fig. 3.63: Splice enclosure.
 Optical Test Equipment.
-Optical Power Meter: It is used to measure the power in an optical signal, optical loss, and quality of the optical fibre networks. It is designed to work with the optical laser source to measure the optical loss on OFC to provide highly accurate measurements of the quality of the optical fibre networks. It is also capable of measuring the quality and continuity of the optical fibre network.
-A typical optical power meter consists of a calibrated sensor, measuring amplifier, and display. The sensorprimarily consists of a photodiode selected for the appropriate range of wavelengths and power levels. On the display unit, the measured optical power and set wavelength is displayed as shown in Figure 3.64.Optical Time Domain Reflectometer (OTDR): It is.
-used to calculate the various losses in the OFC. It can identify faults, and their location also. This advanced diagnostic tool for optical fibres allows to take a snapshot of a fibre link. The OTDR sends short pulses of light down one end of a fibre at a specified repetition rate. Light reflected from fibre discontinuities and light continuously backscattered from the fibre itself travels back to OTDR, where the instrument records the optical power and arrival time. The arrival time of the pulse from a given point in the fibre is related to its distance from the OTDR. With this information, the OTDR graphically displays returned power versus distance. OTDRs are well equipped for troubleshooting problems because they allow you to visually locate reflective events like connections and fibre breaks and non-reflective events like splices and tight bends by studying the graphical trace. The power difference between the two points on the trace is an estimate of optical loss. A typical OTDR is shown in Figure 3.87.
+Fig. 3.64: Optical power meter.
+Optical Power Meter: It is used to measure the power in an optical signal, optical loss, and quality of the optical fibre networks. It is designed to work with the optical laser source to measure the optical loss on OFC to provide highly accurate measurements of the quality of the optical fibre networks. It is also capable of measuring the quality and continuity of the optical fibre network. A typical optical power meter consists of a calibrated sensor, measuring amplifier, and display. The sensorprimarily consists of a photodiode selected for the appropriate range of wavelengths and power levels. On the display unit, the measured optical power and set wavelength is displayed as shown in Figure 3.64.
+Practical Exercises. Activity 10 Demonstrate the light source and optical power metre. Fig. 3.67: Optical light source; Material Required Optical power meter, OFC with connector, light source. Procedure 1. Consider an OFC and connect the optical fibre cable to an optical power meter port as shown in Figure 3.65. 2. Consider a light source and connect the other end of the OFC to the light source as shown in Figure 3.66. 3. Turn ON the light source, and a Fig. 3.65: OFC connected ray of light enters the OFC. in optical power meter 4. Note down the reading from optical power meter. 5. Now, vary the wavelength of a light beam using light source. 6. Observe and tabulate the reading from optical power Fig. 3.66: Optical power meter in decibel (dB) and its metre with light source corresponding wavelength. Practical Exercises. Activity 11 Demonstrate to measure insertion loss in optical fibre. Material Required Optical power meter device, test cable, optical light source, reference cord with connector at both the ends, optical connector adapter, tissue paper.
+Optical Light Source: It is used to test the optical fibre connection. The optic laser source is used in conjunction with the optical power meter to measure and provide the attenuation loss of the optical fibre network. A typical optical light source is shown in Figure 3.67.1. Take the reference cord and clean both the ends of connector using tissue paper as shown in Figure 3.68.
+Fig. 3.68: Clean the ends of reference cord.
+2. Then connect one end of reference cord to the optical power metre and another end of the reference cord to the optical light source as shown in Figure 3.69.
+Fig. 3.69: Connecting the reference cord to the optical power metre and optical light source.
+3. Choose the wavelength of 1310 nm in light source as shown in Figure 3.70. Press the “RED” button in optical power
+the reference dB level. At the same time, note down the reading on power meter display. Note: ‘0’ dB in power meter display indicating no loss.
+Fig. 3.70: Setting up the optical power meter and light source.
+4. Now, remove the reference cord end, which was connected to the light source. Take a test cable with connectors. Connect one of the test cable to the light source and connect other end of the test cable via connector adapter to the reference cord end as shown in Figure 3.71.
+Fig. 3.71: Connect the test cable to the light source5. Now, repeat step 2, and note down the reading of optical power meter as shown in Figure 3.72. Note: There will be–0.18 dB in power meter display indicating insertion loss.
+6. Note down the reading to observe the insertion loss in the optical fibre test cable.
+Fig. 3.72: Reading in the optical power meter.
+Visual Fault Locator (VFL): It uses visible light to check OFC continuity. It can also find faults in the fibre. The laser-powered VFL is a cable continuity tester that locates fibres, and verifies cable continuity and polarity. This cable continuity tester finds breaks in cables, connectors, and splices. Continuous and flashing modes make for easier identification. It has a long battery life to use for long hours. A typical VFL is shown in Figure 3.73.
+Fig. 3.73: Visual fault locator (VFL).
+Practical Exercises.
+Demonstrate the use of visual fault locator.
+Material Required.
+Visual fault locator, batteries, fibre cable to be tested.
+Procedure.
+1. Consider a visual fault locator as shown in the Figure 3.74. It requires two batteries for operation.
+Fig. 3.74: A pen like device of visual fault locator.
+2. Open the upper cap of the pen as shown in the Figure 3.75.
+Fig. 3.75: Opening of the upper cap of the VFL3. Then place the batteries and then close the cap shown in the Figure 3.76.
+Fig. 3.76: Inserting batteries in VFL.
+4. After closing the cap, check the working of device by pressing its button, which is on the cap as shown in Figure 3.77. When you press the button, it indicates ON and on pressing again, it will indicate OFF.
+Fig. 3.77: Pressing of the button of VFL.
+5. Now, open the cap at the other end of the device as shown in Figure 3.78.
+Fig. 3.78: Opening of the other end of the cap of VFL.
+6. The passage of high intensity light is now ready to come out of the device by pressing ON button above the cap as shown in Figure 3.79.
+Fig. 3.79: Checking of the passage of light emission by VFL.
+7. Take the fibre end, open its plastics connector cap to perform its testing as shown in Figure 3.80.
+Fig. 3.80: Connection of the connector to VFL8. Now, place the fibre, after that turn ON the visual fault locator as shown in Figure 3.81. This allows the light beam to pass through the fibre.
+Fig. 3.81: Mating of the light passage inside the connector of VFL.
+9. Observe the other end of the fibre, whether light is coming out. If it is coming out that defines OFC working properly as shown in Figure 3.82.
+Fig. 3.82: Checking of the light passage through the fibre.
+Inspection Microscope: It is used to visualise the end face of a connector to identify any fault/ crack/scratch (Figure 3.83).
+Practical Exercises.
+Demonstrate the optical fibre inspection microscope.
+1. Connect the OFC to the adapter of microscope as shown in Figure 3.84.
+Fig. 3.84: Input the fibre into the fibre insert entrance2. Press the switch of microscope to pass the light in the OFC. Then observe the microscope through eye piece as shown in Figure 3.85.
+Fig. 3.85: Viewing microscope from eye piece.
+3. To get clean view adjust the focus of microscope as shown in Figure 3.86.
+Fig. 3.86: Adjusting the focus control of the microscope.
+4. Observe and inspect the connector of the OFC.
+Fig. 3.87: Optical Time Domain Reflectometer (OTDR).
+Optical Time Domain Reflectometer (OTDR): It is
+used to calculate the various losses in the OFC. It can identify faults, and their location also. This advanced diagnostic tool for optical fibres allows to take a snapshot of a fibre link. The OTDR sends short pulses of light down one end of a fibre at a specified repetition rate. Light reflected from fibre discontinuities and light continuously backscattered from the fibre itself travels back to OTDR, where the instrument records the optical power and arrival time. The arrival time of the pulse from a given point in the fibre is related to its distance from the OTDR. With this information, the OTDR graphically displays returned power versus distance. OTDRs are well equipped for troubleshooting problems because they allow you to visually locate reflective events like connections and fibre breaks and non-reflective events like splices and tight bends by studying the graphical trace. The power difference between the two points on the trace is an estimate of optical loss. A typical OTDR is shown in Figure 3.87.Practical Exercises.
+Demonstrate to use different functional keys and ports in optical time domain reflectometer (OTDR).
+Material Required.
+Procedure.
+1. Consider an OTDR.
+2. Observe the ports in OTDR (Figure 3.88) namely charging port, measuring range knob, visible laser source, USB port, connector for inspection microscope.
+Fig. 3.88: Ports of OTDR.
+3. Observe the functional keys namely shortcut keys, numeric keypad, rotary dial, arrow key, power switch, LCD display as shown in Figure 3.89.
+Status Indicators (Battery, File,...)
+LED History, Save Trace/Result, Power Key, Power/Charging LED
+General, Aplication, Test, Aplication, Touch, Screen
+Home Key, Nevigation/Marker Keys, Enter Key, Escape Key.
+App Key Lock/Save Screen.
+Fig. 3.89: Functional keys interfacing of OTDR.
+4. Observe the instructional options on LCD screen of OTDR as shown in Figure 3.90.
+Fig. 3.90: Interfacing icon on the display of OTDR.
+5. Observe and note down the functions of all keys and ports.CHECK YOUR PROGRESS.
+A. Multiple Choice Questions.
+1. Which of the following tools is used to cut the end of core smoothly?
+(a) Optical fibre stripper.
+(b) Nose plier.
+(c) Precision cleaver.
+(d) Scissors.
+2. Electric splicing is also known as (a) Mechanical splicing.
+(b) Fusion splicing.
+(c) Arc splicing.
+(d) Soldering.
+3. Which of the following part of fusion splicing machine is use to monitor the core alignment?
+(a) V-groove.
+(b) LCD display.
+(c) Cap.
+(d) L-groove.
+4. Which of the following is the most commonly used alignment mechanism for mechanical fibre splices?
+(a) Cleaning swab.
+(b) V-groove.
+(c) Matching gel.
+(d) Clamp spring.
+5. Which of the following is not a type of connector?
+(a) LC connector.
+(b) SC connector.
+(c) ST connector.
+(d) HT connector.
+6. Which of the following is not the function of microscopy?
+(a) Identify any fault.
+(b) Identify any crack.
+(c) Identify any scratch.
+(d) Identify any break.
+7. Visual fault locator has blank modes.
+(a) Continuous mode.
+(b) Flashing mode.
+(c) Delay mode.
+(d) Both (a) and (b).
+8. Which of the following is not a cutting tool?
+(a) Rotary slitter cutter.
+(b) Armoured cable cutter.
+(c) Epoxy syringe.
+(d) Optical fibre stripper.
+9. Which of the following is not an equipment?
+(a) Optical power meter.
+(b) Kevlar scissors.
+(c) Laser power source.
+(d) Optical time domain reflectometer (OTDR).
+10. Which of the following is not a tool?
+(a) Precision cleaver.
+(b) Nose plier.
+(c) Rotary slitter cutter.
+(d) Crimper.
+B. Fill in the Blanks.
+1. For making the permanent joint of optical fibres blank is used.
+2. Kevlar scissors are made up of hard blank or ceramic material.3. For grabbing and pulling pull-cords, or ripcords of optical fibre cable blank are used.
+4. Hard crystal that is used to scratch or mark the point on the fibre for blank.
+5. In order to strip the jacket and buffer coating of the optical fibre cable blank is used.
+6. To monitor the splicing in fusion splice machine blank is used.
+7. To visualise the end face of a connector to adjust the focus of blank.
+8. In order to find the insertion loss blank and optical power meter is used.
+9. One click ferrule is used to remove blank from ferrule.
+10. Breakout kit is used to directly terminate the blank optical fibre.
+C. State whether the True or False.
+1. Precision cleaver cuts the fibre at an angle less than 90 degree.
+2. Mechanical splicing machine has a LCD display for monitoring.
+3. Fibre stripper cannot be used for the thick cables.
+4. Inspection microscopy is used for the monitoring of the fibres.
+5. OTDR stands for Optical Time Domain Reflectometer.
+6. Optical fibre pigtail has pre-installed connector on its both the ends.
+7. Isopropyl solution is used to clean the fibre.
+8. Visual fault locator is used to connect the two optical fibres.
+9. Optical power meter measures the wavelength of the optical signal.
+10. Crimping is performmed at the terminal point of optical fibre.
+D. Short Answer Questions.
+1. Define the terms (a) Fibre stripper.
+(b) Cleaning swab.
+(c) Rotary slitter2. Define the connectors (a) LC connector.
+(b) FC connector.
+(c) SC connector.
+(d) ST connector.
+3. Name the tools and equipment used for fibre splicing.
+4. How the jacket of the metallic-armoured cables can be removed?
+5. What is the role of optical time domain refractometer in optical fibre network?
+6. Differentiate between the optical fibre pigtail and optical fibre patch cord.
+7. How is fusion splicing different from mechanical splicing?
+8. Write the steps to measure the insertion loss in the optical fibre.
+9. List the accessories required to clean the optical fibre at the time of installation.
+10. List the tools present in the optical fibre installation kit.

@@ -1,15 +1,255 @@
+Repair and Maintenance of Microwave Oven.
 The process of cooking has slowly evolved with time. During the Stone Age, when there was a scarcity of fuel and humans had not yet learned how to light a fire, it was not easy to consume food. However, with the introduction of new technologies, cooking food has become easier, healthier and faster. A Microwave Oven is one such technology that has made our lives easier. In this chapter, we are going to understand the need, operation and troubleshooting of a microwave oven.
+Fig. 4.1 (a): Traditional technique of cooking food (b): New technique of cooking food.
+Microwave as a Source of Energy.
 These days high-tech devices are an integral part of our daily lives. One of the high-tech cooking devices is the microwave oven. Microwaves are one of the forms of energy, namely electromagnetic energy. It is a natural phenomenon. Today, in the world of technology, microwave energy is being used in the microwave oven.It transforms the electrical energy into heat. In a microwave oven, a part known as magnetron is the heart of the oven. It uses electrical energy to produce microwaves in the cooking cavity of the oven. Microwaves have a large amount of heat-carrying capacity. This heat evenly cooks the food.
+Fig. 4.2: Conceptual view of energy transformation in microwave oven.
 Microwave ovens cook food by emitting microwaves, a type of electromagnetic radiation, which penetrates the food and causes water molecules to vibrate. This molecular movement generates heat, cooking the food from the inside out.
 Microwave oven composition.
-In general, microwave oven consists of the following sections: 1.  Heating room: The heating chamber or ‘oven cavity’ is specifically designed to focus microwave energy onto the food placed inside. It has a turnable tray system and a fire door. A typical heating room is shown in Figure 4.3. 2.  Microwave source: It is mainly composed of magnetron, transformer, high-voltage capacitor and high-voltage diode. Some components of a microwave oven are shown in Figure 4.4.panel.
-It is composed of a timer, a power selector and different operating buttons. A typical control panel is shown in Figure 4.5. External parts of a microwave oven are shown in Figure 4.6.
-The major internal parts of a microwave oven are: —
-1.  Magnetron: It is the component through which microwaves are produced in the microwave oven. For this reason, it is also known as the heart of a microwave oven. 2.  Thermostat: It is a device that activates when the oven reaches the preset temperature. 3.  Input power supply: It is the electrical power supply of 230 V AC to the microwave oven.
-voltage.
-transformer.
-A high voltage transformer is used to step up and step down the input voltage in the microwave unit.
-large amount of charge in the microwave unit. 6.  Relay: It is used to provide protection against the high amount of current in the microwave unit. 7.  Printed circuit board: In these, active and passive components are soldered on a circuit board. 8.  Fuse: It is used for the overcurrent protection in the microwave unit.9.  Cooling fan: It is used to radiate the heat produced in the microwave unit.
+In general, microwave oven consists of the following sections:
+Microwave in the oven cavity Heating room.
+1. Heating room: The heating chamber or ‘oven cavity’ is specifically designed to focus microwave energy onto the food placed inside. It has a turnable tray system and a fire door. A typical heating room is shown in Figure 4.3.
+Fig. 4.3: Food in the heating room of microwave oven.
+2. Microwave source: It is mainly composed of magnetron, transformer, high-voltage capacitor and high-voltage diode. Some components of a microwave oven are shown in Figure 4.4.
+Fig. 4.5: Control panel of the microwave oven.
+Fig. 4.4: Main components of microwaveis composed of a timer, a power selector and different operating buttons. A typical control panel is shown in Figure 4.5. External parts of a microwave oven are shown in Figure 4.6. The major internal parts of a microwave oven are: —
+3. Control
+panel:
+Cooking Turnable tray Door cavity.
+Fig. 4.6: External parts of microwave oven.
+Wave stirrer, Wave guide, Cooling fan.
+Fig. 4.7: Internal parts of magnetron.
+Fig. 4.8: Internal parts of microwave oven.
+1. Magnetron: It is the component through which microwaves are produced in the microwave oven. For this reason, it is also known as the heart of a microwave oven.
+2. Thermostat: It is a device that activates when the oven reaches the preset temperature.
+3. Input power supply: It is the electrical power supply of 230 V AC to the microwave oven. high.
+4. High
+voltage transformer is used to step up and step down the input voltage in the microwave unit.
+voltage
+transformer:
+5. High voltage capacitor: It is used to provide a
+large amount of charge in the microwave unit.
+6. Relay: It is used to provide protection against the high amount of current in the microwave unit.
+7. Printed circuit board: In these, active and passive components are soldered on a circuit board.
+8. Fuse: It is used for the overcurrent protection in the microwave unit.Fig. 4.14: Fuse Fig. 4.15: Cooling fan.
+Fig. 4.9: Thermostat.
+9. Cooling fan: It is used to radiate the heat produced in the microwave unit.
+List out the areas where microwaves are used.
+What is the frequency range of a microwave?
+Do an online research on why microwaves are able to heat
+up or cook the food.
 Microwave oven operating principle.
+Fig. 4.10: High voltage transformer.
+Fig. 4.11: High voltage capacitor.
 Microwave ovens use microwaves for cooking food, where a magnetron acts as the heart of the microwave oven. It is the source of microwaves. Magnetron supplies constant and reliable energy in the form of microwaves to the oven. To monitor and control the temperature, a control system is used. This control system regulates the multi-voltage regulation circuit. Microwaves produced by the magnetron are guided by the waveguide towards the cooking chamber. In the cooking chamber, these microwaves are absorbed by the food. After absorbing the microwaves, the food gets evenly cooked.
-The 230 V AC input power is supplied through the power cord. The power circuit board has some components. Pre-filter is used to filter the noise elements present in the power supply. The power board also has a fuse for overcurrent protection. From there, the power will pass to the printed circuit board via the thermostat. A thermostat will protect the oven from excessive heat
+Fig. 4.16: Block diagram of microwave oven operation.
+Fig. 4.12: Relay.
+Working in a microwave oven.
+Fig. 4.13: Printed circuit board.
+The 230 V AC input power is supplied through the power cord. The power circuit board has some components. Pre-filter is used to filter the noise elements present in the power supply. The power board also has a fuse for overcurrent protection. From there, the power will pass to the printed circuit board via the thermostat. A thermostat will protect the oven from excessive heat.development. Thermostat will turn OFF the oven in case of excessive heat in the cooking chamber cavity. In the printed circuit board, relays are used to prevent the flow of excessive current. From these relays, power is transferred to the high-voltage transformer. High voltage transformer has one primary winding and two secondary windings. One secondary winding is used to step down the applied 230 V, while the other secondary winding is used to step up the applied 230 V. Step-down secondary winding will reduce the applied voltage to 3.3 V. Step-up secondary winding will increase the applied voltage to 2000 V. High voltage capacitor is charged by the transformer’s step up secondary winding. This will form approximately 4000 V, which is the sum of 2000 V of the transformer and 2000 V of a capacitor. This 4000 V AC is converted into DC using a high voltage diode. Magnetron has a cathode and anode. 4000 V DC and 3.3 V DC at the cathode and anode are applied respectively. After taking a large amount of applied voltage, the magnetron starts working.
+Assignment.
+What is the specific role of transformer in the microwave?
+What is the role of magnetron?
+Caution: Microwave ovens work on high voltage and current. Technicians should be cautious while installing and repairing these parts, as these parts can result in an electric shock. The following parts of a microwave oven operate on high voltage and current:
+High voltage capacitor.
+High voltage transformer.
+Magnetron.
+High voltage rectifier assembly.
+High voltage wires.
+Practical Activities.
+To demonstrate the dismantling of microwave oven.
+Material required.
+Multipurpose screwdriver and microwave oven.
+Procedure.
+1. Take a microwave oven. Fix a driver on the screws of microwave housing.2. Unscrew the screws fixed on the microwave oven’s housing.
+Unscrewing the screw of housing using machine.
+Fig. 4.17: Unscrewing the microwave oven housing.
+Detaching the housing of microwave oven.
+Fig. 4.18: Slide to remove the housing.
+3. Slide and detach the microwave oven’s housing as shown in Figure 4.18.
+4. To install the microwave oven housing, carefully push and slide it inward, ensuring both sides align properly with the assembly, and lift the turn-up edge to fit securely into the cavity.
+To test the thermostat of the microwave oven.
+Material Required.
+Multipurpose screwdriver, continuity tester and a microwave oven.
+Procedure.
+1. Detach and unscrew the housing of a microwave oven.
+2. Detach the thermostat from the magnetron.
+Fig. 4.19: Thermostat on magnetron Fig. 4.20: Power supply board and magnetron with the thermostat3. Test the thermostat using continuity tester. If the light is glowing, that means relay is working properly as shown in Figure 4.21.
+Testing the thermostat using continuity tester.
+Fig. 4.21: Testing the thermostat using continuity tester.
+4. If during continuity testing the thermostat is found to be damaged, replace it.
+To test the relays in the Printed Circuit Board (PCB) of microwave oven.
+Material Required.
+Multipurpose screwdriver, continuity tester and microwave oven.
+Procedure.
+1. Detach the housing of the microwave oven as shown in Figure 4.22.
+Unscrewing the screw of housing using machine
+Detaching the housing of microwave oven.
+Fig. 4.22 (a): Unscrewing the microwave oven’s housing (b): Slide to remove the housing.
+2. Pull relay plug out of PCB. A typical relay on printed circuit board is shown in Figure 4.23.
+Fig. 4.23: Printed circuit board Fig. 4.24: Relay mounted on the PCB with relay3. Test the continuity of the relays using continuity tester.
+To test the transformer fixed in the microwave oven.
+Material Required.
+Multipurpose screwdriver, continuity tester, microwave oven and simple screwdriver.
+Procedure.
+1. Detach the housing.
+2. Identify the transformer, fuse and high voltage capacitor on the baseboard of a microwave oven.
+Fig. 4.25: Unscrewing the transformer.
+220V input voltage to transformer.
+Fig. 4.26: Terminals of transformer.
+3. Pull out the wiring plug of the primary and secondary winding of transformer as shown in Figure 4.27.
+Fig. 4.27: Microwave oven transformer.
+4. Now, cautiously turn ON the power supply and check the electromagnetic field on the transformer using screwdriver as shown in Figure 4.28.Fig. 4.28: Checking the electromagnetic field of transformer using transformer.
+5. If there is a magnetic field on the core of the transformer, it means that the transformer is working properly.
+To assemble and dismantle the magnetron and its testing.
+Material Required.
+Multipurpose screwdriver, continuity tester, microwave oven and simple screwdriver.
+Procedure.
+1. Detach the housing of a microwave oven.
+2. Unscrew and pull out the wiring plug of the magnetron as shown in Figure 4.29.
+Unscrewing to remove the magnetron.
+Fig. 4.29: Unscrew the magnetron from the microwave oven housing.
+3. Dismantle the magnetron from the housing as shown in Figure 4.30.
+Unscrewing to remove the magnetron
+Check for any burn in the magnetron
+Burnt part of RF antenna.
+Fig. 4.30: Dismantle the magnetron from its housing.
+Fig. 4.31: Check for any burn in the magnetron.
+4. Check the magnetron for any burn or damage in the anode and cathode as shown in Figure 4.31 and 4.32. Use continuity tester to test the anode and cathodeterminal of the magnetron. If there is continuity between the anode and cathode that means magnetron is working properly.
+5. Check any breakage or crack in the magnet of the magnetron as shown in Figure 4.33.
+Magnet in the magnetron.
+Fig. 4.32: Anode and cathode Fig. 4.33: Magnet in magnetron of magnetron.
+To test the fuse of microwave oven.
+Material Required.
+Multipurpose screwdriver, microwave oven and a simple screwdriver.
+Procedure.
+1. Detach the housing of microwave oven.
+2. Identify and pull out the fuse connecting transformer and high voltage capacitor as shown in Figure 4.34. Test it using continuity tester; if it is found to be discontinuous in the continuity testing, replace the fuse.
+Fig. 4.34: Check the fuse of microwave oven.
+To test the high voltage capacitor.
+Material Required.
+Multipurpose screwdriver continuity tester, microwave oven, simple screwdriver and a nose plier.1. Remove the housing of a microwave oven.
+2. Identify the high voltage capacitor and diode as shown in Figure 4.35.
+Fig. 4.35: High voltage capacitor and diode.
+3. Take a nose plier and use it to discharge the capacitor. Carefully, short the terminals of capacitor using nose pliers as shown in Figure 4.36.
+Caution: Do not touch any metallic part while discharging the capacitor.
+Discharging of high voltage capacitor.
+Removing the wire of high voltage capacitor.
+Fig. 4.36: Discharging capacitor using Fig. 4.37: Removing wire nose plier.
+4. After discharging the capacitor, remove the wires connected to the capacitor terminals using nose pliers as shown in Figure 4.37. Check the capacitor using continuity tester.
+High voltage capacitor after removal of terminals
+Removal of high voltage capacitor.
+Fig. 4.38: High voltage capacitor after removal of terminals.
+Fig. 4.39: Removal of high voltage capacitor.
+5. If the capacitor is found to be shorted, replace it. Remove the bracket of the capacitor mounted on the body of microwave oven as shown in Figure 4.39.
+6. Replace the capacitor with same parameters, such as capacitance value and voltage rating.Fig. 4.40: Capacitor parameters printed on the body of high voltage capacitor.
+7. Mount the capacitor on the body of the microwave oven,
+connect the wire to the terminals of the new capacitor as shown in Figure 4.41. Fig. 4.41: Replacing the high voltage capacitor. Assignment List out the hand tools required in repairing microwave oven. Search on the internet about the ratings of high voltage capacitors used in microwave ovens. Assignment Identify and name the following parts. Fig. 4.42; Fig. 4.43; Fig. 4.44; Fig. 4.45; Fig. 4.46.
+Safety measures before using microwave oven.
+Nowadays, microwave ovens are used in every household, but only a few people are aware of the correct way of storing them. A microwave oven:
+1. Should be kept at an eye level or below.
+Arrow shows the line of sight.
+Fig. 4.47: Line of sight lower than eye level.
+2. Should be kept at least at a distance of three feet from any combustible material. Figure 4.48 shows.the wrong practice of keeping the microwave oven near a gas burner.
+3. Should be kept at a distance from all such objects that block air vents or prevent air circulation. Figure 4.49 shows the wrong practice of placing the microwave oven in a wooden box.
+Some safety measures which need to be followed, while operating the microwave oven are:
+1. Read any warning messages, instructions, operating procedures and safety precautions.
+Fig. 4.48: Microwave oven kept near the burner.
+Fig. 4.49: Microwave oven kept in a wooden box.
+Fig. 4.50: Caution mentioned on the housing of microwave oven.
+2. Do not operate the unit when it is empty. Figure 4.51 shows the wrong practice of operating an empty microwave oven.
+Fig. 4.51: Do not operate empty Fig. 4.52: Storage in microwave microwave oven.
+3. Do not use it for storage. Figure 4.52 shows the wrong practice of storing in a microwave oven's cavity.
+4. Do not operate if the door does not close.
+5. Report if the microwave oven is defective.
+6. Do not stand directly against or in front of an oven for a long period of time.
+7. Do not leave food unattended.
+Fig. 4.53: Microwave with open doorFig. 4.54: Lack of monitoring can result in a fire.
+8. Any uncooked egg (with or without shell) or nut should not be heated in a microwave oven. Figure 4.55 shows the wrong practice of putting an egg into the oven.
+Fig. 4.55: Putting an egg into the microwave.
+9. Any sealed cans or bottles of food should not be kept in the microwave oven.
+Before cooking in a microwave oven, follow the precautions given below:
+1. Check if utensils are suitable.
+2. Check the voltage of the microwave oven.
+3. Check if the food is suitable for heating in a microwave oven.
+4. Carefully read the instructions written on the food package before heating.
+5. Wear gloves while removing food from the microwave oven to avoid getting scalded.
+CHECK YOUR PROGRESS.
+A. Multiple Choice Questions.
+1. Which of the following parts produce microwaves in a microwave oven?
+(a) Magnetron.
+(b) Transformer.
+(c) High voltage capacitor.
+(d) Diode.
+2. Which of the following parts respond when there is increase in heat?
+(a) Pre-filter.
+(b) Thermostat(c) High voltage capacitor.
+(d) High voltage transformer.
+3. What will be the procedure to discharge the pre-stored charge of a high-voltage capacitor?
+(a) By making the terminals of the capacitor open.
+(b) By making the terminal capacitor short.
+(c) By leaving the capacitor for a few seconds.
+(d) By connecting a diode to the capacitor.
+4. How far should a microwave oven be kept from any combustible material?
+(a) One foot.
+(b) Two feet.
+(c) Three feet.
+(d) No specific distance.
+5. Which of the following devices is used for overcurrent protection?
+(a) Diode.
+(b) High voltage capacitor.
+(c) High voltage transformer.
+(d) Fuse.
+6. Which of the following tools is used to discharge a high voltage capacitor?
+(a) Side cutter plier.
+(b) Electrician knife.
+(c) Nose plier.
+(d) Plier.
+7. Which of the following components is used in microwave oven assembly?
+(a) Magnetron.
+(b) Transformer.
+(c) Relay.
+(d) All of the above.
+8. Which of the following is true for microwave ovens?
+(a) Magnetron increases the voltage.
+(b) Transformer steps up the direct current (DC).
+(c) Thermostat restricts the excessive heat in a microwave oven.
+(d) Capacitor has a low voltage rating.
+9. Which of the following is true regarding the microwave?
+(a) Microwaves are invisible to human eyes.
+(b) Microwaves are visible to human eyes.
+(c) Microwaves do not have a high heat-carrying capacity.
+(d) Microwaves have a high wavelength.
+10. Which of the following is not a part of a microwave oven?
+(a) Control panel.
+(b) Cooking cavity.
+(c) Turntable.
+(d) Variable frequency controllerB. Fill in the Blanks.
+1. Magnetron is called the blank of a microwave oven.
+2. Magnetron converts the blank energy into heat.
+3. Microwaves have high blank carrying capacity.
+4. Microwaves produced by magnetron is guided by the blank towards the cooking chamber.
+5. In microwave ovens, thermostats are used to protect the circuit from excessive blank.
+6. Relays are used in microwave for protection against blank.
+7. Magnetron has two terminals blank and blank.
+8. In the printed circuit board, blank are used to prevent the flow of excessive current.
+9. Transformer works on blank voltage.
+C. State whether True or False.
+1. Relays are used to generate the microwaves in microwave ovens.
+2. Transformers are used to step-up or step-down the voltage.
+3. Microwaves have low heat carrying property.
+4. Relay and fuse are used for overcurrent protection.
+5. Heating room is composed of cavity combination, turntable tray system and fire door.
+6. Magnetron is the part which acts as the source of microwaves.
+7. Thermostat is a device which turns the microwave oven off, if it reaches the preset temperature.
+8. While replacing high voltage capacitor in microwave, one should discharge the capacitor first.
+9. Breakage in the permanent magnet of transformer can also be a possible error.
+D. Answer in Brief.
+1. Explain the term microwave as a source of energy.
+2. Make a block diagram of how a microwave oven works.
+3. Write down the steps to replace the high voltage capacitor.
+4. Write down the steps to test magnetron.
+5. Briefly describe the role of a thermostat in microwave ovens.
+6. What are the precautions needed to be taken while dealing with high voltage capacitor?
+7. What issue will occur in a microwave, if magnetron stops working?
+8. Which material is used in the manufacturing of microwave oven? Search on the Internet.

@@ -1,15 +1,215 @@
-One day, a little boy Ram turned on the television to watch Swayam Prabha, NCERT’s education channel, he saw fumes and smoke emitting from the television as shown in Figs 3.1 and 3.2. A terrified Ram immediately switched offthe power button and informed his father about the situation. His father asked him what could be the solution for such a problem.
+Circuit Breaker.
+Introduction.
+One day, a little boy Ram turned on the television to watch Swayam Prabha, NCERT’s education channel, he saw fumes and smoke emitting from the television as shown in Figs 3.1 and 3.2. A terrified Ram immediately switched off the power button and informed his father about the situation. His father asked him what could be the solution for such a problem.
+Fig. 3.1: Effect of excessive current.
+Fig. 3.2: Wire burning due to excessive current.
 Ram studied different resources to find a solution and wondered whether a circuit breaker could solve the issue. In this chapter you will understand the different types of circuit breakers and their operation.
-Current flow in a conductor generates heat and excessive heat can damage the electrical components.So, conductors are rated for current carrying capacity. Circuit breakers are used to protect conductors from excessive current flow as shown in Fig. 3.3. Excessive current is referred to as overcurrent. Overcurrent is defined as, any current in excess of the rated current of an equipment or the ampacity of a conductor. It may result from overload, short circuit, or ground fault. Protection against temperature is termed as ‘overcurrent protection’. Overcurrent is caused by overload, short circuit, and ground fault.
+Need of Circuit Breaker.
+Current flow in a conductor generates heat and excessive heat can damage the electrical components.So, conductors are rated for current
+capacity. Circuit breakers are used to protect conductors from excessive current flow as shown in Fig. 3.3. Excessive
+is referred to as overcurrent. Overcurrent is defined as, any current in excess of the
+an equipment or the ampacity of a conductor. It may result from overload, short circuit, or ground fault. Protection against temperature is termed as ‘overcurrent protection’. Overcurrent is caused by overload, short circuit, and ground fault.
+Fig. 3.3: Different type of the circuit breakers and overcurrent protection device.
 Overload.
-An overload occurs when too many devices are operated on a single circuit as shown in Fig. 3.4, or a piece of electrical equipment is made to work harder than it is designed for.A motor rated for 10 ampere may draw 20, 30 or more amperes in an overload condition. For example, when the motor of a conveyor is not working freely, it will draw more current from the supply, causing the motor to work harder and draw more current. Due to this the motor starts heating up. This can damage the motor and its parts. Using an overcurrent protector, such a situation can be avoided.
+An overload occurs when too many devices are operated.
+Fig. 3.4, or a piece of electrical equipment is made to work harder than it is designed for.
+Fig. 3.4: Overload in the houseA motor rated for 10 ampere may draw 20, 30 or more amperes in an overload condition. For example, when the motor of a conveyor is not working freely, it will draw more current from the supply, causing the motor to work harder and draw more current. Due to this the motor starts heating up. This can damage the motor and its parts. Using an overcurrent protector, such a situation can be avoided.
+Fig. 3.5: Overloading at the socket.
 Short Circuit.
-A short circuit occurs when there is a direct but unintended connection between line-to-line or line-to-neutral conductors. Short circuits can generate very high current and lead to rise in temperatures thousands of degrees above the defined ratings. Figs 3.6, 3.7 and 3.8 show a bulb connected by two wires. Due to a cut or damage in the wire, unintentional removal of insulation may occur. This may cause the uninsulated portion of wires to touch each other, resulting in negligible resistance or short circuit. Negligible resistance during a short circuit causes a large amount of current flow, which could lead to excessive heat and damage the wires.Ground Fault.
+A short circuit occurs when there is a direct but unintended connection between line-to-line or line-to-neutral conductors. Short circuits can generate very high current and lead to rise in temperatures thousands of degrees above the defined ratings. Figs 3.6,
+3.7 and 3.8 show a bulb connected by two wires. Due to a cut or damage in the wire, unintentional removal of insulation may occur. This may cause the uninsulated portion of wires to touch each other, resulting in negligible resistance or short circuit. Negligible resistance during a short circuit causes a large amount of current flow, which could lead to excessive heat and damage the wires.
+Fig. 3.6: Sparking due to short circuit.
+Note: In case of short circuit, the bulb will not get any current.
+Short Circuit (Wire Crossed).
+Fig. 3.7: Sparking due to the conductors coming in contact with each other.
+Fig. 3.8: Normal current path and short circuit pathGround Fault.
 A ground fault occurs when electrical current flows from a conductor to uninsulated metal that is not designed to conduct electricity. Fig 3.9 shows ground fault in a drilling machine.
+1. Calculate load at your home by adding up the wattage of all electrical and electronic appliances.
+2. List out the devices in your home, which are grounded. What is the need of a ground?
+Fig. 3.9: Ground fault may result in an electric shock.
+3. If a short circuit occurs between a live wire and neutral wire, what will happen to the MCB you have used for protection in the circuit? Will it trip?
+Types of Overcurrent Protective Devices.
 Circuit protection is not required, if overloads or short circuits can be eliminated. Unfortunately overloads and short circuits do occur. To protect a circuit against these, different types of overcurrent protection devices are used.
 Fuse.
-A fuse is an electromechanical device, installed to protect the circuit against overload, overcurrent, or a short circuit. A fuse is a one-time device. The electric fuse was invented by Thomas Alva Edison in 1890. The heat produced by overcurrent causes the current carrying element of a fuse to melt, thereby disconnecting the load from the voltage source. It is available in many types depending on the construction as shown in Figs. 3.10 (a-d).
+A fuse is an electromechanical device, installed to protect the circuit against overload, overcurrent, or a short circuit. A fuse is a one-time device. The electric fuse was invented by Thomas Alva Edison in 1890. The heat produced by overcurrent causes the current carrying element of a fuse to melt, thereby disconnecting the load from the voltage source. It is available in many types depending on the construction as shown in Figs.
+Fig. 3.10: Different types of fuse: (a) Mini fuse (b) SMD fuse (c) Cartridge fuse (d) Axial fuse.
+Construction and Working of a Fuse.
 Construction.
-A general fuse consists of a low resistance metallic wire enclosed in a non-combustible material.The fuse consists of a fuse carrier, base body and fuse element as shown in Fig. 3.11. The base body and fuse carrier are made of ceramic, glass, plastic or moulded mica laminates. They are used to connect and install in series, with a circuit and device, which needs to be protected from a short circuit and over supply of current. Otherwise, the electrical appliance can get damaged.
+A general fuse consists of a low resistance metallic wireThe fuse consists of a fuse carrier, base body and fuse element as shown in Fig. 3.11. The base body and fuse carrier are made of ceramic, glass, plastic or moulded mica laminates. They are used to connect and install in series, with a circuit and device, which needs to be protected from a short circuit and over supply of current. Otherwise, the electrical appliance can get damaged.
 Working principle of a fuse.
 The working principle of a fuse is based on the heating effect of current. Whenever a short circuit or overcurrent or mismatched load connection occurs, the thin wire inside the fuse melts from the heat generated by the heavy current flowing through it. Therefore, it disconnects the power supply and electric circuit. Generally, a fuse wire is a very low resistance component and does not affect the normal operation of the system connected to the power supply. The melting point of some metals is given in Table 3.1.
+Fig. 3.11: The different parts of a fuse.
+Table 3.1: Melting point of metals.
+Metal; Melting point in ˚C. 980. 240. 419. 328. 1090. 665.
+Silver, Tin, Zinc, Lead, Copper, Aluminium.
+Practical Exercise.
+Identify the parts and connection of a kitkat fuse in a simple electric circuit.
+Material required.
+Kitkat fuse, fuse element, combination plier, line tester.
+Procedure.
+1. Open the fuse carrier of the kitkat fuse and observe its parts.
+2. Identify the parts of the fuse and label them as fuse carrier, fuse element, fuse base, heat resistant padding as shown in Fig. a.3. Now, connect the kitkat fuse in the circuit as per the circuit diagram shown in Figs b and c.
+4. Understand the role of a kitkat fuse in an electric circuit.
+Types of Fuses.
+Various types of fuses are available, classified on the basis of their parameters. Largely they are classified as DC and AC fuse on the basis of input supply voltages. In a control panel mainly AC fuses are used, hence you will understand the various types of AC fuses in this section.
+DC fuse.
+DC fuse operates on DC power supply. The amplitude of DC remains constant. The only difficulty with a DC fuse is that the arc produced by the direct current is difficult to compensate, as the DC voltage remains constant. This constant voltage produces a high arc between the electrodes of the fuse. To reduce the DC fuse arcing, the electrodes are placed further apart, due to which the size of a DC fuse is bigger as compared to an AC fuse.AC fuse.
+An AC fuse operates on AC power supply. The amplitude of AC supply varies instantaneously. In India, the rate of change of AC supply is 50 cycles per second. It means that an AC signal will have 50 positive half and 50 negative half in one second. This rate of change is called frequency of AC signal. Thus, the arc produced in an AC fuse can be easily compensated as compared to the arc in a DC circuit. An AC fuse is classified further into low voltage fuse and high voltage fuse as shown in Fig 3.12.
+Low Voltage Fuse.
+Low voltage fuse can be further divided into four classes: rewirable fuse, cartridge fuse, dropout fuse and striker fuse as shown in Fig 3.12. Rewirable fuse is a commonly used fuse in house wiring. The fuse wire can be changed if the wire is blown off due to excess heating or current flow. It is also known as a kitkat fuse (shown in Fig. 3.11 earlier). The base of the fuse is made of porcelain or ceramic. It holds wires made of either copper or aluminum.
+Fig. 3.12: Classification of AC fuses.
+In a cartridge type or totally enclosed fuse, the
+fuse element is fit into an enclosed container. It has metal contacts on both sides. A cartridge fuse is further classified into a D-type cartridge fuse and a link type cartridge fuse.
+The main parts of a D-type cartridge fuse are
+the base, adapter ring, cartridge and a fuse cap as shown in Fig. 3.13. The cartridge is kept in the fuse cap, and the fuse cap is fixed to the fuse base.
+Fig. 3.13: D-type cartridge fuse.
+In a link type cartridge or high rupturing
+capacity
+element carries fault current for a longer duration. If the fault is not clear, then the fuse element will melt and open the circuit. HRC fuse has high-speed operation and does not require maintenance, but, the fuse element needs to be rplaced after each operation.
+(HRC) fuse,The enclosure of the HRC fuse is filled with powdered pure quartz, which acts as a heat absorbing material. Silver and copper wire is used to make the fuse wire. Fig. 3.14 (a) and (b) show a cartridge fuse with a blade and a hole cartridge fuse with a blade.
+Fig. 3.14 (a): Cartridge fuse with a blade.
+In a dropout fuse the melting of the fuse causes
+the fuse element to drop in the lower portion of the fuse. This type of fuse is used for the protection of outdoor transformers as shown in Fig. 3.15 (a) and (b).
+Fig. 3.14 (b): Hole cartridge fuse with a blade.
+Fig. 3.15 (a): Dropout fuse.
+Fig. 3.15 (b): Dropout fuse mounted on an electric pole.
+Fig. 3.16: Blown fuse, 1 - Fuse body, 2 - Striker pin ejected from the fuse, indicating that the fuse is blown.
+Striker fuse is also known as a pin fuse. When the fuse blows, a pin ejects from one end in such a way that the fuse cannot be reinstalled as shown in Fig. 3.16. This ejected pin indicates that the fuse has blown. It is a mechanical device with enough force and displacement to trip circuits.
+High Voltage HRC Fuse.
+This type of fuse deals with high voltage. While operating with high voltage, the corona effect may occur. Therefore, high voltage fuses are specially designed to overcome the corona effect. HRC fuses are mainly classified into three types – cartridge type high voltage HRC fuses, expulsion type high voltage fuses and liquid type HRC fuses.In a cartridge type high voltage HRC fuse the fuse element is wound in the shape of a helix, which avoids the corona effect at higher voltages. It has two fused elements placed parallel to each other, one of low resistance and the other of high resistance as shown in.
+Fig. 3.17. The low resistance wire carries normal current, which is blown out, thereby reducing the short circuit current during a fault condition. Corona effect in an electrical system means “the glow around a conductor at high potential” or a cloud of charge around a high voltage transmission wire. The corona effect is shown in Fig. 3.18.
+Porcelain/Ceramic, Body, Silica Sand
+Fixing Slot Lug Low melting Reduce section in point
+fuse element to control arcing
+Fuse link Cork Liquid director.
+In normal conditions, the current will flow through fuse element to the circuit
+In short circuit and overload conditions, the fuse element will melt and open the ciruit.
+Fig. 3.17: High rupturing capacity (HRC) fuse.
+Liquid type high voltage HRC fuse is filled with
+carbon tetra-chloride and sealed at both ends. When a fault occurs the current exceeds beyond the permissible limit and blows out the fuse element. The liquid of the fuse acts as an arc extinguishing medium for the HRC fuse as shown in Fig. 3.19. They can be used for transformer protection and as a backup protection to the circuit breaker.
+Expulsion type high voltage fuse is a vented fuse
+in which the expulsion effect of the gases produced by internal arcing, either alone or aided by other mechanisms, results in current interruption. Expulsion type fuses are widely used for the protection of feeders and transformers because of their low cost as shown in.
+Flexible connections Spring Glass tube.
+Fig. 3.19: Liquid type high voltage HRC fuse.
+Fig. 3.20: Expulsion type high voltage fuseApplications of a Fuse.
+Fuses are used in motors and transformers, home distribution boards, general electrical appliances and devices, laptops, cell phones, gaming systems, printers, digital cameras, DVD players, portable electronics, LCD monitors, scanners, battery packs, hard disk drives and power converters.
+Miniature Circuit Breaker (MCB).
+Fig. 3.21: Miniature circuit breaker.
+The word ‘miniature’ means ‘very small’, and ‘circuit breaker’ means a protection device designed to open and close a circuit. Therefore, we can define it as a small device, which is used for circuit protection. It is another type of circuit breaker. It automatically turns off electric circuit in case of overcurrent or any fault in the electrical supply, as shown in Fig. 3.21. The manufacturer prescribes the value of current beyond which the circuit will turn off.
+Miniature Circuit Breaker Parts.
+Fig 3.22 shows the internal parts of a miniature circuit breaker design. They are incoming terminal, copper braid, arc chute, magnetic coil, ON/ OFF
+switch, outgoing terminal.
+At the incoming terminal the
+incoming phase is connected. Copper braid connects the moving element with the static element. Arc chute is a set of insulating barriers on a circuit breaker arranged to confine the arc and prevent it from causing damage. Arc chute extinguishes the arc, which is produced due to heavy current. Magnetic coil is part of the thermal tripping arrangement. In case of heavy short circuit current, a magnetic field is formed. ON/OFF switch can be manually used by the user. Bimetallic strip, (bi means two) means a metallic plate. Two metal plates are used, steel and brass, as shown in Fig 3.23. Each metal has a different thermal expansion.
+Fig. 3.22: Internal parts of an MCBcapability, which can be beneficial for mechanical change. If we heat up the bimetallic strip it will bend upwards or downwards depending upon the two metal strips and the way these have been joined.
+Fig. 3.23: Bend in the bimetallic strip.
+Outgoing terminal is from where the phase that entered through the incoming terminal leaves the MCB.
+Practical Exercises.
+Identify the parts and connection of a MCB in a simple electric circuit.
+MCB, screwdriver, line tester.
+1. Observe the MCB and identify its parts.
+2. Open the MCB using a screwdriver. Identify and name the internal parts as shown in Fig. a.
+Fig. a: Internal parts of an MCB.
+3. Now, connect the MCB in an electric circuit as per the circuit diagram as shown in Fig. b.4. Trip the MCB and observe the load. Understand the role of MCB in the electric circuit.
+Activity 2.
+Bend a bimetallic strip.
+Material required.
+Two bimetallic strips, ice-cube, burner.
+Procedure.
+Follow the following procedure to bend the bimetallic strip.
+1. Take a bimetallic strip made of steel and brass as shown in Fig. a. Material ‘A’ is made of steel and material ‘B’ is made of brass. Steel and brass are two different materials. Each of them have different rate of thermal expansion.
+Fig. a: Steps to show how to bend the strip.
+2. A material with a higher coefficient of thermal expansion will respond more to temperature changes than a material with a lower coefficient of thermal expansion.3. As shown in Fig. (b) observe that material ‘A’ shrinks less when cooled and expands less when heated than material ‘B’ as shown in Fig. (c).
+4. Brass has more coefficient of thermal expansion than steel.
+5. Perform these steps to understand the nature of a bimetallic strip in MCB.
+Activity 3.
+Understand the tripping mechanism of an MCB.
+Material required.
+Procedure.
+1. The circuit breaker contacts (open or closed) and the position of the knob can easily be seen in both, OFF and ON, state as shown in Figs a and b.
+2. In the ON state, the moveable contact touches the fixed contact as shown in Fig. b.1. Search on the Internet, the rating of commonly use MCBs for single-phase supply used in house wiring.
+2. Visit an electrical shop and collect specifications of different MCBs.
+3. Name different MCBs that are used for commercial purposes.
+Check Your Progress.
+A. Multiple choice questions.
+1. How many metals are used to form a bimetallic strip?
+(a) One metal.
+(b) Two metal.
+(c) Three metal.
+(d) Four metal.
+2. Which of the following is not part of a MCB?
+(a) Processor.
+(b) Copper Braid.
+(c) Arc chute.
+(d) Magnetic coil.
+3. Which of the following is not a type of fuse?
+(a) Cartridge type high voltage HRC fuse.
+(b) Liquid types high voltage HRC fuse.
+(c) Expulsion type high voltage fuse.
+(d) Stroke Fuse.
+4. Which of the following is not a type of low voltage fuse?
+(a) Rewirable fuse.
+(b) Cartridge fuse.
+(c) Dropout fuse.
+(d) Cartridge type high voltage HRC fuse.
+5. Which of the following is not a high voltage fuse?
+(a) Cartridge type high voltage HRC fuse.
+(b) Expulsion type high voltage fuse.
+(c) Liquid type high voltage fuse.
+(d) Solid type high voltage fuse.
+6. The most commonly used fuse in house wiring is blank.
+(a) rewirable fuse.
+(b) D-type cartridge fuse.
+(c) dropout fuse.
+(d) link type cartridge.
+7. Which of the following principle is used in the operation of a fuse?
+(a) Heating effect of current.
+(b) Electromagnetic induction(c) Faraday’s law.
+(d) Magnetic field.
+8. Which of the following material is used to make the casing of a fuse?
+(a) Ceramic.
+(b) Glass.
+(c) Plastic.
+(d) All of the above.
+9. Which of the following is/are reason(s) for overcurrent in a system?
+(a) Overload.
+(b) Short circuit.
+(c) Ground fault.
+(d) All of the above.
+10. Which of the following is the basic classification of a fuse?
+(c) AC and DC.
+(d) None of the above.
+B. Fill in the blanks.
+1. A bimetallic strip is made up of blank and blank.
+2. In a rewirable fuse the base is made up of blank.
+3. A fuse is also called blank device.
+4. A general fuse consists of a blank metallic wire enclosed in a non-combustible material.
+5. A blank fault occurs when electrical current flows from a conductor to uninsulated metal that is not designed to conduct electricity.
+6. A short circuit occurs when there is a direct but unintended connection between blank or blank conductors.
+7. The melting point of copper is blank degree Celsius.
+8. In India, the rate of change of AC supply is blank cycles per second.
+9. The standard unit of frequency is blank.
+10. The enclosure of the HRC fuse is filled with powdered pure quartz, which acts as blank material.
+C. State whether the following statements are True or False.
+1. Melting point of silver is 980 ˚C.
+2. Corona in electrical system means “the glow around a conductor at high potential”.3. Arc chute extinguishes the arc produced due to heavy current.
+4. The ON/OFF switch can be manually used by the user. uses.
+5. A bimetallic bonded together.
+6. In MCB the live/phase wire is screwed at the input terminal.
+7. The current from the coil goes to the bimetallic strip by means of another thick wire.
+8. In cartridge type high voltage HRC fuse the fuse element is wound in the shape of a helix, which avoids the corona effect at higher voltages.
+9. In high rupturing capacity fuse, the fuse element carries the fault current for a longer duration.
+10. In dropout fuse the melting of fuse causes the fuse element to drop in the lower support of fuse.
+D. Short answer questions.
+1. What is the role of a circuit breaker in the electrical system?
+2. Write down the working principle of a fuse.
+3. What are the types of fuse?
+4. List the names of low voltage fuse.
+5. List the names of high voltage fuse.
+6. List the material used to make the case of a fuse.
+7. Write short notes on:
+(a) AC fuse.
+(b) DC fuse.
+(c) Link type cartridge or high rupturing capacity.
+(d) Cartridge type high voltage HRC fuse.
+(e) Liquid type high voltage HRC fuse

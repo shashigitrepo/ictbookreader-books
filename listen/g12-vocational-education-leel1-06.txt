@@ -1,3 +1,113 @@
+Installation of a Switchboard.
+Introduction.
 In the previous chapters, you learned about the different control elements that are used to operate the electrical system. These are panels, load centres and switchgears. They are used to execute smooth distribution of power. A group of panels, load centres, etc., called a switchboard are used in substations, buildings, organisations, institutes, etc. In this chapter, you will understand the design and construction of a switchboard and their types.
-A switchboard is a large single panel, frame, or assembly of panels. Overcurrent device, switches, protective devices and buses are mounted on a switchboard. They are usually mounted on the front or back, or both. Switchboards are generally accessible from the rear as well as from the front.
-Fig. 6.1 illustrates a switchboard made of two sections. Several overcurrent protective devices (such as circuit breakers, fuse and control levers) are mounted on the switchboard.
+Switchboard.
+A switchboard is a large single panel, frame, or assembly of panels. Overcurrent device, switches, protective devices and buses are mounted on a switchboard. They are usually mounted on the front or back, or both. Switchboards are generally accessible from the rear as well as from the front. switchboard.
+Fig. 6.1 illustrates made of two sections. Several overcurrent protective devices (such as circuit breakers, fuse and control levers) are mounted on the switchboard.
+Service section Fig. 6.1: SwitchboardBuses are mounted inside the switchboard as shown in Fig. 6.2.
+Moulded case circuit breaker.
+Fig. 6.2: Buses are mounted inside a switchboard.
+Depending on the design, switchboards may be installed next to a wall or away from the wall to permit accessibility to the rear end of the switchboard.
+Switchboard is accessible from the rear end
+Front view of switchboard.
+Fig. 6.3: Accessibility of a switchboard.
+Switchboard Construction.
+There are several components that make up a switchboard. They consist of a frame, overcurrent protective outer covers.Frame.
+The frame of a switchboard houses and supports the other components. A typical switchboard frame is 90 inches high and 38 inches wide. Optional heights of 70 inches and width of 32 inches and 46 inches are also available.
+Bus.
+A bus is a conductor that serves as a common connection between two or more circuits. Buses are mounted within the frame. Horizontal buses are used to distribute power to each switchboard section. Vertical buses are used to distribute power via overcurrent devices to the load devices. Vertical and horizontal busbars are shown in.
+Fig. 6.5. Standard busbars on switchboards are made of aluminium, but copper busbars are available as an option.
+Fig. 6.4: Frame of a switchboard.
+Splice Plates.
+Splice plates are used to join the horizontal busbars and adjoining switchboard sections. The horizontal busbar is pre-drilled to accept the splice plates, as illustrated in Fig. 6.6.
+Horizontal busbar Vertical busbar.
+Fig. 6.5: Bus in a frame.
+Rear view of switchboard.
+Fig. 6.6: Rear view of a switchboard showing splice plates in the frameProtective Devices.
+Operator components are mounted on the front side of the switchboard. This includes protective devices, such as circuit breaker, disconnect switches, meters and fuses, which can be covered by a trim panel as shown in Fig. 6.7.
+Front view of the switchboard.
+MCB- Miniature circuit breaker MCB- Miniature case circuit breaker.
+Fig. 6.7: Front view of a switchboard showing protective device mounted in a switchboard.
+Fig. 6.8: One-line diagram showing switchboard connections.
+Switchboards are explained by using block diagrams and/or one-line diagrams, which show the connectivity of the wires. Fig. 6.8 illustrates a two section switchboard.
+Service Section.
+A typical switchboard consists of a service section as shown in Fig. 6.9, also referred to as the main section, and one or more distribution sections. The service section can be fed directly from the utility transformer. In addition to the main disconnect, the service section usually contains utility or customer metering provisions.
+Fig. 6.9: Service section in a switchboard.
+Service Entrance Methods.
+There are several options to bring power to the switchboard service section. Cable can be brought to the switchboard from the top or the bottom. It can alsobe brought to the top of the switchboard through a conduit as shown in Fig. 6.10 (a). If the cable has a large diameter and requires more room, extra space of 10” to 30” height can be added as shown in Fig. 6.10 (b). A bus duct entrance can be used when a metal bus is used instead of cables as shown in Fig. 6.10 (c).
+(a) Cable and conduit (b) Pull Box Added entrance Fig. 6.10: Service entrance method.
+(c) Bus Duct Entrance.
+Practical Activity 1.
+Illustrate the different cable feeding methods in a switchboard.
+1. Locate the conduit in a switchboard.
+2. Insert the cable into the switchboard through a conduit.
+3. Connect the cables coming from the conduit to the circuit protection device, such as MCB, MCCB, and fuse.
+4. Fig. a shows that in the first switchboard, cables are connected at the bottom of the switchboard.
+5. In the second switchboard, cables are connected to the switchboard through a pull section.
+6. In the third switchboard, cables are connected to the switchboard through a pull section using a cross busbar. A cross busbar eliminates the need to bend the cables.
+7. Thus, Fig. a shows how the cables are fed into the switchboard in three different ways.Fig. (a:) Different feeding methods in a switchboard.
+Fusible Switch.
+A fusible switch is another disconnect device used in the service section as shown in Fig. 6.11. The external interfacing of a fusible switch is shown in Fig. 6.12.
+Place to mount fuse.
+Fig. 6.11: Fusible switch in the board.
+Tripping switch of MCB.
+Fig. 6.13: Handle extension.
+Fig. 6.12: Interfacing of a fusible switch.
+Handle Extension.
+Some of the handles are difficult to operate on the larger circuit breakers. A handle extension that allows more energy to be applied to the circuit breaker handle is also available. This makes it easier to open and close the circuit breaker.Distribution Section.
+The distribution section receives power from the service section and distributes it to various downstream loads as shown in Fig. 6.14.
+Fig. 6.14: A diagram of a distribution section.
+SB1, SB2 and SB3 Switchboards.
+There is a variety of switchboards and the selection is determined by factors, such as space, load and environment. SB1, SB2 and SB3 switchboards can be found in industrial plants, hospitals and commercial buildings.
+(a) SB1 switchboards are designed to be
+used in an application where space is a consideration. SB1 switchboards are rear aligned and are accessible from the front. The service section can be deeper than the distribution section as shown in Fig. 6.15. By aligning the rear, the switchboard can be installed against a wall.
+Fig. 6.15: SB1 switchboard.
+Front and rear aligned.
+(b) SB2 switchboards have standard
+rear alignment. Both front and rear alignment options are available. SB2 switchboards are front accessible and front connected. Fig. 6.16 illustrates an SB2 switchboard that is front and rear aligned. In this example, a pull.
+Fig. 6.16: SB2 switchboardsection has been added to allow room to pull cable up from the bottom to connections in the top of the service section. SB2 switchboards can be mounted against a wall.
+(c) SB3 switchboards are front and rear aligned. SB3 switchboards are designed for special configurations, such as incoming and outgoing busway
+is designed as a service entrance switchboard. When the main service disconnects, the distribution devices are contained in a single unit as shown in Fig. 6.17.
+Sub-feed disconnect Main service disconnect.
+Fig. 6.17: SB3 switchboard.
+Check Your Progress.
+A. Multiple choice questions.
+1. Which of the following is not a type of switchboard?
+2. Which of the following is a type of switchboard?
+(d) All of the above3. In which switchboard is a service section is deeper than the distribution section?
+(d) SB2 and SB3.
+4. Which of the following components are used in switchboards?
+(a) Frame.
+(b) Overcurrent protective devices.
+(c) Buses.
+(d) All of the above.
+5. The most commonly used switchboard size is blank.
+(a) 90 inches high and 38 inches wide.
+(b) 100 inches high and 40 inches wide.
+(c) 150 inches high and 50 inches wide.
+(d) 60 inches high and 45 inches wide.
+6. Handle extension is used with blank.
+(a) busbar.
+(b) busway.
+(c) MCB trip.
+(d) switchgear.
+7. Which of the following switchboard is front and rear aligned?
+(d) All of the above.
+B. Fill in the blanks.
+1. Switchboards are generally accessible from the blank as well as the blank.
+2. A typical switchboard frame is blank high and blank wide.
+3. Horizontal buses are used to distribute power to each blank section.
+4. Vertical buses are used to distribute power via overcurrent devices to the blank.
+5. A bus duct entrance can be used when blank is used instead of cables.
+C. State whether the following statements are True or False.
+1. A handle extension allows more leverage to be applied to the circuit breaker handle.
+2. SB1 switchboards are designed to be used in an application where space is a consideration.3. SB2 switchboards may be mounted against a wall.
+4. SB3 switchboards are front and rear aligned.
+5. A switchboard is a large single panel, frame, or assembly of panels.
+6. Splice plates are used to join the horizontal busbars and switchboard sections.
+D. Short answer questions.
+1. What is a switchboard?
+2. How is a switchboard different from a panel board and load centre?
+3. Explain in brief the construction of a switchboard.
+4. What is the specification that has to be kept in mind while feeding the cable into the switchboard?
+5. Define SB1, SB2 and SB3 type of switchboard.

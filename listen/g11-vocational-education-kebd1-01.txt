@@ -1,8 +1,1180 @@
-Biometric technology is a technique to measure physiological or behavioural characteristics of a person to distinguish them from another and convert it into digital data. Biometric devices are connected to the computer system. Fingerprints, face, iris, retinal patterns and voice recognition are common methods used to identify authorised users. In each method, the computer compares the item being scanned with a copy of the item stored in the computer memory. It is essential to have basic knowledge of computer to work with biometric devices. Biometric data is the live data captured and stored in biometric devices. In this unit, you will understand the basics of computer and computing devices, different types of data, biometric data capture, its storage, conversion and handling.Aviral, a Class X student, was given a mathematical problem to multiply an eight‑digit fractional number with another eight-digit fractional number and divide the result by 67888.9. He took an hour to calculate. He was asked to do the same using a computer and he did it within seconds. Computer is a powerful electronic device with high computing capacity (Fig. 1.1).
-Desktop computer, laptop, tablet and phones are major forms of computers available these days. Computer memory can be classified as: primary and secondary. Primary memory is the internal storage in the computer. It stores data and instructions temporarily for immediate access to CPU. Secondary memory on the other hand stores the data on a permanent basis. The devices used for secondary memory are called secondary storage devices. Every computer has an internal hard disk drive (HDD), fixed inside the computer, which is a secondary storage device. The other portable secondary storage devices that can be attached to the computer for backing up data are Compact Disc (CD), Digital Versatile Disc (DVD), USB flash drive or pen drive and external HDD. Apart from these all other devices attached to the computer for input or output operation are peripheral devices, such as printer, scanner, etc.Computer.
+Fundamentals of Data and Computing.
+Biometric technology is a technique to measure physiological or behavioural characteristics of a person to distinguish them from another and convert it into digital data. Biometric devices are connected to the computer system. Fingerprints, face, iris, retinal patterns and voice recognition are common methods used to identify authorised users. In each method, the computer compares the item being scanned with a copy of the item stored in the computer memory. It is essential to have basic knowledge of computer to work with biometric devices. Biometric data is the live data captured and stored in biometric devices. In this unit, you will understand the basics of computer and computing devices, different types of data, biometric data capture, its storage, conversion and handling.Session 1: Power of Computing Introduction.
+Aviral, a Class X student, was given a mathematical problem
+fractional number with another eight-digit fractional number and divide the result by 67888.9. He took an hour to calculate. He was asked to do the same using a computer and he did it within seconds. Computer is a powerful electronic device with high computing capacity (Fig. 1.1). Desktop computer, laptop, tablet and phones are major forms of computers available these days. Computer memory can be classified as: primary and secondary. Primary memory is the internal storage in the computer. It stores data and instructions temporarily for immediate access to CPU. Secondary memory on the other hand stores the data on a permanent basis. The devices used for secondary memory are called secondary storage devices. Every computer has an internal hard disk drive (HDD), fixed inside the computer, which is a secondary storage device. The other portable secondary storage devices that can be attached to the computer for backing up data are Compact Disc (CD), Digital Versatile Disc (DVD), USB flash drive or pen drive and external.
+HDD. Apart from these all other devices attached to the computer for input or output operation are peripheral devices, such as printer, scanner, etc.
+Fig. 1.1: Power of computingComputer.
 The word computer is derived from the Latin word ‘computare’, which means to calculate. A computer is an electronic computational device that can perform sequences of arithmetic or logical operations based on a set of instructions called computer programs. It is essential to understand the functioning of a computer system to operate biometric devices. These devices are attached to the computer to capture and store data.
+Components of a computer system.
 Every computer system has the following three basic components:
-1.  Input unit 2.  Central processing unit 3.  Output unit While there are other components as well, these three are primarily responsible for making a computer function. Fig. 1.2 shows the diagram of a computer system.
-The central processing unit (CPU) comprises arithmetic logic unit (ALU) and control unit (CU). The input and output devices are also connected to the computer. (a)  Input Unit:  consists of input devices that are used to enter data in the computer. Data can be in the form of numbers, words, pictures, audio and video. Keyboard is an input device used to enter numbers and characters, whereas a mouse is used to enter directions and commands. Magnetic Ink Character Reader (MICR) and Optical Character Reader (OCR) are also types of input devices. In a biometric system, the fingerprint scanner, palm scanner and iris scanner are used to enter the biometric data.
-(b)	 Central Processing Unit (CPU): after receiving.
-data and commands from users, it processes these according to the instructions provided. The CPU has three elements — Memory Unit, Arithmetic Logic Unit and Control Unit.
+1. Input unit.
+2. Central processing unit.
+3. Output unit While there are other components as well,
+these three are primarily responsible for making a computer function. Fig. 1.2 shows the diagram of a computer system. The central processing unit (CPU) comprises arithmetic logic unit (ALU) and control unit (CU). The input and output devices are also connected to the computer.
+Fig. 1.2: Block diagram of computer system.
+(a) Input Unit: consists of input devices that are used to enter data in the computer. Data can be in the form of numbers, words, pictures, audio and video. Keyboard is an input device used to enter numbers and characters, whereas a mouse is used to enter directions and commands. Magnetic Ink Character Reader (MICR) and Optical Character Reader.
+(OCR) are also types of input devices. In a biometric system, the fingerprint scanner, palm scanner and iris scanner are used to enter the biometric data.
+(b) Central Processing Unit (CPU): after receiving
+data and commands from users, it processes these according to the instructions provided. The CPU has three elements — Memory Unit, Arithmetic Logic Unit and Control Unit.(i) Memory Unit initially stores the data entered using input devices. This unit holds the data temporarily till the CPU processes it. The memory unit uses a set of pre-programmed instructions to further transmit this data to other parts of the CPU.
+(ii) Arithmetic and Logic Unit (ALU) performs arithmetical and logical operations,such as basic mathematical calculations (addition, subtraction, division, multiplication) and comparison of data.
+(iii) Control Unit coordinates tasks between all components of a computer system. It collects data from input unit and sends it to the processing unit. It also transmits the processed data to output unit for users.
+(c) Output Unit is any hardware device used to send data from a computer to another device or user, for example, monitor, screen, printer and speaker.
+Practical Activity 1.
+Identify the various parts of a computer system.
+1. Observe the computer system provided to you carefully and identify the parts and peripherals.
+2. Prepare a table showing the picture of each component along with its name as shown in the table below.
+Picture of the Computer partsUniversal Serial Bus (USB) cable.
+Role of Computer in Biometric System.
+Nowadays, computer system is used everywhere for networking and communication. It can process and store huge amount of data. Biometric devicescapture biometric data and store it in a server, which here is a computer. Therefore, computer systems play a critical role in the functioning of biometric systems. Biometric attendance systems can be commonly seen in government and private organisations, schools, colleges or even small shops to maintain the attendance of employees. There are various types of computers, which are used for this purpose depending on the application. Therefore, we must know about the various types of computers and its components.
+Different Types of Computer Systems.
+A computer is a general-purpose device that can be programmed to carry out a finite set of arithmetical or logical operations. There are different types of computer systems—personal computer, workstation, minicomputer, mainframe and supercomputer.
+Personal computer (PC).
+It is a small computer with a microprocessor, designed for use by individual. The modern PCs have touchscreens with built-in connectivity like Bluetooth and Wi-Fi.
+Fig. 1.3: Personal computer.
+Desktop.
+Fig. 1.4: Desktop computer.
+It is also a PC with tower CPU and monitor. The desktop systems are set up in a permanent location. Desktops offer more power, storage and versatility for less cost than a portable computer. Fig. 1.4 shows a desktop computer.
+Workstation.
+Fig. 1.5: Workstation.
+It is simply a desktop computer with a powerful processor, high memory, high-end graphics adapters and enhanced capabilities. Workstations are used for engineering applications, desktop publishing, software development, and other types of application that require a moderate amount of computing power and relatively high‑quality graphic capabilities. Fig. 1.5 shows a workstation.Servers.
+They have powerful processors, more memory, large hard drives and are capable of providing services to other computers over a network. They allow the client computers to share peripheral devices, software and information. In biometric systems, a centralised server is used to process the captured data. Fig. 1.6 shows a server computer.
+Supercomputer.
+It is the fastest, most powerful and expensive computer. It can perform over a trillion calculations per second. Supercomputers consist of multiple CPUs working in parallel. They are used at places like atomic research centers, scientific institutes, or weather forecasting stations. Fig. 1.7 shows a supercomputer.
+Fig. 1.6: Server computer.
+Laptops.
+They are portable computers that integrate a display screen, keyboard, a pointing device or trackball, processor, memory and hard drive all in a battery-operated package. Laptops can be folded for transportation, therefore they are ideal for travelling and mobile usage. Fig. 1.8 shows a laptop.
+Fig. 1.7: Supercomputer.
+Netbooks.
+Fig. 1.8: Laptop.
+These are portable computers, which are smaller and cheaper than traditional laptops. Its internal components are less powerful than those of a regular laptop. They are primarily used for Internet and web surfing. They have small displays as small as 6 or 7 inches, less storage capacity ranging from 32 GB to 128 GB. Fig. 1.9 shows a netbook.
+Fig. 1.9: Netbook.
+It is a short name for tablet computer. It is also used as a personal computer. It is smaller than anetbook but larger than a smartphone. A tablet runs on a mobile operating system and can perform the functions just as in a smartphone, like taking photos, playing games and drawing with a stylus. Tablets usually have a screen size measuring 7 inches or larger, when measured diagonally. Fig. 1.10 (a) shows a tablet and Fig. 1.10 (b) shows a smartphone.
+Fig. 1.10 (a): Tablet Fig. 1.10 (b): Smartphone.
+Internal Computer Hardware Components.
+Internal components are fixed inside the computer system to perform important tasks. The main internal components of a computer system are as explained below.
+Motherboard.
+It is the main circuit board of the computer system fitted inside the cabinet. All other important components, such as processor, memory and hard disk drive are connected with the motherboard. Fig. 1.11 shows a motherboard of a computer system.
+Fig. 1.11: Motherboard.
+Processor.
+It is an electronic device measuring about one-inch square. It is mounted on the motherboard. A modern processor may contain billions of transistors. It is the main component of a computer system, which performs computing and controls all the other components.
+Fig. 1.12: Processor.
+Internal memory.
+Memory in a computer system can be primarily divided into four types based on the speed of access, cost and size of the memory. They are as follows:
+Registers.
+Cache Memory.
+Primary Memory.
+Secondary Memory(a) CPU Register is located inside the CPU. It is extremely fast memory of the computer with an access speed of less than a nano second (1 ns). CPU registers are expensive and, hence, present in limited quantity of about 100 bytes.
+(b) Cache Memory is a high speed semiconductor memory, which provides high-speed data access to a processor and stores frequently used computer programs, applications and data. It is the second fastest memory of computer after CPU registers. It acts as a buffer between the CPU and the main memory. The parts of data and programs are transferred from the disk to cache memory by the operating system, from where the CPU can access them. Cache memory is also expensive and hence present in limited capacity in computer in the range of 512 MB or 1024 MB.
+(c) Primary Memory are of two types — RAM and ROM. It is also called internal memory or main memory. It holds data and instructions that execute. The primary memory is generally made up of a semiconductor device.
+(i) Random-access memory (RAM) is a type of computer memory that stores data and instructions currently being used. RAM is generally located on the motherboard. RAM allows the reading or writing operation of data in almost the same speed irrespective of the physical location of data inside the memory. It is a volatile and fast type of memory, where stored information is lost if power is turned off. Modern RAM is measured in GB (Gigabytes).
+Fig. 1.13: Random Access Memory (RAM).
+(ii) Read Only Memory (ROM) permanently holds instructions. These instructions are known as BIOS (Basic Input Output System) or the boot program. The contents of ROM cannot be altered or added to by theuser. Data stored in ROM can be accessed and read quickly. ROM is non-volatile memory, i.e. the stored information is not lost when the power is turned off. Fig.1.14 shows ROM chip.
+Different types of ROM are.
+PROM — Programmable Read Only.
+Fig. 1.14: Read Only Memory (ROM).
+EPROM — Erasable Programmable.
+EEPROM — Electrically.
+Erasable Programmable Read Only Memory.
+Fig. 1.15: Internal hard disk.
+(d) Secondary Memory is used to
+store data that is not instantly needed by the computer. Secondary storage devices store the data permanently for a long period. These are used to take back-up data. The most common secondary memory is the internal hard disk drive, which is fixed inside the computer. It is connected with the motherboard and receives the power from internal power supply of computer. The hard disk has huge storage capacity as compared to the main memory. The storage capacity of modern hard disk ranges from 500 GB to 1 TB (terabyte). Fig. 1.15 shows an internal hard disk of a computer system.
+Practical Activity 2.
+Identify the memory unit and its size in different computing devices.
+Material required.
+Personal Computer System, Laptop, Tablet, etc.1. Start the personal computer, and write steps to observe RAM used in the computer.
+2. Start the laptop and write steps to observe the RAM used in the laptop.
+3. Start the tablet, and observe the RAM used in the tablet.
+4. Record your observations in the table given below.
+Size of memory used.
+Peripheral Devices.
+These devices are additionally connected to the computer system from outside and not from the basic components of the system. They are either input, output or storage devices.
+Input devices.
+These devices are used to enter various types of data in the computer. Input devices can be divided into two categories.
+(a) Manual Input Devices are used to enter data.
+(i) Keyboard is used to enter text, number and special symbols by striking on the specific key on the keyboard. It is connected to the computer on serial port. Modern keyboards use USB port to connect to the computer externally. Fig. 1.16 shows the keyboard of a computer system.
+Fig. 1.16: Keyboard(ii) Numeric keypad is used to enter numbers into the computer system. Most commonly it is used to enter PIN (personal identification number) in ATM and swapping machines. It is useful in large scale numeric data entry.
+Fig. 1.17: Numeric keypad.
+(b) Pointing Devices (Mouse, touchpad, trackball)
+are used to control pointing cursor, selecting menu options, clicking on icons in Graphical User Interface (GUI). There are three main types of pointing devices — mouse, touchpad and trackball.
+(i) Mouse is the most commonly used input device. Earlier it was connected to the computer on serial port or PS/2 port, but these days the mouse is connected to USB port on the computer. Mouse originally used a ball rolling on an overface to detect motion, but modern mouse often have optical sensors that have no moving parts. A mouse has two buttons and a scroll wheel. The left button is used to click and select icons and the right button is used to open context menus and the scroll wheel is used to scroll the document up and down. Fig. 1.18 shows the mouse used for a computer. Nowadays, cordless keyboard and mouse are also available, which
+information. They use batteries for interfacing with the computer.
+(ii) Touchpad is used in laptops instead of mouse. It has two buttons to work as mouse buttons. A touchpad allows the user to move the cursor with their finger.
+Fig. 1.19: Touchpad.
+(iii) Trackball performs the same function as a mouse. It is more accurate than a mouse and is used in gaming machines to control gaming characters.(c) Remote control is used to control devices using infrared sign. Buttons on the remote control are used to change the channel number in TV, increase or decrease the volume.
+Fig. 1.20: Remote control.
+(d) Joysticks are used to control objects in video games. They are used in simulators to control in simulated environment. Fig. 1.21 shows a joystick.
+(e) Touchscreen is used to enter input into the computer by pressing on the screen. Touchscreens are used where limited options are available for selection, such as in ATM, airports, etc. Fig. 1.22 shows a touchscreen.
+Fig. 1.21: Joystick.
+(f) Scanners are use to convert hard copy or printed documents, photographs to soft copy in digital form. The digital data can then be stored and manipulated by the computer. Fig. 1.23 shows a scanner.
+Fig. 1.22: Touchscreen.
+(g) Graphics Tablet is used to create graphics on the computer. Graphics are drawn with a special pen called stylus. The graphics can be saved on the computer and further edited in graphics software. Fig. 1.24 shows a graphic tablet.
+Fig. 1.23: Scanner.
+Fig. 1.24: Graphics Tablet.
+(h) Microphone is a sound input device. It accepts the analogue sound signals into computer.
+are converted into digital signals by the sound card. This digitised sound can be stored and manipulated by the computer. Fig. 1.25 shows a microphone.
+(i) Digital Camera is used to capture and store photographs (in the memory card), which can be transferred to the computer for viewing and editing. In digital camera, the image quality is measured in megapixels. The higher the megapixel the better the image quality. For example, a 12 - megapixel camera produces images made up of 12 million dots. Modern digital cameras are capable of capturing video and sound. Nowadays, smartphones also have.
+Fig. 1.25: Microphone.
+Fig. 1.26: Digital cameraa built-in digital cameras. Fig. 1.26 shows a digital camera.
+Fig. 1.27: Web camera.
+(j) Web Camera is attached to the computer for capturing digital photographs and video. The captured photo can be directly stored on the computer and hence it is used to capture face images in biometric system in the Aadhaar Center. Web camera is in-built in the laptop and it is used for video calling by using video calling application. Fig. 1.27 shows a web camera.
+Fig. 1.28: Barcode scanner.
+(k) Direct Input Devices are used to give input
+directly entered by the device. The examples of direct input devices are as follows.
+(i) Barcode Scanner or Reader reads the stored barcode through visible red light reflected by barcode scanner, which is translated into digital information. The barcode present on the products holds information about the product ID number and manufacturer. However, it stores the price of the product. The price is stored in the database, which is accessed using product ID. After scanning the barcode the computer can read the information stored on the barcode and access details about the product from the database. Fig. 1.28 shows a barcode scanner.
+Fig. 1.29: Optical Mark Reader (OMR).
+(ii) Optical Mark Reader (OMR) can read the marks made by pen or pencil. OMR works with a scanner device that shines a beam of light on to the form paper, where answers are marked with pencil and reflects less light on the pencil mark. The reader tells the computer which option is selected. The selected option is matched with the correct answer in the database and thus the answer sheet is evaluated. It can process 4000 sheets per hour. OMR is used to process passport and identity cards and also used to process digitised books. Fig. 1.29 shows an OMR.(iii) Optical Character Reader (OCR) consists of scanner and software. It scans the text on the paper and the software converts the scanned text into digital format. The digital text can be further edited and formatted.
+(iv) Magnetic Ink Character Recognition (MICR) is mainly used to process cheques in banks. The MICR device reads the account number written in the special ink and then converts it into computer understandable form. The converted information is sent to the computer to process the cheques. MICR processes the cheques with speed and accuracy. Fig. 1.31 shows an MICR.
+Fig. 1.30: Optical Character Reader (OCR).
+Fig. 1.31: Magnetic Ink Character Recognition (MICR).
+Output devices.
+(a) Monitor is an output device that displays information in pictorial form. Older monitors used a CRT (cathode ray tube). These were heavy and bulky. The display device in modern monitors is a thin-film transistor liquid crystal display (TFT-LED) with LED black lighting. These screens are made up of thousands of tiny pixels. Each pixel has three transistors red, green and blue and each transistor can produce different intensities. Fig. 1.32 shows different types of monitors.
+Fig. 1.32: Monitor (a) CRT (b) LCD (c) LED.
+(b) Printer is a peripheral device used to make a persistent human-readable representation of graphics or text on paper.Printers are mainly divided into two categories.
+— impact and non-impact. An impact printer makes contact with the paper, while a nonimpact printer prints without making contact with the paper.
+(i) Impact printer is a group of printers that work by banging a head or needle against an ink ribbon to make a mark on the paper. Dot-matrix printers, daisy-wheel printers and line printers are examples for impact printer.
+Dot-matrix printer uses print heads
+containing 9 to 24 pins. Patterns of dots are produced by these pins on the paper to form the individual characters. The print quality increases with the number of pins used. Dot-matrix printers are inexpensive and typically print at speeds of 100–600 characters per second.
+Fig. 1.34: Line printer.
+Line printer is also called line-at-a-time
+printer that uses a special technology to print a line at a time. Line printers are pretty fast, they can print at the range of 1,200 to 6,000 lines per minute. Drum, chain and band printers are examples of line printers. Fig. 1.34 shows a dot line printer.
+(ii) Non-impact printers form characters and images without direct physical contact between the printing mechanism and the paper. These printers do not hammer on paper and hence do not make noise and are faster. Inkjet printers and laser printers are examples of non-impact printer.
+Ink-jet printers print on paper by
+spraying ink from tiny nozzles through an electrical field that arranges the charged ink particles into characters at the rate of approximately 250 characters per second. A nozzle for black ink is used.
+Fig. 1.35: Inkjet printerto print text, and full colour printing is possible with three extra nozzles for cyan, magenta, and yellow. It can produce a copy with a resolution of at least 300 dots per inch (dpi). Fig. 1.35 shows an inkjet printer.
+Laser printer uses a laser and electrical
+charge model instead of the traditional printing of ink onto paper. Laser printers can print high quality text and graphics and medium quality photographs, with a resolution of 600 dots per inch (dpi) or higher. It repeatedly passes a laser beam back and forth over a negatively charged cylinder called drum. The drum then
+electrically charged powdered ink called toner, and transfers the image onto paper. Fig. 1.36 shows a laser printer.
+Fig. 1.36: Laser printer.
+Secondary Storage Devices.
+Secondary storage devices provide a way for the computer to store information on a permanent basis. It is non-volatile memory and is not directly accessed by the CPU. Secondary memory devices include flash memory, magnetic disks like drives and floppy disks, optical disks, such as CDs and CD-ROMs and portable hard disk drives.
+(a) Universal Serial Bus (USB) Flash Memory
+also popularly known as a thumb drive or pen drive, is a data storage device that includes flash memory with an integrated USB interface. It is removable, re‑writable and much smaller than an optical disc. It is non-volatile in nature.
+Fig. 1.37: USB flash memory.
+(b) Optical Disks use storage medium laser to read and write data. An optical disk can store up to 6 GB of data. There are three basic types of optical disks: CD/DVD/Blue Ray Disk (BD) ROM (read-only), write-once read-many (WORM) anderasable optical (EO) disks. Blu-ray
+the successor of DVD designed to display high definition data with large storage.
+Fig. 1.38: Optical disks (a) CD (b) DVD (c) Blu-ray disc.
+(c) Hard Disk Drive (HDD)
+can be internal or external storage computer
+a HDD inside the system. Externally removable HDD is also available. Storage capacity of such HDD is high terabytes (TB) shown on internal and external HDD Fig. 1.39.
+Fig. 1.39: Hard disk drive.
+(d) Portable HDD is a portable
+storage device that can be attached to a computer through a USB. External hard
+high storage capacities and are often used to back up data or serve as a network drive.
+HDD.
+(e) Memory Card is another.
+Fig. 1.40: Portable hard disk drive
+type of flash memory. It is very small in size of about 1×1 inch with thickness in millimeters. Memory cards can
+externally connected to the computer systems. They can also be used with cell phones and tablets. The typical storage capacity of memory cards varies from 1 GB to 64 GB. Fig. 1.41 shows the commonly used memory cards.
+Fig. 1.41: Memory cardPractical Activity 3.
+Identify the components of computer system.
+Material required.
+Writing material, pictures of processor, memory card, printer, monitor, keyboard, mouse.
+Procedure.
+1. Observe Fig. (a) consisting of the main components of a computer system.
+Fig. (a).
+2. Identify and name each component as shown in Fig. (b).
+Processor and Primary Memory.
+Output Devices.
+Input Devices.
+Secondary Storage Devices.
+Fig. (b).
+Practical Activity 4.
+Identify and name the various storage devices.
+Material required.
+Hard Disk Drive, Pen Drive, Compact Disc.
+Procedure.
+1. Observe the given storage devices carefully, identify and record their name as per their shape and size. Record your observation as shown in the table given below.Picture of the storage device; Name of the storage device; Storage capacity of the device. Hard Disk Drive; 1 TB.
+Fig. 1.42: Universal Serial Bus (USB) Hub.
+(f) Universal Serial Bus (USB) Hub is an industry
+standard for establishing specifications for cables, connectors and is used for connection, communication and power supply between personal computers and their peripheral devices. A computer system or laptop has limited USB ports. Therefore, USB hub is very useful if you want to connect two or more peripheral devices.
+Global Positioning System (GPS) Dongle.
+Fig. 1.43: Global Positioning System (GPS) Dongle.
+It is a satellite-based radio navigation system owned by the US government, and is made up of a network of 24 satellites. GPS provides information of geographical location and time to the GPS receiver anywhere on the earth or near the earth. A GPS dongle is a GPS receiverthat is used to receive GPS signals. GPS dongle is usually used with laptops, notebooks, tablets and other forms of information devices. Most of the GPS dongles are connected with the system using USB ports. Fig.
+1.43 shows a GPS dongle.
+Practical Activity 5.
+Identify and connect peripheral devices to the computer.
+Material required.
+Mouse, Keyboard, Printer, Scanner, External Hard Disk Drive, Pen Drive.
+Procedure.
+1. Take a peripheral device, such as printer and scanner.
+2. Identify the corresponding socket on the CPU of a computer system.
+3. Connect the device to the appropriate socket on the CPU of a computer system.
+4. Ensure it is connected correctly.
+5. Check whether the device is properly connected or not.
+Uninterruptible Power Supply (UPS).
+It is an electrical system that provides emergency power support when the main power source fails. In case of a power failure, a UPS provides near-instantaneous alternative power by supplying energy stored in its batteries. UPS systems can provide power for a few minutes sufficient enough to start a standby power source or properly shut down the machine. It is typically used to protect hardware, such as computers, data centers, where unexpected power failure can cause damage to the system. Fig. 1.44 shows a UPS.
+Practical Activity 6.
+Fig. 1.44: UPS.
+Connect the UPS shown in the adjacent figure to the mains power supply.
+Material required.
+Computer, Mains Power Supply, UPS, Battery.
+Procedure.
+1. With the help of your teacher, connect the UPS to the computer and then main power supply.
+2. Switch ON the mains power supply. Observe that your computer will not go OFF. UPS works till backup exists.Check Your Progress.
+A. Fill in the blanks.
+1. Computer is a blank electronic machine.
+2. The term computer is derived from the Latin word blank.
+3. A computer can perform arithmetic and blank operations.
+4. A set of the instructions is called blank.
+5. CPU stands for blank.
+6. CPU consists of control unit and blank.
+7. ALU stand for blank.
+8. Keyboard and mouse are blank devices of a computer system.
+9. Monitor and printer are blank devices of a computer system.
+10. USB stands for blank.
+11. UPS stand for blank.
+12. The fastest access to the memory is blank.
+13. The full form of RAM is blank.
+14. The full form of ROM is blank.
+15. Primary memory is memory that is accessed directly by the blank.
+16. RAM is generally located on the blank.
+17. Printers are mainly divided into two categories blank and blank printers.
+B. Multiple choice questions.
+1. Which of the following is a valid type of ROM?
+(a) PROM.
+(b) EPROM.
+(c) EEPROM.
+(d) All of these.
+2. Which of the following is not a type of memory?
+(a) RAM.
+(b) FPROM.
+(d) ROM 3 Which of these is a type of memory used in computer system?
+(c) EEPROM.
+(b) Laptop.
+(c) DRAM.
+(d) Tablet.
+4. RAM in PC is used to blank.
+(a) store the boot program.
+(b) store applications.
+(c) load the operating system (d) Both (b) and (c)5. blank is a secondary storage device.
+(a) Keyboard.
+(b) Mouse.
+(c) Pen drive.
+(d) Printer.
+6. Which of the following is the fastest memory in a computer?
+(a) RAM.
+(b) Registers.
+(c) HDD.
+(d) ROM.
+7. In a blank printer characters or letters are formed without the use of any mechanical impact.
+(a) page.
+(b) line.
+(c) impact.
+(d) non‑impact.
+8. The devices that are used for storing program and data for long term are called blank device.
+(a) volatile.
+(b) non-volatile.
+(c) primary memory.
+(d) CPU registers.
+9. The thickness of memory cards is given in blank.
+(a) millimeter.
+(b) centimeter.
+(c) kilometer.
+(d) None of these.
+10. Hard copy of the data can be obtained by using a device called blank.
+(a) keyboard.
+(b) mouse.
+(c) pen drive.
+(d) printer.
+11. Printers that make contact with paper are called blank printers.
+(a) non-impact.
+(b) impact.
+(c) global.
+(d) local.
+12. Printers that do not make any contact with the paper while printing data are called blank printer.
+(a) non-impact.
+(b) impact.
+(c) global.
+(d) local.
+13. Dot matrix printer is a blank type of printer.
+(a) non-impact.
+(b) impact.
+(c) global.
+(d) local.
+14. Laser printer is a blank type of printer.
+(a) non-impact.
+(b) impact.
+(c) global.
+(d) local.
+15. blank is the faster printer.
+(a) Dot matrix.
+(b) Inkjet.
+(c) Laser.
+(d) Line.
+16. High quality printing can be achieved by using blank printer.
+(a) dot matrix.
+(b) inkjet.
+(c) laser.
+(d) line17. Which of the following printers’ speed is measured in characters per second?
+(a) Inkjet.
+(c) Dot matrix.
+(b) Laser.
+(d) Drum.
+18. Usually peripheral devices are connected to the computer system via blank port.
+(a) PCM.
+(b) UCB.
+(c) USB.
+(d) GPS.
+19. GPS stands for blank.
+(a) Global Positioning System.
+(b) Global Partitioning System.
+(c) Google Positioning System.
+(d) Global Permanent System.
+20. To identify the geographical position and time information anywhere on the earth we use blank.
+(a) GST.
+(b) GMP.
+(c) GPS.
+(d) GNU.
+C. State whether the following statements are True or False.
+1. UPS provides uninterruptible power supply.
+2. Electrical generator provides uninterruptible power supply.
+3. Electrical generator converts mechanical energy into electrical energy.
+4. UPS needs battery for its operation.
+5. Mouse and keyboard cannot be connected to the USB port.
+6. Speakers of the computer systems are generally connected to the USB port.
+7. Modern computer is a analog electronic device.
+8. Tablet is a type of computer.
+9. Memory of the computer system is measured in bytes.
+10. Cache memory is slower and consumes lot of access time than main memory.
+11. Cache memory is used to store application programs.
+12. The instructions stored in ROM can be changed by the user.
+D. Short answer questions.
+1. Draw the connectivity diagram of UPS and battery.
+2. Explain the use of GPS in personal computer.
+3. What is the use of USB port?
+4. List the devices that can be connected to USB port.
+5. Along with a suitable diagram explain the working of laser printer.6. How are inkjet printers different from laser printers?
+7. Explain the uses of line printer.
+8. Describe the working of a dot matrix printer.
+9. List the different types of secondary memory storage devices that are commonly used.
+10. List the uses of memory card and pen drive in different applications.
+11. What do you mean by memory of a computer system?
+12. What is cache memory?
+13. What are the characteristics of main memory?
+14. What are the major differences between RAM and ROM?
+Session 2: Data Types and Formats.
+Introduction.
+Suppose you have passed your Class XII examination and you decide to continue your education. What will be the next step? You will seek admission in a college and for that you will have to fill a form as shown in Fig. 1.45. In the admission form you will have to fill in your name, address, date of birth, telephone number, e-mail
+your photograph. This information is called personal data. Similarly, when you apply for a job, you need to give your bio-data or resume to the organisation you want to work with. In this session, you will understand the different types of data and their application.
+Fig. 1.45: School admission form.
+Data type Number; Example 52354872. Text; Hello world. Image. Audio. Video.
+Data.
+The word data is taken from Latin word ‘datum’. Data means facts or set of values. It can be measured, collected, reported, analysed and visualised. Data can be in different formats, such as number, text, image, audio or video as shown in Fig. 1.46.
+Fig. 1.46: Various types of dataPractical Activity 7.
+Identify data types for the given data values.
+Material required.
+Writing material, photograph, personal details.
+Procedure.
+1. Write down your personal details, such as name, father’s name, photograph and other details as given in the table below.
+2. Identify the data type for each of the data value provided by you for your personal details.
+3. Record the details as shown in the following table.
+Personal Details. Data Item; Data Value; Data type. Name; Ms Devanshi Ghosh; Text. Photo; Image. Father’s Name; Mr Aryan Ghosh; Character with text. Mother’s Name; Mrs Poorva Ghosh; Character with text. Permanent Address; House Number 215, APJ Kalam Marg, Delhi; Character with text. Present Address; House Number 115, Kasturba Nagar, Bhopal; Character with text. Date of Birth; 9 December 1990; Date with number and text. Qualification; B.Sc; Character with text. Height; 158 CM; Number with text. Weight; 60 kg; Number with text. Contact Number; 987654321.Examples of data.
+As can be seen in the practical activity, personal information contains different types of data. Personal data is required in every day life. For example, you require your personal data in preparation of Aadhaar card, passport and school ID. There are two types of data. Some data elements are called individual data. For example, your personal data is individual data. The examples of personal data is shown in Fig. 1.47.
+Fig. 1.47 (a): Aadhaar card ID.
+Fig. 1.47 (b): School ID.
+Fig. 1.47 (c): Passport ID.
+(a) Demographic
+population. There are many examples of demographic data, such as ‘Energy survey data’, ‘Gross domestic product and stock market data’. The examples of various demographic data are shown in.
+Fig. 1.48 (a‑d).
+Fig. 1.48 (a): Pie chart for data of Energy Survey.
+Fig. 1.48 (b): Line graph of Gross Domestic ProductFig. 1.48 (c): Bar graph of Gross Domestic Product.
+Fig. 1.48 (d): Line graph for stock market data.
+Fig. 1.49 (a): Male and female workforce demographic data in rural and (b) urban India.
+Observe that the data can be visualised in various formats, such as pie chart, bar graph and line graph. Age,
+education, gender and marital status can be considered demographic features. Data
+these demographic features is called as demographic data. It refers to the public data that normally represents certain demographic features for a large population. By using this data, we can easily understand
+common features of large population. For example, India is said to be a young country because the average age of Indian population is around 30–35 years. By
+gender information of population of a country, one can easily infer the percentages of males and females in that country. This information is useful for framing the common policies and taking decisions for an organisation. Figs 1.49 (a) and (b) gives the illustration of male and female
+demographic data in rural and urban India.From this data one can understand that the number of working females is less in urban areas and more in rural areas. Also we can infer that the number of working males is more than females both in rural as well as urban areas. Such type of useful conclusions can be easily drawn from the demographic data. These conclusions are useful for government or any organisations to make their decisions or to frame their policies.
+Practical Activity 8.
+Identify the personal data and demographic data from the given data.
+Material required.
+Writing material, photograph, data.
+Procedure.
+1. Observe the given data carefully and then decide whether it is personal data or demographic data.
+2. Write the appropriate name of the data in front of the data item.
+Data item/picture; Data type (Personal/ Demographic). Name of a person; Personal data. Photo of a person; Personal data. Population of India; Demographic data. Average age of Indians; Demographic data.
+Literacy rate of your state Demographic data.
+Practical Activity 9.
+Visualise the data using bar graph, pie chart and line graph.
+Material required.
+Computer system with spreadsheet software, paper, given data.
+Procedure.
+1. Record the maximum and minimum temperature of your city for a week (see Table).Day; Max. Temperature in degree Celsius; Min. Temperature in degree Celsius. Sunday; 41.2; 29.1. Monday; 40.6; 29.6. Tuesday; 40.8. Wednesday; 41.1; 30. Thursday; 41.2; 30.1. Friday; 41; 29.9. Saturday; 41.3; 30.3.
+2. Draw a line graph to visualise the data.
+3. Draw a pie chart to visualise the data.
+4. Enter the data in the spreadsheet and draw a bar graph to visualise the data.
+Digital or Electronic Data.
+Computers can only work with digital information. Digital data is information stored on a computer system in binary language. It is the discrete, discontinuous representation of information or works. Digital data can be either quantitative data or qualitative data.
+Qualitative data.
+Qualitative data is a type of data that describes information. It can be observed but is subjective and therefore difficult to use for the purpose of making comparisons. For example, the softness of your skin, colour of eyes, face image, thumb image, fingerprint image, iris image and palm image, are all qualitative data. Observe that qualitative data cannot be expressed in the form of numbers but we use a natural language description to express it. The examples of qualitative data are shown in Fig. 1.50 (a-f).Fig. 1.50 (a): Colour of eyes.
+Fig. 1.50 (d): Face image.
+Qualitative data can be collected by using various methods, such as group discussions, interviews or a survey. Computer machine and peripherals can also be used for collecting qualitative data.
+Fig. 1.51 (a – d) show the various ways to collect qualitative data.
+Fig. 1.50 (c): Iris image.
+Fig. 1.50 (b): Thumb image.
+Fig. 1.50 (e): Fingerprint image.
+Fig. 1.50 (f): Palm image.
+Fig. 1.51 (a): Group discussion.
+Fig. 1.51 (b): Interview.
+Fig. 1.51 (c): Survey.
+Fig. 1.51 (d): Capturing and storing data in computer machineApplications of qualitative data.
+Qualitative data is used in various applications, such as scientific research, health and biomedical research, marketing research, education, entertainment, banking, energy and government sector. For example, Government of India uses qualitative data for preparation of Aadhaar card, passport and driving license.
+Practical Activity 10.
+Capturing qualitative data using digital camera.
+Material required.
+Digital camera or mobile phone and computer system.
+Procedure.
+1. Capture the face image of your classmates with a digital camera or using a mobile phone.
+2. Record your voice using mobile phone.
+3. Capture the video of your friend while working.
+4. Transfer the picture, audio and video files from the device to computer.
+5. Prepare a list of these data items in tabular form and indicate it as qualitative data.
+Quantitative data.
+Quantitative data is data that is expressed only with numbers. It is information that can be measured and represented numerically. Numerical data can be easily counted and analysed by using analytical method. Quantitative data is also called statistical data. Statistical analysis techniques can be applied to quantitative data. In everyday life we represent the measurement in the form of numbers. For example, height, weight, age and ID number, salary, crop yield, area and air pollution index, etc. It can be represented in the form of graphs and tables. Fig. 1.52 shows the examples of qualitative data.Feature; Height; Weight; Age; ID number 12; Salary; Crop yield; Area; Air Pollution. Value; 5.6 feet; 60 kg; 17 years; tonnes; 2500 sq. ft; 59 micrograms per cubic metre (µg/m cubed). Related image.
+Fig. 1.52: Examples of quantitative data.
+Quantitative data is expressed in number with specific units, which depend upon the physical quantity that is measured. For example, weight has a unit of kilogram and area is measured in square feet, etc.
+Practical Activity 11.
+Prepare a list of quantitative data.
+Material required.
+Word or Excel Software, Computer, Printer, software for word processing and spreadsheet.
+Procedure.
+1. Prepare the Employee table with various fields, such as Emp ID, Employee salary, Pincode, Bank Account Number, and Mobile Number as shown below.
+2. Observe that all values in the fields are represented by numbers. Therefore, this data is a quantitative data.
+Employee ID; Employee Salary; Pin Code; Bank Account Number; Mobile Number. 101/102; 70000/85000; 462011/462024; 12454784244/12544557177; 1236544654 over (NIL).
+3. From such data you can easily infer following information.
+Highest salary in the organisation is ₹ 85000/.
+Lowest salary in the organisation is ₹ 40000/.
+The number of employees with the same salary are two
+and the amount is ₹ 85000/.
+The number of employees who have mobile phones
+are five.Data File Formats.
+The most common type of computer files for data files are document file, image file, video file and audio file. They have different file formats. Most data files are saved in binary format. The biometric data is stored in.xml file format for security reasons. The commonly used file formats are given below.
+DOC: is a word processing document created by Microsoft Word. It contains formatted text, images, tables, graphs, charts, page formatting, and print settings. DOCX: is created using the Open XML format Microsoft Word 2007. It also contains images, drawn objects, and other document elements. RTF: supports rich text. It includes several types of text formatting, such as bold type, italics, different fonts and font sizes, and custom tab settings. RTF files also support objects and images saved within the text file. BMP: is an uncompressed raster image with rectangular grid of pixels. It contains a file header and bitmap pixels, each with a different colour.
+JPG: is an image saved in a compressed image format standardised by the Joint Photographic Experts Group (JPEG). It is used for storing digital photos. PNG: is a Portable Network Graphic file. It contains a bitmap of indexed colours and uses lossless compression, similar to a.GIF file but without copyright limitations. PNG files are commonly used to store graphics for web images. PSD: is an image file created by Adobe Photoshop.
+layers, adjustment layers, layer masks, annotations, file
+keywords Photoshop-specific elements.
+WAV: is an audio file that uses a standard digital audio file format utilised for storing waveform data. It saves audio recordings.TIFF: is a graphics container that stores raster images. It may contain high-quality graphics that support colour depths from 1 to 24-bit and supports both lossy and lossless compression. TIFF files also support multiple layers and pages.
+PDF: is commonly used for saving documents and publications in a standard format that can be viewed on multiple platforms. In many cases, PDF files are created from existing documents instead of from scratch.
+MID: is a Musical Instrument Digital Interface file used by music authoring and mixing programs as well as MIDI hardware devices. It contains music data.
+AVI: is a video file saved in the Audio Video Interleave (AVI) multimedia container format created by Microsoft. It stores video and audio data that may be encoded in a variety of codecs.
+HTML: is a webpage coded in HTML. It is used to format text, tables, images and other content that is displayed on a webpage. HTML files are used for static web pages.
+PHP: is a Hypertext Preprocessor code used for webpage. It includes PHP functions that can process online forms, get the date and time, or access information from a database.
+Practical Exercise.
+1. Open your computer system and note down different data formats that can be used to store text files or documents, image files and audio files.
+2. Note down different database file formats used on your computer system.Check Your Progress.
+A. Fill in the blanks.
+1. The word data is taken from the Latin word blank.
+2. In 1946 the term blank was used first time with transmittable and storable computer information.
+3. Alphanumeric data contains blank.
+4. The data representing a large population is called blank data.
+5. The individual data is called blank data.
+6. Age, society, education, gender are considered as features of blank data.
+7. Government decisions or policies are mostly based upon blank data.
+8. The data captured by the electronic devies is called blank.
+9. OTP stands for blank.
+10. BHIM stands for blank.
+11. The data that can only be described by using words and description is called blank data.
+12. Group discussion, interviews and surveys are used to collect blank data.
+13. The data that is expressed by numbers only is called as blank data.
+B. Multiple choice questions.
+1. Data may be blank.
+(a) numbers.
+(b) text.
+(c) alphanumeric.
+(d) All of these.
+2. Quantitative data is expressed in blank (a) only numbers.
+(b) only text.
+(c) only alphanumeric.
+(d) Both (a) and (b).
+3. Pie chart is used for blank (a) data interpretation.
+(b) designing.
+(c) showing text.
+(d) hiding data.
+4. OTP in credit card transaction is blank (a) Odd Transaction Password.
+(b) Owner Trading Passcode.
+(c) One Time Password.
+(d) One Time Pincode.
+5. Why is one time password safe?
+(a) It is easy to generate.
+(b) It cannot be shared.
+(c) It is different for every access.
+(d) It is a complex encrypted password.6. Electronic data is blank (a) digital form of data.
+(b) hard copy of data.
+(c) only used for shopping.
+(d) only used by apps.
+7. Height and weight of a person are examples of blank data.
+(a) qualitative.
+(b) quantitative.
+(c) random.
+(d) global.
+8. Face image and thumb image are examples of blank data.
+(a) qualitative.
+(b) quantitative.
+(c) random.
+(d) global.
+9..DOC format is used with blank.
+(a) text file.
+(b) image file.
+(c) voice file.
+(d) database file.
+10..JPG format is used with blank.
+(a) text file.
+(b) image file.
+(c) voice file.
+(d) database file.
+11..MP3 format is used with blank.
+(a) text file.
+(b) image file.
+(c) video file.
+(d) database file.
+12..SQL format is used with blank.
+(a) text file.
+(b) image file.
+(c) video file.
+(d) database file.
+13. Statistical data is also called blank data.
+(a) qualitative.
+(b) quantitative.
+(c) random.
+(d) global.
+14. All physical quantity data is blank.
+(a) qualitative.
+(b) quantitative.
+(c) random.
+(d) global.
+15. Stock market data is an example of blank.
+(a) demographic data.
+(b) demographic data.
+(c) random.
+(d) global.
+C. State whether the following statements are True and False.
+1. Data means facts or set of values.
+2. Useful knowledge about data can be obtained without processing it.
+3. Data cannot be measured and analysed.
+4. Data can be visualised.
+5. Quantitative and qualitative are the two types of data.
+6. Demographic data is personal data.
+7. Energy survey data and stock market data are the examples of demographic data.8. Pie chart, bar graphs and line graph can be used to visualie data.
+9. Useful conclusions cannot be drawn by using demographic data.
+10. Data generated by electronic devices, such as mobile phone is called analog data.
+11. The colour of skin and colour of eyes is qualitative data.
+12. The crop yield and air pollution is the quantitative type of data.
+13..txt format is used for image file.
+14..wav format is used for voice file.
+15..mdb format is used for image file.
+16..gif format is used for image file.
+D. Short answer questions.
+1. Explain the different types of text file formats using suitable examples.
+2. What is data file format? Explain the format used for video files.
+3. Along with suitable examples explain the different image file formats.
+4. What are the different types of data?.
+5. How is data processed?
+Session 3: Biometric Data.
+You must have noticed that there are a large number of students in your school and all of them look different from each other. If you minutely observe, the fingerprint or the signature of each student is different from the other. When you use the fingerprint detection on your smartphone rather than providing a four-digit security code, you are using biometrics. Simply placing a finger over the start button is all that is needed to register you as the user. Many laptops and tablets now give you the choice of using fingerprint or facial recognition to gain access to the system. This is a quick and efficient way to log in without the need to remember a password. This is called biometric data. In this session, you will understand different types of biometric data, such as fingerprint, palm and face data, its importance, qualities and types.Some important definitions associated with biometric are as follows—
+Biometrics: is used to describe a characteristic
+or a process in biometric identification systems. It is measurable, physiological and behavioural characteristic that can be used for automated recognition.
+Biometric Data: the word biometric is derived
+from the Latin words ‘bio’ and ‘metric’. Greek or Latin Greek word bio means life and metric means the standard of measurement. Biometric data is used to describe the information collected during enrolment, verification, or identification process, but does not apply to end user information, such as user name, demographic information and authorisations.
+Biometric Technologies: is the technology
+human characteristics. This is done by measuring and analysing biological data using various electronic technologies.
+Biometric Verification: refers to a specific
+task in which the system tries to confirm an individual’s claimed identity by means of comparing a submitted biometric sample to a database of templates.
+Enrolment: is the act of creating a record in
+a biometric system. The enrolment phase goes from biometric sample acquisition and storage to biometric feature extraction, up to the creation of the biometric reference to be stored for subsequent comparisons.
+Biometric Capture: is the process of collecting
+a biometric sample from an individual via a sensor.
+Live Biometric Capture: is the biometric
+data capture device, which captures the data immediately in a digital format and makes it ready for comparison to a database. For example, a fingerprint capture device that electronically captures fingerprint images using a sensor, iris or retinal scanner and immediatelyprovides appropriate information for database comparison or digital image of face.
+Biometric Identification: is the process of
+searching a database, by way of biometric comparison, against one or more biometric templates corresponding to the acquired data. It is one-to-many comparison and does not envisage a biometric claim.
+Biometric Sample: is the analog or digital
+representation obtained from a biometric sensor device. For example, images of a face or fingerprint. Feature: is the information.
+Biometric
+extracted from a biometric sample and used for comparison;
+Biometric Feature Extraction: is the process
+by which key features of the sample are selected particular frequencies and patterns. A digital picture may pull out particular measurements, like the relative positions of the ears, forehead, cheekbones and nose. Iris prints will encode the mapping of furrows and striations in the iris.
+Biometric Comparison: is the comparison of
+biometric data to determine their similarities or dissimilarities, usually based on statistical methods and metrics that are typical of the selected biometric system. Biometric system consists of various components like sensors, matching algorithm and result display, that combine to make an operational biometric system. A biometric system is an automated system capable of 1. capturing a biometric sample from an end user,
+2. extracting and processing the biometric data from that sample,
+3. storing the extracted information in a database,
+4. comparing the biometric data with data contained in one or more references and5. deciding how well they match and indicating whether or not an identification or verification of identity has been achieved.
+Biometric data represent certain biometric characteristics of a person. It can be physical or behavioural characteristics, which can be used for recognition of a person. The characteristics, such as face, iris, retina, finger, thumb are biometric data elements of a person. The behavioural characteristics, such as signature, way of walking, voice are also biometric data elements of a person. Fig. 1.53 illustrates various biometric data elements ofa person.
+(a) Face.
+(b) Thumb.
+(c) Fingerprint.
+(e) Palm image Fig 1.53 (a–e): Various biometric data elements.
+(d) Iris.
+Types of Biometrics.
+Biometrics are based on the measurement of distinctive physiological or behavioural characteristics. Fingerprint, face, iris, hand and retina are considered physical, or physiological, biometrics, as they are based on direct measurements from parts of the human body. Physical biometrics directly measures characteristics of the human body. On the other hand, voice recognition, gait and signatures are considered behavioural biometrics, as they are based on measurements and data derived from an action and human body composition, such as the shape of the vocal cords in a voice scan, or the agility of hands and fingers in signature recognition. Therefore, behavioural biometrics measures these human body characteristics indirectly. These physiological and behavioural classifications are a useful way to view the different types of biometric technology traits. Fig. 1.55 shows types of biometrics.
+Physiological biometric data.
+(a) Fingerprints: are used for personal identification of human. The high accuracy of fingerprints helps to identify an individual in biometricFig. 1.54: Sample fingerprint images
+crossover core bifurcation ridge ending island delta pore.
+Fig. 1.55: Parts of fingerprint
+applications. The curves or ridges on the skin of our fingertips form a unique pattern and this pattern is called fingerprint. A fingerprint pattern is recognised as a series of dark lines that represent the ridges or high areas of the skin, and white space or low areas, which are the valleys. Some sample fingerprint images are shown in Fig. 1.54. Every fingerprint contains a core part, bifurcation, cross over, ridge ending, island, delta and pore as shown in Fig. 1.55. The pattern formed by the ridges on the fingertips is called minutiae. The fingerprint of the individual person is unique. It can be easily collected and measured or compared. Therefore, the fingerprint biometric data is used widely and about 65 per cent biometric system makes use of fingerprint data. Most of the time the fingerprint of thumb or first finger is used for the purpose of identification. Fingerprint identification is a cheap, fast, convenient and reliable way to identify someone and is one of the most known and widely accepted biometric modalities available. There are several sensor types for collecting fingerprint images including optical, capacitive, ultrasound, and thermal. Fingerprint recognition may be unsuitable for a small percentage of the population because of genetic, environmental, and even occupational factors.
+Fig. 1.56: Left and right hand of the same person.
+(b) Hand Geometry: the human hand includes bones, muscles and joints, to make up our five fingers, the palm and the wrist. The anatomy of the human hand shape depends upon geometry of hand, length, width of fingers and the span of the hand in different dimensions. The left and right hands of an individual have similar geometric features as shown in Fig. 1.56. Fingerprints or iris show distinct differences between left and right. Hand geometry systems achieve high performance in accuracy and also have a veryhigh user acceptance rate. This system also combines several physiological and behavioural features, which not only include the shape and length of the hand but also in the way that the person offers their hand to the sensor for scanning. Hand geometry scanners measure the width, length and thickness of the palm and fingers as shown in Fig. 1.57. The technology uses a digital camera to record the hand’s three-dimensional image and ignores any lines, scars and dirt that may be present.
+Fig. 1.57: Hand geometry scanner.
+(c) Palm: the complete left-hand fingerprint except the thumb can be captured simultaneously and it is called palm biometric data. In the same way all the fingers of the right hand except the thumb can be scanned simultaneously. This scanning is useful for the purpose of identification instead of a single fingerprint. Palm print information combines ridge flow, ridge characteristics, and ridge structure of the raised portion of the epidermis or top layer of the skin. A palm print, therefore, illustrates the physical properties of skin patterns, such as lines, points, minutiae, and texture and has the capability to uniquely identify a person among many others. Palm scanner is used to capture the palm biometric data (Fig. 1.58).
+(d) Vein: it can be identified in the same way as fingerprint and palm print by ridges and valleys. The pattern of veins is unique to every individual, even among identical twins. The veins are the internal structure responsible for carrying blood from one body part to the other. Veins are present in the fingers, palm and back of the hand surface as shown in Fig. 1.59. Vein biometric systems are used to record the vein patterns under the skin using infrared scanners to produce a distinctive feature set.
+Fig. 1.58 (a): Palm (b) Palm scanner.
+(e) Face: every individual’s face has different characteristics than others. The size and shape of every individual’s face is different. Also the shape of the nose, the distance between eyes.
+Fig. 1.59: Vein biometricsFig. 1.60: Face images
+is different for every individual. The skin of the face and its colour can also be an important parameter in face biometric data. A typical image of the face is shown in Fig. 1.60. Faces are unique. They can be easily captured by using ordinary cameras. The face measurement can be easily done by using the available face recognition algorithms. About 11% of biometric systems make use of face biometric data for the purpose of identification.
+Fig. 1.61: Human eye.
+(f) Retina: is a typical image of the eye is shown in Fig. 1.61. A human eye can be used for the purpose of recognition. Every eye has unique features, such as retina, iris and blood vessel pattern. Retina is a thin tissue at the back of the eye that has a pattern capillaries and this pattern is unique. No two persons in the world can have the same retina pattern. Also the retina pattern remains unchanged from birth to death.
+(g) Iris: is actually an internal part of eye that controls the inflow of light to the eye. Every iris has a unique pattern and it has different features, such as corona, crypts, filaments, freckles, furrows, striations and rings. All these different features of iris form a unique pattern for every individual person. A typical image or photo of an iris is shown in Fig. 1.62. Iris comparison can give us high accuracy for recognition of a person. It is a very fast technology where without informing the person recognition can be done. This technique is used in almost 5 per cent of biometric recognition systems.
+Fig. 1.62: Iris.
+Anterior chamber Aqueous body.
+Sclera, Choroid, Retina, Fovea, Optic disc, Blind spot
+Cornea, Pupil, Lens, Iris.
+Ciliary body Suspensory ligament Vitreous body.
+Fig. 1.63: Anatomy of retina.
+Behavioural biometric data.
+(a) Signature: is the shape and writing style of signature of every individual person is different from the other. Therefore, signatures can be used for the purpose of authentication. The shapes of different signatures are shown inare x and y values, pressure, speed, acceleration and delta pressure. Signature verification can be done either offline or online. In offline method the images are matched and in online method the movement of the pen or motion is matched. Signature authentication is commonly used for most of the financial transactions, such as the bank transactions.
+Fig. 1.64: Signatures of different persons.
+(b) Voice: every individual’s voice is different from the other person with respect to the various parameters associated with the voice. The parameters associated with the voice are— pitch, tone, cadence and frequency of voice.
+Fig. 1.65 shows a typical image of a person’s audio and its different parameters. Measurement of these parameters can be performed by using a voice recognition system and this system is practically used in about 5 per cent biometric data recognition systems.
+Fig. 1.65: Voice pattern.
+(c) Way of Walking: even
+though every person has two
+walking pattern of every individual is
+the other. By recording this walking
+we can easily recognise a person. Such recognition is called gait recognition. This recognition is useful in the sense that it can be done at a distance. A typical walking pattern of a person is shown in the following Fig. 1.66. By measuring various distances, we can determine working pattern of a person.
+Fig. 1.66: Walking pattern.
+Practical Activity 12.
+Identify the parameters of fingerprint biometric data.
+Material required.
+Inkpad, Fingerprint scanner, Paper, Pen, PencilProcedure.
+1. Collect the biometric data of fingerprint of five students of a class.
+2. Do this by using an inkpad or by using fingerprint scanner.
+3. Plot the parameters of the fingerprint in a tabular form as shown below.
+S.No; Student name; Fingerprint photo; Parameters. Core; Position of core; Position of crossover; Position of bifurcation; Position of ridge ending. 1; Aviral; Yes; Centre area; Top left area; Top right area. Yes; Centre area; Top right area; Centre right area; Centre right area. Yes; Centre area; Top right area; Bottom right area; Bottom right area. Yes; Bottom area; Bottom right area; Bottom right area; Centre area. Yes; Centre area; Top right area; Bottom left area; Top centre area.
+2; Hriday. 3; Peehu. 4; Suman. 5; Kartik.
+Practical Activity 13.
+Identify the parameters of face print biometric data.
+Material required.
+Camera, Computer, Paper, Pen, Pencil.
+Procedure.
+1. Collect the biometric data of face images of five students of a class.
+2. Take the photographs of face images using digital camera.
+3. Observe these photographs on your computer screen and identify the difference between the face images.
+4. Plot the parameters of the face images in a tabular form as shown below.
+S.No; Student name; Face images; Shpae of the face mage; Colour of skin; Colour of hair; Shape of ears. 1; Aviral; Diamond; Fair; Black; Pointed ear.
+2. Hriday3; Peehu. 4; Suman.
+Square; Wheatish; Black; Attached lobe. Heart; Wheatish; Black; Narrow ear.
+5. Kartik.
+Practical Activity 14.
+Identify the parameters of iris biometric data.
+Material required.
+Iris scanner, Computer, Writing Material.
+Procedure.
+1. Collect the biometric data of iris images of 5 students in the class.
+2. Take the photographs of iris images using iris camera.
+3. Observe these iris images on your computer screen and identify the difference between the iris images.
+4. Plot the parameters of the eye images in tabular form as shown below.
+S.No; Student Name; Eye images; Shape of the eye; Colour of eye. 1; Aviral; Almond; Black. 2; Hriday; Almond; Black. 3; Peehu; Almond; Blue. 4; Suman; Thin Almond; Brown. 5; Kartik; Round; Black.Biometric System.
+Biometric system can be used as an identification system or authentication system. Biometric systems are designed to perform following general operations as shown in Fig. 1.67.
+Data capture.
+Data enrolment.
+Data authentication.
+Data matching and result generation.
+Fig. 1.67: Biometric authentication or recognition system.
+Input biometric data, such as face, fingerprint, iris is captured by an appropriate sensor, such as camera, finger scanner or eye scanner. This captured data is analysed and its unique features are extracted. These features are stored in appropriate file. When the enrolled user wants to authenticate then its biometric data is again captured and it is compared with the data that is already stored. Finally an algorithm is used to see if there is any match between the stored data and the user data. If appropriate match is found then the system recognises the user or it denies the user.
+Qualities of Biometric Data.
+Quality of the biometric data refers to a clear and error free data capture of biometric data. Broadly, a sample should be of good quality if it is to be suitable for automated matching. This viewpoint may be distinct from the human conception of quality. If, for example, an observer sees a fingerprint with clear ridges, low noise and good contrast, then he might reasonably say it is of good quality. However, if the image contains few minutiae, then a minutiae-based matcher would under perform. Likewise, a face recognition algorithm will suffer from blurring of the image. Quality measurement plays a vital role in improving biometric system’s accuracy and efficiency. Neglecting quality measurement will adversely impact accuracy and efficiency of biometric recognition systems.
+Limitations of Biometric Data.
+Biometric data recognition system suffers from many limitations. Some of the limitations are mentioned below.Change in the face due to increase in the ages.
+Collection of biometric data requires the
+physical contacts.
+Ridges on the fingers get erased over a period
+of time.
+Blur face images cannot provide accurate face
+matching.
+Variation in lighting conditions creates problems
+during matching of the faces.
+Accidental damage to the eyes can create
+problem in iris for eye recognition.
+The variation in the signature over a period of time.
+Medical problems or accidental injuries can
+create problems for behavioural biometric data.
+Biometric system requires computer hardware
+and software. Both hardware and software need to be maintained over a period of time.
+Biometric system is an online system of which
+the data must be secured by using appropriate security procedures.
+Domestic and Global Data.
+In biometric systems the input data stored is local data, i.e. the biometric data, such as face image, fingerprint image or signature is of the people who are associated with an organisation. Such data can also be called domestic data. For the processing of such domestic data we can use global data for matching purposes. For example in India, Aadhaar cards are prepared for all citizens. Every citizen gets a unique Aadhaar number. When this person wants to open a bank account, their data is cross verified with the concerned Aadhaar data. In this scenario the Aadhaar data stored on the government server works as global data and data entered by the concerned bank to open an account becomes local data. This process can save time as authentication is done at a higher speed. A similar process is used by the income tax department and for issuing visas. On the internationalairports, the authenticity is being verified by cross matching the local and global data of the person. This process ensures proper authentication and saves time and money.
+Practical Exercise.
+1. Collect the face images and fingerprint images of 10 students of your class. List the uniqueness in each individual’s face and fingerprint.
+2. Collect the palm images of 5 different students of your class. Observe and list the difference in palm images.
+3. Collect the signature of 5 different students of your class. Observe the difference in signing.
+4. Observe the walking style of 5 different students in a class and list the features and differences in their walking pattern.
+5. Check the difference between your fingerprints and your classmate’s. To perform this activity you need to have inkpad, a white paper and cloth for cleaning ink from finger and a magnifying glass.
+Check Your Progress.
+A. Fill in the blanks.
+1. The word biometric is derived from the Latin word blank and blank.
+2. Greek word bio means blank and metric means blank.
+3. Biometric is used to identify blank and blank characteristics of a person.
+4. Authentication of a person can be performed by using blank data.
+5. Iris is actually an internal part of the blank that controls the inflow of light to the eye.
+6. The blank style of signature of every individual person is different from the other.
+7. Biometric system can be used as a (an) blank system.
+8. Quality of the biometric data refers to a clear and blank free data capture of biometric data.
+9. Changes in the human face occurs due to an increase in the blank.
+10. Every citizen gets a/an blank Aadhaar number.
+11. Signature and way of walking are blank characteristics of a person.
+12. Fingerprint and face image are blank characteristics of a person.13. Core, crossover and island are the parts of blank image.
+14. Fingerprint of every individual person is blank.
+15. About 65 per cent of biometric systems make use of blank data.
+16. In palm biometric image we can observe blank on the palm.
+B. Multiple choice questions.
+1. Which of the following methods is the best form of authentication?
+(a) Biometrics.
+(b) Multiple factor.
+(c) Password-based.
+(d) Token-based.
+2. Hand geometry identification can be performed by using blank.
+(a) fingerprint image.
+(b) palm image.
+(c) iris image.
+(d) face image.
+3. Corona, crypts and rings are the different features of blank.
+(a) fingerprint image.
+(b) palm image.
+(c) iris image.
+(d) face image.
+4. Face of the human can be used as blank data.
+(a) demographic.
+(b) biometric.
+(c) local.
+(d) global.
+5. Voice of a person is blank data.
+(a) physiological.
+(b) non-physiological.
+(c) behavioural.
+(d) non-behavioural.
+6. Pitch, tone and frequency are features of blank data.
+(a) signature.
+(b) iris.
+(c) retina.
+(d) voice acceleration.
+7. Pressure,
+speed blank data.
+8. Skin colour, shape and size are features of blank data.
+(a) signature.
+(b) face.
+(c) retina.
+(d) voice.
+9. About 11 per cent of biometric systems make use of blank data for the purpose of identification.
+(a) signature.
+(b) face.
+(c) retina.
+(d) voice.
+10. Gait recognition means blank.
+(a) walking pattern recognition.
+(b) face recognition.
+(c) iris recognition.
+(d) fingerprint recognition.
+11. Which of the following are the elements of biometric recognition system?
+(a) Data capture.
+(b) Data Enrolment.
+(c) Data authentication.
+(d) All of these12. Which of the following is the limitation of biometric data?
+(a) Biometric data cannot be captured.
+(b) Biometric data cannot be enrolled.
+(c) Collection of biometric data requires physical contact.
+(d) Data authentication is difficult.
+13. The biometric data of people associated with an organisation is called blank.
+(a) domestic data.
+(b) global data.
+(c) material data.
+(d) None of these.
+14. The data stored on the Aadhaar server that is used for matching purposes is called blank.
+(a) domestic data.
+(b) global data.
+(c) material data.
+(d) None of these.
+C. State whether the following statements are True or False.
+1. Domestic data is a global data.
+2. Biometric system is an offline system.
+3. Biometric system do not require any hardware and software.
+4. Medical problems or accident injuries can create problem for behavioural data.
+5. Quality of biometric data refers to clear and error free data.
+6. Collection of biometric data does not require physical contact.
+7. Face images get changed due to increase in age.
+8. Data authentication is performed by using hardware.
+9. Data capture is performed by using software only.
+10. Voice of every individual person is different from the other person.
+D. Short answer questions.
+1. Define the term biometric data.
+2. Define demographics data.
+3. What are the characteristics of successful biometric identification methods?
+4. What are the qualities of biometric data?
+5. State the types of biometric data.
+6. Explain the different parts of a fingerprint.
+7. Explain the different parts of a palm image.
+8. What are the different features associated with the face of a person?
+9. State the features of human eye.
+10. Draw the diagram of iris and state its different parts.11. State the features associated with the signature of a person.
+12. List the voice features of a person.
+13. What is gait recognition?
+14. Differentiate between domestic and global data.
+Session 4: Collect and Digitise Data.
+Whenever you wish to appear for any board examination, the board asks you to fill the examination form. Through the examination form the board collects the information of students appearing for the examination. This refers to collection of data. Nowadays most of the examination forms are available on the website and one needs to fill these forms by using computer system. This refers to the digital form of data. In this session, you will understand the importance of data collection, advantages and applications of data collection in real life. You will also know the difference between handwritten data and digital data. The process of digitisation has also been discussed in this session.
+Data Collection.
+It is the process of gathering and measuring data for information. Data collection is an integral, usually initial, component of any public activity, such as conduction of examination, admission process in school and colleges, opening of bank accounts in a bank, applying for a post in an organisation, getting loan from a bank and enrolling for hospital treatment. Data collection is also used in commercial activities, such as selling of a product, launching of a new product, launching building projects and popularisation of the product. Data collection is also used by the government in various activities, such as framing of new policy, giving authorisation to the different agencies. Data collection is used in the preparation of Aadhaar card and in the preparationFig. 1.68: Data collection activity
+of passport as well. So we observe that almost in all phases of real life the data is being collected by the various agencies. In the recent years we observe that the data collection plays a vital role in succeeding the businesses. Data collection is also used in the research of all branches, such as social sciences, humanities and physical sciences. Data can be collected by surveys.
+Importance of data collection.
+Fig. 1.69: Feedback form for data collection.
+Data collection means the accurate acquisition of data. Although methods of data collection may differ depending on the field, the emphasis on ensuring accuracy remains the same. Normally the data is collected to get answers for the questions that have been raised within an organisation. For example, a examination board will collect the student information so that they know how many students are appearing for or taking examinations. Depending upon the number of students the board needs to make the arrangements for the examination. A company or business will collect the data to measure the popularity of their product or service. Also, whenever the company decides to launch a new product the requirement of such a new product is measured through the data collection. The deficiencies or limitations of existing services can be overcome only through collection of data. A college or school collects feedback forms from the students to know the quality of teaching offered by the teachers in the college or school. Also the requirement of infrastructural facilities can be understood through the data collection. So data collection plays a vital role in getting answers to the problems faced by the organisation. The improvement or expansion of the services is possible only through data collection. Fig. 1.69 shows a sample form used for collecting feedback from the students.Advantages of data collection.
+The advantages of data collection are as given below. faced.
+Answers
+the organisation can be obtained through data collection.
+Improvement in the existing services or products
+can be achieved through data collection.
+Extension of existing services is possible
+through data collection.
+Successful launching of new products or services
+is achieved through the data collection of such requirement.
+General understanding of the people about
+the concept or about the government can be obtained through data collection.
+Financial status of the people living in a
+certain area or country can be understood through data collection.
+Number of migrants in a country can be obtained
+through data collection.
+Number of users of products or services and
+their satisfaction level can be measured through data collection.
+Testing of new platforms can be achieved
+through data collection. The collected data when processed can help draw useful conclusion.
+Application of data collection in real life.
+In real life, almost at every stage data is collected. For example, data is collected in hospitals to offer treatment and the data is collected by the school or colleges for getting admission. The bank also collects the user data for opening a bank account. Government collects the data of citizen to issue the Aadhaar card and passport. Organisations collect the data of their employees. Some of the real-life applications of data collection are demonstrated in Practical Activity 16.Practical Activity 15.
+Data collection process in preparation of Aadhaar card.
+Material required.
+Aadhaar card application form, documents, photograph, pen.
+Procedure.
+1. While preparing the Aadhaar card, we know that our data is collected by the Aadhaar card service provider.
+2. Aadhaar card cannot be issued to any person without collection of their data.
+3. We need to fill the Aadhaar card application form as shown below.
+Fig. a: Aadhaar card application form4. Attach the signed copies of your documents, such as school leaving certificates and birth certificates to the application.
+5. Once you submit these documents and allow the Aadhaar card service provider to collect your fingerprint, iris and palm images, then only the Aadhaar card processing takes place.
+Practical Activity 16.
+Data collection process in school admission.
+Material required.
+Admission application form, documents, photograph, pen.
+Procedure.
+1. Fill the admission form of the school or college you wish to join.
+2. A sample form is shown below.
+Fig. a: Admission form.
+3. Attach the signed copies of your documents, such as school leaving certificates and birth certificates to the application.Handwritten Data and Digital Data.
+Fig. 1.70: Photograph of railway reservation handwritten form.
+Whenever you fill any form, such as railway reservation form by writing data in your own handwriting then such data can be called handwritten data. An example of handwritten data is shown in Fig. 1.70. There are chances that the handwritten data is misread or misinterpreted. This is because the handwriting style of every individual is different. Sometimes it is not readable also. While filling in any handwritten form, one must take care that the information entered is clear and is in readable form. This increases the reliability of getting the correct data. To reduce the possible errors, many organisations design their own data entry forms, which consist of one block for one character. Also many fields can be entered just by checking the appropriate check boxes. One such form is given in Fig. 1.71. Data entered into the computer by using digital codes is called digital data. Digital data is available in binary or machine form. Such data can be stored in computer memory and on the hard drives. Digital data can be easily shared through Internet on different digital platforms. Digital data is in electronic form and, therefore, it can be easily processed. Any real-life data, such as text, number, image, video or audio can be converted in digital form by using appropriate digital formats.
+Advantages of digital data
+data handwritten data are as given below.
+Ease of accessibility through.
+Fig. 1.71: Data entry form.
+Environment friendly, as digital data
+do not require any paper.Better protection; as digital data can be stored on
+hard drives and they can be protected from physical harm.
+Storing and retrieving of data is convenient than that
+of handwritten data.
+A large amount of money can be saved by storing the
+data on low cost storage devices.
+Digital data increases the productivity of any
+organisation.
+Chances of errors are reduced while using
+digital data.
+Practical Activity 17.
+Differentiate between handwritten and digital data.
+Material required.
+Handwritten documents, digital documents on computer, pen.
+Procedure.
+1. Collect the certain handwritten documents, such as your school leaving certificate or application forms.
+2. Collect the digital version of the similar documents.
+3. Carefully observe the difference between the two versions and plot the observations in a tabular form as shown below.
+Parameter; Handwritten; Digital. Use of paper; This documents require paper; This documents do not require any paper. Font face and colour; It appears in single colour and do not have a specific font and size; It can appear in any colour and can have a specific font and size. Undesirability; Handwritten documents are difficult to understand if handwriting is not good; Understanding digital documents is easy as they are in typed format. Processing; Handwritten documents cannot be processed on computer systems; Digital documents can be processed on computer systems. Life of the document; Handwritten documents have a short life, as the life of the paper is short; Digital documents can be stored for a long period of time on storage devices. Effect of virus; There is no effect of virus on handwritten documents; Virus can affect the digital documents.Digitisation of Handwritten Data.
+Fig. 1.72: Handwritten data
+be converted into digital form. All paper documents can be transformed to electronic form for easy information processing. Working with the files in digital form is cheaper than that of.
+Also each document exists in one copy consequently all changes or notes are visible for all.
+Practical Activity 18.
+Conversion of handwritten data into digital form.
+Material required.
+Handwritten documents, scanner, computer system.
+Procedure.
+1. Identify the documents that you want to convert in digital forms. Double-sided documents or colour documents need to be treated differently.
+2. Prepare all the documents along with their notes for digitisation.
+3. Scan the documents using appropriate standard scanners available for scanning of the handwritten documents.
+4. After scanning, save the scanned documents in images or PDF form on the disk. You can also use optical character recognition (OCR) to convert the scanned images into electronically coded text. You can also store it on virtual servers by using cloud services, such as Google Drive, OneDrive, Dropbox, iCloud.
+Check Your Progress.
+A. Fill in the blanks.
+1. Data collection is a process of blank and blank.
+2. Data collection is blank and blank activity.
+3. Data collection is performed by private and blank agencies.
+4. Data collection means the accurate blank of data.5. There are chances that handwritten data can be blank or misinterpreted.
+6. Data is collected to get blank for the questions raised within organisations.
+7. Popularity of the product or service can be measured by blank.
+8. Improvement in the existing services can be achieved through blank.
+9. When we fill a printed form, such data is called blank blank data.
+10. The reliability of the handwritten data can be increased by blank.
+11. Data entered on the computer machine is called blank data.
+12. Digital data is available in blank form.
+13. The data that do not require any paper is blank data.
+B. Multiple choice questions.
+1. Which of the following are the advantages of digital data?
+(a) Ease of accessibility.
+(b) Environment friendly.
+(c) Security.
+(d) All of these.
+2. Font face and colour can be easily changed in blank data.
+(a) handwritten.
+(b) digital.
+(c) Both (a) and (b).
+(d) None of these.
+3. Virus can easily affect blank data.
+(a) handwritten.
+(b) digital.
+(c) Both (a) and (b).
+(d) None of these.
+4. Use of paper is required in the creation of blank data.
+(a) handwritten.
+(b) digital.
+(c) both (a) and (b).
+(d) None of these.
+5. Security protection for personal computers includes blank.
+(a) internal components.
+(b) locks and cables.
+(c) software.
+(d) All of these.
+6. Secret words or numbers used for protection of devices is called blank.
+(a) biometrics data.
+(b) backup.
+(c) passwords.
+(d) private words.
+7. In computer security, blank means that computer system assets can be modified only by authorised parties.
+(a) confidentiality.
+(b) integrity.
+(c) availability.
+(d) authenticity8. MICR stands for blank.
+(a) Magnetic Ink Control Recognition.
+(b) Magnetic Ink Character Recognition.
+(c) Magnetic Ink Character Receiver.
+(d) Magnetic Item Character Recognition.
+9. Banks process volumes of cheques quickly and accurately by using blank.
+(a) OCR.
+(b) OMR.
+(c) MICR.
+(d) Scanner.
+10. OMR stands for blank.
+(a) Optical Material Reader.
+(b) Optical Media Reader.
+(c) Optical Magnetic Reader.
+(d) Optical Mark Reader.
+11. PDF stands for blank.
+(a) Post Data File.
+(c) Post Data Format.
+(b) Purchase Data Format.
+(d) Picture Data File.
+12. OCR means blank.
+(a) Optical Character Recognition.
+(b) Open Character Recognition.
+(c) Optical Character Receiver.
+(d) Optical Character Recorder.
+13. Which of the following is an example of cloud services?
+(a) Google drive.
+(b) One drive.
+(c) Drop box.
+(d) All of these.
+14. Digitised documents can be saved on blank.
+(a) hard disk drive.
+(b) virtual servers.
+(c) ROM.
+(d) Both (a) and (b).
+C. State whether the following statements are True or False.
+1. Digital documents can be saved in PDF format.
+2. Digital documents cannot be saved in image format.
+3. Handwritten documents can be scanned by using mobile devices.
+4. Before digitising documents you need to remove paper clips and pins attached to the documents.
+5. Digital documents cannot be saved on virtual servers.
+6. Digital documents can be stored on secondary storage devices.
+7. PDF is the most commonly used format for storing a document.
+8. In competitive examinations OMR sheets are used to record answers.
+9. Banks do not use MICR for processing cheques.
+10. Handwritten data can easily get affected by computer virus.
+11. Handwritten documents cannot be processed on computer system.12. Digital documents require use of paper.
+13. A large amount of money can be saved by storing the data on low-cost storage devices.
+D. Short answer questions.
+1. What is data collection? Give examples where data collection is required.
+2. State any four advantages of data collection.
+3. Explain the importance of data collection.
+4. Differentiate between handwritten data and digital data.
+5. State any four advantages of digital data.
+6. What do you understand by digitisation?
+7. What are the benefits of digitising documents?
+8. Describe security and data security?
+9. Give the steps for conversion of handwritten data into digital data.
+10. Draw the diagram and explain the working of MICR.
+11. Draw the diagram and explain the working of OMR scanner.
+12. Write a note on PDF format and state its advantages.
+13. Give the steps for storing a document on cloud server.
+Practical Exercise.
+1. Fill the feedback of your travel in Ola or Uber taxi in the feedback form provided as shown in Fig. a below.
+Fig. a: Feedback form by Ola taxi.
+2. Digitise your Class X marksheet by using the process of digitisation.Session 5: Store and Handle Data Securely.
+Suppose your school has asked you to submit all your marksheets in digital form. You convert all your typed marksheets in digital form and carry these in a pen drive to your school. When you reach your school and insert the pen drive in the school computer, you observe that you cannot open the file that contains the digitised marksheets. You are shocked to know that you have lost all of your digital documents. This means that you have not handled your digital documents securely. In this session, you are going to study how to store and handle digital data and the procedures and precautions the to be followed. Also you will study the different devices used for storing and handling of digital data. The concept of data security will also be briefly explained.
+Storing and Handling of Data.
+Storing of data means, putting the data in a known place. When we write the data or save the data it means that we are storing the data. The data needs to be stored so that whenever we come back to that place we can get our data back again. Reading of data means retrieving data or opening a data file so that we can get our data back from its storage locations. Data handling refers to the process of safe and secure data storing and retrieving. That is whenever we are dealing with the data we need to deal in such a way that no harm is caused to the data. In some storage devices like hard disk drive, data is stored randomly. In magnetic tapes data is stored sequentially and it is also accessed sequentially. If you want to store the data for a long period then hard disk drives are preferred.
+Procedure for Storing and Handling of Data.
+The procedure for storing and handling of data is given below. Step 1. Understand the existing format of the data. If the data is handwritten or printed text then first convert this handwritten data into digitalform. If the data is readily available in the digital form, then you need not to adopt any conversion process. Step 2. Identify and connect the appropriate storage device for storing of data. There are a large number of storage devices available for storing of data, such as fixed storage devices and removable storage devices. The magnetic coated hard disk is a fixed storage device, while a pen drive or a Compact Disc (CD) ROM are removable storage devices. Based on the data you may decide the requirement of fixed storage device or a removable storage device. Connect the appropriate storage device to your computer system, if it is not readily available. Step 3. Check for virus in externally connected storage device. Many times we use the external storage devices that are already used by other people on other computer machines. There is a strong possibility that these devices may be affected by the viruses present in that system. In such a case you need to check if the storage device is affected by virus by using appropriate antivirus software program. You must clean all the viruses before storing any new data in the externally connected storage devices. Step 4. Understand the size of the data and the space available in the storage device. Some data files are extremely large in size and they require a space in megabytes or gigabytes. Depending upon the size of the data, check if sufficient space is available in the selected storage device. Step 5. Transfer files from computer memory to storage device. Normally the digitised data files are available in computer memory. Such files can be transferred to the storage device by using appropriate operating system commands. Many times you can use some software or applicationto transfer such files into storage device. For example, if an image file is opened by using paint software in Windows then the file can be saved on the pen drive. Step 6. Check if the file is properly saved on storage device. Once the file transfer is completed you need to open the storage device and check that the file is available on the storage device. Also, check if the file can be accessed from the storage device itself. Step 7. Close or end the storing of data and remove the storage device. In this final step we will close all open windows and safely remove the connected storage device from the computer system.
+Practical Activity 19.
+Store the data on computer storage device HDD.
+Material required.
+Computer, software application, such as Word, Excel.
+Procedure.
+1. Open the software application associated with the file type you wish to create. You can open the application by double-clicking on it.
+2. Click on ‘File’ along the top of your screen and select ‘New.’ Some applications use commands like ‘Create New File’.
+3. Type the new data into the file.
+4. Click ‘File’ and select ‘Save’ option to save the file.
+5. Enter the file name in the ‘Save As:’ field. Also provide the file extension.
+6. Click the ‘Save’ button. You have successfully created a file.
+Practical Activity 20.
+Store the data on pen drive.
+Material required.
+Computer, pen drive, software application, such as Word, Excel.
+Procedure.
+1. Open the software application associated with the file type you wish to create. You can open the application by double-clicking on it.2. Click on ‘File’ along the top of your screen and select ‘New.’ Some applications use commands like ‘Create New File’.
+3. Type the new data into the file.
+4. Click ‘File’ and select ‘Save’ option to save the file.
+5. Type the name you want to give the file in the ‘Save As’: and choose location as USB drive. This is the file extension is by default ‘.bmp’.
+6. Click the ‘Save’ button.
+7. Open USB drive and check if the file has been successfully saved on USB drive.
+Data Security.
+It is defined as protection of data against unauthorised modification, destruction, disclosure or transfers either accidentally or intentionally. If data is not provided appropriate security then there are chances that the data can get lost or it can get stolen from your computer system. Sometimes the data can get hacked by hackers. In all such cases the user or owner of the data is at loss. Sometimes it becomes very difficult to re-initiate the data. The issues related to the data security are mostly handled by using the public key infrastructure (PKI) approach. This approach consists of two keys. Both these keys are the binary strings in the range of 1024 bits to 2048 bits. The first key is the public key that is widely known and the second key is the private key, which is known only to owner of the data. These keys must also be stored securely with proper authentication, such as password or pin.
+Precautions to be taken while creating a password.
+Password length should not be less than 8 and
+more than 20 characters.
+Password should contain at least one digit.
+[0-9], one alphabet [A-Z] [a-z] and one special character, such as [@#&*!].
+Please avoid choosing a password that is generic
+in nature, guessable or inferable.Avoid a password that is related to your
+personal data, such as name, date of birth, address, telephone number and car or bike registration number.
+It is a good practice to memorise your password
+rather than write it down somewhere.
+For security reasons, keep changing your
+password at regular intervals.
+Practical Activity 21.
+Logging in to bank account with correct credentials.
+Material required.
+Computer, credentials of your bank account.
+Procedure.
+1. Visit the website of Internet banking to access your bank account.
+2. Enter your login and password.
+3. Observe that after entering the correct login and password you will get access to your bank account details and you can do the transactions.
+4. If the wrong credentials such as login or password are entered, then you will get the error message and you will not be able to access your bank account details.
+5. Change your password by adopting the process of changing password.
+Practical Activity 22.
+Protect PDF file with password.
+Material required.
+Computer, credentials of your bank account.
+Procedure.
+1. Take one handwritten document.
+2. Digitise this document by using a scanner and save it in the PDF format.
+3. While saving the PDF file, set the password in the file security menu.
+4. Observe that this file will open, only after providing the correct password.Data security issues in biometric systems.
+In biometric systems the personal data of employees are collected. This data consists of photographs, signature, date of birth and other personal information. This data must be handled carefully and it should not be leaked to unauthorised personnel. To take care of this many biometric systems assign a field as ‘Sensitive’ to some of the data elements as shown in the following form.
+List of Data Elements.
+Data Field Description Classification. CID; Non-sensitive. ID; Sensitive. Alfa Numeric; Sensitive. Name; Sensitive. Name _Local; Sensitive. E type; Sensitive. Desig _Id; Sensitive. Dept _Id; Sensitive. Reg date; Sensitive. Join date; Sensitive. Reg exp date; Sensitive. Email; Sensitive. Date_Birth; Sensitive. Blood group; Sensitive. Weekly Off; Non-sensitive. Gender; Sensitive. Grade _Id; Non-sensitive. Weekly off flag; Non-sensitive. Religion _Id; H ig hy-sensitive.Visa Expiry Date; Sensitive. Passport Expiry Date; Sensitive. Policy_Id; Non-sensitive. Shift _Id; Non-sensitive. RO; Non-sensitive. HR.
+Sub_Dept_Code; Non-sensitive. VIP; Non-sensitive. Person_Id; Sensitive.
+Fig. 1.73: A typical clause of confidentiality agreement.
+Observe that the data of.
+Religion_Id is a highly
+sensitive data. ID name and date of birth of employee is sensitive data. Company ID (CID) is non-sensitive data. Likewise department code is non-sensitive data. Highly sensitive data is treated as private data. Higher level of protection is
+these fields. Sensitive data is confidential data. This data is also secure. Non-sensitive data is public data. It is usually unprotected. Sensitive data can
+only through the administrator login and password. While non - sensitive data can be accessed easily. Biometric
+equipment or devices are protected from unauthorised uses or viruses by using firewall or antivirus programs.Data confidentiality among the workers in biometric industry.
+Whenever an employee accepts a work order in Biometric industry, then Biometric industry asks the employee to sign a Confidentiality Agreement. This agreement takes care of non-leakages of the personal details of the customers. The various clauses are included in the agreement.
+(Fig. 1.73). The individual hereby agrees that they shall hold in confidence and shall not assign, license, sell, use, commercialise or disclose in any manner whatsoever except under terms of employment or association with <Biometric Industry>, any Intellectual Property or Confidential Information belonging to <Biometric Industry>, to any person or entity, or else under provision governed by this memorandum except as <Biometric Industry> may approve in writing.
+Practical Exercise.
+1. Store the data prepared on the computer on an appropriate storage device.
+2. How will you secure your ATM card pin, credit card pin.
+3. You have been provided some storage devices. Perform the following activity to check it for.
+Viruses, if any present in the device.
+storage capacity of the device.
+available space on the device.
+data size to be stored.
+Check Your Progress.
+A. Fill in the blanks.
+1. Writing of the data means blank of the data.
+2. Reading of the data means blank of the data.
+3. Data handling refers to the process of blank data storing and retrieving.
+4. Data handling should not blank the data.
+5. In hard disk drives data is stored blank.
+6. In magnetic tape drive data is stored blank.7. In optical disk drives data is accessed blank.
+8. For long-term storage of the data blank drives are preferred.
+9. Before storing the data conversion of data is necessary if it is in blank form.
+10. Transfer of the files from computer memory to the storage device is performed by using blank commands of operating system.
+11. Before quitting any software application it is necessary to blank the application.
+B. Multiple choice questions.
+1. Protection of the data against unauthorised modification is called blank.
+(a) data security.
+(b) data disclosure.
+(c) data transfer.
+(d) None of these.
+2. Chances of data loss are more if blank.
+(a) it is modified frequently.
+(b) it is transferred frequently.
+(c) it has no security.
+(d) None of the above.
+3. PKI stands for blank.
+(a) Public Key Infrastructure.
+(b) Public Key Internet.
+(c) Public Keyword Infrastructure.
+(d) Porous Key Infrastructure.
+4. PKI approach is related to blank.
+(a) data modification.
+(b) data destruction.
+(c) data disclosure.
+(d) data security.
+5. In PKI approach the first key is called blank.
+(a) private key.
+(b) public key.
+(c) owner key.
+(d) None of these.
+6. In PKI approach the key that is known to the owner of the data is called blank.
+(a) private key.
+(b) public key.
+(c) owner key.
+(d) user key.
+7. Generally the length of the password should be minimum blank.
+(a) less than 8 characters.
+(b) equal to 8 characters.
+(c) more than 8 and less than 20 characters.
+(d) more than 20 characters.
+8. Every password must contain blank.
+(a) at least one digit.
+(b) one digit and one alphabet.
+(c) one digit, one alphabet and one special character.
+(d) only digits9. Password must be changed blank.
+(a) once in a year.
+(b) never.
+(c) twice in a year.
+(d) at regular intervals.
+C. State whether the following statements are True or False.
+1. To access any bank’s website you need to enter the correct login and password.
+2. If the wrong credentials, such as login and password are entered, then you can access your bank account details.
+3. Always write your password somewhere so that you need not memorise it.
+4. A PDF file cannot be protected by using password.
+5. All the data elements in the biometric system must be classified as non-sensitive elements.
+6. Religion identity of an employee is highly sensitive data element.
+7. Company ID is a sensitive data element.
+8. Highly sensitive data elements can be accessed only through administrator login and password.
+9. Firewalls and antivirus programs protect the biometric equipment from unauthorised use.
+10. Employee working in biometric industry need not sign a confidentiality agreement.
+D. Short answer questions.
+1. What do you mean by data confidentiality among the workers of biometric industry?
+2. List certain sensitive and non-sensitive data elements of biometric data.
+3. Write the steps to protect a file with password.
+4. List any four precautions to be taken while creating a password.
+5. Define data security in biometric systems.
+6. What is PKI approach? Give examples of PKI.
+7. Define the term data handling in biometric system.
+8. Give the procedure for handling of data.
+9. Differentiate between random access and sequential access method of data.

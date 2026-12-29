@@ -1,37 +1,300 @@
-Fibre optics is essential to our telecommunication infrastructure. Optical Fibre Cable (OFC) is ideal for high-speed communication because OFCs use light to transmit data. In the recent era, mostly copper cables have been replaced with optical fibre cables because of the high speed of the transmission. There can be several occasions when we require to join the two optical fibre cables. In such situations, optical fibre splicing is required to join two fibre optic cables together. Optical fibre splicing is a common method used to repair broken cables, extend the length of a cable run, or join different types of fibres. Splicing is faster and more efficient than connectorisation for joining fibres. Splicing is essential for maintaining telecom networks that connect people around the world. It is also used in Local Area Networks (LAN) that connect computers in offices. Fusion splicing and mechanical splicing are the two most common ways of joining together optical fibres permanently.
-To perform fibre optic splicing, we need some basic tools and equipment, such as fibre strippers, cleavers, cleaners, splicers, and protection sleeves. Fibre strippers remove the outer coating and buffer from the fibre, exposing the glass core and cladding.
-This unit covers the optical fibre communication, splicing of optical fibre and the tools and equipment required for splicing.Optical Fibre.
-Communication.
-One day Nitya got a chance to visit the Indian Space Research Organisation (ISRO). There she came to know about the advanced technologies, which are being used in the field of space science. She also came to know about the application of optical fibre technology, which is being used in spacecraft and satellites. She studied and observed the utilisation of optical fibre communication in different sectors. She came to know that the present age technology is the result of many brilliant inventions and discoveries. In the field of communication, our increasing ability to transmit more information, quickly and over longer distances, is the result of these innovations. Communication technology has expanded in the sectors, such as health, education, defence, finance, agriculture, space science, telecommunication, media, entertainment and aviation.
-Communication technology has travelled a long distance from an era of copper wire transmission to optical fibre cable technology. Optical fibre cables are the backbone of optical fibre communication. An optical fibre cable is a glass or plastic fibre that carries data in the form of light. Today, optical fibre cable is the fastest means of communication, as it transfers data at the speed of light. In this chapter, you will understand the technology behind optical fibre communication and its applications.Communication refers to the transfer of information from one end to another end. Information can be in the form of voice, electrical signals, electromagnetic waves, digital data, and light. For example, a conversation between two friends can also be called as communication. In our day-to-day life, one uses various communication technologies such as mobile communication, data communication, optical communication, voice communication and mobile communication. Mobile Communication: It is used for the transmission of signal and provides services to mobile phones. Data Communication: It is used in computer networking for the transmission of data between computers. Optical Communication: It is used for long-distance communication. In most cases, it is used to provide high-speed internet service.
+Optical Fibre Splicing.
+Fibre optics is essential to our telecommunication infrastructure. Optical Fibre Cable (OFC) is ideal for high-speed communication because OFCs use light to transmit data. In the recent era, mostly copper cables have been replaced with optical fibre cables because of the high speed of the transmission. There can be several occasions when we require to join the two optical fibre cables. In such situations, optical fibre splicing is required to join two fibre optic cables together. Optical fibre splicing is a common method used to repair broken cables, extend the length of a cable run, or join different types of fibres. Splicing is faster and more efficient than connectorisation for joining fibres. Splicing is essential for maintaining telecom networks that connect people around the world. It is also used in Local Area Networks.
+(LAN) that connect computers in offices. Fusion splicing and mechanical splicing are the two most common ways of joining together optical fibres permanently. To perform fibre optic splicing, we need some basic tools and equipment, such as fibre strippers, cleavers, cleaners, splicers, and protection sleeves. Fibre strippers remove the outer coating and buffer from the fibre, exposing the glass core and cladding. This unit covers the optical fibre communication, splicing of optical fibre and the tools and equipment required for splicing.Chapter.
+Optical Fibre Communication.
+One day Nitya got a chance to visit the Indian Space Research Organisation (ISRO). There she came to know about the advanced technologies, which are being used in the field of space science. She also came to know about the application of optical fibre technology, which is being used in spacecraft and satellites. She studied and observed the utilisation of optical fibre communication in different sectors. She came to know that the present age technology is the result of many brilliant inventions and discoveries. In the field of communication, our increasing ability to transmit more information, quickly and over longer distances, is the result of these innovations. Communication technology has expanded in the sectors, such as health, education, defence, finance, agriculture, space science, telecommunication, media, entertainment and aviation. Communication technology has travelled a long distance from an era of copper wire transmission to optical fibre cable technology. Optical fibre cables are the backbone of optical fibre communication. An optical fibre cable is a glass or plastic fibre that carries data in the form of light. Today, optical fibre cable is the fastest means
+communication, as it transfers data at the speed of light. In this chapter, you
+will technology fibre its applications.
+Fig.1.1: Nitya with her father visiting the Indian Space Research OrganisationCommunication.
+Communication refers to the transfer of information from one end to another end. Information can be in the form of voice, electrical signals, electromagnetic waves, digital data, and light. For example, a conversation between two friends can also be called as communication. In our day-to-day life, one uses various communication technologies such as mobile communication, data communication,
+communication, communication and mobile communication. Mobile Communication: It is used for the transmission of signal and provides services to mobile phones. Data Communication: It is used in computer networking for the transmission of data between computers. Optical Communication: It is used for long-distance communication. In most cases, it is used to provide high-speed internet service.
+Fig.1.2: Signal transmission between the mobiles.
+Fig.1.3: Transfer of data between computers
+Fig.1.5: Voice communication over landline phones via telephone exchange.
+Fig.1.4: Optical fibre cable used in broadband cable link.
 Voice Communication: It is used in landline phone and Public Switched Telephone Network (PSTN).
-Satellite Communication: It is used in space.
+Satellite Communication: It is used in space
 technology, defence, media, weather forecasting and meteorology.
 Basic Optical Fibre Communication.
-In general, an optical fibre communication network has three sections namely transmitter, optical fibre cable, and receiver as shown in Figure 1.7. For example, when a person 1 places a call to person 2, signals are firstforwarded to the nearby cellular tower (transmitter). Then signals will transfer to the central exchange using optical fibre cables. From the central exchange it will be forwarded to the nearby concerned cellular tower (receiver) using optical fibre cables. In this way, the call is attended by person 2. Data from the sender to the receiver is transferred. To connect sender and receiver a medium is required. This medium can be wired or wireless. The wired medium has a physical link, whereas the wireless medium has a nonphysical link. Wired media defines communication using wires and cables. Some of the wires and cables are twisted pair cables, coaxial cables and optical fibre cables as shown in the Figure 1.9 (a), (b), (c).
-In wireless media communication, link is established wirelessly and the air acts as a medium. Antennas mounted on the towers are used to transfer the signal in wireless communication. Figure 1.10 shows various kinds of antennas, such as the cell site antenna and microwave antenna mounted on the towers.
-Therefore, optical fibre cable is a replacement for copper wire that is used in wired communication.
+In general, an optical fibre communication network has three sections namely transmitter, optical fibre cable, and receiver as shown in Figure 1.7. For example, when a person 1 places a call to person 2, signals are firstforwarded to the nearby cellular tower (transmitter). Then signals will transfer to the central exchange using optical fibre cables. From the central exchange it will be forwarded to the nearby concerned cellular tower (receiver) using optical fibre cables. In this way, the call is attended by person 2. Data from the sender to the receiver is transferred. To connect sender and receiver a medium is required. This medium can be wired or wireless. The wired medium has a physical link, whereas the wireless medium has a nonphysical link. Wired media defines communication using wires and cables. Some of the wires and cables are twisted pair cables, coaxial cables and optical fibre cables as shown in the Figure.
+Fig.1.7: Sections of optical fibre communication.
+Fig.1.8: Data transfer process.
+1.9 (a), (b), (c). In wireless media communication, link is established.
+Fig.1.9: (a) Twisted pair cable.
+(b) Coaxial cable (c) Optical fibre cable
+wirelessly and the air acts as a medium. Antennas mounted on the towers are used to transfer the signal in wireless communication. Figure 1.10 shows various kinds of antennas, such as the cell site antenna and microwave antenna mounted on the towers. Therefore, optical fibre cable is a replacement for copper wire that is used in wired communication.
 Optical Fibre Cable.
-Optical fibre cables have very thin and long fibres like human hairs. These fibres are made up of glass or plastic. The light propagates from one end to another through these glass/plastic fibres. Figure 1.11 shows a signal transmission through copper cable and optical fibre cable.Structure of an Optical Fibre Cable.
-Optical fibre cable (OFC) is made up of glass or plastic fibre, coated with several layers. The various layers in optical fibre cable are shown in Figure 1.12. The structure of an optical fibre includes the following parts: (a)  Core (b)  Cladding (c)  Buffer (d)  Strength Member (e)  Jacket (a) Core: It is the thin and innermost part of an optical fibre cable. Figure 1.13 (b) shows the side view of the core in optical fibre cable. It is made up of glass. Through this, signal travels from one end to another in the form of light. (b) Cladding: It is the outer layer of an OFC, which surrounds the core. It reflects the light back into the core. It helps to trap the light in the core using Total Internal Reflection. This concept will be discussed later. Figures 1.13 (a) and 1.13 (b) show the front and side view of cladding in OFC.Core and cladding of optical fibre are available in variety of sizes. Table 1.1 represents various core and cladding diameters.
-(c) Buffer: As you know, the core is the portion of OFC through which light travels and the cladding helps in trapping the light into the core. However, it is necessary to provide protection to the core and cladding from external and environmental damage. The buffer is one such protective layer. It is made up of a hard-plastic coating. Buffer can be of two kinds: loose-tube buffer or tight buffer. Loose-tube Buffer : It consists of a buffer layer that has a diameter much larger than the diameter of the fibre. It allows the fibre to move smoothly into the buffer. An optical gel is filled in the buffer to protect the fibre from water. These are designed to be installed in harsh environments, such as dense forests, and areas prone to heavy rainfall. A typical loose-tube buffer is shown in Figure 1.14. Tight Buffer : It consists of a buffer layer in which optical fibres are attached tightly. In other words, it does not allow fibre to move smoothly into the buffer. They are mostly used for the indoor installation of optical fibre cables (Figure 1.15).
-(d)	Strength.
-Member: In extreme environmental conditions, hard plastic layer of buffer in OFC is not sufficient. In order to increase the strength of the OFC, additive material is used. They increase the tensile strength of OFC. Figure 1.16 shows that the strength member is placed between the buffer and jacket. It also protects the fibre against stretching and excessive bending. Materials like aramid yarn, and fibreglass are used as a strength material.Aramid Yarn: It is a man-made synthetic fibre. It is lighter, flexible, and fire-resistant. Aramid yarn is called Kevlar. Typical aramid yarn in optical fibre cable is shown in Figure 1.16. Fibre Glass: It is made up of extremely fine fibres of glass. They are used to protect optical fibre cables from heavy external physical loads. Figure 1.17 shows typical fibre glass. (e) Jacket: It is a protective layer over the strength material of an optical fibre cable. This part protects the fibre from the adverse outside environment, including sunlight, snowfall, and rainfall. The jacket is made of plastic material, such as Polyvinyl Chloride (PVC), Polyethylene, and Polyvinyl Di Fluoride (PVDF). Optical fibre cables may have a number of fibres, on each fibre separate jackets are used. There are known as inner jackets and the common outer jacket is known as a sheath, as shown in Figure 1.18.
-Table 1.2 illustrates the material used to manufacture the various layers, such as the core, cladding, strength member, buffer, and jacket of an optical fibre cable.Assignment 2.
+Fig.1.10: Antenna mounted on the tower.
+Optical fibre cables have very thin and long fibres like human hairs. These fibres are made up of glass or plastic. The light propagates from one end to another through these glass/plastic fibres. Figure 1.11 shows a signal transmission through copper cable and optical fibre cable.Fig.1.11: Copper cable carrying electrical current and optical fibre carrying light signal.
+Structure of an Optical Fibre Cable.
+Optical fibre cable (OFC) is made up of glass or plastic fibre, coated with several layers. The various layers in optical fibre cable are shown in Figure 1.12. The structure of an optical fibre includes the following parts:
+(a) Core.
+Strength members Aramid Yarn (Kevlar).
+(b) Cladding.
+(c) Buffer.
+(d) Strength Member.
+(e) Jacket.
+(a) Core: It is the thin and innermost part of an optical fibre cable. Figure 1.13 (b) shows the side view of the core in optical fibre cable. It is made up of glass. Through this, signal travels from one end to another in the form of light.
+Buffer Fig.1.12: Diameter of various layers in an optical fibre cable.
+(b) Cladding: It is the outer layer of an OFC, which surrounds the core. It reflects the light back into the core. It helps to trap the light in the core using Total Internal Reflection. This concept will be discussed later. Figures 1.13 (a) and 1.13 (b) show the front and side view of cladding in OFC.
+Fig.1.13: (a) Cross-sectional view of single-mode optical fibre cable (b) Side view of single-mode optical fibre cableCore and cladding of optical fibre are available in variety of sizes. Table 1.1 represents various core and cladding diameters.
+Table 1.1: Size of core and cladding diameter in different optical fibre cables Multimode Optical Fibre- Graded Index (Diameter i(nµm)) over 85.
+Single-mode Optical Fibre (Diameter; Multimode Optical Fibre-Step Index (Diameter i(nµm)) over 600. Fibre Buffer Fig.1.14: Loose tube buffer Fibre Tight Buffer Fig.1.15: Tight buffer; (inµm)) over (8–9). Core; 32.5; 60; 50; 32.5. Cladding; 125; 125; 140; 1200; 125; 125; 125.
+(c) Buffer: As you know, the core is the portion of OFC through which light travels and the cladding helps in trapping the light into the core. However, it is necessary to provide protection to the core and cladding from external and environmental damage. The buffer is one such protective layer. It is made up of a hard-plastic coating. Buffer can be of two kinds: loose-tube buffer or tight buffer. Loose-tube Buffer: It consists of a buffer layer that has a diameter much larger than the diameter of the fibre. It allows the fibre to move smoothly into the buffer. An optical gel is filled in the buffer to protect the fibre from water. These are designed to be installed in harsh environments, such as dense forests, and areas prone to heavy rainfall. A typical loose-tube buffer is shown in Figure 1.14. Tight Buffer: It consists of a buffer layer in which optical fibres are attached tightly. In other words, it does not allow fibre to move smoothly into the buffer. They are mostly used for the indoor installation of optical fibre cables (Figure 1.15). Member: In extreme environmental.
+(d) Strength
+conditions, hard plastic layer of buffer in OFC is not sufficient. In order to increase the strength of the OFC, additive material is used. They increase the tensile strength of OFC. Figure 1.16 shows that the strength member is placed between the buffer and jacket. It also protects the fibre against stretching and excessive bending. Materials like aramid yarn, and fibreglass are used as a strength material.Aramid Yarn: It is a man-made synthetic fibre. It is lighter, flexible, and fire-resistant. Aramid yarn is called Kevlar. Typical aramid yarn in optical fibre cable is shown in Figure 1.16. Fibre Glass: It is made up of extremely fine fibres of glass. They are used to protect optical fibre cables from heavy external physical loads. Figure 1.17 shows typical fibre glass.
+(e) Jacket: It is a protective layer over the strength material of an optical fibre cable. This part protects the fibre from the adverse outside environment, including sunlight, snowfall, and rainfall. The jacket is made of plastic material, such as Polyvinyl Chloride (PVC), Polyethylene, and Polyvinyl Di Fluoride (PVDF). Optical fibre cables may have a number of fibres, on each fibre separate jackets are used. There are known as inner jackets and the common outer jacket is known as a sheath, as shown in Figure 1.18.
+fibre cable Fig.1.17: Fine fibre of glass; Layers; Materials. Core; Glass or Plastic. Cladding; Glass or Plastic. Strength Member; Stranded steel, Kevlar, Nylon. Buffer; Only glass, Glass and polymers, Only polymer. Jacket; Polyethylene, Polyvinyl Chloride, Polyurethane, Polyester Elastomers.
+Fig.1.16: Aramid yarns in optical.
+Fig.1.18: Sheath as an outer layer of cable with multiple jackets on the fibre.
+Table 1.2 illustrates the material used to manufacture the various layers, such as the core, cladding, strength member, buffer, and jacket of an optical fibre cable.
+Table 1.2: Material used to manufacture layers of optical fibre cableAssignment 1.
+Match the following layers and material of optical fibre cable with their correct feature:
+S. No; Optical Fibre Cable Layer and Coating; Feature. 1; Loose-tube buffer; It has a slightly lower refractive index than that of the core. 2; Strength member; The outermost jacket contains. multiple layers of jacket and strength members. 3; Polyvinyl Chloride (PVC); It is a piece of strong thread running through the jacket. 4; Core; It has an inner diameter much larger than the diameter of the fibre. 5; Cladding; The buffer layer is applied directly over the fibre. 6; Tight buffer; It is a type of jacket used for indoor cable runs. 7; Steel jackets; It is the thin glass centre of the fibre where the light travels. 8; Polyethylene; This material is used as a jacket for outdoor. 9; Sheath; It helps to increase a cable's tensile strength.
+Applications of Optical Fibre Cable.
+Optical fibre cables have revolutionised the world of digital communication. As optical fibre communication offers high speed and security, they are used in every sector. The major areas are Internet Service Providers (ISP), telephone exchange, computer networks, health, defence and aerospace.
+1. Internet Service Provider (ISP): OFCs offer high
+bandwidth, hence, it is suitable for transmitting large amounts of data at very high speeds. This optical fibre technology is, therefore, widely used by ISPs.
+2. Telephone Exchange: OFCs are used in telephone exchanges. The presence of OFCs in the exchange gives additional benefits to the user. It provides a faster path to connect the users at different ends with better voice quality and services.3. Computer Network: It is a system, in which multiple computers are connected to each other to share information and resources. This sharing of information and resources is easier, more secure and faster because of the presence of OFCs in the network.
+4. Health: OFCs are widely used in medical equipment, pharmaceutical industries, and medical research institutes. For example, OFCs are used to provide illumination in endoscopy.
+5. Defence and Space: To fulfil a high level of data security in the field of defence and aerospace, OFC is a right choice to be used for high-speed transmission of data and a secured network.
+Concept of Light Propagation.
+You have seen a variety of objects in the world around us. However, you are not able to see anything in a dark room. Things become visible on lighting up the room. What makes it visible? During the daytime, the sunlight helps us to see objects. An object reflects the light that falls on it. This reflected light reaches our eyes and enables us to see things. Figure.
+1.19 illustrates how a person can see the objects. In our daily lives, we have so many examples of reflection and refraction of light, such as image formation by a mirror because of reflection of light and the colours of the rainbow and twinkling of stars because of refraction of light.
+Fig.1.19: Reflection of light ray into the eyes.
+Fig. 1.20: (a) Reflection in a mirror (b) Rainbow due to refraction of light (c) Twinkling of stars due to the refraction of light.
+Nature of Light: Light exhibits both wave and particle nature.Fig.1.21: Wave nature of light.
+(a) Wave Nature of Light: In wave nature, light acts like an electromagnetic wave, which travels at the speed of light ‘c’ in a vacuum. For example, if one mixes the oil in water, one could be able to see the wave nature of light as shown in Figure 1.21. Figure 1.22 shows the electromagnetic wave in which ‘E’ is the electric field, and ‘B’ is the magnetic field. On the basis of the light propagation, a pattern of waves can be further classified as transverse and longitudinal waves (Figure 1.23). When a wave oscillates perpendicular to the direction in which it is traveling, such waves are called transverse waves. The wave pattern of transverse wave is shown in Figure 1.24.
+Fig.1.22: Light as an electromagnetic wave
+Fig.1.24: Propagation pattern of transverse wave.
+Fig.1.23: Transverse wave propagation pattern in the water.
+If you throw a stone in still water, waves are formed. The pattern followed by the wave in water is transverse in nature. This example illustrates how a transverse wave travels in a medium. When the wave oscillates in the same direction in which it is traveling, it is called a longitudinal wave. Longitudinal wave is shown in Figure 1.25.
+Fig.1.25: Propagation pattern of longitudinal wave.
+Sound waves are examples of longitudinal waves. When sound travels through a medium, such as solid, liquid or gas, it travels because of the vibration in the adjacent particles in the medium. Energy from the source will pass to the particles, from there it will reach the ear as shown in Figure 1.26. Thus, you can say sound waves are longitudinal in nature.
+Fig.1.26: Sound traveling in the airKnow More….
+Waves have two important characteristics, i.e., wavelength and frequency. Wavelength: Distance covered by the one complete cycle of the wave is called as wavelength. It measures in metre.
+Frequency: Number of cycles in one second is termed as frequency. It measures in Hertz. The time-period (T) of a waveform is for one full cycle, i.e., 0˚ to 360˚. The relationship of frequency (f) and time period (T) is given by the equation. f = 1 / T T = 1 / f.
+Fig. 1.28: High and low frequency.
+Note: Wavelength and frequency are inversely proportional to each other. Hence, higher the frequency, lower will be the wavelength and vice versa. Speed of Light: The speed of light in a vacuum is approximately 3×10 to the power 8 m/sec. It takes approximately 8.3 minutes to reach the Earth’s surface from the Sun.
+Speed of Light 300000000 m/sec.
+Fig.1.29: Speed of light.
+Electromagnetic Spectrum: It is the range of all electromagnetic waves, such as visible light waves,microwaves, radio waves, X-rays, gamma rays, and infrared rays. The visible light is the portion of the electromagnetic spectrum that is visible to the human eyes. The visible region includes seven colours. Sunlight is an example of visible light.
+Radiowave Microwave Infrared Visible Ultraviolet X-ray Gamma Ray.
+Building Human Honeybee Pinpoint Protozoan Molecule Atom Atomic Nuclei.
+Fig. 1.30: Electromagnetic spectrum.
+In Figure 1.30, observe that the different waves have different wavelengths. For example, a radio wave can have a maximum wavelength equal to a tall building. In the same way, gamma rays can have a maximum wavelength equal to nuclei of an atom. Likewise, you can interrelate the other images with a wavelength of different waves. Frequency bands and their applications are listed in Table 1.3.
+Table 1.3: Applications in various frequency bands.
+Frequency Bands; Applications. Radio waves; They are used in radio and television signals broadcasting. Microwaves; They are used in satellite communication, military equipment, and microwave ovens. Infrared radiation; They are used in remote controls, heat- and night vision cameras. Visible light; They are used in traffic signals, vehicle headlamps, indicators and many more. Ultraviolet; They are used in hospitals for cleaning the bacteria, microbes, and living.
+sensitive thermal and imaging cameras,
+microorganisms present on the surgical equipment.X-rays; They are commonly used in X-ray machines to check fractures in bones inside human body. Gamma rays; They are used to kill cancer cells.
+(b) Particle Nature of Light: In particle nature, energy
+carried by light is in the form of separate bundles of energy, these are called photons. Figure 1.31 shows that sunlight consists of photons. Light travels in a straight line. The speed of light depends on the medium through which it passes. If it passes through the polished surface, then it bounces back known as reflection, and if it passes from one medium to another, say from air to water it bends, known as refraction. Reflection: A highly polished surface, such as a mirror, reflects light falling on it, as shown in Figure 1.32. The image is seen in the mirror, because the light from the polished surface of the mirror reflects and reaches your eyes. Reflection occurs when the rays of light bounce back in the same medium after reflection. The incoming light ray is called the incident ray. The light ray bouncing back into the same medium is called the reflected ray. The normal is an imaginary line perpendicular to the surface. The angle of incidence is measured between the incident ray and the normal. The angle of reflection is measured between the reflected ray and the normal as shown in Figure 1.33. Let us recall the laws of reflection of light.
+Fig.1.31: Particle nature of light Normal i r P mirror Perpendicular to surface Incident ray Surface Fig. 1.33: Reflection of light; Practical Exercises. Activity 1. Demonstrate to prove the laws of reflection through a plane mirror.
+Fig.1.32: Reflection of light through.
+(i) The angle of incidence is equal to the angle of reflection, and.
+(ii) The incident ray, normal and reflected ray, all lie on the same plane.
+These laws of reflection are applicable to all types of reflecting surfaces including spherical surfaces.Soft board, white sheet of paper, optical pins, mirror, pencil, protractor and ruler.
+1. Place the paper on the board and fix it.
+2. Place the mirror vertically on the white sheet of paper and trace its edge.
+3. Draw a line at right angle to the edge of mirror that will act as normal ‘ON’.
+4. Starting with an angle i of 30˚, draw an incident ray and place two pins, P and Q along it.
+5. Observe the reflected ray using a mirror and mark the position of as R and S. Fix the pins at the respective points.
+6. Remove pins R and S and join the dots by drawing a straight line.
+7. Measure and record angle ‘R’.
+8. Repeat the procedure 4, 5, 6 and 7 for angles incidence angle i = 35˚, 40˚, 45˚, 50˚ and 55˚.
+9. Note down the values in the table. Carefully observe the result as:
+(i) The angle of incidence equals the angle of reflection.
+(ii) Incident ray, reflected ray and the normal at the point of incidence lie in the same plane.
+Hence, the laws of reflection proved.
+Fig.1.34: Set up for law of reflection.
+Fig.1.35: Bending of pencil in the glass.
+Fig. 1.36: Lemon in the glass.
+Refraction: Light travels in a straight line in a transparent medium. What happens, when light enters from one transparent medium to another? Is it still moving in a straight path or it has changed its direction? Recall your day-to-day experiences. Have you seen a pencil, partly immersed in a water glass? It appears to be displaced at the interface of air and water as shown in Figure 1.35. You may have seen that a lemon kept in a water glass appears bigger than its actual size as shown in Figure 1.36, when viewed from the side of the glass.These observations indicate that light does not travel in the same direction, when it travels through different mediums. It appears that when travelling obliquely from one medium to another, the direction of propagation of light changes in the second medium. This phenomenon is known as refraction of light. It is illustrated in Figure 1.37.
+Assignment 2.
+1. Place a coin at the bottom of a bucket filled with water.
+2. Observe the coin and try to pick up the coin in the first attempt. Did you succeed in picking up the coin?
+3. Repeat the activity. Why did you not succeed in doing it in first attempt?
+4. Ask your friends to do this. Compare your experience with their experience.
+Fig.1.37: Refraction of light.
 Laws of Refraction.
-(i)  The incident ray, refracted ray and normal all lie on the same plane. (ii)  The ratio of the sine of the angle of incidence to the sine of the angle of refraction is a constant. This law is also known as Snell’s law of refraction. If ‘i’ is the angle of incidence and ‘r ’ is the angle of refraction, then
-This constant is called the refractive index. Let us study the ‘refractive index’ in detail.
-Refractive Index: It determines the speed with which a light beam travels in a medium. The refractive index of a material is dimensionless. n=c/v, where, ‘c’ is the speed of light in vacuum, and ‘v’ is the speed of light in the medium.As you know a ray of light that travels from one transparent medium into another, will change its direction in the second medium. The bending of light will depend upon the extent of the refractive index of the medium. The speed of propagation of light varies in various mediums. It turns out that light propagates at different speeds in different mediums. Light travels faster in vacuum with a speed of 3×108 m/s. In the air, the speed of light is only marginally less as compared to that in vacuum. It reduces considerably in glass or water.
-The refractive index of several mediums is given in Table 1.4. From Table 1.4, you can see that the refractive index of water is 1.33. It means that the ratio of the speed of light in air and the speed of light in water is equal to 1.33.
-Consider an example, if a coin is placed in a beaker containing water. The coin will look upward at its exact position as shown in Figure 1.38. This is due to changes in the refractive index of air and water.
-Example: The speed of light in a medium is 2 ×108 m/s. What is the refractive index of that medium? Solution: n = c/v = 3 × 108 / 2 × 108 = 1.5 The refractive index of the material is 1.5 and it is unitless.
-Assignment 3.Assignment 4.
-(a)  Step-index Fibre: In this, a refractive index of the core and cladding is in the form of the staircase. It means that there is a sudden change in the refractive index of the core and cladding. In such fibre, light rays propagate in a zigzag manner inside the core as shown in Figure 1.46.
-. (b)  Graded-index Fibre: In this, the core itself has several layers. The layer, which is close to the axis of optical fibre, has a more refractive index as compared to the next layers. Alternatively, if you move from the axis of optical fibre toward the cladding within the core, the refractive index decreases as shown in Figure 1.47. Finally, atthe interfacing point of core cladding, the light will be reflected in the core.
-Losses in Optical Fibre Cable.
-Losses in optical fibre may occur at the time of transmission. Due to a decrease in the intensity of the light or spreading of the light in different directions, the signal carrying information or data may become weak and not able to transmit the data at a faster rate. This is because of the degraded signal. This degradation of a signal may occur due to attenuation and dispersion. Figure 1.48 shows the signal degradation in optical fibre cable.In OFC, several types of losses can occur; some of them are explained below: (a)  Attenuation: The strength of the light signal goes on decreasing as it travels along the length of the fibre as shown in Figure 1.49. Attenuation is measured in a logarithmic unit of decibel (dB). Consider an example, the light signal is in the form of digital, i.e., ‘0’s and 1’s and when it is weakened, it becomes difficult to distinguish between the 0’s and 1’s. The bits are sometimes so weakened that bit ‘1’ appears to be a ‘0’ bit. Hence, to rectify this problem of attenuation a device known as an amplifier or repeater is required to regain the strength of the signal. The attenuation is caused due to the absorption, scattering loss, and bending loss in optical fibres.
-Consider an example, a signal is transferred from one end of fibre to the other end. Measure the signal strength at the first end, and at another end as shown in Figure 1.50. Compare and observe the difference.(b)  Absorption: In OFC, absorption of light can happen because of the fibre material used. The fibre material absorbs light and this absorbed light energy is converted into heat radiation, due to the presence of impurities in the fibre material. This heat radiation will get wasted. (c)  Scattering: It defines light, and is dispersed in all directions. This dispersion is caused due to structural imperfections in the optical fibre material (Figure 1.51). (d)  Bend Loss: Incorrect handling of optical fibre is one of the common problems that can result in loss in optical fibre, like bend loss. When OFC is bent, it causes a loss of light in the fibre. There are two types of bends namely micro bending and macro bending. Typical, micro bending and macro bending losses are shown in the Figure 1.52.(a)	 Intermodal Dispersion: It occurs in multimode.
-fibre. When a number of light pulses are injected into the fibre, some of them do not reach simultaneously at the end of the fibre. In multimode OFC, each ray of light has a different wavelength travel. Therefore, each ray will travel at a different speeds inside the fibres and reach the fibre end at different times. However, sometimes there is an overlapping of the rays at the fibre output. Because of this, the ray spreads and it will be then difficult to distinguish rays at the output of the fibre. For example, if transmitting the three pulses, i.e., the first pulse represents 1, the second pulse represents 0, third pulse represents 1 at the input of OFC. After sometime, when bits reach the output, then at the end of fibre, it is received as 111 (Figure 1.54).(b)	 Intramodal or Chromatic Dispersion: It is.
+(i) The incident ray, refracted ray and normal all lie on the same plane.
+(ii) The ratio of the sine of the angle of incidence to the sine of the angle of refraction is a constant. This law is also known as Snell’s law of refraction.
+If ‘i’ is the angle of incidence and ‘r ’ is the angle of refraction, then
+sin i sin r = constant This constant is called the refractive index. Let us study the ‘refractive index’ in detail.
+Note: For the case of θ1= 0 (i.e., a ray perpendicular to the interface), the solution is θ1= 0 regardless of the values of refractive index n1 and refractive index n2. It means a ray entering a medium perpendicular to the surface, is never bent.
+Refractive Index: It determines the speed with which a light beam travels in a medium. The refractive index of a material is dimensionless. n=c/v, where, ‘c’ is the speed of light in vacuum, and ‘v’ is the speed of light in the medium.Water Coin appears here Coin.
+Fig.1.38: Observe the coin in the glass beaker.
+As you know a ray of light that travels from one transparent medium into another, will change its direction in the second medium. The bending of light will depend upon the extent of the refractive index of the medium. The speed of propagation of light varies in various mediums. It turns out that light propagates at different speeds in different mediums. Light travels faster in vacuum with a speed of 3×10 to the power 8 m/s. In the air, the speed of light is only marginally less as compared to that in vacuum. It reduces considerably in glass or water. The refractive index of several mediums is given in Table 1.4. From Table 1.4, you can see that the refractive index of water is 1.33. It means that the ratio of the speed of light in air and the speed of light in water is equal to 1.33. Consider an example, if a coin is placed in a beaker containing water. The coin will look upward at its exact position as shown in Figure 1.38. This is due to changes in the refractive index of air and water.
+Table 1.4: Refractive index of some material.
+Material; Refractive Index; Material; Refractive Index. Air; (1.00) over (1.31); Turpentine oil; (1.47) over (1.47). Ice; Glycerine. Water; Rock salt. Alcohol; (1.33) over (1.36); Ruby; (1.54) over (1.71). Kerosene; 1.44; Diamond; 2.42.
+Example: The speed of light in a medium is 2 ×10 to the power 8 m/s. What is the refractive index of that medium? Solution: n = c/v = 3 × 10 to the power 8 / 2 × 10 to the power 8 = 1.5 The refractive index of the material is 1.5 and it is unitless.
+Assignment 3.
+1. A ray of light traveling in air enters into water. Does the light ray bend towards the normal or away from the normal? Why?
+2. Light enters from air to glass having refractive index 1.50. What is the speed of light in the glass? The speed of light in vacuum is 3×10 to the power 8 m/s.
+3. Suppose, you have kerosene, turpentine oil and water. In which of these does the light travel fast? Use the information given in Table 1.4.4. The refractive index of diamond is 2.42. What is the meaning of this statement?
+5. A medium is having a refractive index of 2.5. Determine the speed of light in the medium.
+Total Internal Reflection.
+When light hits an interface between two different mediums, it may behave in different ways. Typically, the light partially refracts and partially reflects. Consider an example of glass and air as shown in Figure 1.39. Figure 1.39 shows three rays of light A, B and C. Glass has a higher refractive index than air. When light travels from the medium of glass to the second medium of air, then it bends away from the normal. Light ray ‘A’ shows the first case of refraction. Light ray ‘B’ shows that the refracted ray becomes parallel to the surface of the glass at a particular angle called the critical angle. Now, at any angle greater than this critical angle (θc) the light will be reflected inside the glass only as shown by light ray ‘C’. When the light travels from one medium to another, say from water to air as shown in Figure 1.39, then the incident angle (θ1) is less than the critical angle (θc) the light is transmitted through the air. But if light travels at an incident angle (θ1) greater than the critical angle (θc), it will not pass through the air. Instead, it will be reflected to the first medium, i.e., water. Hence, this phenomenon is known as Total Internal Reflection.
+Fig.1.39: Concept of total internal refraction at air and glass interface.
+The concept of total internal reflection is used in optical fibre communication. The propagation of light in the fibre occurs by the method of total internal reflection.Total Internal Reflection (TIR).
+Fig.1.40: Propagation of light in the core of fibre cable using total internal reflection.
+Figure 1.40 shows the propagation of light through an optical fibre cable. This propagation is due to total internal reflection in the core. The refractive index of the core is larger than that of the cladding. Due to the difference in the refractive indices of the core and the cladding, light is confined in the core. But the angle of light entering the fibre must be greater than the critical angle, and then only the total internal reflection takes place. Because of this total internal reflection, light passes through the glass fibre up to a longer distance.
+Table 1.5: Refractive index of core and cladding.
+Single-mode Optical Fibre; Multimode Optical Fibre. Core; 1.45; 1.425–1.480. Cladding; 1.44; 1.417–1.460.
+Some of the important terms used to illustrate the propagation of light inside the fibre are: numerical aperture, acceptance angle and acceptance cone of the fibre.
+Numerical Aperture (NA).
+It is the light-collecting ability of an optical fibre. More the NA, the more efficient the fibre will be. It is also known as a Figure of merit. The NA is related to the refractive index of the core (n1), cladding (n2) and outer medium (n0) as
+If the medium is air, then n0 =1, then NA
+n Let us see how to measure the numerical aperture in practical activity 2.
+Practical Exercises.
+Demonstrate to measure the numerical aperture of Optical Fibre Cable (OFC).
+Material Required.
+Optical Fibre Trainer (OFT) kit, optical fibre cable, screen, connecting wires, NA measurement unit, frequency generator.1. Prepare the set-up to measure the numerical aperture as shown in Figure 1.41.
+2. Connect the power supply to the OFT kit, and make all the connections.
+3. Connect one end of the OFC to the OFT kit and other end to the numerical aperture jig.
+4. Vertically, hold the white screen with four concentric circles (10, 15, 20 and 25mm diameter) such that the optical fibre axis is perpendicular.
+5. Maintain a suitable distance to make the red spot emitted from the optical fibre coincide with the 10cm circle. Note that the circumference of a circle must coincide with the circle.
+6. Record L, the distance of the screen from the fibre end and note the diameter W of the spot.
+7. Compute the numerical aperture using a formula, NA=sin θ =W/ square root of (4L squared+ W squared) where θ is called the acceptance angle, it is the maximum angle of incidence at the input end of the optical fibre. So, the optical ray can just propagate within the optical fibre.
+8. Tabulate the reading and repeat the experiment for 15mm, 20mm, and 25mm diameter too.
+S. No; Length (mm); Diameter of the Spot; Numerical Aperture; Acceptance Angle (Degree). (1.) over (2.); 9/14; ((mm)) over 10; ((NA)) over (0.4); (23.5) over (23.5). 15; 0.4.
+9. The numerical aperture of an optical fibre cable is 0.4 mm.
+n2 Fibre cladding b. θ2 θc; Reflected ray. c a n1 Fibre core. n2 Fibre cladding. Entrance rays (n<n1).
+Numerical Aperture rays Fig.1.41: Set up to measure the numerical apertureAcceptance Angle.
+It is the maximum angle made by the light ray with the fibre axis, so that light can propagate through the fibre after total internal reflection. Relation between NA and acceptance angle, NA = sin α.
+Acceptance Cone.
+It is the cone in which light incident at an acceptance angle or less than the acceptance angle and then the light can propagate through the fibre after total internal reflection. The propagation of light through the optical fibre cable is shown in Figure 1.42.
+Fig.1.42: Light propagation through the optical fibre cable.
+Classification of Optical Fibre.
+Optical fibres can be classified based on the materials used and modes of propagation of light. “Mode” refers to the number of paths for the light rays within the OFC.
+Material-Based Classification: On the basis of the
+material optical fibres are classified into two types: Glass fibres and Plastic fibres.
+1. Glass Fibres: Most of the optical fibres are made up of glass. The glass contains a material known as silica. Silica is made from the sand.
+2. Plastic Fibres: Plastic-made fibres are obtained from polymers like Poly Methyl Metha Acrylate (PMMA),Polyethene (PE), Polystyrene (PS). These are useful in a harsh environment, where greater strength is required.
+Transmission Mode-based Classification: When the
+light is guided through the optical fibre, it exhibits certain modes. These modes can be thought of as rays of light. Modes of the fibre are classified into two types, namely, single-mode and multimode fibres, as shown in Figure 1.43. Multimode fibres are further classified as step index and graded index.
+Fig.1.43: Classification of optical fibre based on transmission mode.
+1. Single-mode Fibre: In this, only one light ray is used to send the data for transmission as shown in Figure 1.44.
+Fig.1.44: Single-mode optical fibre cable.
+2. Multimode Fibre: It allows more than one ray to propagate along the fibre. The multiple modes from a light source move through the core in different paths as shown in Figure 1.45.
+Fig.1.45: Multimode optical fibre cablePractical Exercises.
+Identify single-mode and multimode fibre.
+Material Required.
+Optical fibre cable, laser source, optical connector, plain white sheet.
+Procedure.
+1. Connect the laser light using optical connector to one end of OFC.
+2. Focus the other end of OFC on white paper.
+3. Observe the diameter of LASER light coming out of the fibre. If the diameter is too broad, then it is multimode fibre or otherwise if the diameter is too small, then it is single-mode fibre.
+Assignment 4.
+Suppose, you have LED light source and you want to pass the light through the fibre cable. What type of fibre you will use and why? How much light is propagated through the fibre end. Use both single-mode and multimode fibre and compare the result. Similarly, use a LASER light and observe the result for the same. Multimode fibres are further divided into the step index and graded-index multimode fibre.
+(a) Step-index Fibre: In this, a refractive index of the core and cladding is in the form of the staircase. It means that there is a sudden change in the refractive index of the core and cladding. In such fibre, light rays propagate in a zigzag manner inside the core as shown in Figure 1.46.
+Fig.1.46: Optical signal in step index fibre.
+(b) Graded-index Fibre: In this, the core itself has several layers. The layer, which is close to the axis of optical fibre, has a more refractive index as compared to the next layers. Alternatively, if you move from the axis of optical fibre toward the cladding within the core, the refractive index decreases as shown in Figure 1.47. Finally, atthe interfacing point of core cladding, the light will be reflected in the core.
+High-order Modes (faster).
+Low-order Modes Graded-index Fibre (slower) Fig.1.47: Optical signal in graded-index fibre Table 1.6: Comparison of single-mode and multimode. Single-mode; Multimode. (S.No.) over (1.); Only a single light ray passes through the core of the fibre; fibre core. 2; The core diameter of single-mode fibre is about 8–6 micrometre (µm). Whereas, the cladding diameter is about 125 micrometre (µm); micrometre (µm). 3; Single-mode fibres are used for long distance communication 50 to 60 km; Multimode fibres are used for short distance communication such as buildings or campuses up to 10–15 km. 4; Single-mode fibre has a higher bandwidth and less attenuation; Multimode fibre has lower bandwidth and higher attenuation. 5; Single-mode fibre allows less dispersion; Multimode fibre allows more dispersion. 6; LASER (Light Amplification by Stimulated Emission of Radiation) beam is used to pass the light in the fibre; LED (Light Emitting Diode) is used to pass the light in the fibre. 7; It is suitable for WAN (Wide Area Network), MAN (Metropolitan Area Network), campus etc; It is suitable for LAN (Local Area Network). Losses in Optical Fibre Cable Losses in optical fibre may occur at the time of transmission. Due to a decrease in the intensity of the light or spreading of the light in different directions, the signal carrying information or data may become weak and not able to transmit the data at a faster rate. This is because of the degraded signal. This degradation of a signal may occur due to attenuation and dispersion.
+More than one light ray travels along with the.
+The core diameter of multimode fibre is about 50 micrometre (µm) and 62.5 micrometre (µm). Whereas, the cladding diameter is about 125Signal, Degradation in, Fibre Optical.
+Fig.1.48: Signal degradation and its classification in optical fibre communication.
+In OFC, several types of losses can occur; some of them are explained below:
+(a) Attenuation: The strength of the light signal goes on decreasing as it travels along the length of the fibre as shown in Figure 1.49. Attenuation is measured in a logarithmic unit of decibel (dB). Consider an example, the light signal is in the form of digital, i.e., ‘0’s and 1’s and when it is weakened, it becomes difficult to distinguish between the 0’s and 1’s. The bits are sometimes so weakened that bit ‘1’ appears to be a ‘0’ bit. Hence, to rectify this problem of attenuation a device known as an amplifier or repeater is required to regain the strength of the signal. The attenuation is caused due to the absorption, scattering loss, and bending loss in optical fibres.
+Fig.1.49: Reduction in strength of the optical pulse.
+Consider an example, a signal is transferred from one end of fibre to the other end. Measure the signal strength at the first end, and at another end as shown in Figure 1.50. Compare and observe the difference.Fig. 1.50: Attenuation loss at transmitter and receiver ends of optical fibre cable.
+(b) Absorption: In OFC, absorption of light can happen because of the fibre material used. The fibre material absorbs light and this absorbed light energy is converted into heat radiation, due to the presence of impurities in the fibre material. This heat radiation will get wasted.
+(c) Scattering: It defines light, and is dispersed in all directions. This dispersion is caused due to structural imperfections in the optical fibre material (Figure 1.51).
+Fig.1.51: Scattering of light in optical fibre cable.
+(d) Bend Loss: Incorrect handling of optical fibre is one of the common problems that can result in loss in optical fibre, like bend loss. When OFC is bent, it causes a loss of light in the fibre. There are two types of bends namely micro bending and macro bending. Typical, micro bending and macro bending losses are shown in the Figure 1.52.
+Fig.1.52: Macro and micro bending loss in optical fibre cable.
+Practical Exercises.
+Demonstrate to calculate macro bending loss in optical fibre cable.
+Optical fibre, LASER, connector, optical power metre.
+1. Connect a laser light at one terminal of OFC using a connector.
+2. Make sure that the OFC does not have any bend. Connect an optical power metre at the other end of OFC. Observe and note the reading.
+3. Now, bend the OFC and again connect the optical power metre. Observe and note the reading.4. Compare the two noted readings. You will observe a change in the two readings. Reading taken during the bending of the cable is much lesser. This defines the macro bending loss.
+Dispersion: It refers to the spreading of the light pulse, as they travel into the fibre. Overlapping of the two signal pulses at the output of the fibre end creates an error at the receiver output in the transmission channel. It limits the information carrying capacity of the fibre. Typical, spreading of a digital pulse in the OFC is shown in Figure1.53.
+Fig.1.53: Dispersion of pulse in the optical fibre cable.
+Dispersion is classified as:
+(a) Intermodal Dispersion.
+(b) Intramodal Dispersion.
+(a) Intermodal Dispersion: It occurs in multimode
+fibre. When a number of light pulses are injected into the fibre, some of them do not reach simultaneously at the end of the fibre. In multimode OFC, each ray of light has a different wavelength travel. Therefore, each ray will travel at a different speeds inside the fibres and reach the fibre end at different times. However, sometimes there is an overlapping of the rays at the fibre output. Because of this, the ray spreads and it will be then difficult to distinguish rays at the output of the fibre. For example, if transmitting the three pulses, i.e., the first pulse represents 1, the second pulse represents 0, third pulse represents 1 at the input of OFC. After sometime, when bits reach the output, then at the end of fibre, it is received as 111 (Figure 1.54).
+Fig.1.54: Intermodal dispersion in the multimode optical fibre cable(b) Intramodal or Chromatic Dispersion: It is
 also known as chromatic dispersion. Intramodal dispersion mainly occurs in single mode fibre. Basically, word ‘chroma’ represents colour. Intramodal dispersion occurs because a light pulse is made up of different wavelengths, each traveling at different speeds in the fibre. For example, white light is composed of seven colours and when it passes through the fibre, blue light travels faster and red light travels slower. Typical, intramodal dispersion is shown in Figure 1.55.
-Intramodal is divided into two parts, namely material dispersion and waveguide dispersion. Material Dispersion: Dispersion is due to the dispersive nature of the glass material. For example, when white light passes through prism it will split into seven colours as shown in Figure 1.56. Prism highlights the role of glass in dispersion. This dispersion is called material
-Waveguide Dispersion: This type of dispersion mostly occurs in single mode fibre. In this dispersion, 80 per cent of the input optical power signal propagates in the core of the optical fibre cable, whereas remaining 20 per cent of the input optical power propagates in the cladding of OFC. The amount of optical power signal penetrating the cladding depends upon the wavelength of the applied optical power signal. This means that the more the wavelength of the applied optical power signal, the more will be the penetration in the cladding of OFC. Typical waveguide dispersion is shown in Figure 1.57.
+Fig.1.55: Intramodal or Chromatic dispersion in optical fibre cable.
+Intramodal is divided into two parts, namely material dispersion and waveguide dispersion. Material Dispersion: Dispersion is due to the dispersive nature of the glass material. For example, when white light passes through prism it will split into seven colours as shown in Figure 1.56. Prism highlights the role of glass in dispersion. This dispersion is called material dispersion. Waveguide Dispersion: This type of dispersion mostly occurs in single mode fibre. In this dispersion, 80 per cent of the input optical power signal propagates in the core of the optical fibre cable, whereas remaining 20 per cent of the input optical power propagates in the cladding of OFC. The amount of optical power signal penetrating the cladding depends upon the wavelength of the applied optical power signal. This means that the more the wavelength of the applied optical power signal, the more will be the penetration in the cladding of OFC. Typical waveguide dispersion is shown in Figure 1.57.
+Fig. 1.56: Splitting of white light into seven colours by glass prism.
+Blue light has less wavelength than red wavelength
+wavelength 2wavelength 3 Fig.1.57: Waveguide dispersion in the core of optical fibre cablePractical Exercises.
+Study the dispersion of white light using a prism.
+Material Required.
+Dark room, light source, white plain paper, prism.
+Procedure.
+1. Take a prism, clean its faces. Placed it on the white plain paper. Prism on the white surface is shown in Figure 1.58.
+Fig. 1.58: A prism on a plain surface.
+2. Now, turn ON the light source and place it in such a way that light incident on one of the faces of prism. Light ray incident on the prism’s face is shown in Figure 1.59.
+Fig. 1.59: Incident light ray on the prism.
+3. In a dark room, observe that white light incident on a face of prism is divided into seven colours as shown in Figure 1.60.
+Fig. 1.60: Split of white light into seven colours.
+CHECK YOUR PROGRESS.
+A. Multiple Choice Questions.
+1. Which of the following pattern is followed by electric and magnetic field in electromagnetic waves?
+(a) They are parallel to one another.
+(b) They are at right angles to one another.
+(c) They are randomly oriented to one another.
+(d) They are unrelated.
+2. Which of the following nature of light?
+(a) Neither a wave nor a particle.
+(b) Primarily a wave.
+(c) Have the characteristics of both a wave and a particle.
+(d) Primarily a particle3. Which of the following forms of electromagnetic wave has a lower frequency than the other three?
+(a) Infrared light.
+(b) Visible light.
+(c) Gamma rays.
+(d) Microwaves.
+4. Refraction of light is characterised by a change in its (a) Colour as it passes from one medium into another.
+(b) Speed as it passes from one medium into another.
+(c) Frequency as it passes from one medium into another.
+(d) Direction within a single medium.
+5. If a beam of light passing from medium A to medium B bends toward normal, what cfan we say?
+(a) Medium A is denser than medium B.
+(b) Medium A has a higher refractive index than medium B.
+(c) Medium A has a lower refractive index than medium B.
+(d) Both mediums A and B have the same refractive index.
+6. The critical angle is the angle of incidence for which the angle of refraction is (b) 0°.
+7. Which of the following describes the four components of an optical fibre cable?
+(a) Core, cladding, coating, buffer.
+(b) Fibre, buffer, strength member, jacket.
+(c) Core, buffer, jacket, coating.
+(d) Fibre, buffer, strength member, coating.
+8. A bundle of fibres running through a buffer with room to move around inside, is called (b) Spacer buffer.
+(a) Loose tube buffer.
+(c) Random buffer.
+(d) Tensile buffer.
+9. Which of the following is the benefit of using tightbuffered fibres?
+(a) Stretch more without breaking.
+(b) Take up less space in a cable.
+(c) Run for short distances outside the cable.
+(d) Carry a signal further.
+10. What relation does the electric and magnetic waves and the direction of travel have in light?
+(a) They are parallel to one another.
+(b) They are at right angles to one another.
+(c) They are multiples of one another.
+(d) They are unrelated.
+B. Fill in the Blanks.
+1. Refraction at the air–water interface leads to blank of light.2. If light passes through the glass to air and the angle of transmitted light is greater than the critical angle, then it leads to blank.
+3. White light coming from the sun is composed of blank colours.
+4. Phenomena of total internal reflection take place in blank cable.
+5. Light through the optical fibre propagates inside the core at a speed of blank.
+C. State whether True or False.
+1. If white light is passed through the prism, then the light splits into seven colours.
+2. Total internal reflection is a method, which allows the light to pass through the cladding part of the fibre.
+3. In optical fibre cable, the diameter of the core is larger than the cladding.
+4. The buffer coating is made up of steel.
+5. The buffering layer protects the core and cladding of the optical fibre cable.
+6. The speed of light becomes larger when it travels from rarer medium to the denser medium.
+7. The speed of light will be reduced, when it travels from a denser to rarer medium.
+D. Short Answer Questions.
+1. What is the role of buffer coating in optical fibre cable?
+2. What is the electromagnetic spectrum?
+3. Explain the term Total Internal Reflection.
+4. What measures must be taken to restore the weak signal?
+5. List various layers used in the manufacturing of optical fibre cable.

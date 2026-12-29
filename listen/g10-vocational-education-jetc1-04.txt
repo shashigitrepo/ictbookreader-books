@@ -1,7 +1,213 @@
-This unit describes the general information for the optical fibre cable (OFC) installation. It involves several steps, such as planning, site visit and route inspection, optical fibre cable handling and cable laying, etc. There are different methods for cable laying and installation depending on the site condition and route. The two basic methods of installation are duct cable, i.e., the pulling method and the blowing method. It should be selected based on route length, site condition, accessibility of required machinery, etc. Planning the actual installation should take place only after a thorough route survey.
-The essential knowledge and skills required for installation of optical fibre cable are described in this unit through practical activities.Site Visit and.
-Route Inspection.
+Installation of Optical Fibre Cable.
+This unit describes the general information for the optical fibre cable (OFC) installation. It involves several steps, such as planning, site visit and route inspection, optical fibre cable handling and cable laying, etc. There are different methods for cable laying and installation depending on the site condition and route. The two basic methods of installation are duct cable, i.e., the pulling method and the blowing method. It should be selected based on route length, site condition, accessibility of required machinery, etc. Planning the actual installation should take place only after a thorough route survey. The essential knowledge and skills required for installation of optical fibre cable are described in this unit through practical activities.Chapter.
+Site Visit and Route Inspection.
 One day, I visited a banquet hall in the city with my father. We were looking for a good venue with primary amenities such as interior and space in the hall, location of the venue, parking area, and rooms for the guests. This example shows that to organise any event proper planning and site visits are very important. In the same way, for the installation of optical fibre cable (OFC), first you need to do the proper planning and site visit to the proposed field. In this chapter, you will understand all about the site visit and route inspection for installation of OFC.
-Site visit is the primary step in the installation of OFC. It is necessary to see the ground reality before preparing any plan of action. It gives the necessary information about the changes to be done in the proposed work. Site visit also helps in preparing a list of actions to be taken. This designed action plan is useful at the site while installing the cable. An effective site visit will help the correct installation of cable and avoid ambiguities. Obstructions at the site, which may become a hurdle in transportation, should also be observed. It is necessary to note down all the points observed while performing site visit. Data collected at the site must be managed correctly and it will be used to estimate the planning. After a site visit, the team members allocate the actual equipment locations, routes for excavation and conduits. It will assist in overcoming the constructional challenges like reaching the vehicle to the installation site andenvironmental conditions. Complete the details obtained from data collected by site visit. Note the climatic conditions and recommend the change if required. One of the typical situations of site visits by team members is shown in Figure 4.1. Benefits of Site Visit: The following are some of the benefits of site visit: 1. Better mapping 2. Save time 3. Save money 4. Understand climatic conditions
-Different Site Conditions: In India, the geographical.
+Site Visit.
+Site visit is the primary step in the installation of OFC. It is necessary to see the ground reality before preparing any plan of action. It gives the necessary information about the changes to be done in the proposed work. Site visit also helps in preparing a list of actions to be taken. This designed action plan is useful at the site while installing the cable. An effective site visit will help the correct installation of cable and avoid ambiguities. Obstructions at the site, which may become a hurdle in transportation, should also be observed. It is necessary to note down all the points observed while performing site visit. Data collected at the site must be managed correctly and it will be used to estimate the planning. After a site visit, the team members allocate the actual equipment locations, routes for excavation and conduits. It will assist in overcoming the constructional challenges like reaching the vehicle to the installation site andenvironmental conditions. Complete the details obtained from data collected by site visit. Note the climatic conditions and recommend the change if required. One of the typical situations of site visits by team members is shown in Figure 4.1. Benefits of Site Visit: The following are some of the benefits of site visit:
+1. Better mapping.
+2. Save time.
+Fig. 4.1: Site visit by technician.
+3. Save money.
+4. Understand climatic conditions.
+Different Site Conditions: In India, the geographical
 conditions vary after every few kilometres. Keeping this fact of variation in geographical conditions, installation team should plan accordingly. They should prepare the plan as per the requirements of the site condition. Some site conditions, which are commonly found during the visit of the installation team, are rocks, plateaus, mountains, rivers, highways, railway tracks, farms, and forests. Such an area must be checked for transportation reachability. It helps to easily drive the vehicle to the installation site for shifting the raw material from the warehouse and also machinery for excavation. The different possibilities of site conditions are shown in Figure 4.2 (a), (b), (c) and (d).
+Fig. 4.2: Different site conditions (a) Mountains (b) River (c) Forest (d) FarmRoute Inspection.
+Route inspection is the next step after a site visit. It will help to inspect the actual path to be followed for cable laying. It will help to identify the small hurdles, which may create problem during the trenching, such as electric poles, water pipes, and LPG pipelines. It also covers the inspection of a land surface. This inspection assists in knowing the requirement of the conduit type that can be used. Depending upon the type of soil at the installation site, trenching can be done manually or by using machinery. In rural areas, trenching is preferred, whereas in urban areas manual trenching is performed. Route inspection also helps to know the nearby resource for raw material and transportation, required during the cable installation. An effective route planning is depicted in Figure 4.3.
+Fig. 4.3: Effective route planning.
+The following steps need to be performed for route inspection:
+1. Obtain the OFC Route Plan.
+2. Verify the Plan through a Route Walk.
+3. Corrective Action.
+1. Obtain the OFC Route Plan: In the route plan,
+the planning team suggests the proposed route for cable laying. This route plan contains information on physical locations, such as premises, building, complexes, and multiplex along the way of cable laying buried cables, such as telephone cable, and electrical cable.
+Fig. 4.4: Physical location on the way of OFCNote: The areas, which are free from the other utility cables, are preferred to avoid damage to existing infrastructure. The site having with underground cables and telephone line junction box in the road side as shown in Figure 4.5 should be avoided.
+Fig. 4.5: (a) Underground cables (b) Telephone line junction box along the road.
+It also includes the various departments, such as the state electricity board, water and sanitation department, and municipal corporation, from which the installation team has to obtain permissions to carry out the installation of OFC. The special protection equipment is suggested for the installation team to work at unhygienic sites. Figure 4.6 shows an example of an unhygienic situation at the installation site. Such situations should be avoided.
+Fig. 4.6: Unhygienic site.
+2. Verify the Plan through a Route Walk: A preliminary
+survey shall be carried out for finalising the drawing for the route of OFC as a part of project planning and execution for the installation of OFC. The following points may be verified through route walk:
+y Plan the installation of OFC.
+y Create a detailed, written plan of installation
+as shown in Figure 4.7. Major problems can be eliminated by creating proper site planning.
+Fig. 4.7: Route plan of cable installationWritten documentation may be prepared that include list of equipment, a technical data sheet of the OFC, installation guidelines, problems associated with the total area to be covered, safety measures to be incorporated, total budget or cost involved.
+Table 4.1: Requirement list made after route inspection.
+Name; Required Quantity. OFC length. Type of cable. Type of excavation machine. Warehouse for cable storage. Technical data-sheet of cable reels. Number of slicing points. Safety measures. Raw material for installation Total budget.
+y Check the working space for heavy vehicles,
+which are going to be used in the installation. Also, check for the ground surface on which they are going to be operated. Figure 4.8 shows the excavation in the open area and in the narrow area using a mini excavator.
+Fig. 4.8: (a) Excavation in the open area (b) Excavation in a narrow area using a mini excavator
+y Avoid laying of cable close to the track of gas pipes
+or water pipes. Figure 4.9 shows the OFC close to water pipe and a damaged water pipe.
+Fig. 4.9: (a) OFC close to water pipe (b) Water pipe damage in the excavationAvoid laying the cable adjacent to the cultivated fields as shown in Figure 4.10.
+y Avoid areas that are prone
+to water logging as shown in Figure 4.11.
+y Avoid laying the cable inside
+the ground, where the soil is composed of cinders, coal and ashes as shown in Figure 4.12.
+Fig. 4.11: Avoid water logging area
+y Avoid the areas near industries because such
+industries can discharge poisonous chemicals, which can damage the cable (Figure 4.13).
+y Avoid the areas that require large rock cutting, and
+dense jungles as shown in Figure 4.14. Because it will be difficult to approach such areas.
+Fig. 4.10: Avoid laying of cable adjacent to cultivating field.
+Fig. 4.12: Ash on the installation ground surface.
+Fig. 4.14: (a) Excavation in rock (b) Excavation in forest
+y Avoid the area, where mega projects as shown
+in Figure 4.15, are likely to be constructed in the near future, such as highway projects may damage the buried OFC.
+y In order to protect the cable from corrosion or
+moisture damage, it is better to determine the composition of the soil. Performing the soil testing is shown in Figure 4.16.
+y The requirement of transport vehicles like loading
+trucks, dumpers, excavators, and trenchers for the execution of the work must be considered. The requirement is depicted in Figure 4.17.
+Fig. 4.13: Area near to the chemical industry.
+Fig. 4.15: Mega structure highway project.
+Fig. 4.17: Transport vehicles involved in the OFC installation.
+Fig. 4.16: Performing the soil testingFig. 4.18: Warehouse storage and ventilation.
+Fig. 4.19: Electrical sub-station and transmission tower.
+Verify the plan for accessibility and availability of material as per design.
+y Verify construction methods, tools and equipment
+and splice locations.
+y Check for material storage areas and ventilation. An
+ideal warehouse storage is shown in Figure 4.18.
+y Avoid proximity to AC power station areas to avoid
+electric shock (Figure 4.19).
+y In case, an installer has to work near the electrical
+panel or electrical wire then installer must wear safety gear as shown in Figure 4.20.
+y After performing the above points, make a sketch
+as per the route walk. The route walk sketch is shown in Figure 4.21.
+1. Room Location for Termination.
+2. Bends.
+3. Conduit site.
+4. Manhole.
+5. Pull Location.
+Fig. 4.20: Precautionary measures must be performed near the electric panel.
+Fig. 4.21: OFC route walk sketch.
+3. Corrective Action: The next task is to prepare the site for installation by taking corrective action. If required,
+y Take permission from other departments.
+y Revise the route of the cable, splice location,
+storage location, if needed.
+y Arrange for the availability of any special tool,
+such as stone drilling machines.
+y Remove any obstruction along the route. Prepare
+the site for better productivity.
+y If the route contains sections where the optical
+cable is subject to high temperatures, provide necessary protection.
+y Take measures to prevent optical cables from
+direct stress.
+y Determine the location where cable reels can be
+positioned during the installation.
+y Locate and check the accessibility of the storage
+house.Benefits of Route Inspection: Route inspection
+provides the following benefits:
+y The issues, such as any obstruction, cannot be
+known without conducting an ‘inspection’.
+y It helps to identify the gaps in the plan and actual
+physical location.
+y It helps to maintain the correct bend radius of
+cable.
+y It helps to identify the hazards and safety to be
+followed during installation.
+y Any rework due to lack of a proper plan is avoided.
+y Accidents are avoided due to proper planning.
+Route Inspection Report.
+The team will submit the survey report to the authority. It contains all the information on inspection and the most suitable routes for all the optical fibre links along with details. The authority will give the preliminary approval for the route, subject to obtaining the required clearances. On approval, a team shall carry out a detailed survey of the selected routes and submit the final survey report for approval before implementation. The final survey report shall include the following:
+y A drawing of the proposed route indicates all
+details of the route including relevant details of soil type, bridge, rail over/under bridges, defence area, underground pipeline of gas, oil, water, power and communication cable routes with other important landmarks.
+y The distance of the OFC route from the centre
+of the road/rail/river/bridge shall be indicated in the route maps as well as documented in tables.
+y Sections of the links where trenchless digging
+may be required.
+y Sections where galvanised iron (GI) or reinforced
+cement concrete (RCC) pipe may be required.
+y Location and number of permanent and temporary
+manholes.
+y Location of all turns, bends and major landmarks.
+y Type, quantity and location of all the splice joints.
+Care must be taken to minimise the number of splice joints.Section lengths of the underground OFC, total length of each link and drum supply scheduling for all the links.
+y It shall be the responsibility of the team to propose
+the alternate route, if the proposed route is not suitable for installation due to the condition of soil or non-availability of clearances.
+y The final survey report has to be approved by
+the authority and requisite clearances need to be obtained before the team commences the cable installation work.
+Route Inspection Report. Route:. Soil type. Different areas to be covered; Defence area: Railway track: Road: River: Forest: Mountain: Building:. OFC type to be used. Landmarks. Number of bends or turn. Number of bridges. Warehouse location. Type of digging to use. Number of splice joints required. Length of OFC required. Type of ducting required. Number of manpower required. Name: Designation:.
+Project Name: Team member:
+Route length in km:Safety Precautions.
+Do not eat, drink, or smoke in an area near bare cable of fibre, to avoid the cause of fire or any other accidents. Bare glass fibres can result in splinters, which are very difficult to identify and remove them. These splinters can mix with the food and cause severe damage to the internal body parts.
+y Before pulling the cable, all ducts, and cable
+vaults should be reviewed carefully, and observe that it is not damaged from anywhere.
+y Ducts should be used for placing the OFC. It
+should not be mixed along with the copper cables.
+y Cut the OFC correctly.
+y Ensure that vehicles do not pass over the cables,
+to avoid harm to the glass core of fibre cables.
+CHECK YOUR PROGRESS.
+A. Multiple Choice Questions.
+1. Which of the following is not necessary requirement for OFC installation?
+(a) Skilled labours.
+(b) Equipment.
+(c) Technicians.
+(d) Splicing machine.
+2. Optical cables are comprised of (a) Copper.
+(b) Fibres.
+(c) Twisted wires.
+(d) Shielded wires.
+3. Which of the following is not required for installation of OFC true in respect of optical fibre cables?
+(a) Site survey.
+(b) OFC.
+(c) Splicing machine.
+(d) Route inspection.
+4. What is first requirement to install the OFC underground?
+(a) Route plan.
+(b) Permission from various governing bodies.
+(c) Site visit.
+(d) OFC.
+5. Which of the following is not a step in the route inspection?
+(a) Obtain an OFC route plan.
+(b) Verify the plan through a route walk.
+(c) Take corrective actions.
+(d) Site visit6. Which of the following cannot be a benefit of performing site visit?
+(a) Approximate idea of the area where cable has to be laid.
+(b) How much overall area to be covered?
+(c) What obstacles have to be faced like encountering of building or trees?
+(d) Verify the plan through a route walk.
+7. Which of the following cautions need to be perform in underground cable installation?
+(a) Bury the cable below the frost line to prevent the damage by ground frost heaves.
+(b) Do not keep the trench as straight as possible.
+(c) Do not bury fibre cable warning labels.
+(d) Properly ground of cables is avoided.
+8. Moisture in the environment can result in (a) fibre breakage.
+(b) increased fibre strength.
+(c) decreased attenuation rate.
+(d) increased fibre strength.
+9. Cable placement defines (a) installing the cable without pulling it.
+(b) installing the cable by pulling it.
+(c) uninstalling the cable without pulling it.
+(d) uninstalling the cable by pulling it.
+10. Which of the following report is final?
+(a) Site visit report.
+(b) Route walk report.
+(c) Data specification report.
+(d) Route inspection report.
+B. Fill in the Blanks.
+1. Underground cable layings are basically two most common types of installation named as blank and blank.
+2. Fibre is stronger than blank when you pull it straight, but it breaks easily when bent blank.
+3. Direct burial installation is most common for blank.
+4. Most commonly used direct burial installation cable is blank.
+C. State whether True or False.
+1. Cable installation cannot be done with the coaxial cables.
+2. Before installation of the cable, it is required to have proper planning where installation can take place.3. Optical fibre cable can be installed in the water logging area.
+4. When working in extremely hot conditions, you need to follow safe work practices to combat working in extreme temperatures.
+5. All workers need not to wear safety helmets at all times in all designated areas.
+6. Gas pipelines can also be used for deploying optical fibre networks without causing major disruption and requiring extensive road works to the community, which is the norm in the case of conventional cut and fill techniques.
+7. Footwear steel capped boots or equivalent cannot be worn at all times on site, except where the site foreman or safety supervisor has given approval to certain trades to use other footwear.
+8. Ducts dedicated to placing the optical fibre should be used. It should not be mixed along with the copper cables.
+9. Trenching uses machinery to create either a large cut all the way through the pave or a slender cut within the high of the pave to put the fibre cable.
+10. Drinking water pipes cannot be used for the deployment of optical fibre cables.
+D. Short Answer Questions.
+1. What is the requirement of a site visit?
+2. Why route inspection is necessary? Write the steps to follow route inspection.
+3. Write the safety precautions to be followed to perform route inspection.
+4. What is route inspection?
+5. What are the benefits of route inspection?
+6. Briefly explain the 3 steps of route inspection.
+7. How to install the cables near existing pipelines?
+8. Write at least 6 steps to execute the job at the site safely.
+9. List out precautions to be taken to install fibre.
+10. How to do a site visit to install the cables.
+11. What are the benefits of a route plan?

@@ -1,144 +1,807 @@
-v Just as a mountaineer climbs a mountain – because it is there, so.
-a good mathematics student studies new material because.
-it is there. — JAMES B. BRISTOL v.
-Differential Calculus is centred on the concept of the derivative. The original motivation for the derivative was the problem of defining tangent lines to the graphs of functions and calculating the slope of such lines. Integral Calculus is motivated by the problem of defining and calculating the area of the region bounded by the graph of the functions.
-If a function f  is differentiable in an interval I, i.e., its derivative f ′exists at each point of I, then a natural question arises that given f ′at each point of I, can we determine the function? The functions that could possibly have given function as a derivative are called anti derivatives (or primitive) of the function. Further, the formula that gives all these anti derivatives is called the indefinite integral of the function and such process of finding anti derivatives is called integration. Such type of problems arise in many practical situations. For instance, if we know the instantaneous velocity of an object at any instant, then there arises a natural question, i.e., can we determine the position of the object at any instant? There are several such practical and theoretical situations where the process of integration is involved. The development of integral calculus arises out of the efforts of solving the problems of the following types: (a) the problem of finding a function whenever its derivative is given, (b) the problem of finding the area bounded by the graph of a function under certain conditions. These  two problems lead to the two forms of the integrals, e.g., indefinite and definite integrals, which together constitute the Integral Calculus.There is a connection, known as the Fundamental Theorem of Calculus, between indefinite integral and definite integral which makes the definite integral as a practical tool for science and engineering. The definite integral is also used to solve many interesting problems from various disciplines like economics, finance and probability.
-In this Chapter, we shall confine ourselves to the study of indefinite and definite integrals and their elementary properties including some techniques of integration.
+Chapter 7.
+INTEGRALS.
+Just as a mountaineer climbs a mountain – because it is there, so a good mathematics student studies new material because it is there. — JAMES B. BRISTOL.
+7.1 Introduction.
+Differential Calculus is centred on the concept of the derivative. The original motivation for the derivative was the problem of defining tangent lines to the graphs of functions and calculating the slope of such lines. Integral Calculus is motivated by the problem of defining and calculating the area of the region bounded by the graph of the functions. If a function f is differentiable in an interval I, i.e., its derivative f ′exists at each point of I, then a natural question arises that given f ′at each point of I, can we determine the function? The functions that could possibly have given function as a derivative are called anti derivatives (or primitive) of the function. Further, the formula that gives all these anti derivatives is called the indefinite integral of the function and such process of finding anti derivatives is called integration. Such type of problems arise in many practical situations. For instance, if we know the instantaneous velocity of an object at any instant, then there arises a natural question, i.e., can we determine the position of the object at any instant? There are several such practical and theoretical situations where the process of integration is involved. The development of integral calculus arises out of the efforts of solving the problems of the following types:
+(a) the problem of finding a function whenever its derivative is given,
+(b) the problem of finding the area bounded by the graph of a function under certain conditions.
+These two problems lead to the two forms of the integrals, e.g., indefinite and definite integrals, which together constitute the Integral Calculus.There is a connection, known as the Fundamental Theorem of Calculus, between indefinite integral and definite integral which makes the definite integral as a practical tool for science and engineering. The definite integral is also used to solve many interesting problems from various disciplines like economics, finance and probability. In this Chapter, we shall confine ourselves to the study of indefinite and definite integrals and their elementary properties including some techniques of integration.
+7.2 Integration as an Inverse Process of Differentiation.
 Integration is the inverse process of differentiation. Instead of differentiating a function, we are given the derivative of a function and asked to find its primitive, i.e., the original function. Such a process is called integration or anti differentiation. Let us consider the following examples:
-We know that
-(sin ) = cos x ... (1)
-( ) = x squared ... (2) 3
-and
-( ) = ex ... (3)
-We observe that in (1), the function cos x is the derived function of sin x. We say x and that sin x is an anti derivative (or an integral) of cos x. Similarly, in (2) and (3), 3 ex are the anti derivatives (or integrals) of x squared and ex, respectively. Again, we note that for any real number C, treated as constant function, its derivative is zero and hence, we can write (1), (2) and (3) as follows :
-+ C) = (sin + C) cos
-, ( + C)
-and
-( 3 Thus, anti derivatives (or integrals) of the above cited functions are not unique. Actually, there exist infinitely many anti derivatives of each of these functions which can be obtained by choosing C arbitrarily from the set of real numbers. For this reason C is customarily referred to as arbitrary constant. In fact, C is the parameter by varying which one gets different anti derivatives (or integrals) of the given function.
-More generally, if there is a function F such that
-F ( ) = ( )
-, ∀x ∈ I (interval),
-then for any arbitrary real number C, (also called constant of integration)
-= f (x), x ∈ I F ( ) + CThus,
-{F + C, C ∈ R} denotes a family of anti derivatives of f. Remark  Functions with same derivatives differ by a constant. To show this, let g and h be two functions having the same derivatives on an interval I. Consider the function f = g – h defined by f (x) = g(x) – h(x), ∀x ∈ I
-Then
-dx = f′ = g′  – h′ giving  f′ (x) = g′ (x) – h′ (x) ∀x ∈ I
-f′ (x) = 0, ∀x ∈ I by hypothesis, or i.e., the rate of change of f with respect to x is zero on I and hence f is constant.
-In view of the above remark, it is justified to infer that the family {F + C, C ∈ R} provides all possible anti derivatives of f.
+d over (dx) (sin) = cos x.
+We observe that in (1), the function cos x is the derived function of sin x. We say x over 3 and that sin x is an anti derivative (or an integral) of cos x. Similarly, in (2) and (3),
+ex are the anti derivatives (or integrals) of x squared and ex, respectively. Again, we note that for any real number C, treated as constant function, its derivative is zero and hence, we can write (1), (2) and (3) as follows:
+d over (dx) ( x over 3 Thus, anti derivatives (or integrals) of the above cited functions are not unique. Actually, there exist infinitely many anti derivatives of each of these functions which can be obtained by choosing C arbitrarily from the set of real numbers. For this reason C is customarily referred to as arbitrary constant. In fact, C is the parameter by varying which one gets different anti derivatives (or integrals) of the given function.
+d over (dx) (sin x + C) = cos x,
+More generally, if there is a function F such that d over (dx) F () = f x(), ∀x ∈ I (interval), then for any arbitrary real number C, (also called constant of integration){F + C, C ∈ R} denotes a family of anti derivatives of f.
+Remark Functions with same derivatives differ by a constant. To show this, let g and h be two functions having the same derivatives on an interval I. Consider the function f = g – h defined by f (x) = g(x) – h(x), ∀x ∈ I
+df dx = f′ = g′ – h′ giving f′ (x) = g′ (x) – h′ (x) ∀x ∈ I f′ (x) = 0, ∀x ∈ I by hypothesis, i.e., the rate of change of f with respect to x is zero on I and hence f is constant. In view of the above remark, it is justified to infer that the family {F + C, C ∈ R} provides all possible anti derivatives of f.
+or; Symbols/Terms/Phrases; Meaning. ∫ f x dx (); Integral of f with respect to x. ∫ f (x) in f x dx (); Integrand. ∫ f x dx () x in; Variable of integration. Integrate; Find the integral. An integral of f; A function F such that. F′(x) = f (x). Integration; The process of finding the integral. Constant of Integration; Any real number C, considered as constant function.
 We introduce a new symbol, namely,
-( ) which will represent the entire class of anti derivatives read as the indefinite integral of f with respect to x. Symbolically, we write
-( ) = F ( ) + C .
-Notation Given that
-( ) , we write y =
-( ) .
-For the sake of convenience, we mention below the following symbols/terms/phrases with their meanings as given in the Table (7.1).
-Symbols/Terms/Phrases.
-Meaning.
-( ) Integral of f with respect to x
-f (x) in
-( ) Integrand
-x in
-( ) Variable of integration Integrate Find the  integral An integral of f A function F such that F′(x) = f (x) Integration The process of finding the integral Constant of Integration Any real number C, considered as constant functionWe already know the formulae for the derivatives of many important functions.
-From these formulae, we can write down immediately the corresponding formulae
-(referred to as standard formulae) for the integrals of these functions, as listed below
-which will be used to find integrals of other functions.
+f x dx which will represent the entire
+class of anti derivatives read as the indefinite integral of f with respect to x.
+dy dx = f x(), we write y =
+For the sake of convenience, we mention below the following symbols/terms/phrases with their meanings as given in the Table (7.1).We already know the formulae for the derivatives of many important functions. From these formulae, we can write down immediately the corresponding formulae (referred to as standard formulae) for the integrals of these functions, as listed below which will be used to find integrals of other functions.
 Derivatives.
-Integrals (Anti derivatives).
-(i)
-;
-C
-, n ≠ –1 1 1
-Particularly, we note that
-1 C
-sin cos cos sin C (ii) ;
-(iii)
-– cos sin ;
-sin cos C
-(iv)
-tan sec ;
-sec tan C
-(v)
-– cot cosec ;
-cosec cot C
-sec sec tan sec tan sec C (vi) ;
-– cosec cosec cot (vii) ;
-cosec cot – cosec C
-1 sin sin C (viii) ; 1 1
-1 – cos cos C (ix) ; 1
-1
-1 tan tan C (x) ; 1 1
-(xi)
-( ) ;
-C1 1 (xii)
-log | | ;
-log | | C
-C (xiii) ; ANote  In practice, we normally do not mention the interval over which the various functions are defined. However, in any specific problem one has to keep it in mind.
-In this sub section, we shall derive some properties of indefinite integrals. (I) The process of differentiation and integration are inverses of each other in the sense of the following results : ( ) = f (x)
-( ) and
-= f (x) + C, where C is any arbitrary constant. Proof Let F be any anti derivative of f, i.e., F( ) = f (x)
-Then
-( ) = F(x) + C
-( )
-F ( ) + C Therefore =
-=
-F ( ) = ( ) Similarly, we note that f ′(x) = ( )
-and hence
-( ) = f (x) + C where C is arbitrary constant called constant of integration. (II) Two indefinite integrals with the same derivative lead to the same family of curves and so they are equivalent.Proof Let f and g be two functions such that
-( ) =
-( )
-or
-( ) ( ) = 0
-Hence
-( ) ( ) = C, where C is any real number (Why?)
-or
-( ) =
-( ) C So the families of curves { ( ) C , C R
-and
-( ) C , C R are identical.
-Hence, in this sense, are equivalent. ( ) and ( ) A Note The equivalence of the families { ( ) + C ,C
-R and
-( ) + C ,C
-R is customarily expressed by writing ( ) = ( ) , without mentioning the parameter.
-(III)
-( ) + ( ) ( ) + ( )
-Proof.
-By Property (I), we have
-[ ( ) + ( )] = f (x) + g (x) ... (1) On the otherhand, we find that
-( ) + ( ) =
-( ) + ( )
-= f (x) + g (x) ... (2) Thus, in view of Property (II), it follows by (1) and (2)  that ( ) ( ) =
-( ) ( ) .
-(IV) For any real number k,
-( ) ( )Proof By the Property (I), ( ) ( )
-.
-Also
-( ) =
-( ) = ( )
-Therefore, using the Property (II), we have
-( ) ( ) . (V) Properties (III) and (IV) can be generalised to a finite number of functions f1, f2, ..., fn and the real numbers, k1, k2, ..., kn giving ( ) ( ) ( )
-=
-( ) ( ) ( ) . To find an anti derivative of a given function, we search intuitively for a function whose derivative is the given function. The search for the requisite function for finding an anti derivative is known as integration by the method of inspection. We illustrate it through some examples. Example 1 Write an anti derivative for each of the following functions using the method of inspection:
-1 (i)
-cos 2x (ii)
-3x squared + 4x cubed (iii)
-(i)
-We look for a function whose derivative is cos 2x. Recall that
-dx sin 2x = 2 cos 2x
-cos 2x = 1
-1 sin 2 or
-dx (sin 2x) = 2
-2 Therefore, an anti derivative of cos 2x is 1 sin 2 2 (ii)
-We look for a function whose derivative is 3x squared + 4x cubed. Note that
-= 3x squared + 4x cubed.
-Therefore, an anti derivative of 3x squared + 4x cubed  is  x cubed + x to the power 4.1 1 (iii) We have
-( 2 ) 2
-2 – log + C = 3 1 2 2 =
-2 – log + C 5 Example 3 Find the following integrals: (sin cos ) (ii) cosec (cosec cot ) (i) 1 sin (iii) cos
-(i) We have (sin cos ) sin cos = – cos sin C (ii) We have (cosec (cosec + cot ) cosec cosec cot = – cot cosec C (iii) We have 1 sin 1 sin cos cos cos =
-sec tan sec = tan sec C Example 4 Find the anti derivative F of  f defined by f (x) = 4x cubed – 6, where F (0) = 3 Solution One anti derivative of f (x) is x to the power 4 – 6x since ( 6 ) = 4x cubed – 6 Therefore, the anti derivative F is given by F(x) = x to the power 4 – 6x + C, where C is constant.Given that F(0) = 3, which gives, 3 = 0 – 6 × 0 + C    or    C = 3 Hence, the required anti derivative is the unique function F defined by F(x) = x to the power 4 – 6x + 3.
+(i) d over (dx) x over (n+1).
+Particularly, we note that.
+(ii) d over (dx) (sin x) = cos x;
+(iii) d over (dx) (– cos = sin x;
+(iv) d over (dx) (tan x) = sec x;
+(v) d over (dx) ( – cot = cosec x;
+(vi) d over (dx) (sec x) = sec x tan x;
+sec x tan x dx = sec x + C.
+(vii) d over (dx) (– cosec x) = cosec x cot x;
+cosec x cot x dx = – cosec x + C.
+(viii).
+(ix) d over (dx) ( – cos x.
+(dx) over (1–x).
+(x) d over (dx) ( tan.
+(dx) over (1+x2).
+(xi) d over (dx) (e)(xii) d over (dx) (log | x |) = 1 over x;
+a log a Note In practice, we normally do not mention the interval over which the various functions are defined. However, in any specific problem one has to keep it in mind.
+(xiii).
+7.2.1 Some properties of indefinite integral.
+In this sub section, we shall derive some properties of indefinite integrals.
+(I) The process of differentiation and integration are inverses of each other in the sense of the following results:
+f x dx = f (x) + C, where C is any arbitrary constant.
+Proof Let F be any anti derivative of f, i.e.,
+Similarly, we note that
+where C is arbitrary constant called constant of integration.
+(II) Two indefinite integrals with the same derivative lead to the same family of curves and so they are equivalent.Proof Let f and g be two functions such that.
+∫ f x dx – () ∫ g x dx = C, where C is any real number () Hence (Why?) ∫ f x dx = () ∫ g x dx + C () or So the families of curves { } ∫ f x dx + C, C ∈R () 1 1 {∫ } g x dx + C, C ∈R and () are identical. 2 2 Hence, in this sense, ∫ f x dx and () ∫ g x dx are equivalent. (). Note The equivalence of the families { } ∫ f x dx + C,C ∈ R and () 1 1 } + C,C ∈R is customarily expressed by writing ∫ ∫ f x dx = () g x dx () 2 2 without mentioning the parameter. (III) [ f x() + g x()] dx = ∫ ∫ f x dx + () ∫ g x dx () Proof By Property (I), we have ∫ d over (dx) [ f x () + g x ()] dx = f (x) + g (x) On the otherhand, we find that ∫ ∫ ∫ ∫ d over (dx) f x dx+ () g x dx () = d over (dx) f x dx + d over (dx) () g x dx () = f (x) + g (x).
+Thus, in view of Property (II), it follows by (1) and (2) that.
+(IV) For any real number k,Proof By the Property (I),
+Therefore, using the Property (II), we have.
+(V) Properties (III) and (IV) can be generalised to a finite number of functions f1, f2,..., fn and the real numbers, k1, k2,..., kn giving [k f x + k f ()x +...+ k f ()x ] dx.
+To find an anti derivative of a given function, we search intuitively for a function whose derivative is the given function. The search for the requisite function for finding an anti derivative is known as integration by the method of inspection. We illustrate it through some examples.
+Example 1 Write an anti derivative for each of the following functions using the method of inspection:
+(i) cos 2x.
+(iii) 1 over x, x is not equal to 0.
+Solution.
+(i) We look for a function whose derivative is cos 2x. Recall that.
+(sin 2x) = Therefore, an anti derivative of cos 2x is 1/2 sin 2x.
+(ii) We look for a function whose derivative is 3x squared + 4x cubed. Note that.
+Therefore, an anti derivative of 3x squared + 4x cubed is x cubed + x to the power 4.(iii) We know that
+x = 1 over x, x > 0 and d over (dx) [log ( – x)] = 1 over (–x) ( – 1), x < 0.
+Combining above, we get d over (dx) (log x) = 1 over x, x is not equal to 0.
+Therefore, 1 over x dx = log x is one of the anti derivatives of 1 over x.
+Example 2 Find the following integrals:
+(i) (x–1) over (x2) dx.
+(iii) ∫ (x.
+– 1 over x) dx.
+(i) We have.
+– x over (–2+1).
+; C1, C2 are constants of integration.
+– x over (–1) – C.
++ 1 over x + C, where C = C1 – C2 is another constant of integration.
+Note From now onwards, we shall write only one constant of integration in the final answer.
+(ii) We have(iii) We have.
+– log x + C.
+– log x + C.
+Example 3 Find the following integrals:
+(i) (sin x + cos).
+(ii) cosec x (cosec x + cot).
+(iii).
+Solution.
+(i) We have (sin x + cos)
+cos x dx = – cos x + sin x + C.
+(ii) We have.
+(iii) We have.
+Example 4 Find the anti derivative F of f defined by f (x) = 4x cubed – 6, where F (0) = 3.
+Solution One anti derivative of f (x) is x to the power 4 – 6x since.
+Therefore, the anti derivative F is given by3 = 0 – 6 × 0 + C or C = 3 Hence, the required anti derivative is the unique function F defined by F(x) = x to the power 4 – 6x + 3.
 Remarks.
-(i)
-We see that if F is an anti derivative of f, then so is F + C, where C is any constant. Thus, if we know one anti derivative F of a function f, we can write down an infinite number of anti derivatives of f by adding any constant to F expressed by F(x)  + C, C ∈ R. In applications, it is often necessary to satisfy an additional condition which then determines a specific value of C giving unique anti derivative of the given function. (ii) Sometimes, F is not expressible in terms of elementary functions viz., polynomial, logarithmic, exponential, trigonometric functions and their inverses etc. We are therefore blocked for finding
-( ) . For example, it is not possible to find
-by inspection since we can not find a function whose derivative is (iii)
-When the variable of integration is denoted by a variable other than x, the integral formulae are modified accordingly. For instance 1 C C 4 1 5
+(i) We see that if F is an anti derivative of f, then so is F + C, where C is any constant. Thus, if we know one anti derivative F of a function f, we can write down an infinite number of anti derivatives of f by adding any constant to F expressed by F(x) + C, C ∈ R. In applications, it is often necessary to satisfy an additional condition which then determines a specific value of C giving unique anti derivative of the given function.
+(ii) Sometimes, F is not expressible in terms of elementary functions viz., polynomial, logarithmic, exponential, trigonometric functions and their inverses etc. We are
+therefore blocked for finding
+f x dx. For example, it is not possible to find
+dx by inspection since we can not find a function whose derivative is e.
+(iii) When the variable of integration is denoted by a variable other than x, the integral formulae are modified accordingly. For instance.
+Find an anti derivative (or integral) of the following functions by the method of inspection.
+1. sin 2x.
+2. cos 3x.
+4. (ax + b) squared Find the following integrals in Exercises 6 to 20:
+5. sin 2x – 4 e cubed x.
+7. x (1 – 1 over (x2)) dx.
+10. x – 1 over x.
+11. (x+5x–4) over (x2).
+12. (x+3x+4) over x.
+13. (x−x+x–1) over (x–1)16. (2x – 3cos x + e) dx.
+17. (2x – 3sin x + 5.
+18. sec x (sec x + tan).
+Choose the correct answer in Exercises 21 and 22.
+21. The anti derivative of.
+22. If d over (dx) f x() = 4x − 3 over (x4)
+such that f (2) = 0. Then f (x) is.
+7.3 Methods of Integration.
+In previous section, we discussed integrals of those functions which were readily obtainable from derivatives of some functions. It was based on inspection, i.e., on the search of a function F whose derivative is f which led us to the integral of f. However, this method, which depends on inspection, is not very suitable for many functions. Hence, we need to develop additional techniques or methods for finding the integrals by reducing them into standard forms. Prominent among them are methods based on:
+1. Integration by Substitution.
+2. Integration using Partial Fractions.
+3. Integration by Parts.
+7.3.1 Integration by substitution.
+In this section, we consider the method of integration by substitution.
+The given integral the independent variable x to t by substituting x = g (t).
+f x dx can be transformed into another form by changingPut x = g(t) so that dx We write.
+This change of variable formula is one of the important tools available to us in the name of integration by substitution. It is often important to guess what will be the useful substitution. Usually, we make a substitution for a function whose derivative also occurs in the integrand as illustrated in the following examples.
+Example 5 Integrate the following functions w.r.t. x:
+(i) sin mx.
+(ii) 2x sin (x squared + 1).
+(iii).
+Solution.
+(i) We know that derivative of mx is m. Thus, we make the substitution mx = t so that mdx = dt. cos t + C = – 1 over m
+sin mx dx = 1 over m.
+(ii) Derivative of x squared + 1 is 2x. Thus, we use the substitution x squared + 1 = t so that 2x dx = dt. 2 sin (x + 1) sin t dt = – cos t + C = – cos (x squared + 1) + C.
+(iii) Derivative of.
+. Thus, we use the substitution
+dx = dt giving dx = 2t dt.
+Again, we make another substitution tan t = u so thatAlternatively, make the substitution tan.
+(iv) Derivative of tan.
+. Thus, we use the substitution.
+(dx) over (1+x2).
+Now, we discuss some important integrals involving trigonometric functions and their standard integrals using substitution technique. These will be used later without reference.
+(i) ∫tan x dx = log sec x + C
+sin x cos x Put cos x = t so that sin x dx = – dt
+tan x dx = – (dt) over t = – log t + C = – log cos x + C
+tan x dx = log sec x + C.
+(ii) ∫cot x dx = log sin x + CPut sin x = t so that cos x dx = dt.
+(dt) over t.
+(iii) ∫sec x dx = log sec x + tan x + C
+sec x (sec x + tan) sec x + tan x Put sec x + tan x = t so that sec x (tan x + sec x) dx = dt.
+(dt) over t = log t + C = log sec x + tan x + C.
+(iv) ∫cosec x dx = log cosec x – cot x + C
+cosec x (cosec x + cot) (cosec x + cot).
+Put cosec x + cot x = t so that – cosec x (cosec x + cot x) dx = dt
+cosec x dx = – = –log | | = – log |cosec x + cot x | + C.
+(dt) over t
+cosec cosec x − cot x = log cosec x – cot x + C
+Example 6 Find the following integrals:
+(i) sin.
+(iii).
+Solution.
+(i) We have.
+Put t = cos x so that dt = – sin x dx(ii) Put x + a = t. Then dx = dt. Therefore
+sin cos a – cos sin a dt sin t
+dt – sin cot t dt
+a t – (sin) log sin t + C.
+= (cos) (x + a – (sin) log sin (x + a) + C.
+= x cos a + a cos a – (sin a) log sin (x + a – C sin a
+dx = x cos a – sin a log |sin (x + a)| + C,
+where, C = – C1 sin a + a cos a, is another arbitrary constant.
+(iii) 1 + tan x
+cos x dx cos x + sin x
+(cos x + sin x + cos x – sin) cos x + sin x
+cos x – sin x cos x + sin x
+cos x – sin x dx + sincos x – sin x dx cos x + sin x Put cos x + sin x = t so that (cos x – sin x) dx = dt.
+(dt) over t = log t + C = log cos x + sin x + C.
+Putting it in (1), we get.
+= x over 2 + (C1) over 2 + 1/2 log cos x + sin x + (C2) over 2.
+= x over 2 + 1/2 log cos x + sin x + (C1) over 2 + (C2) over 2
+x over 2 + 1/2 log cos x + sin x + C, C = (C1) over 2 + (C2) over 2.
+Integrate the functions in Exercises 1 to 37:
+1. (2x) over (1+x2).
+2. ( log x) x.
+3. x + x log x.
+4. sin x sin (cos).
+5. sin (ax + b) cos (ax + b).
+10. 1 over (x–x).
+11. x over (x+4).
+13. x over ((2+3x3)3).
+15. x over (9–4x2).
+17. x over (ex2).
+18. e over (1+x2).
+19. (e–1) over (e2x+1).
+20. (e–e) over (e2x+e–2x)21. tan (2x – 3).
+22. sec (7 – 4x).
+2cos x – 3sin x 6cos x + 4sin x.
+27. sin 2 cos 2x.
+28. 1 + sin x.
+29. cot x log sin x.
+30. 1 + cos x.
+31. ( 1 + cos x).
+32. + cot x.
+35. ( 1 + log x).
+Choose the correct answer in Exercises 38 and 39.
+(D) log (10x + x to the power 1 0) + C.
+(A) tan x + cot x + C.
+(B) tan x – cot x + C.
+(C) tan x cot x + C.
+(D) tan x – cot 2x + C.
+7.3.2 Integration using trigonometric identities.
+When the integrand involves some trigonometric functions, we use some known identities to find the integral as illustrated through the following example.
+Example 7 Find (i).
+(ii) sin 2 cos 3x dx.
+(iii) sin x dx(i) Recall the identity cos 2x = 2 cos x – 1, which gives.
+(ii) Recall the identity sin x cos y = 1/2.
+– 1/5 cos 5x + cos x + C.
+(iii) From the identity sin 3x = 3 sin x – 4 sinx, we find that.
+Put cos x = t so that – sin x dx = dt.
+– dt + t dt = – t + t over 3.
+Remark It can be shown using trigonometric identities that both answers are equivalent.Find the integrals of the functions in Exercises 1 to 22:
+1. sin (2x + 5).
+2. sin 3x cos 4x.
+3. cos 2x cos 4x cos 6x.
+4. sin (2x + 1).
+5. sin x cos x.
+6. sin x sin 2x sin 3x.
+7. sin 4x sin 8x.
+8. 1 – cos x.
+10. sin x.
+11. cos 2x
+cos 2x – cos 2 α cos x – cos α.
+15. tan 2x sec 2x.
+16. tanx.
+21. sin – 1 (cos x)
+cos (x – a) cos (x – b) Choose the correct answer in Exercises 23 and 24.
+sin x − cos x dx is equal to sin x cos x.
+(A) tan x + cot x + C.
+(B) tan x + cosec x + C.
+(C) – tan x + cot x + C.
+(D) tan x + sec x + C.
+24. (e(1+x)) over (cos2(exx)).
+(A) – cot (exx) + C.
+(B) tan (xex) + C.
+(C) tan (ex) + C.
+(D) cot (ex) + C.
+7.4 Integrals of Some Particular Functions.
+In this section, we mention below some important formulae of integrals and apply them for integrating many other related standard integrals:
+(1) ∫ (dx) over (x2–a2).
+1 over (2a) log (x–a) over (x+a)(2) ∫ (dx) over (a2–x2).
+= 1 over (2a) log (a+x) over (a–x).
+(3) ∫ (dx) over (x2+a2).
+(6) ∫ (dx) over (x2+a2).
+We now prove the above results:
+(1) We have.
+– 1 over (x+a).
+(dx) over (x2–a2).
+(dx) over (x–a).
+– (dx) over (x+a).
+= 1 over (2a) log (x–a) over (x+a).
+(2) In view of (1) above, we have(dx) over (a2–x2).
+(dx) over (a−x).
+(dx) over (a+x).
+= 1 over (2a) [ log | a − x | + log | a + x |] + C.
+1 over (2a) log (a+x) over (a−x)
+Note The technique used in (1) will be explained in Section 7.5.
+(3) Put x = a tan θ. Then dx = a sec θ dθ.
+(dx) over (x2+a2)
+dθ = 1 over a θ + C = 1 over a tan.
+– x over a + C.
+(4) Let x = a secθ. Then dx = a secθ tanθ dθ.
+(dx) over (x2−a2)
+d sec θ − a d = log secθ + tanθ + C.
+(5) Let x = a sinθ. Then dx = a cosθ dθ.
+(dx) over (a2−x2).
+(6) Let x = a tanθ. Then dx = a secθ dθ.
+tan secθ θ = log (secθx + a squared + C, where C = C1 – log |a|.
+Applying these standard formulae, we now obtain some more formulae which are useful from applications point of view and can be applied directly to evaluate other integrals.
+(7) To find the integral.
++ b over a x + c over a.
+Now, put x + b over (2a) = so that dx = dt and writing
+integral reduced to the form 1 over a.
+(dt) over (t2±k2)
+depending upon the sign of
+and hence can be evaluated.
+(8) To find the integral of the type.
+, proceeding as in (7), we
+obtain the integral using the standard formulae.
+(9) To find the integral of the type.
+(px+q) over (ax2+bx+c)
+dx, where p, q, a, b, c are
+constants, we are to find real numbers A, B such that
+px + q = A d over (dx) (ax + bx + c) + B = A (2ax + b) + B.
+To determine A and B, we equate from both sides the coefficients of x and the constant terms. A and B are thus obtained and hence the integral is reduced to one of the known forms.(10) For the evaluation of the integral of the type
+ax as in (9) and transform the integral into known standard forms. Let us illustrate the above methods by some examples.
+Example 8 Find the following integrals:
+(i) (dx) over (x2−16).
+(dx) over (2x−x).
+Solution.
+(i) We have.
+(dx) over (x2−16).
+(dx) over (x2–42).
+Put x – 1 = t. Then dx = dt.
+(dx) over (2x−x).
+(dt) over (1–t).
+Example 9 Find the following integrals:
+(dx) over (x2−6x+13).
+(dx) over (3x2+13x−10).
+(iii).
+(dx) over (5x−2x).
+Solution.
+(i) We have x squared – 6x + 13 = x squared – 6x + 3 squared – 3 squared + 13 = (x – 3) squared + 4.
+(dx) over (x2−6x+13).
+(dx) over (x2−6x+13).
+(dt) over (t2+22)(ii) The given integral is of the form 7.4 (7). We write the denominator of the integrand,
+(dx) over (3x2+13x−10).
+(dx) over ( 13 2 17 2).
+(dx) over (3x2+13x−10).
+(dt) over ( 17 2) −(iii) We have.
+(dx) over (5x−2x).
+(dx) over ( 2x) x –
+Put x – 1/5 =. Then dx = dt.
+Example 10 Find the following integrals:
+(i) Using the formula 7.4 (9), we express x + 2 = A d over (dx) (2x + 6x + 5 + B = A (4x + 6) + B Equating the coefficients of x and the constant terms from both sides, we get 4A = 1 and 6A + B = 2 or A = 1/4 and B = 1/2. 1/4.
+(dx) over (2x2+6x+5).
+(say)In I1, put 2x squared + 6x + 5 = t, so that (4x + 6) dx = dt.
+(dt) over t = log t + C = log | 2x + 6x + 5| + C.
+(dx) over (2x2+6x+5).
+(dx) over 5 x + 3 x +.
+(dx) over ( 3 2 1 2).
+Put x + 3/2 =, so that dx = dt, we get.
+(dt) over ( 1 2) +
+Using (2) and (3) in (1), we get.
+(ii) This integral is of the form given in 7.4 (10). Let us express.
+Equating the coefficients of x and the constant terms from both sides, we get.
+– 2A = 1 and – 4 A + B = 3, i.e., A = – 1/2 and B = 1(dx) over (5−4x−x).
+In I1, put 5 – 4x – x squared = t, so that (– 4 – 2x) dx = dt. I1= ( – 2 x dx.
+(dt) over t.
+Put x + 2 = t, so that dx = dt.
+– (x+2) over 3.
+Substituting (2) and (3) in (1), we obtain = – 5 – 4 – x 5 – x – x.
+Integrate the functions in Exercises 1 to 23.
+1. (3x) over (x6+1).
+2. 1 over (1+4x).
+5. (3x) over (1+2x4).
+6. x over (1−x6).
+8. x over (x+a)17. (x+2) over (x–1).
+18. (5x−2) over (1+2x+3x2).
+22. (x+3) over (x2–2x−5).
+Choose the correct answer in Exercises 24 and 25.
+(dx) over (x2+2x+2).
+(A) x tan (x + 1) + C.
+(B) tan (x + 1) + C.
+(C) (x + 1) tanx + C.
+(D) tanx + C.
+(A) 1/9 sin.
+(B) 1/2 sin.
+(C) 1/3 sin.
+(D) 1/2 sin.
+7.5 Integration by Partial Fractions.
+Recall that a rational function is defined as the ratio of two polynomials in the form.
+, where P (x) and Q(x) are polynomials in x and Q(x) is not equal to 0. If the degree of P(x)
+is less than the degree of Q(x), then the rational function is called proper, otherwise, it is called improper. The improper rational functions can be reduced to the proper rationalfunctions by long division process. Thus, if (P(x)) over (Q(x))
+is improper, then (P(x)) over (Q(x))
+where T(x) is a polynomial in x and (P1(x)) over (Q(x))
+is a proper rational function. As we know how to integrate polynomials, the integration of any rational function is reduced to the integration of a proper rational function. The rational functions which we shall consider here for integration purposes will be those whose denominators can be factorised into
+dx, where (P(x)) over (Q(x)) ∫ linear and quadratic factors. Assume that we want to evaluate various kind of rational functions. Table 7.2. S.No; Form of the rational function Form of the partial fraction. 1. 2. 3. 4; + + + +. 5.
+is proper rational function. It is always possible to write the integrand as a sum of simpler rational functions by a method called partial fraction decomposition. After this, the integration can be carried out easily using the already known methods. The following Table 7.2 indicates the types of simpler partial fractions that are to be associated with
+(px+qx+r) over ((x–a)2(x–b))
+where x squared + bx + c cannot be factorised further.
+In the above table, A, B and C are real numbers to be determined suitably.Example 11 Find.
+(dx) over ((x+1)(x+2)).
+Solution The integrand is a proper rational function. Therefore, by using the form of partial fraction [Table 7.2 (i)], we write
+where, real numbers A and B are to be determined suitably. This gives 1 = A (x + 2) + B (x + 1). Equating the coefficients of x and the constant term, we get A + B = 0 and.
+Solving these equations, we get A =1 and B = – 1. Thus, the integrand is given by.
+(dx) over ((x+1)(x+2)).
+(dx) over (x+1).
+– (dx) over (x+2).
+Remark The equation (1) above is an identity, i.e. a statement true for all (permissible) values of x. Some authors use the symbol ‘≡’ to indicate that the statement is an identity and use the symbol ‘=’ to indicate that the statement is an equation, i.e., to indicate that the statement is true only for certain values of x.
+Example 12 Find.
+Solution Here the integrand
+is not proper rational function, so we divide
+x squared + 1 by x squared – 5x + 6 and find that5x – 5 = A (x – 3) + B (x – 2) Equating the coefficients of x and constant terms on both sides, we get A + B = 5 and 3A + 2B = 5. Solving these equations, we get A = – 5 and B = 10.
+(dx) over (x–3).
+= x – 5 log |x – 2| + 10 log |x – 3| + C.
+Example 13 Find.
+Solution The integrand is of the type as given in Table 7.2 (4). We write.
+3x – 2 = A (x + 1) (x + 3) + B (x + 3) + C (x + 1) squared = A (x squared + 4x + 3) + B (x + 3) + C (x squared + 2x + 1) Comparing coefficient of x squared, x and constant term on both sides, we get A + C = 0, 4A + B + 2C = 3 and 3A + 3B + C = – 2. Solving these equations, we get
+. Thus the integrand is given by.
+– 5 over (2(x+1)2).
+– 11 over (4(x+3)).
+(dx) over (x+1).
+– 5/2 (dx) over ((x+1)2).
+(dx) over (x+3)Example 14 Find.
+Solution Consider.
+Comparing coefficients of y and constant terms on both sides, we get A + B = 1 and 4A + B = 0, which give.
+(xdx) over ((x2+1)(x2+4)).
+(dx) over (x2+1).
+(dx) over (x2+4).
+– x over 2 + C.
+– x over 2 + C.
+In the above example, the substitution was made only for the partial fraction part and not for the integration part. Now, we consider an example, where the integration involves a combination of the substitution method and the partial fraction method.
+Example 15 Find ( 3sin φ – 2 cos φTherefore, Comparing the coefficients of y and constant term, we get A = 3 and B – 2A = – 2, which gives A = 3 and B = 4. Therefore, the required integral is given by.
+(dy) over (y–2).
+(dy) over ((y–2)2).
++ C (since, 2 – sinφ is always positive).
+Example 16 Find.
+Solution The integrand is a proper rational function. Decompose the rational function into partial fraction [Table 2.2(5)]. WriteEquating the coefficients of x squared, x and of constant term of both sides, we get A + B =1, 2B + C = 1 and A + 2C = 1. Solving these equations, we get
+Thus, the integrand is given by.
+(dx) over (x+2).
+(2x) over (x2+1).
+Integrate the rational functions in Exercises 1 to 21.
+2. 1 over (x2–9).
+5. (2x) over (x2+3x+2).
+6. (1–x) over (x(1–2x)).
+9. (3x+5) over (x3–x2−x+1).
+(5x) over ((x+1)(x2−4)).
+12. (x+x+1) over (x2−1).
+14. (3x–1) over ((x+2)2).
+15. 1 over (x4−1).
+16. 1 over (x(xn+1)).
+[Hint: multiply numerator and denominator by x n – 1 and put x to the power n = t ]18. ((x+1)(x+2)) over ((x2+3)(x2+4)).
+(2x) over ((x2+1)(x2+3)).
+20. 1 over (x(x4–1)).
+21. 1 over ((ex–1)).
+Choose the correct answer in each of the Exercises 22 and 23.
+(xdx) over ((x−1)(x−2)).
+(A) log ((x−1)) over (x−2).
+(B) log ((x−2)) over (x−1).
+(C) log.
+(D) log (x −1) ( 2) + C.
+(dx) over (x(x2+1)).
+(A) log x − 1/2 log (x +1) + C.
+(B) log x + 1/2 log (x +1) + C.
+(C) −log x + 1/2 log (x +1) + C.
+(D) 1/2 log x + log (x +1) + C.
+7.6 Integration by Parts.
+In this section, we describe one more method of integration, that is found quite useful in integrating products of functions. If u and v are any two differentiable functions of a single variable x (say). Then, by the product rule of differentiation, we have Integrating both sides, we get dx
+du u = f (x) and dv dx = f ′(x) and v =Therefore, expression (1) can be rewritten as.
+If we take f as the first function and g as the second function, then this formula may be stated as follows:
+“The integral of the product of two functions = (first function) × (integral of the second function) – Integral of [(differential coefficient of the first function) × (integral of the second function)]”
+Example 17 Find.
+Solution Put f (x) = x (first function) and g (x) = cos x (second function). Then, integration by parts gives.
+[ d over (dx) () cos x dx dx
+sin x dx = x sin x + cos x + C.
+Thus, it shows that the integral
+x cos x dx is reduced to the comparatively more
+complicated integral having more power of x. Therefore, the proper choice of the first function and the second function is significant.
+Remarks.
+(i) It is worth mentioning that integration by parts is not applicable to product of
+functions in all cases. For instance, the method does not work for.
+The reason is that there does not exist any function whose derivative is.
+(ii) Observe that while finding the integral of the second function, we did not add any constant of integration. If we write the integral of the second function cos xas sin x + k, where k is any constant, then.
+= x (sin x + k) − cos x – kx + C = x sin x + cos x + C This shows that adding a constant to the integral of the second function is superfluous so far as the final result is concerned while applying the method of integration by parts.
+(iii) Usually, if any function is a power of x or a polynomial in x, then we take it as the first function. However, in cases where other function is inverse trigonometric function or logarithmic function, then we take them as first function.
+Example 18 Find log x dx.
+Solution To start with, we are unable to guess a function whose derivative is log x. We take log x as the first function and the constant function 1 as the second function. Then, the integral of the second function is x.
+(log.1) dx = log x 1 dx −.
+[ d over (dx) (log) 1 dx dx.
+= (log)x ⋅ x – 1 over x x dx = x log x – x + C.
+Example 19 Find.
+Solution Take first function as x and second function as ex. The integral of the second function is ex.
+x e dx = x e − 1⋅ e dx = xex – ex + C.
+Example 20 Find.
+Solution Let first function be sin – 1x and second function be.
+First we find the integral of the second function, i.e.,
+(xdx) over (1−x).
+Put t =1 – x squared. Then dt = – 2x dx(dt) over t
+sin Alternatively, this integral can also be worked out by making substitution sinx = θ and then integrating by parts.
+Example 21 Find.
+Solution Take ex as the first function and sin x as second function. Then, integrating by parts, we have.
+Taking ex and cos x as the first and second functions, respectively, in I1, we get.
+I1 = e sin x – e sin x dx Substituting the value of I1 in (1), we get
+I = – ex cos x + ex sin x – I or 2I = ex (sin x – cos x).
+Alternatively, above integral can also be determined by taking sin x as the first function and ex the second function.
+7.6.1 Integral of the type.
+Taking f (x) and ex as the first function and second function, respectively, in I1 and integrating it by parts, we have I1 = f (x) ex – Substituting I1 in (1), we get = ex f (x) + C(i) We have I.
+Thus, the given integrand is of the form ex [ f (x) + f ′(x)].
+(ii) We have.
+, then Thus, the given integrand is of the form ex [f (x) + f ′(x)].
+Integrate the functions in Exercises 1 to 22.
+1. x sin x.
+2. x sin 3x.
+4. x log x.
+5. x log 2x.
+6. x squared log x.
+7. x sin– 1x.
+8. x tan x.
+9. x cos x.
+10. (sinx) squared.
+12. x secx.
+13. tanx.
+14. x (log x) squared.
+15. (x squared + 1) log x16. ex (sinx + cosx) 17.
+(xe) over ((1+x)2).
+19. 1 over x – 1 over (x2).
+20. ((x−3)e) over ((x−1)3).
+21. e squared x sin x.
+22. sin.
+(2x) over (1+x2).
+Choose the correct answer in Exercises 23 and 24.
+23. x e dx equals.
+24. sec x (1+ tan).
+(A) ex cos x + C.
+(B) ex sec x + C.
+(C) ex sin x + C.
+(D) ex tan x + C.
+7.6.2 Integrals of some more types.
+Here, we discuss some special types of standard integrals based on the technique of integration by parts:
+(iii) a − x dx.
+(i) Let I.
+Taking constant function 1 as the second function and integrating by parts, we.
+(2x) over (x−a).
+(x−a+a) over (x−a)(dx) over (x−a).
+(dx) over (x−a).
+(dx) over (x−a).
+– a – a over 2.
+Similarly, integrating other two integrals by parts, taking constant function 1 as the second function, we get.
+(iii).
+Alternatively, integrals (i), (ii) and (iii) can also be found by making trigonometric substitution x = a secθ in (i), x = a tanθ in (ii) and x = a sinθ in (iii) respectively.
+Example 23 Find
+x + 2x + 5 dx = Put x + 1 = y, so that dx = dy. Then.
+Example 24 FindPut x + 1 = y so that dx = dy.
+– y over 2 + C.
+Integrate the functions in Exercises 1 to 9.
+9. 1+ x over 9.
+Choose the correct answer in Exercises 10 to 11.
+10. 1+ x dx is equal to.
+(A) x over 2 1+ x.
+(D) x over 2 1+ x.
+11. x − 8x + 7 dx is equal to.
+(A) 1/2 (x − 4) − 8x + 7 + 9log x − 4 +.
+(B) 1/2 (x + 4) − 8x + 7 + 9log x + 4 + 2log x − 4 +7.7 Definite Integral.
+In the previous sections, we have studied about the indefinite integrals and discussed few methods of finding them including integrals of some special functions. In this section, we shall study what is called definite integral of a function. The definite integral
+a f x dx, where a is called the lower limit of the integral and b is called the upper limit of the integral. The definite integral is introduced either as the limit of a sum or if it has an anti derivative F in the interval [a, b], then its value is the difference between the values of F at the end points, i.e., F(b) – F(a).
+has a unique value. A definite integral is denoted by.
+7.8 Fundamental Theorem of Calculus.
+7.8.1 Area function
+a f x dx as the area of the region bounded by the curve y = f(x), the ordinates x = a and x = b and x-axis. Let x
+a f x dx represents the area of the light shaded region in Fig 7.1 [Here it is assumed that f(x) > 0 for x ∈ [a, b], the assertion made below is equally true for other functions as well]. The area of this shaded region depends upon the value of x. In other words, the area of this shaded region is a function of x. We denote this function of x by A(x). We call the function A(x) as Area function and is given by
+be a given point in [a, b]. Then.
+Based on this definition, the two basic fundamental theorems have been given. However, we only state them as their proofs are beyond the scope of this text book.
+7.8.2 First fundamental theorem of integral calculus.
+Theorem 1 Let f be a continuous function on the closed interval [a, b] and let A (x) be the area function. Then A′(x) = f (x), for all x ∈ [a, b].7.8.3 Second fundamental theorem of integral calculus.
+We state below an important theorem which enables us to evaluate definite integrals by making use of anti derivative.
+Theorem 2 Let f be continuous function defined on the closed interval [a, b] and F be
+an anti derivative of f. Then ∫ a f x dx = [F()] = F (b) – F(a).
+Remarks.
+(i) In words, the Theorem 2 tells us that of f at the upper limit b – value of the same anti derivative at the lower limit a).
+a f x dx = (value of the anti derivative F.
+(ii) This theorem is very useful, because it gives us a method of calculating the definite integral more easily, without calculating the limit of a sum.
+(iii) The crucial operation in evaluating a definite integral is that of finding a function whose derivative is equal to the integrand. This strengthens the relationship between differentiation and integration.
+(iv) In a f x dx, the function f needs to be well defined and continuous in [a, b].
+For instance, the consideration of definite integral
+since the function f expressed by f(x) =
+is not defined in a portion.
+– 1 < x < 1 of the closed interval [– 2, 3].
+Steps for calculating
+a f x dx. f x dx. Let this be F(x). There is no need to keep.
+(i) Find the indefinite integral integration constant C because if we consider F(x) + C instead of F(x), we get
+a f x dx = [F ()x + C] Thus, the arbitrary constant disappears in evaluating the value of the definite integral.
+(ii) Evaluate F(b) – F(a) = [F ()]b, which is the value of.
+We now consider some examplesExample 25 Evaluate the following integrals:
+(iii).
+(xdx) over ((x+1)(x+2)).
+(iv) 0 sin 2 cos2 t dt.
+(i) Let I =∫ Therefore, by the second fundamental theorem, we get.
+(ii) Let I = ∫
+dx. We first find the anti derivative of the integrand.
+x over 3 (30 – x Therefore, by the second fundamental theorem of calculus, we have.
+(dt) over (t2).
+(iii) Let I.
+(xdx) over ((x+1)(x+2))Using partial fraction, we get.
+(xdx) over ((x+1)(x+2)).
+Therefore, by the second fundamental theorem of calculus, we have I = F(2) – F(1) = [– log 3 + 2 log 4] – [– log 2 + 2 log 3]
+= – 3 log 3 + log 2 + 2 log 4 = log.
+(iv) Let I = ∫
+sin 2 cos2 t dt. Consider.
+Put sin 2t = u so that 2 cos 2t dt = du or cos 2t dt = 1/2.
+Therefore, by the second fundamental theorem of integral calculus.
+– sin 0] = 1/8.
+Evaluate the definite integrals in Exercises 1 to 20.
+2. 1 over x dx.
+4. sin 2 x dx.
+5. cos 2 x dx.
+7. 0 tan x dx.
+8. cosec x dx.
+(dx) over (1–x).
+(dx) over (1+x2).
+11. (dx) over (x2−1)12. 0 cos x dx.
+14. (2x+3) over (5x2+1).
+(5x) over (x2+4x+3).
+17. 0 (2sec x + x
+x over 2 – cos x over 2 dx).
+19. (6x+3) over (x2+4).
+20. x e + sin (πξ) οvερ 4.
+Choose the correct answer in Exercises 21 and 22.
+(dx) over (1+x2).
+(B) (2π) over 3.
+(dx) over (4+9x2).
+7.9 Evaluation of Definite Integrals by Substitution.
+In the previous sections, we have discussed several methods for finding the indefinite integral. One of the important methods for finding the indefinite integral is the method of substitution.
+a f x dx, by substitution, the steps could be as follows:
+1. Consider the integral without limits and substitute, y = f (x) or x = g(y) to reduce the given integral to a known form.
+2. Integrate the new integrand with respect to the new variable without mentioning the constant of integration.
+3. Resubstitute for the new variable and write the answer in terms of the original variable.
+4. Find the values of answers obtained in (3) at the given limits of integral and find the difference of the values at the upper and lower limits.Note In order to quicken this method, we can proceed as follows: After performing steps 1, and 2, there is no need of step 3. Here, the integral will be kept in the new variable itself, and the limits of the integral will accordingly be changed, so that we can perform the last step.
+Let us illustrate this by examples.
+Example 26 Evaluate.
+Solution Put t = x to the power 5 + 1, then dt = 5x to the power 4 dx.
+Alternatively, first we transform the integral and then evaluate the transformed integral with new limits. Let Note that, when Thus, as x varies from – 1 to 1, t varies from 0 to 2
+t = x to the power 5 + 1. Then dt = 5 x to the power 4 dx. x = – 1, t = 0 and when x = 1, t = 2.
+Example 27 EvaluateSolution Let t = tan – 1x, then dt =
+dx. The new limits are, when x = 0, t = 0 and.
+4. Thus, as x varies from 0 to 1, t varies from 0 to 4
+Evaluate the integrals in Exercises 1 to 8 using substitution.
+2. sin φ cos.
+(2x) over (1+x2).
+(dx) over (x+4–x2).
+(dx) over (x2+2x+5).
+8. 1 over x – 1 over (2x2).
+Choose the correct answer in Exercises 9 and 10.
+9. The value of the integral.
+0 sint dt, then f ′(x) is.
+(A) cosx + x sin x.
+(B) x sinx.
+(C) x cosx.
+(D) sinx + x cosx.
+7.10 Some Properties of Definite Integrals.
+We list below some important properties of definite integrals. These will be useful in evaluating the definite integrals more easily.(Note that P4 is a particular case of P3)
+f x dx, if f is an even function, i.e., if f (– x) = f (x).
+(ii) a f x dx = 0, if f is an odd function, i.e., if f (– x) = – f (x). We give the proofs of these properties one by one.
+Proof of P0 It follows directly by making the substitution x = t.
+Proof of P1 Let F be anti derivative of f. Then, by the second fundamental theorem of f x dx = F () – F () a = – [F () a − F ()] = −
+a f x dx = 0. Proof of P2 Let F be anti derivative of f. Then.
+Here, we observe that, if a = b, then.
+Adding (2) and (3), we get.
+This proves the property P2. Proof of P3 Let t = a + b – x. Then dt = – dx. When x = a, t = b and when x = b, t = a. ThereforeProof of P4 Put t = a – x. Then dt = – dx. When x = 0, t = a and when x = a, t = 0. Now proceed as in P3. f x dx.
+Proof of P5 Using P2, we have
+t = 2a – x in the second integral on the right hand side. Then dt = – dx. When x = a, t = a and when x = 2a, t = 0. Also x = 2a – t.
+Therefore, the second integral becomes.
+Proof of P6 Using P5, we have
+f (2a – x) = f (x), then (1) becomes a f x dx = ().
+Proof of P7 Using P2, we have
+a f x dx + t = – x in the first integral on the right hand side.
+dt = – dx. When x = – a, t = a and when x = 0, t = 0. Also x = – t.(i) Now, if f is an even function, then f (–x) = f (x) and so (1) becomes.
+(ii) If f is an odd function, then f (–x) = – f (x) and so (1) becomes.
+Example 28 Evaluate.
+Solution We note that x cubed – x is greater than or equal to 0 on [– 1, 0] and x cubed – x is less than or equal to 0 on [0, 1] and that x cubed – x is greater than or equal to 0 on [1, 2]. So by P2 we write.
+– x over 2.
+– x over 4 +.
+– x over 2.
+Example 29 Evaluate.
+Solution We observe that sin x is an even function. Therefore, by P7 (i), we get– 1/2 sin
+dx. Then, by P4, we have
+π π − x) sin x dx 1 + cos x π sin x dx x.
+Put cos x = t so that – sin x dx = dt. When x = 0, t = 1 and when x = π, t = – 1. Therefore, (by P1) we get 2.
+(dt) over (1+t2).
+(dt) over (1+t2).
+(dt) over (1+t2).
+1sin xcos x dx. Let f(x) = sin x cos x. Then f (– x) = sin (– x) cos (– x) = – sin x cos x = – f (x), i.e., f is an odd function. Therefore, by P7 (ii), I = 0Adding (1) and (2), we get
+sin x + cos x dx = sin x + cos x.
+Adding (1) and (2), we getAdding the two values of I, we get.
+0 log sin x cos x + log 2 − log2) dx (by adding and subtracting log2).
+Put 2x = t in the first integral. Then 2 dx = dt, when x = 0, t = 0 and when x.
+[by P6 as sin (π – t) = sin t)
+log2 (by changing variable t to x)By using the properties of definite integrals, evaluate the integrals in Exercises 1 to 19.
+1. 0 cos x dx
+cos x dx sin x + cos x.
+8. 0 log (1 + tan).
+10. 0 (2log sin x − log sin 2).
+11. sin x dx.
+14. 0 cos x dx
+sin x − cos x dx 1 + sin x cos x.
+16. 0 log (1+ cos)x dx.
+19. Show that
+f x dx, if f and g are defined as f(x) = f(a – x)
+and g(x) + g(a – x) = 4 Choose the correct answer in Exercises 20 and 21.
+20. The value of.
++ x cos x + tan x + 1) dx is.
+21. The value ofSolution Put t = 1 + sin 6x, so that dt = 6 cos 6x dx.
+= t, so that 3 over (x4) dx = dt.
+(xdx) over ((x−1)(x2+1))1 = A (x squared + 1) + (Bx + C) (x – 1) = (A + B) x squared + (C – B) x + A – C Equating coefficients on both sides, we get A + B = 0, C – B = 0 and A – C = 1,
+which give A = 1/2, B = C = – 1/2. Substituting values of A, B and C in (2), we get.
+Again, substituting (3) in (1), we have.
+Example 38 Find.
+Solution Let I =
+x In the first integral, let us take 1 as the second function. Then integrating it by parts, we get.
+, take 1 as the second function and integrate it by parts,Putting (2) in (1), we get.
+Put tan x = t squared, so that secx dx = 2t dt.
+(2t) over ((1+t4)).
+1+ 1 over (t2) dt = dy. Then.
+(dy) over (()2).
+= ∫ sin 2 cos 2 x dx 9 – cos 2Put cos (2x) = t so that 4 sin 2x cos 2x dx = – dt.
+(dt) over 2 9 – t.
+Example 41 Evaluate.
+− x sin π x for − is less than or equal to x is less than or equal to 1 sin π x for1 is less than or equal to x is less than or equal to 3/2
+Integrating both integrals on righthand side, we get.
+Example 42 Evaluate
+x dx a cos x + b sin x.
+Solution Let I =
+x dx a cos x + b sin x
+dx a cos x + b sin x
+x dx a cos x + b sin x
+dx a cos x + b sin xdx a cos x + b sin x
+dx a cos x + b sin x.
+(dt) over (a2+b2t2).
+(du) over (a2u2+b2).
+( put tan x = t and cot x = u).
+(bt) over a.
+– tan ab.
+(au) over b.
+Miscellaneous Exercise on Chapter 7.
+Integrate the functions in Exercises 1 to 23.
+1. 1 over (x−x3).
+[Hint: Put x = a over t.
+(5x) over ((x+1)(x2+9)).
+12. x over (1−x)19. (1−x) over (1+x).
+20. (2+sin2x) over (1+cos2x).
+21. (x+x+1) over ((x+1)2(x+2)).
+– 1 (1−x) over (1+x).
+22. tan.
+Evaluate the definite integrals in Exercises 24 to 31.
+sin x cos x cos x + sin x
+cos x dx cos x + 4 sin x
+sin x + cos x dx sin 2x.
+(dx) over (1+x−x)
+sin x + cos x dx 9 + 16 sin 2x.
+30. 0 sin 2 tan.
+31. 1 [| x −1| |+ x − 2| + | x − 3|] dx Prove the following (Exercises 32 to 37).
+(dx) over (x2(x+1)).
+35. sin x dx = 2/3.
+36. 0 2 tan x dx = − log2 Choose the correct answers in Exercises 38 to 40 is equal to e + e−.
+37. 0sin.
+(A) tan (ex) + C.
+(B) tan (e–x) + C.
+(C) log (ex – e–x) + C cos2 cos)
+dx is equal to.
+(D) log (ex + e–x) + C(B) log |sin x + cos |x + C.
+(C) log |sin x − cos |x + C.
+40. If f (a + b – x) = f (x), then
+a x f x dx is equal to.
+(A) (a+b) over 2.
+(B) (a+b) over 2.
+(C) (b−a) over 2.
+(D) (a+b) over 2.
+Integration is the inverse process of differentiation. In the differential calculus, we are given a function and we have to find the derivative or differential of this function, but in the integral calculus, we are to find a function whose differential is given. Thus, integration is a process which is the inverse of differentiation.
+d over (dx) F() are called indefinite integrals or general integrals, C is called constant of integration. All these integrals differ by a constant. Some properties of indefinite integrals are as follows:
+2. For any real number k,
+More generally, if f1, f2, f3,..., fn are functions and k1, k2,...,kn are real numbers. Then.
+Some standard integrals(ii) cos x dx = sin x + C.
+(iv) sec x dx = tan x + C.
+(vi) sec x tan x dx = sec x + C.
+(vii) cosec x cot x dx = – cosec x + C.
+(ix) (dx) over (1−x).
+(xi) (dx) over (1+x2).
+(iii) sin x dx = – cos + C.
+(v) cosec x dx = – cot + C.
+(viii).
+(dx) over (1−x).
+(x) (dx) over (1+x2).
+(xii) e dx = e + C.
+(xiii).
+(xiv) 1 over x dx = log | x | + C.
+Integration by partial fractions
+where P(x) and Q (x) are polynomials in x and Q (x) is not equal to 0. If degree of the polynomial P (x) is greater than the degree of the polynomial Q (x), then we
+Recall that a rational function is ratio of two polynomials of the form
+may divide P (x) by Q (x) so that
+polynomial in x and degree of P1(x) is less than the degree of Q(x). T(x)
+being polynomial can be easily integrated. (P1(x)) over (Q(x))
+can be integrated by
+as the sum of partial fractions of the following type:
+2. (px+q) over ((x−a)2)4. (px+qx+r) over ((x−a)2(x−b))
+where x squared + bx + c can not be factorised further.
+A change in the variable of integration often reduces an integral to one of the fundamental integrals. The method in which we change the variable to some other variable is called the method of substitution. When the integrand involves some trigonometric functions, we use some well known identities to find the integrals. Using substitution technique, we obtain the following standard integrals.
+(i) tan x dx = log sec x + C.
+(ii) cot x dx = log sin x + C.
+(iii) sec x dx = log sec x + tan x + C.
+(iv) cosecx dx = log cosec x − cot x + C.
+Integrals of some special functions.
+(i) (dx) over (x2−a2).
+1 over (2a) log (x−a) over (x+a).
+(ii) (dx) over (a2−x2).
+1 over (2a) log (a+x) over (a−x).
+(iii) (dx) over (x2+a2).
+(vi) (dx) over (x+a).
+For given functions f1 and f2, we haveintegral of the product of two functions = first function × integral of the second function – integral of {differential coefficient of the first function × integral of the second function}. Care must be taken in choosing the first function and the second function. Obviously, we must take that function as the second function whose integral is well known to us.
+Some special types of integrals.
+(i) x − a dx = x over 2.
+(ii) x + a dx = x over 2.
+(iii) a
+dx ax + bx + c transformed into standard form by expressing.
+(iv) Integrals of the types.
++ b over a x + c over a.
+(v) Integrals of the types
+ax transformed into standard form by expressing
+px + q = A d over (dx) (ax + bx + c) + B = A (2ax + b) + B, where A and B are
+determined by comparing coefficients on both sides.
+a f x dx as the area of the region bounded by the curve y = f (x), a is less than or equal to x is less than or equal to b, the x-axis and the ordinates x = a and x = b. Let x be aa f x dx represents the Area function A (x). This concept of area function leads to the Fundamental Theorems of Integral Calculus.
+given point in [a, b]. Then.
+First fundamental theorem of integral calculus
+a f x dx for all x is greater than or equal to a, where the function f is assumed to be continuous on [a, b]. Then A′ (x) = f (x) for all x ∈ [a, b].
+Let the area function be defined by A(x).
+Second fundamental theorem of integral calculus.
+Let f be a continuous function of x defined on the closed interval [a, b] and
+let F be another function such that d over (dx) F().
+() for all x in the domain of
+a f x dx = [F() x + C] This is called the definite integral of f over the range [a, b], where a and b are called the limits of integration, a being the lower limit and b the upper limit.

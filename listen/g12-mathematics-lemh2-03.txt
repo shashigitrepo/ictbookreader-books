@@ -1,40 +1,325 @@
-vHe who seeks for methods without having a definite problem in mind.
-seeks for the most part in vain. – D. HILBERT v.
-In Class XI and in Chapter 5 of the present book, we discussed how to differentiate a given function f with respect to an independent variable, i.e., how to find f ′(x) for a given function f at each x in its domain of definition. Further, in the chapter on Integral Calculus, we discussed  how to find a function f whose derivative is the function g, which may also be formulated as follows:
-For a given function g, find a function f such that
-dx = g(x), where y = f(x)                   ... (1)
-An equation of the form (1) is known as a differential equation. A formal definition will be given later.
-These equations arise in a variety of applications, may it be in Physics, Chemistry, Biology, Anthropology, Geology,  Economics etc. Hence, an indepth study of differential equations has assumed prime importance in all modern scientific investigations.
-In this chapter, we will study some basic concepts related to differential equation, general and particular solutions of a differential equation, formation of differential equations, some methods to solve a first order - first degree differential equation and some applications of differential equations in different areas.
-We are already familiar with the equations of the type: x squared – 3x + 3 = 0 ... (1) sin x + cos x = 0 ... (2) x + y = 7 ... (3)Let us consider the equation:
-= 0 ... (4) We see that equations (1), (2) and (3) involve independent and/or dependent variable (variables) only but equation (4) involves variables as well as derivative of the dependent variable y with respect to the independent variable x. Such an equation is called a
-In general, an equation involving  derivative (derivatives) of the dependent variable with respect to independent variable (variables) is called a differential equation.
-A differential equation involving derivatives of the dependent variable with respect to only one independent variable is called an ordinary differential equation, e.g.,
-= 0  is an ordinary differential equation
-Of course, there are differential equations involving derivatives with respect to more than one independent variables, called partial differential equations but at this stage we shall confine ourselves to the study of ordinary differential equations only. Now onward, we will use the term ‘differential equation’ for ‘ordinary differential equation’.
-ANote.
+Chapter 9.
+DIFFERENTIAL EQUATIONS.
+He who seeks for methods without having a definite problem in mind seeks for the most part in vain. – D. HILBERT.
+9.1 Introduction.
+In Class XI and in Chapter 5 of the present book, we discussed how to differentiate a given function f with respect to an independent variable, i.e., how to find f ′(x) for a given function f at each x in its domain of definition. Further, in the chapter on Integral Calculus, we discussed how to find a function f whose derivative is the function g, which may also be formulated as follows: For a given function g, find a function f such that
+dy dx = g(x), where y = f(x)... (1) An equation of the form (1) is known as a differential equation. A formal definition will be given later.
+These equations arise in a variety of applications, may it be in Physics, Chemistry, Biology, Anthropology, Geology, Economics etc. Hence, an indepth study of differential equations has assumed prime importance in all modern scientific investigations. In this chapter, we will study some basic concepts related to differential equation, general and particular solutions of a differential equation, formation of differential equations, some methods to solve a first order - first degree differential equation and some applications of differential equations in different areas.
+9.2 Basic Concepts.
+We are already familiar with the equations of the type:Let us consider the equation:
+dy x dx + y = 0 We see that equations (1), (2) and (3) involve independent and/or dependent variable (variables) only but equation (4) involves variables as well as derivative of the dependent variable y with respect to the independent variable x. Such an equation is called a differential equation.
+In general, an equation involving derivative (derivatives) of the dependent variable with respect to independent variable (variables) is called a differential equation. A differential equation involving derivatives of the dependent variable with respect to only one independent variable is called an ordinary differential equation, e.g.,
+2 d y + Of course, there are differential equations involving derivatives with respect to more than one independent variables, called partial differential equations but at this stage we shall confine ourselves to the study of ordinary differential equations only. Now onward, we will use the term ‘differential equation’ for ‘ordinary differential equation’.
+= 0 is an ordinary differential equation.
 1. We shall prefer to use the following notations for derivatives:
-, ,
-2. For derivatives of higher order, it will be inconvenient  to use so many dashes
-as supersuffix therefore, we use the notation yn for nth order derivative .
-Order of a differential equation is defined as the order of the highest order derivative of the dependent variable with respect to the independent variable involved in the given differential equation.
-Consider the following differential equations:
-... (6)= 0 ... (7)
-= 0 ... (8)
-The equations (6), (7) and (8) involve the highest derivative of first, second and third order respectively. Therefore, the order of these equations are 1, 2 and 3 respectively.
+2. For derivatives of higher order, it will be inconvenient to use so many dashes
+as supersuffix therefore, we use the notation yn for nth order derivative.
+9.2.1. Order of a differential equation.
+Order of a differential equation is defined as the order of the highest order derivative of the dependent variable with respect to the independent variable involved in the given differential equation. Consider the following differential equations:The equations (6), (7) and (8) involve the highest derivative of first, second and third order respectively. Therefore, the order of these equations are 1, 2 and 3 respectively.
+9.2.2 Degree of a differential equation.
 To study the degree of a differential equation, the key point is that the differential equation must be a polynomial equation in derivatives, i.e., y′, y″, y″′ etc. Consider the following differential equations:
-2 = 0 ... (9)
-sin = 0 ... (10)
-sin  = 0 ... (11)
-We observe that equation (9) is a polynomial equation in y″′,  y″ and y′, equation (10) is a polynomial equation in y′ (not a polynomial in y though). Degree of such differential equations can be defined. But equation (11) is not a polynomial equation in y′ and degree of such a differential equation can not be defined.
-By the degree of a differential equation, when it is a polynomial equation in derivatives, we mean the highest power (positive integral index) of the highest order derivative involved in the given differential equation.
-In view of the above definition, one may observe that differential equations (6), (7), (8) and (9) each are of degree one, equation (10) is of degree two while the degree of differential equation (11) is not defined. ANote   Order and degree (if defined) of a differential equation are always
-positive integers.Example 1 Find the order and degree, if defined, of each of the following differential equations: (i)
-cos 0 (ii)
-0 (iii) 0
-The highest order derivative present in the differential equation is dy (i)
-dx , so its order is one. It is a polynomial equation in y′ and the highest power raised to dy
-is one, so its degree is one. (ii) The highest order derivative present in the given differential equation is , so
-and dy its order is two. It is a polynomial equation in dx and the highest
-power raised to
-is one, so its degree is one. The highest order derivative present in the differential equation is y′′′, so its (iii) order is three. The given differential equation is not a polynomial equation in its derivatives and so its degree is not defined.
+We observe that equation (9) is a polynomial equation in y″′, y″ and y′, equation (10) is a polynomial equation in y′ (not a polynomial in y though). Degree of such differential equations can be defined. But equation (11) is not a polynomial equation in y′ and degree of such a differential equation can not be defined. By the degree of a differential equation, when it is a polynomial equation in derivatives, we mean the highest power (positive integral index) of the highest order derivative involved in the given differential equation. In view of the above definition, one may observe that differential equations (6), (7),
+(8) and (9) each are of degree one, equation (10) is of degree two while the degree of differential equation (11) is not defined. Note Order and degree (if defined) of a differential equation are always positive integers.Example 1 Find the order and degree, if defined, of each of the following differential equations:
+(i) dx − cos x = 0.
+(iii) y′′′ + y + e ′ = 0.
+Solution.
+(i) The highest order derivative present in the differential equation is dy
+dx, so its order is one. It is a polynomial equation in y′ and the highest power raised to dy is one, so its degree is one.
+(ii) The highest order derivative present in the given differential equation is
+its order is two. It is a polynomial equation in
+dx and the highest
+is one, so its degree is one.
+(iii) The highest order derivative present in the differential equation is y′′′, so its order is three. The given differential equation is not a polynomial equation in its derivatives and so its degree is not defined.
+Determine order and degree (if defined) of differential equations given in Exercises 1 to 10.
+5. = cos3x + sin3x dx9. y″ + (y′) squared + 2y = 0 10. y″ + 2y′ + sin y = 0.
+11. The degree of the differential equation.
+(D) not defined.
+12. The order of the differential equation.
+(D) not defined.
+9.3. General and Particular Solutions of a Differential Equation.
+In earlier Classes, we have solved the equations of the type:
+Solution of equations (1) and (2) are numbers, real or complex, that will satisfy the given equation i.e., when that number is substituted for the unknown x in the given equation, L.H.S. becomes equal to the R.H.S..
+d y In contrast to the first two equations, the solution of this differential equation is a function φ that will satisfy it i.e., when the function φ is substituted for the unknown y (dependent variable) in the given differential equation, L.H.S. becomes equal to R.H.S.. The curve y = φ (x) is called the solution curve (integral curve) of the given differential equation. Consider the function given by y = φ (x) = a sin (x + b),
+Now consider the differential equation
+where a, b ∈ R. When this function and its derivative are substituted in equation (3), L.H.S. = R.H.S.. So it is a solution of the differential equation (3).
+Let a and b be given some particular values say a = 2 and b.
+, then we get a.
+When this function and its derivative are substituted in equation (3) again L.H.S. = R.H.S.. Therefore φ1 is also a solution of equation (3).Function φ consists of two arbitrary constants (parameters) a, b and it is called general solution of the given differential equation. Whereas function φ1 contains no arbitrary constants but only the particular values of the parameters a and b and hence is called a particular solution of the given differential equation. The solution which contains arbitrary constants is called the general solution (primitive) of the differential equation. The solution free from arbitrary constants i.e., the solution obtained from the general solution by giving particular values to the arbitrary constants is called a particular solution of the differential equation.
+Example 2 Verify that the function y = e– 3x is a solution of the differential equation.
+Solution Given function is y = e– 3x. Differentiating both sides of equation with respect to x, we get.
+Now, differentiating (1) with respect to x, we have
+d y dy L.H.S. = 9 e– 3x + (–3e– 3x) – 6.e– 3x = 9 e– 3x – 9 e– 3x = 0 = R.H.S.. Therefore, the given function is a solution of the given differential equation. Example 3 Verify that the function y = a cos x + b sin x, where, a, b ∈ R is a solution
+Substituting the values of
+and y in the given differential equation, we get
+of the differential equation.
+Solution The given function is.
+Differentiating both sides of equation (1) with respect to x, successively, we get
+dy dx = – a sinx + b cosx = – a cos x – b sinx dxSubstituting the values of
+and y in the given differential equation, we get.
+L.H.S. = (– a cos x – b sin x) + (a cos x + b sin x) = 0 = R.H.S. Therefore, the given function is a solution of the given differential equation.
+In each of the Exercises 1 to 10 verify that the given functions (explicit or implicit) is a solution of the corresponding differential equation: y″ – y′ = 0 y′ – 2x – 2 = 0 y′ + sin x = 0.
+3. y = cos x + C.
+(xy) over (1+x2).
+6. y = x sin x.
+7. xy = log y + C.
+8. y – cos y = x.
+9. x + y = tany.
+(xy is not equal to 1) (y sin y + cos y + x) y′ = y y squared y′ + y squared + 1 = 0 x + y dy.
+11. The number of arbitrary constants in the general solution of a differential equation of fourth order are:
+12. The number of arbitrary constants in the particular solution of a differential equation of third order are:
+9.4. Methods of Solving First Order, First Degree Differential Equations.
+In this section we shall discuss three methods of solving first order first degree differential equations.
+9.4.1 Differential equations with variables separable.
+A first order-first degree differential equation is of the formIf F(x, y) can be expressed as a product g (x) h(y), where, g(x) is a function of x and h(y) is a function of y, then the differential equation (1) is said to be of variable separable type. The differential equation (1) then has the form
+dy dx = h (y). g(x) If h(y) is not equal to 0, separating the variables, (2) can be rewritten as
+Integrating both sides of (3), we get
+dy = Thus, (4) provides the solutions of given differential equation in the form
+Here, H (y) and G (x) are the anti derivatives of.
+C is the arbitrary constant.
+Example 4 Find the general solution of the differential equation.
+Solution We have
+dy dx = (x+1) over (2−y) Separating the variables in equation (1), we get (2 – y) dy = (x + 1) dx Integrating both sides of equation (2), we get
+or which is the general solution of equation (1).Example 5 Find the general solution of the differential equation.
+Solution Since 1 + y squared is not equal to 0, therefore separating the variables, the given differential equation can be written as.
+(dy) over (1+y2).
+(dx) over (1+x2).
+Integrating both sides of equation (1), we get.
+(dy) over (1+y2).
+(dx) over (1+x2)
+or which is the general solution of equation (1).
+dy Example 6 Find the particular solution of the differential equation dx = −4xy that y = 1, when x = 0.
+Solution If y is not equal to 0, the given differential equation can be written as.
+(dy) over (y2).
+Integrating both sides of equation (1), we get.
+(dy) over (y2).
+Substituting y = 1 and x = 0 in equation (2), we get, C = – 1.
+Now substituting the value of C in equation (2), we get the particular solution of the
+given differential equation as y.
+Example 7 Find the equation of the curve passing through the point (1, 1) whose differential equation is x dy = (2x squared + 1) dx (x is not equal to 0).Solution The given differential equation can be expressed as.
+Integrating both sides of equation (1), we get.
+Equation (2) represents the family of solution curves of the given differential equation but we are interested in finding the equation of a particular member of the family which passes through the point (1, 1). Therefore substituting x = 1, y = 1 in equation (2), we get C = 0. Now substituting the value of C in equation (2) we get the equation of the required curve as y = x squared + log |x|.
+Example 8 Find the equation of a curve passing through the point (–2, 3), given that
+the slope of the tangent to the curve at any point (x, y) is (2x) over (y2).
+Solution We know that the slope of the tangent to a curve is given by dy. dx
+Separating the variables, equation (1) can be written as y squared dy = 2x dx Integrating both sides of equation (2), we get
+dy The notation dx due to Leibnitz is extremely flexible and useful in many calculation and formal transformations, where, we can deal with symbols dy and dx exactly as if they were ordinary numbers. By treating dx and dy like separate entities, we can give neater expressions to many calculations. Refer: Introduction to Calculus and Analysis, volume-I page 172, By Richard Courant, Fritz John Spinger – Verlog New York.Substituting x = –2, y = 3 in equation (3), we get C = 5. Substituting the value of C in equation (3), we get the equation of the required curve as
+Example 9 In a bank, principal increases continuously at the rate of 5% per year. In how many years Rs 1000 double itself?
+Solution Let P be the principal at any time t. According to the given problem,
+dt = P over 20 separating the variables in equation (1), we get.
+(dp) over P = Integrating both sides of equation (2), we get t over 20 + C log P.
+(dt) over 20.
+P = 1000, when t = 0 Substituting the values of P and t in (3), we get C = 1000. Therefore, equation (3),
+Let t years be the time required to double the principal. Then.
+For each of the differential equations in Exercises 1 to 10, find the general solution: 1− cos x −< y < 2).
+1. dx = + cos x 14. sec x tan y dx + sec y tan x dy = 0.
+7. y log y dx – x dy = 0.
+9. = sin dx.
+10. ex tan y dx + (1 – ex) sec y dy = 0.
+For each of the differential equations in Exercises 11 to 14, find a particular solution satisfying the given condition:
+11. (x + x + x +1) dy = 2x squared + x; y = 1 when x = 0.
+13. cos
+dy = a (a ∈ R); y = 1 when x = 0 dx.
+14. dx = y tan x; y = 1 when x = 0.
+15. Find the equation of a curve passing through the point (0, 0) and whose differential equation is y′ = ex sin x.
+16. For the differential equation xy dx = (x + 2) ( + 2), find the solution curve passing through the point (1, –1).
+17. Find the equation of a curve passing through the point (0, –2) given that at any point (x, y) on the curve, the product of the slope of its tangent and y coordinate of the point is equal to the x coordinate of the point.
+18. At any point (x, y) of a curve, the slope of the tangent is twice the slope of the line segment joining the point of contact to the point (– 4, –3). Find the equation of the curve given that it passes through (–2, 1).
+19. The volume of spherical balloon being inflated changes at a constant rate. If initially its radius is 3 units and after 3 seconds it is 6 units. Find the radius of balloon after t seconds.20. In a bank, principal increases continuously at the rate of r% per year. Find the value of r if Rs 100 double itself in 10 years (loge2 = 0.6931).
+21. In a bank, principal increases continuously at the rate of 5% per year. An amount of Rs 1000 is deposited with this bank, how much will it worth after 10 years (e0.5 = 1.648).
+22. In a culture, the bacteria count is 1,00,000. The number is increased by 10% in 2 hours. In how many hours will the count reach 2,00,000, if the rate of growth of bacteria is proportional to the number present?
+23. The general solution of the differential equation.
+9.4.2 Homogeneous differential equations.
+Consider the following functions in x and y F1 (x, y) = y squared + 2xy,
+If we replace x and y by λx and λy respectively in the above functions, for any nonzero constant λ, we get F1 (λx, λy) = λ2 (y squared + 2xy) = λ2 F1 (x, y) F2 (λx, λy) = λ (2x – 3y) = λ F2 (x, y).
+F3 (λx, λy) = cos F4 (λx, λy) = sin λx + cos λy is not equal to λn F4 (x, y), for any n ∈ N Here, we observe that the functions F1, F2, F3 can be written in the form F(λx, λy) = λn F (x, y) but F4 can not be written in this form. This leads to the following definition: A function F(x, y) is said to be homogeneous function of degree n if F(λx, λy) = λn F(x, y) for any nonzero constant λ. We note that in the above examples, F1, F2, F3 are homogeneous functions of degree 2, 1, 0 respectively but F4 is not a homogeneous function.We also observe that
+x over y, for any n ∈ N Therefore, a function F (x, y) is a homogeneous function of degree n if
+A differential equation of the form dy, F(x, y) is a homogenous function of degree zero. To solve a homogeneous differential equation of the type
+dx = F (x, y) is said to be homogenous if.
+We make the substitution Differentiating equation (2) with respect to x, we get
+Substituting the value of dy
+dx from equation (3) in equation (1), we getdv v + x dx = g (v) x dx = g (v) – v Separating the variables in equation (4), we get.
+(dv) over (g(v)−v).
+Integrating both sides of equation (5), we get.
+(dv) over (g(v)−v).
+Equation (6) gives general solution (primitive) of the differential equation (1) when
+we replace v by y over x.
+Note If the homogeneous differential equation is in the form dy =dx where, F (x, y) is homogenous function of degree zero, then we make substitution
+x over y = v i.e., x = vy and we proceed further to find the general solution as discussed above by writing.
+Example 10 Show that the differential equation (x – y) dy
+and solve it. Solution The given differential equation can be expressed asTherefore, F(x, y) is a homogenous function of degree zero. So, the given differential equation is a homogenous differential equation.
+Alternatively,
+y over x and so it is a homogeneous function of degree zero. Therefore, equation (1) is a homogeneous differential equation. To solve it we make the substitution... (3)
+R.H.S. of differential equation (2) is of the form g
+y = vx Differentiating equation (3) with respect to, x we get
+Substituting the value of y and dy
+dx in equation (1) we get v + x dxdv = (1+2v) over (1−v) − v
+x dx = (1+2v) over (1−v) (v+v+1) over (1−v)
+Integrating both sides of equation (5), we getwhich is the general solution of the differential equation (1).
+Example 11 Show that the differential equation x cos
+homogeneous and solve it.
+Solution The given differential equation can be written asdy It is a differential equation of the form dx = F(,
+Replacing x by λx and y by λy, we get.
+Thus, F(x, y) is a homogeneous function of degree zero. Therefore, the given differential equation is a homogeneous differential equation. To solve it we make the substitution... (2)
+y = vx Differentiating equation (2) with respect to x, we get
+Substituting the value of y and dy
+dx in equation (1), we get vcosv + 1 cos v
+x dx = cosv cosv dv = (dx) over xsin v = log |x| + log |C| sin v = log |Cx|
+y over x = log |Cx| which is the general solution of the differential equation (1).
+Example 12 Show that the differential equation 2 y e dx +
+y − 2 x e homogeneous and find its particular solution, given that, x = 0 when y = 1.
+Solution The given differential equation can be written as.
+Thus, F(x, y) is a homogeneous function of degree zero. Therefore, the given differential equation is a homogeneous differential equation. To solve it, we make the substitution... (2)
+x = vy Differentiating equation (2) with respect to y, we getSubstituting the value of x and dx
+dy in equation (1), we get
+y dy = (2ve−1) over (2ev) y dy.
+2 e + log |y| = C Substituting x = 0 and y = 1 in equation (3), we get 2 e to the power 0 + log |1| = C, so C = 2 Substituting the value of C in equation (3), we get
+2 e + log |y| = 2 which is the particular solution of the given differential equation.
+Example 13 Show that the family of curves for which the slope of the tangent at any
+point (x, y) on it is.
+, is given by x squared – y squared = cx.
+Solution We know that the slope of the tangent at any point on a curve is dy dx.(2y) over x.
+Clearly, (1) is a homogenous differential equation. To solve it we make substitution y = vx Differentiating y = vx with respect to x, we get.
+(2v) over (1−v2).
+(2v) over (v2−1).
+(2v) over (v2−1)
+log |v squared – 1 | = – log |x | + log |C1| log |(v squared – 1) (x)| = log |C1| (v squared – 1) x = ± C1In each of the Exercises 1 to 10, show that the given differential equation is homogeneous and solve each of them.
+2. y′ = (x+y) over x.
+7. xcos.
+9. y dx + x log.
+For each of the differential equations in Exercises from 11 to 15, find the particular solution satisfying the given condition:
+11. (x + y) dy + (x – y) dx = 0; y = 1 when x = 1.
+12. x squared dy + (xy + y squared) dx = 0; y = 1 when x = 1.
+14. − y over x + cosec dx.
+15. 2xy + y − 2x dx = 0; y = 2 when x = 1.
+16. A homogeneous differential equation of the from
+x over y can be solved by17. Which of the following is a homogeneous differential equation?
+9.4.3 Linear differential equations.
+A differential equation of the from
+where, P and Q are constants or functions of x only, is known as a first order linear differential equation. Some examples of the first order linear differential equation are
+Another form of first order linear differential equation is
+where, P1 and Q1 are constants or functions of y only. Some examples of this type of differential equation are
+dx To solve the first order linear differential equation of the type
+dy dx + Py = Q Multiply both sides of the equation by a function of x say g (x) to getChoose g (x) in such a way that R.H.S. becomes a derivative of y. g (x).
+dx + P. g(x) y = d over (dx) dx + P. g(x) y = g(x) dy P. g(x) = g′ (x)
+Integrating both sides with respect to x, we get
+g(x) = e∫ On multiplying the equation (1) by g(x) = e∫ of some function of x and y. This function g(x) = e∫ (I.F.) of the given differential equation. Substituting the value of g (x) in equation (2), we get
+, the L.H.S. becomes the derivative
+is called Integrating Factor.
+Integrating both sides with respect to x, we get
+which is the general solution of the differential equation.Steps involved to solve first order linear differential equation:
+(i) Write the given differential equation in the form dx + Py = Q where P, Q are constants or functions of x only.
+(ii) Find the Integrating Factor (I.F).
+(iii) Write the solution of the given differential equation as.
+In case, the first order linear differential equation is in the form
+where, P1 and Q1 are constants or functions of y only. Then I.F = e solution of the differential equation is given by
+dy Example 14 Find the general solution of the differential equation dx − y = cos x. Solution Given differential equation is of the form
+dy dx + Py = Q, where P = –1 and Q = cos x
+Multiplying both sides of equation by I.F, we get.
+) = e–x cos x On integrating both sides with respect to x, we get+ sin x e I = – e–x cos x + sin x e–x – I 2I = (sin x – cos x) e–x x e−.
+I = (sin x − cos) Substituting the value of I in equation (1), we get sin x − cos x e− 2
+which is the general solution of the given differential equation.
+Example 15 Find the general solution of the differential equation x dx + 2y = x (x is not equal to 0). Solution The given differential equation is
+dy x dx + 2y = x 2 Dividing both sides of equation (1) by x, we get
+which is a linear differential equation of the type dx + Py = Q, where P = 2 over x and Q = x. So.
+Therefore, solution of the given equation is given by
+which is the general solution of the given differential equation.Example 16 Find the general solution of the differential equation y dx – (x + 2y squared) dy = 0.
+Solution The given differential equation can be written as.
+This is a linear differential equation of the type dy + P x = Q, where P = − 1 over y and.
+Q1 = 2y. Therefore.
+Hence, the solution of the given differential equation is
+or which is a general solution of the given differential equation.
+Example 17 Find the particular solution of the differential equation
+dy Solution The given equation is a linear differential equation of the type dx + Py = Q, where P = cot x and Q = 2x + x squared cot x. Therefore.
+I.F = e ∫ Hence, the solution of the differential equation is given by y. sin x = ∫(2x + x squared cot x) sin x dx + Cy sin x = ∫2x sin x dx + ∫x squared cos x dx + C.
+(2x) over 2
+x sin x − y sin x = x squared sin x + C in equation (1), we get 2.
+Substituting the value of C in equation (1), we get
+which is the particular solution of the given differential equation.
+Example 18 Find the equation of a curve passing through the point (0, 1). If the slope of the tangent to the curve at any point (x, y) is equal to the sum of the x coordinate (abscissa) and the product of the x coordinate and y coordinate (ordinate) of that point.
+Solution We know that the slope of the tangent to the curve is dy Therefore,
+This is a linear differential equation of the type dx + Py = Q, where P = – x and Q = x.Hence, the solution of equation is given by.
+=, then – x dx = dt or x dx = – dt.
+Substituting the value of I in equation (2), we get
+Now (3) represents the equation of family of curves. But we are interested in finding a particular member of the family passing through (0, 1). Substituting x = 0 and y = 1 in equation (3) we get 1 = – 1 + C. e to the power 0 or C = 2 Substituting the value of C in equation (3), we get
+which is the equation of the required curve.
+For each of the differential equations given in Exercises 1 to 12, find the general solution:
+1. dx + 2y = sin x dy.
+4. + (sec) dx.
+6. x dx + 2y = x log x.
+3. + y over x = x dx.
+5. cos x dx + y = tan x + y = 2 over x log x dx.
+7. xlog x.
+8. (1 + x squared) dy + 2xy dx = cot x dx (x is not equal to 0)9. x dx + y − x + xy cot x = 0 (x is not equal to 0) 10. x + y dx = 1 dx
+For each of the differential equations given in Exercises 13 to 15, find a particular solution satisfying the given condition: 3.
+13. + 2 tan x = sin; dx.
+15. − 3 cot x = sin 2; dx.
+16. Find the equation of a curve passing through the origin given that the slope of the tangent to the curve at any point (x, y) is equal to the sum of the coordinates of the point.
+17. Find the equation of a curve passing through the point (0, 2) given that the sum of the coordinates of any point on the curve exceeds the magnitude of the slope of the tangent to the curve at that point by 5.
+18. The Integrating Factor of the differential equation.
+(C) 1 over x.
+19. The Integrating Factor of the differential equation (1− y) dx + yx = ay ( 1.
+(A) 1 over (y2−1).
+(C) 1 over (1−y2).
+Example 19 Verify that the function y = c1 eax cos bx + c2 eax sin bx, where c1, c2 are arbitrary constants is a solution of the differential equationSolution The given function is
+y = eax [c1 cosbx + c2 sinbx] Differentiating both sides of equation (1) with respect to x, we get
+[–bc sin bx + bc cosbx] [c cosbx + c sinbx e.
+[(bc + ac)cosbx + (ac − bc)sin bx].
+Differentiating both sides of equation (2) with respect to x, we get.
+[(bc + ac) (−bsin bx) + (ac − bc) ( cosbx)].
++ [(bc + ac) cosbx + (ac − bc) sin bx e.
+[(a c − 2abc − b c) sin bx + (a c + 2abc − b c) cosbx].
+Substituting the values of
+and y in the given differential equation, we get.
+[a c − 2abc −b c)sin bx + (a c + 2abc −b c)cosbx].
+[(bc + ac)cosbx + (ac −bc)sin bx].
++ b c) sin bx − 2 a c + a c + b c)cos bx
+[0 sinbx + 0cosbx] = eax × 0 = 0 = R.H.S. Hence, the given function is a solution of the given differential equation.
+Example 20 Find the particular solution of the differential equation log
+given that y = 0 when x = 0.
+Solution The given differential equation can be written asSeparating the variables, we get.
+(dy) over (e4y)
+or Substituting x = 0 and y = 0 in (2), we get
+Substituting the value of C in equation (2), we get 4e cubed x + 3e– 4y – 7 = 0, which is a particular solution of the given differential equation.
+Example 21 Solve the differential equation
+y over x = (y dx + x dy) x cos Solution The given differential equation can be written as
+Dividing numerator and denominator on RHS by x squared, we getClearly, equation (1) is a homogeneous differential equation of the form dy = g To solve it, we make the substitution y = vx
+dv dx = v + x dx v cosv + v sin v v sin v − cosv
+v x dx = v sin v − cosv dv = (2dx) over x
+vsin v − cosv dv = 2 v cosv
+log secv − log | | = 2log | x + log | C |
+in equation (3), we get
+which is the general solution of the given differential equation.Example 22 Solve the differential equation (tany – x) dy = (1 + y squared) dx.
+Solution The given differential equation can be written as.
+Now (1) is a linear differential equation of the form
+e Thus, the solution of the given differential equation is
+Substituting tan y = t so that
+dy = dt, we get
+or Substituting the value of I in equation (2), we get
+y − 1) + C e which is the general solution of the given differential equation.
+Miscellaneous Exercise on Chapter 9.
+1. For each of the differential equations given below, indicate its order and degree (if defined).(iii) − sin dx.
+2. For each of the exercises given below, verify that the given function (implicit or explicit) is a solution of the corresponding differential equation.
+(ii) y = ex (a cos x + b sin x).
+(iii) y = x sin 3x.
+(iv) x squared = 2y squared log y.
+3. Prove that x squared – y squared = c (x squared + y squared) squared is the general solution of differential equation (x cubed – 3x y squared) dx = (y cubed – 3x squared y) dy, where c is a parameter.
+4. Find the general solution of the differential equation
+dy given by (x + y + 1) = A (1 – x – y – 2xy), where A is parameter.
+5. Show that the general solution of the differential equation.
+6. Find the equation of the curve passing through the point 0, 4 whose differential equation is sin x cos y dx + cos x sin y dy = 0.
+7. Find the particular solution of the differential equation (1 + e squared x) dy + (1 + y squared) ex dx = 0, given that y = 1 when x = 0.
+8. Solve the differential equation9. Find a particular solution of the differential equation (x – y) (dx + dy) = dx – dy, given that y = –1, when x = 0. (Hint: put x – y = t).
+10. Solve the differential equation.
+11. Find a particular solution of the differential equation dx + ycot x = 4x cosec x 2.
+12. Find a particular solution of the differential equation (x + 1) dy that y = 0 when x = 0.
+13. The general solution of the differential equation.
+14. The general solution of a differential equation of the type dy + P x = Q is.
+15. The general solution of the differential equation ex dy + (y ex + 2x) dx = 0 isAn equation involving derivatives of the dependent variable with respect to independent variable (variables) is known as a differential equation. Order of a differential equation is the order of the highest order derivative occurring in the differential equation. Degree of a differential equation is defined if it is a polynomial equation in its derivatives. Degree (when defined) of a differential equation is the highest power (positive integer only) of the highest order derivative in it. A function which satisfies the given differential equation is called its solution. The solution which contains as many arbitrary constants as the order of the differential equation is called a general solution and the solution free from arbitrary constants is called particular solution. Variable separable method is used to solve such an equation in which variables can be separated completely i.e. terms containing y should remain with dy and terms containing x should remain with dx. A differential equation which can be expressed in the form = f x y functions of degree zero is called a homogeneous differential equation.
+= g x y(,) where, f (x, y) and g(x, y) are homogenous.
+A differential equation of the form dy or functions of x only is called a first order linear differential equation.
++Py = Q, where P and Q are constants.
+One of the principal languages of Science is that of differential equations. Interestingly, the date of birth of differential equations is taken to be November, 11,1675, when Gottfried Wilthelm Freiherr Leibnitz (1646 - 1716) first put in black
+and white the identity
+y dy = 1/2 y, thereby introducing both the symbols ∫ and dy.
+Leibnitz was actually interested in the problem of finding a curve whose tangents were prescribed. This led him to discover the ‘method of separation of variables’ 1691. A year later he formulated the ‘method of solving the homogeneousdifferential equations of the first order’. He went further in a very short time to the discovery of the ‘method of solving a linear differential equation of the first-order’. How surprising is it that all these methods came from a single man and that too within 25 years of the birth of differential equations! In the old days, what we now call the ‘solution’ of a differential equation, was used to be referred to as ‘integral’ of the differential equation, the word being coined by James Bernoulli (1654 - 1705) in 1690. The word ‘solution was first used by Joseph Louis Lagrange (1736 - 1813) in 1774, which was almost hundred years since the birth of differential equations. It was Jules Henri Poincare (1854 - 1912) who strongly advocated the use of the word ‘solution’ and thus the word ‘solution’ has found its deserved place in modern terminology. The name of the ‘method of separation of variables’ is due to John Bernoulli (1667 - 1748), a younger brother of James Bernoulli. Application to geometric problems were also considered. It was again John Bernoulli who first brought into light the intricate nature of differential equations. In a letter to Leibnitz, dated May 20, 1715, he revealed the solutions of the differential equation
+which led to three types of curves, viz., parabolas, hyperbolas and a class of cubic curves. This shows how varied the solutions of such innocent looking differential equation can be. From the second half of the twentieth century attention has been drawn to the investigation of this complicated nature of the solutions of differential equations, under the heading ‘qualitative analysis of differential equations’. Now-a-days, this has acquired prime importance being absolutely necessary in almost all investigations.

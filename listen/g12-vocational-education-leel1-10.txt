@@ -1,9 +1,175 @@
-To run a system smoothly, routine testing, monitoring and metering is required. Basically, electrical and electronic circuit requires voltage and current. For proper operation and consistency, it is essential to maintain and monitor the correct value of voltage and current. For this purpose, testing and metering is mounted on the panels.  In this chapter, you will learn about the various testing methods and meter.
+Testing and Measurement in an Electrical Panel.
+Introduction.
+To run a system smoothly, routine testing, monitoring and metering is required. Basically, electrical and electronic
+current. For proper operation and consistency, it is essential to maintain and monitor the correct value of voltage and current. For this purpose, testing and metering is mounted on the panels. In this chapter, you will learn about the various testing methods and meter.
+circuit
+requires
+voltage
+and.
+Testing.
 Testing is checking how well the system is working. Testing is the checkpoint in the overall process to determine whether objectives are being met.
 Types of Testing in a Control Panel.
-Various types of testing are performed in a control panel system, such as testing power supply, and testing Current Transformer (CT) and Potential Transformer (PT).
-High tension lines and sub-stations have very high voltage. The voltage could be as high as 11kV, 33kV, 66kV. To measure such high voltage, a current transformer and voltage or potential transformer is used.Current transformer is used to measure heavy current in high tension lines, low tension lines and sub-stations. A symbolic representation of a current transformer is shown in Fig.10.1.
+Various types of testing are performed in a control panel system, such as testing power supply, and testing.
+Current Transformer (PT). High tension lines and sub-stations have very high voltage. The voltage could be as high as 11kV, 33kV, 66kV. To measure such high voltage, a current transformer and voltage or potential transformer is used.
+Transformer.
+(CT) and.
+Potential.Current transformer is used to measure heavy current in high tension lines, low tension lines and sub-stations. A symbolic representation of a current transformer is shown in Fig.10.1.
+Construction of a Current Transformer.
+Fig. 10.1: Symbolic representation of a current transformer.
 A current transformer has one winding, which is called secondary winding, as shown in Fig. 10.2. The phase wire of high tension line acts as the primary winding, as shown in Figs 10.3 and 10.4. So, this current transformer acts as a step up transformer, which increases the voltage. Therefore, in the secondary winding of a step up transformer, the voltage is high, but current is low. Ammeter, which measures the current, is connected in the secondary winding of the transformer.
-High tension lines act as a primary coil of transformer and are not curved. They are kept straight in space, as shown in Fig. 10.5. While the secondary winding in a current transformer makes up a step up transformer, in secondary winding, the voltage is high and current is low. This results in low current at the secondary winding of the transformer. This makes the current measurable with an ammeter as shown in Fig. 10.6. Fig. 10.7 shows a representation of a potential transformer.Potential transformer has high measuring capabilities. It is used to measure the high voltage of high tension lines, low tension lines, and sub-stations.
+Fig. 10.2: Current transformer in an electrical sub-Station.
+Fig. 10.3: Primary and secondary winding in the current transformer.
+Working of a Current Transformer.
+Magnetic core and windings inside the housing.
+High tension lines act as a primary coil of transformer and are not curved. They are kept straight in space, as shown in Fig. 10.5. While the secondary winding in a current transformer makes up a step up transformer, in secondary winding, the voltage is high and current is
+low. This results in low current at the secondary winding of the transformer. This makes the current measurable with an ammeter as shown in Fig. 10.6. Fig. 10.7 shows a representation of a potential transformer.
+Fig. 10.4: Sketch of a current transformer.
+High tension line will act as a primary winding
+Only winding of current transformer act as secondary winding.
+Fig. 10.5: Circuit diagram of a current transformermeasuring capabilities. It is used to measure the high voltage of high tension lines, low tension lines, and sub-stations.
+Potential
+transformer
+has
+high.
 Construction of a potential transformer.
-A potential transformer is a step down transformer. It has two windings, primary and secondary. Primary winding has more coils compared to secondary winding. (a)  Working of a potential transformer: in the electrical system, there are two wires. One is a phase/live wire and other is neutral. Fig. 10.8 shows a primary coil of a potential transformer connected parallel to the supply. One end of the primary winding is connected to the phase wires and the other end to the neutral wire. In the secondary winding a voltmeter is connected that will measure voltage in the secondary.
+A potential transformer is a step down transformer. It has two windings, primary and secondary. Primary winding has more coils compared to secondary winding.
+(a) Working of a potential transformer: in the electrical system, there are two wires. One is a phase/live wire and other is neutral. Fig. 10.8 shows a primary coil of a potential transformer connected parallel to the supply. One end of the primary winding is connected to the phase wires and the other end to the neutral wire. In the secondary winding a voltmeter is connected that will measure voltage in the secondary.
+Fig. 10.6: Potential transformer.
+Fig. 10.7: Representation of a potential transformer.
+Fig. 10.8: Circuit diagram of a potential transformer.
+Assignment 1.
+1. What is the role of a potential transformer?
+2. List out the areas where a current transformer is used.
+Practical Activity.
+Activity 1.
+Testing the coil and terminals of relay.
+Material required.
+Relay, multimeter, datasheet of relay.
+Procedure.
+Step 1. To test the coil of relay.
+Refer to the relay datasheet for resistance value and
+tolerance value of the coil. Note down the resistance value. For example, if the resistance is 320Ω and the tolerance value is ±10%, then we should get resistance values somewhere between 288Ω to 352Ω.Now, use a multimeter to measure the resistance. After
+this, connect the multimeter’s to the terminals of the relays. Note down the reading. If the resistance value falls within the range mentioned in the datasheet, then the coil is working properly. However, if you get readings that are either very high or very low, then there is a problem with the coil. If the coil is not proper, replace the relay. Step 2. Test the terminals of the relay.
+Measure the resistance between the terminals such as
+normally closed terminal (NO), normally open terminal (NC), common terminal (COM), as shown in Fig. a.
+Fig. a: Different terminals of relay.
+Step 3. Test the normally closed (NC) terminal of relay.
+Put the multimeter in the ohmmeter setting.
+Place one of the multimeter probes on the NC terminal
+and the other on the COM terminal.
+Read the resistance.
+If the resistance value is around 0Ω, the NC terminal
+is working fine. Step 4. Test the normally open (NO) terminal of relay.
+Put the multimeter in the ohmmeter setting.
+Place one of the multimeter probes on the NO terminal
+and the other on the COM terminal.
+Read the resistance.
+If the resistance value is around several MΩ, the NO
+terminal is working fine.
+Activity 2.
+Testing the contactor of direct online starter.
+Material required.
+Procedure.
+1. Take a test lamp. First, check the test lamp by touching its terminals as shown in Fig. a. If the lamp glows then it is working properly.
+Fig. a: How to check the test lamp2. Now, touch the test lamp terminals A and B to contactor terminals, as shown in Fig. b. If the lamp glows, it means the contactor is working properly.
+Fig. b: Test circuit for testing the contactor.
+Test the push button.
+Push button, test lamp.
+1. Take a test lamp. First, check the test lamp by touching its terminals, as shown in Fig. a. If the lamp glows then it is working properly.
+Fig. a: How to check the test lamp.
+2. Now, touch the test lamp terminals A and B to push button terminals, as shown in Fig. b. If the lamp glows when the button is pushed, then the push button is working properly.
+Red knob is push to switch ‘ON’ the circuit.
+Fig. b: Testing circuit of a push buttonTest the indicating lamp.
+1. Take a test lamp. First, check the test lamp by touching its terminals, as shown in Fig. a. If the lamp glows then it is working properly.
+Fig. a: How to check the test lamp.
+2. Now, touch the test lamp terminals A and B to indicator terminals, as shown in Fig. b. If the lamp glows, then the indicator is working properly.
+If indicator is glowing that defines the indicator is working properly.
+Fig. b: Testing circuit for indicator.
+1. Take a multimeter and set it to measure voltage by rotating the knob of the multimeter, as shown in Fig. a.
+Fig. a: Setting up the multimeter in voltage measuring mode2. Choose a range above the maximum expected voltage, as shown in Fig. b.
+Expected VOLTS: 120V Above Expected Volts: 200B.
+Fig. b: Setup the range of the voltmeter.
+3. Insert the test cords into the multimeter, as shown in Fig. c.
+Fig. c: Insertion of the measuring cords in the multimeter.
+4. Touch the red and black test leads to the socket to measure the voltage supply, as shown in Fig. d.
+Fig. d: Cautiously insert the cords in the socket.
+5. If the multimeter is displaying proper reading, then it is working properly.
+1. Take a multimeter and set it to measure voltage by rotating the knob of the multimeter, as shown in Fig. a.Fig. a: Setting up the multimeter in ammeter mode.
+2. Choose a range above the maximum expected voltage, as shown in Fig. b.
+3. Break the circuit, as shown in Fig. c.
+Fig. c: Breaking an electric circuit.
+4. Connect the ammeter leads to the circuit, as shown in Fig. d.
+Fig. d: Connect the ammeter leads in the circuit.
+5. Restore power to the circuit and take the reading.
+Fig. e: Observe the reading in the ammeterTesting Energy Meter.
+Energy meters are used in houses, malls, industries, etc., to measures electricity consumption. For better reliability, energy meters, have to pass through various electromagnetic compatibility (EMC) tests where meters are compared under various normal and abnormal conditions, in a laboratory, to ensure its accuracy in the field.
+Standard Tests for Energy Meters.
+The performance tests of an energy meter as per IEC standards are divided into three segments, which are mechanical aspects, electrical circuiting and climatic conditions.
+1. Mechanical aspects test the components.
+2. Climatic conditions test include those limits, which influence the performance of the meter externally.
+3. Electrical circuit test the continuity of the circuit.
+Incoming supply to energy meter
+Outgoing supply to load.
+3 Phase energy meter wiring diagram.
+Fig. 10.9: Circuit connection of a three-phase energy meter.
+Check Your Progress.
+A. Multiple choice questions.
+1. The amount of electricity consumed is measured by blank.
+(a) multimeter.
+(b) ammeter.
+(c) voltmeter.
+(d) energy meter.
+2. The amount of current flowing in the circuit is measured by blank.(a) multimeter.
+(b) ammeter.
+(c) voltmeter.
+(d) energy meter.
+3. The amount of voltage drop across the load is measured by a blank.
+(a) multimeter.
+(b) ammeter.
+(c) voltmeter.
+(d) energy meter.
+4. Which of the following is an electromagnetic coil?
+(a) Contactor.
+(b) Ammeter.
+(c) Current transformer.
+(d) Potential transformer.
+5. In relay NO stands for blank.
+(a) Normally out.
+(b) Noise out.
+(c) Neutral open.
+(d) Normally open.
+6. In relay NC stands for blank.
+(a) Normally close.
+(b) Noise cut.
+(c) Neutral close.
+(d) Normally open type.
+7. Which
+of current transformer?
+(a) Step up transformer.
+(b) Step Down transformer.
+(c) Step up transformer or Step Down transformer.
+(d) Power transformer type.
+8. Which
+of potential transformer?
+(a) Step up transformer.
+(b) Step down transformer.
+(c) Step up transformer or step down transformer.
+(d) Power transformer.
+B. Fill in the blanks.
+1. Energy meters are used to measure the blank energy consumed.
+2. Current transformer (CT) acts as a blank transformer.
+3. Potential transformer (PT) acts as a blank transformer.
+4. In primary winding of step up transformer voltage is blank but current is blank.
+5. In secondary winding of step up transformer voltage is blank current is blank.C. State whether the following statements are True or False.
+1. Current transformer has only one winding.
+2. To measure high voltage, current transformer and voltage transformer are used.
+3. In step-up transformer primary winding has less number of turns as compared to the secondary winding.
+4. In step-down transformer primary winding has less number of turns as compared to the secondary winding.
+5. Energy meter is tested on the basis of three segments, mechanical
+aspects, climatic conditions.
+D. Short answer questions.
+1. Write down the steps to test an ammeter.
+2. Write down the steps to test a voltmeter.
+3. Write down the steps to test an energy meter.
+4. What is current transformer test?
+5. What is potential transformer?

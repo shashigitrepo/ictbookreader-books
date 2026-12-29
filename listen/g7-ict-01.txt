@@ -1,0 +1,100 @@
+Data Representation and Processing-03 (Presentation Tool).
+Learning Outcomes.
+Presentation बनाना और Slides को Animate करना। Presentation में Sound (धवरन), Animation (एनीमेशन), Slide Transition (्लाइड ट्ांलजशन) और Images जोड़ना।.
+Apache Open Office Impress.
+रहा आपका Zoo Trip? लगता ह़ै सभी ने खूब मज़े ककये हैं? कया कया देखा आपने?No ma'am, ऐसी बात नहीं ह़ै। मैं तो ये सोच रहा था, कयों न हम इसमें ICT का रियोग करें। मैंने भी बहुत कुछ देखा वहाँ जो मैं अपने दो्तों को बताना चाहता हूँ।Ma'am, मैं तो Word Processor की मदद से बहुत ही अचछा Document बना सकती हूँ। इसमें मैं अपनी सभी जानकारी type कर लूँगी और अचछा सा Font Style दूंगी।.
+Ma'am, Word Processor तो मुझे भी याद ह़ै लेककन मैं एेसा कुछ चाहता हूँ लजसमें मुझे कम Text का रियोग करना पड़े कयोंकक उसे पढ़ने में बहुत समय लगता ह़ै और हो सकता ह़ै मेरे कुछ दो्त तो उसे पढ़े ही नहीं, और किर मेरी सारी मेहनत बेकार हो जाएगी। मैं कम शबदों में अपनी बात कहना और ज़यादा से ज़यादा Pictures का रियोग करना चाहता हूँ, और ककतना अचछा हो कक मैं अपने Pictures के साथ कुछ धवरन भी जोड़ सकूँ ज़ैसे मैं शेर को दहाड़ते हुए या घोड़े को दहनदहनाते हुए ददखाना चाहता हूँ।.
+तुम अब ICT को सभी प्वषयों के साथ लेकर चल रहे हो। ये बात भी सही ह़ै कक Text से ज़यादा हमें Pictures से आसानी से समझ आता ह़ै और Pictures को देखना मज़ेदार भी होता ह़ै। चलो पहले प्पछली कलास में पढ़े हुए Word Processor समबनरी प्वषय को recall कर लेते हैं।.
+Word Processor में हम अपनी जानकारी बड़ी सरलता से एक Document में Save कर सकते हैं। Font Style और Font Type भी अपने Text पर set कर सकते हैं। Text को रंगीन भी कर सकते हैं लजससे हमारा Document अचछा लगे। Pictures add कर सकते हैं। Spelling और Grammar की गलरतयाँ भी ठछीक कर सकते हैं।Ma'am, ये presentation software कया होता ह़ै? ये Word Processor से क़ैसे लभनन ह़ै? कया ये ककसी भी रिकार की जानकारी को मुझे मेरे दो्तों तक पहुँचाने में मदद करेगा?
+Word Processor (िि्ष प्रोसेसर) और presentation software (प्रेजेंटेश्न सॉफ़टिे्र) में अं्तर।.
+Word Processor; Presentation Software. यह text based software ह़ै जो हमें documents बनाने में मदद करता ह़ै।; यह software presentation बनाने में मदद करता ह़ै।. इसका रियोग letters, forms, emails और reports बनाने के ललए ककया जाता ह़ै।; इसका रियोग business meetings, seminars, workshops or trainings की Presentations बनाने के ललए ककया जाता ह़ै।. यहाँ शबदों का अचरक रियोग होता ह़ै।; यहाँ कम शबदों के साथ अचरक Picture का रियोग होता ह़ै. यहाँ Document को रचनातमक ढंग से वयकत ककया जा सकता ह़ै लजसके ललए Font Styles और Font Types का रियोग ककया जाता हैं।; Presentation को आकष्धक बनाने के ललए Animations, Slide Transitions और Sound का उपयोग ककया जाता ह़ै।.
+Presentation Software का पररचय और इसे Start करना सीखना.
+Presentation software हमें अपनी एकबत्रत जानकारी को एक बड़े दश्धकों के समूह को text, image, audio, video और animation के माधयम से रिभावशाली तरीके से रि्तुत करने में सहायक ह़ै।एक Presentation Document में कई Page हो सकते हैं लजसमें हर एक Page को हम Slide (्लाइड) कहते हैं। रितयेक slide presentation के प्वषय के ककसी एक topic के बारे में जानकारी देती ह़ै। आमतौर पर Presentations वयापार मीद्टंग में, रिलशक्ण और श़ैक्क्क उददे्यों के ललए उपयोग की जाती हैं।
+तो बचचो, अब हम लोग Apache Open Office software Suite से Presentation बनाना सीखेंगे। Apache Open Office software Suite के presentation tool को Open Office Impress कहा जाता ह़ै।.
+Ma'am, हमने 6th कलास में Apache Open Office software Suite को download करना सीखा था।.
+Opening Presentation Software.
+Step 1: Windows Search Bar में 'OpenOffice' ्टाइप करें।Step 2: Open Office software Suite को open करने के ललए.
+Step 3: अब 'Presentation' पर double click करें।.
+Presentation पर लकलक करने पर, तीन option ददखाई देंगे: Empty Presentation, From Template, and Open Existing Presentation। Empty Presentation option user को ्क़्ैच से एक नई रि्तुरत बनाने की अनुमरत देता ह़ै। From Template option user को पहले से बने हुए templates के आरार पर रि्तुरत बनाने में सक्म बनाता ह़ै। Open Existing Presentation option user को पहले से बनाई गई presentations को खोलने की अनुमरत देता ह़ै।Template: यह पूव्ध-डडज़ाइन ककए गए layout या format, लजसका उपयोग Presentation बनाने के ललए ककया जा सकता ह़ै, को संदलभ्धत करता ह़ै।.
+Step 4: यहाँ हम Presentation बनाने के ललए Empty Presentation option select करेंगे।.
+Step 5: अब आपके सामने Select a slide design option आएगा. इस option से आप अपनी ज़रुरत के अनुसार कोई design चुन सकते हैं। हमने यहाँ पर Technical Polygon design को चुना ह़ै। चुनने के बाद next पर Click करें।Step 6: अब आपके सामने Select a slide transition option आएगा। Effect में No Effect और Speed में Medium सेलेक्ट करने के बाद Create पर Click करें।.
+Slide Transition: रि्तुरत के दौरान जब हम एक Slide से दूसरी Slide पर जाते हैं तो इसे slide transition कहा जाता ह़ै। Slide transition को रिभावशाली बनाने के ललए हम कुछ effects का रियोग कर सकते हैं।.
+Step 7: अब हमें इस तरह की Screen ददखाई देगी। अपने पहले पाठ में पढ़ा था कक ककसी भी file को permanently save करने के ललए हमें उस फाइल को Secondary memory में save करना होता ह़ै। File में कुछ भी ललखने से पहले उसको save कर लेना चादहए लजससे कक वो Secondary memory में save हो जाए।.
+File को save करने के ललए, File पर Click करें, किर 'Save As' पर Click करें।अब एक box open होगा लजसमें हम File को कोई नाम देकर save कर सकते हैं। Presentation Document का extension सामानयतः.odp या.ppt होता ह़ै।.
+Save हो जाने के बाद document में कुछ भी बदलाव करने पर रनयलमत अंतराल के बाद उसे Ctrl+S ब्टन की मदद से save करते रहना चादहए।.
+ककसी भी file को permanently save करने के ललए हमें उस file को secondary memory में save करना होता ह़ै।Components of an Open Office Presentation Tool (Open Office Impress).
+तरह से Open Office Impress (Presentation Tool) में भी कई parts होते हैं।.
+Title Bar: यह window का शीष्धक ददखाता ह़ै। Menu Bar: इसमें कईं menus होते हैं लजनके नाम इस रिकार हैं (2) Edit.
+(1) File.
+(3) View.
+(4) Insert.
+(5) Format Save Button: हम document में जो भी काय्ध करते हैं, उसे save करने के ललए Save Button का रियोग ककया जाता ह़ै। Minimize, restore and close buttons: Document को Minimize, restore and close करने के ललए रियोग ककया जाता ह़ै। Slide Pane: Slides pane में सभी Slides होती हैं। यह नई slides को जोड़ने, मौजूदा slides को ह्टाने या आव्यकतानुसार उनका नाम बदलने का option रिदान करता ह़ै।.
+(6) Tools.
+(7) Window.
+(8) HelpWorkspace: Workspace उस Slide को रिदलश्धत करता ह़ै लजस पर वत्धमान में काम ककया जा रहा ह़ै। Sidebar: Sidebar का रियोग मुखय: रूप से, Properties Menu के माधयम से Presentation Slide के ललए layout styles का चयन करने के ललए, Custom Animation Menu के माधयम से animation को add और edit करने के ललए, और Slide Transition Menu के माधयम से Slide Transition effects को Add करने ललए ककया जाता ह़ै। अरे वाह! इसमें से तो कुछ options मैंने प्पछली कलास में word processor में भी रियोग ककये थे और मुझे.
+हाँ चीकू, तुमने सही कहा लेककन इस software में आप बहुत कुछ नया और रोचक भी सीखोगे। चलो अब हम Open Office Impress में slide design करना सीखते हैं।.
+बचचो, Open Office Impress में जो blank slide open ह़ै, अब हम उसे design करना सीखेंगे। ककसी भी Presentation में पहली Slide मुखय रूप से Presentation का Title (शीष्धक) और Sub title (उपशीष्धक) रिदलश्धत करती ह़ै।.
+सबसे पहले आप अपनी ज़रूरत के अनुसार Slide के ललए layout Select करें। ज़ैसे मैंने Title Slide के ललए नीचे ददखाए गए layout को Select ककया ह़ै कयोंकक इस layout में हम Title और Sub title को आसानी से ददखा सकते हैं।Slide में लजस जगह 'Click to add text' ललखा ह़ै वहाँ पर click करके, keyboard की मदद से, हम Slide का title ललख सकते हैं, title का size बड़ा करने के ललए हम Font Size Option का उपयोग कर सकते हैं। Sub title को ललखने के ललए हम keyboard से enter ब्टन रिेस करके line break देकर Sub title ललख सकते हैं।Text type हो जाने के बाद, ककए गए सभी पररवत्धनों को अंरतम रूप से save करने के ललए save button पर click करें।.
+बचचो, अब आपकी पहली slide त़ैयार हो गयी ह़ै। एक अचछछी presentation बनाने के ललए हमें उसमें अपनी जानकारी चचत्रों और शबदों के माधयम से दशा्धनी होती ह़ै लजसके ललए हमें एक और slide की आव्यकता ह़ै। अब हम एक और slide जोड़ना सीखेंगे ।Adding a new slide in Presentation.
+नयी slide जोड़ने के ललए slide pane से उस slide का चयन करें लजसके बाद आप एक नई slide जोड़ना चाहते हैं, और insert पर click करें, किर slide option पर लकलक करें।.
+अब आपकी presentation में एक नई slide जुड़ जाएगी। इस slide के ललए भी आपको रिदलश्धत होने वाली जानकारी के अनुसार layout का चयन करना होगा।
+अब नयी slide के ललए Title (शीष्धक) और Sub title (उपशीष्धक) दें।अब आपकी presentation में एक नई slide जुड़ जाएगी। इस slide के ललए भी आपको रिदलश्धत होने वाली जानकारी के अनुसार layout का चयन करना होगा।.
+बचचो, शबदों के साथ-साथ हम चचत्रों का रियोग अपनी presentation को आकष्धक बनाने के ललए करते हैं। हम सब यह भी मानते हैं कक हमारा मलषतषक शबदों से ज़यादा चचत्रों को ्मरण रखता ह़ै। आइये अब हम अपनी presentation में Picture को जोड़ना सीखेंगे। इसके ललए हम Four Content Layout का रियोग करेंगे।Step 1: Presentation में एक नयी slide add करें और उसके ललए layout select करें।.
+Step 2: नयी slide के ललए Title (शीष्धक) दें और दोनों boxes के ललए 'Click to add text' पर click करके उपशीष्धक जोड़ें। Text को आकष्धक बनाने के ललए आप Font Size, Font Color का इ्तेमाल भी कर सकते हैं.
+Step 3: Image insert करने के ललए Insert Picture place holder पर click करें। इसके बाद लजस image को insert करना हैं उसे locate करें और open पर click करें।Practice - 1.
+अपनी ्कूल Library में जाएँ और वहाँ से ्वचछ भारत अलभयान के बारे में जानकारी एकबत्रत करें। आप internet से भी जानकारी खोज सकते हैं। इस जानकारी से एक अचछछी सी Presentation त़ैयार करें। नीचे ददए गए बबदुओं को अपनी Presentation में सलममललत करें। आप इस Presentation को दहंदी या अंग्ेज़ी भाषा में बना सकते हैं। Slide 1: Title '्वचछ भारत अलभयान' Slide 2: ्वचछ भारत अलभयान: पररचय और उद दे्य | Slide 3: Internet के माधयम से कुछ pictures को खोजें जो कक ्वचछ भारत अलभयान को दशा्धतें हों, उनहें अपनी Presentation में जोड़ें। ऐसा करते हुए धयान रखें कक, internet के ज्ान के अथाहSlide 3: हमें ्वचछ भारत की ज़रूरत कयों हैं? Slide 4: यह अलभयान ककसे समप्प्धत ककया गया? अपनी Presentation को Save करें।.
+Adding Animations and Slide Transition to Presentation.
+ककवी! तुमहे याद ह़ै Zoo में शेर ककतनी तेज़ दहाड़ रहा था, घाेड़ा दहनदहना रहा था और सारे पक्ी ककतना चहचहा रहे थे? ककतनी अचछछी आवाज़ लग रही थी? मैं तो ये सोच रहा था कक ककतना अचछा होता कक मैं अपने दो्तों को इन आवाज़ाें का अनुभव भी करा पाता। म़ैडम कया आप इस काय्ध में मेरी कुछ मदद कर सकती ह़ै?
+Presentation software की मदद से अपनी Slide में Sound (धवरन) के साथ-साथ Special Effects भी जोड़ सकते हैं लजनहें हम Animations कहते हैं।.
+Animation (एनीमेशन) महतवपूण्ध बबंदुओं पर धयान केंदरित करने, सूचना के रिवाह को रनयंबत्रत करने और अपनी Presentation में दश्धकों की ददलच्पी बढ़ाने का एक बदढ़या तरीका ह़ै। Animation ल्थर Text और Pictures को गरतशील होने का भ्रम रिदान करता ह़ै।Adding Animation and sound to an image.
+पयारे बचचो, अब हम Animation की मदद से घोड़े की image को move करना और उसमे sound add करना सीखेंगे। ये तो बड़ा interesting होगा बबलकुल बचचो.
+Step 1: Presentation में एक नयी slide add करें और उसके ललए Content) layout select करें। Step 2: नयी slide के ललए Title (शीष्धक) दें और पहले box में text ्टाइप करें। अगले box में Horse की image insert करें। Step 3: Image को select करें, उसके बाद Custom Animation button पर click करें और किर Add Option पर click करें । Step 4: अब आपके सामने एक box ओपन होगा लजसमें Entrance के ललए अलग-अलग प्वक्प लमलेंगे। आप अपनेपर 'Fly In' option चुना ह़ै और speed को 'Very Slow' select ककया ह़ै। अब OK पर click करें। Step 5: अब slide में animation add हो गया
+Right click करके effect options को select करें। Horse का movement Left से Right कराने के ललए Direction Field में From Left select करें और movement के साथ sound add करने के ललए
+देख सकते हैं। इन सभी steps का पालन करके हम text पर भी animation जोड़ सकते हैं। Step 6: यदद आप animation में कुछ बदलाव करना चाहते हैं तो 'Animation Effect' के नाम परsound में 'horse' select करें। अब OK पर click करें। Presentation software में पहले से ही कुछ sound options ददए होते हैं, लेककन हम अपनी Audio File भी Presentation में जोड़ सकते हैं ज़ैसे कोई भी धवरन जो आपने ककसी और माधयम से ली हो।.
+Adding Slide Transition.
+पयारे बचचो, अब हम Slide Transition में effects add करना सीखेंगे।.
+बचचो, जब आप ककसी presentation के दौरान एक Slide से दूसरे Slide पर जाते हैं। ऐसे Slide बदलाव और Animation रिभाव को slide transition कहते हैं।.
+Slide Transition: Presentation के दौरान जब हम एक slide से दूसरी slide पर जाते हैं तो इसे slide transition कहा जाता ह़ै। Slide transition को रिभावशाली बनाने के ललए हम कुछ effects का रियोग कर सकते हैं।.
+Step 1: Slide pane से ककसी भी एक slide का चयन करें। अब right side में Slide Transition पर लकलक करें। ऐसा करते ही आपके सामने बहुत सारे options खुल जाएँगे। आप इनमें से कोई भी transition select कर सकते हैं। यदद आप यही transition सभी slides पर एक साथ apply करना चाहते हैं तो 'Apply To All Slides' पर click करें।यदद आप सभी slides के ललए अलग-अलग transition चाहते हैं तो सभी slides को अलग-अलग select करके transition apply करें।.
+बचचो अब Slide में animation और Slide Transition Effect add हो गया ह़ै, आप अपनी presentation देखने के ललए F5 key को keyboard से Press करें। इससे आपकी presentation monitor पर full screen में ददखाई देगी। इसको Slide Show कहा जाता ह़ै। आप अपनी presentation को ICT ल़ैब में projector के दवारा सभी के साथ share भी कर सकते हो।.
+Thank you Ma'am, हमें Presentation software के बारे में बताने के ललए। मैं बहुत खुश हूँ। अब मैं ककसी भी प्वषय की जानकारी को सही ढंग से रिदलश्धत कर सकता हूँ और उसे बहुत रोचक भी बना सकता हूँ।.
+Practice - 2.
+Practice 1 में बनाई गई presentation में image व text में एनीमेशन और सभी slides में transition effect add करें।Practice - 3.
+करें। उनकी जीवनी भी पढ़ सकते हैं या किर अपनी इरतहास की ककताब का उपयोग करें और Slide Transition और Animations का रियोग करके एक अचछछी सी presentation बनाएँ। नीचे ललखे बबंदुओं को अपनी रि्तुरत में सहेजें Slide 1: शीषक्ध दें "हमारे बापू" Slide 2: गाँरीजी के पाररवाररक जीवन के बारे में ललखें। Slide 3: गाँरीजी दवारा चलाये गए रिमुख आंदोलनों की सूची बनाये। Slide 4: Internet पर गाँँँरीजी के चचत्रों को खोजें और उनहें अपनी slide में add करें।
+remember.
+Presentation software हमें अपनी एकबत्रत जानकारी को एक बड़े दश्धकों के समूह को text, image, audio, video और animation के माधयम से रिभावशाली तरीके से रि्तुत करने में सहायक ह़ै।.
+Template: यह पूव्ध-डडज़ाइन ककए गए layout या format, लजसका उपयोग presentation बनाने के ललए ककया जा सकता ह़ै, को संदलभ्धत करता ह़ै।.
+ककसी भी file को permanently save करने के ललए हमें उस file को secondary memory में.
+Insert menu का उपयोग नई slide जोड़ने के ललए ककया जाता ह़ै।.
+File menu का इ्तेमाल रिेजें्टेशन को Save करने और print करने के ललए ककया जाता ह़ै।.
+Animation (एनीमेशन) महतवपूण्ध बबंदुओं पर धयान केंदरित करने, सूचना के रिवाह को रनयंबत्रत करने और अपनी रि्तुरत में दश्धकों की ददलच्पी बढ़ाने का एक बदढ़या तरीका ह़ै। animation ल्थर Text और Pictures को गरतशील होने का का भ्रम रिदान करता ह़ै।.
+जब आप ककसी presentation के दौरान एक Slide से दूसरे Slide पर जाते हैं। ऐसे Slide बदलाव.
+Animation effect का पूवा्धवलोकन करने के ललए Slide Show view का उपयोग करें।.
+Slide Transition option का उपयोग slide बदलाव के दा़ैरान Transition effect apply करने जाता ह़ै।SeLF aSSeSSmeNt Fill the following assessment sheet with the activity and grades awarded by the student(self) and peer group according to the grade scheme mentioned below. Note: Teachers shall supervise the completion of activities by all students and ensure that all activities are self- and peer-assessed. Peer assessment must be done by one peer from the student’s group. S.No; Activity; Student Assessment; Peer Assessment. Name of the Pear; Grade. 1; अपनी ्कूल Library में जाएँ और वहाँ से ्वचछ भारत अलभयान के बारे में जानकारी एकबत्रत करें। आप internet से भी जानकारी खोज सकते हैं। इस जानकारी से एक अचछछी सी presentation त़ैयार करें। नीचे ददए गए बबदुओं को अपनी presentation में सलममललत करें। आप इस presentation को दहंदी या अंग्ेज़ी भाषा में बना सकते हैं। Slide 1: Title: ्वचछ भारत अलभयान Slide 2: ्वचछ भारत अलभयान पररचय और उददे्य| Slide 3: Internet के माधयम से कुछ चचत्रों को खोजें जो कक ्वचछ भारत अलभयान को दशा्धते हों, उनहें भी अपनी presentation में जोड़ें। ऐसा करते हुए धयान रखें कक, internet के ज्ान के अथाह भंडार का लाभ लेते हुए हमें अपनी ऩैरतक लज़ममेदारी को नहीं भूलना चादहये कक ककसी भी वयलकत या सं्था के मौललक काम को बबना उस वयलकत/सं्था की इजाज़त के नहीं उपयोग करना चादहये । Slide 3: हमें ्वचछ भारत की ज़रूरत कयों? Slide 4: यह अलभयान ककसे समप्प्धत ककया गया? अपनी Presentation को Save करें ।.2. ऊपर दी गयी activity में बनाई गई रिेजें्टेशन में image व text में एनीमेशन और सभी slides में transition effect add करें।.
+Grade; Remedial Remarks. D; Need Teacher’s Help. C; Requires occasional peers’ help. B; Can work independently. A; Is able to help others.
+1. Presentation में slide पेश करने के ललए इ्तेमाल ककया जाने वाला प्वशेष रिभाव कहा जाता a. effects
+b. custom animations
+c. transitions
+d. present animations.
+2. रनमन में से कौन-सा प्वक्प Presentation software का उपयोग ह़ै a. Business Meetings Presentations
+b. Project presentations by students
+c. Communication of planning
+d. All of above.
+3. Open Office Impress में रनमनललखखत में से कौन-सा layout प्वक्प उपलबर नहीं ह़ै?
+a. Title slide
+b. Two content
+c. Title, content and footer
+d. Picture with caption.
+4. रनमनललखखत में से ककसका उपयोग Open Office Impress में एक नई slide जोड़ने के ललए ककया जा सकता ह़ै?
+a. Insert menu
+b. Format menu
+c. Tools menu
+d. None of the above5. Open Office Impress में Animation रिभाव का पूवा्धवलोकन करने के ललए रनमन में से ककसका उपयोग ककया जा सकता ह़ै?
+a. Slide Sorter view
+b. Normal view
+c. Slide Show view
+d. None of the above.
+1. Presentation software कया होता ह़ै?
+2. Slide कया होती ह़ै?
+1. Presentation software को रियोग करने के कया फायदे हैं?
+2. ककसी presentation में image add करने के steps ललखें।

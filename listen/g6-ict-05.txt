@@ -1,0 +1,158 @@
+Learn to Code- 01.
+Learning to Create Flowchart and Programs.
+Learning Outcomes.
+किसी गतिविधि में शाममल steps िी पहचान िरना । किसी समस्ा िो solve िरने िी बुतन्ादी बािों िो समझना। Programming basics िी समझ वििमसि िरना। Algorithm और Flow-Chart िे मूल मसदिाांिों िो समझना। Sequence control िी समझ वििमसि िरना। Scratch Tool िा उप्ोग िरिे program वििमसि िरना।।.
+Google Drawing for Flow Chart.
+Scratch Tool for Programming.
+जाना, ATM से पैसे तनिालना, online खरीदारी िरना आदद। क्ा आपने िभी गौर कि्ा है कि हम अपने दैतनि जीिन में किसी भी िा््य िो विमभनन चरणों में बाटिर िरिे हैं?िे साथ ATM मशीन से रुप्े तनिालने गए हैं? क्ा आप इस िा््य में शाममल चरणों िी सूची बना सििे हैं?
+ATM Machine से रूप्े निकयालिे के steps.प्ारे बचचो अपने दैतनि जीिन में हम अलग-अलग िरह िे challenges face िरिे हैं, िो हम अपनी सोचने-समझने िी क्षमिा िा उप्ोग िर best solution खोजने िा प्र्ास िरिे हैं, और Challenges िे समिान िे मलए problem solving approach िा प्र्ोग िरिे हैं। उदाहरण िे मलए, ्दद बाहर बहुि गममी है, िो हम घर िे अांदर जािर ् ा ठांडा पानी पीिर ठांडि पाने िे िरीिे खोजिे हैं। किसी solution में िई steps भी शाममल हो सििे हैं।.
+Problem Solving.
+Problem solving एि िला है जो हमें अपने दैतनि जीिन में आने िाले challenges और difficulties से तनपटने में मदद िरिी है।Algorithm.
+Algorithm to calculate square of a number.
+START.
+Step 1: एि सांख्ा ‘A’ लीजजए, Step 2: A*A िी गणना िरें और इस value िो ‘B’ नाम दें, Step 3: ‘B’ वप्रांट िरें.
+STOP.
+Practice - 1.Flowchart किसी algorithm िे steps िो graph िे रूप में दशा्यिा है। इसमें विमभनन आिृति्ों िा इसिेमाल कि्ा जािा है और arrow इन shapes िो आपस में जोड़िा है।.
+Flowchart.
+Flowchart किसी algorithm िे steps िो graph िे रूप में दशा्यिा है।.
+प्ारे बचचो, आप ‘Google Drawing’ िी मदद से flowchart बना सििे हैं। आप इसे Web-address िी मदद से इसिेमाल िर सििे हैं।हैं कि Google drawing िी मदद से हम flowchart िैसे बना सििे हैं?
+square (िग्य) calculate िरने िाली algorithm ् ाद है? चलो, उस algorithm िो flowchart िी मदद से दशा्यना सीखिे हैं।.
+Google Drawing कि सहा्िा से flowchart बनाना.
+Step1- Web browser िी मदद से िो open िरें और Blank sheet िो नाम दें।Step 2: Shape menu पर click िरें और Algorithm िे start िो दशा्यने िे मलए ʻOvalʼ िो select िरिे Oval draw िरें।.
+Oval draw िरने िे बाद उसिे अांदर ʻStartʼ मलखने िे मलए Oval िे ऊपर click िरिे Oval िो select िरें।
+Shape select हो जाने िे बाद आप keyboard िी मदद से Shape िे अांदर मलख सििे हैं। Diagram िो और अधिि आिष्यि बनाने िे मलए आप उसमे fill colour option िा उप्ोग िरिे िोई भी रांग दे सििे हैं ।Step 3: User से input िे रूप में एि पूणाांि ‘A’ लेने िे मलए एि समाांिर चिुभु्यज (Parallelogram) draw िरें।.
+Step 4: अब Algorithm िे शेष steps िो draw िरें जैसे कि.
+A*A calculate िरिे उसिी value िो B नाम देने िी process िो दशा्यने िे मलए एि rectangle draw िरें।.
+B दशा्यने िे मलए समाांिर चिुभु्यज (Parallelogram) draw िरें।.
+Algorithm िे stop िो दशा्यने िे मलए Oval draw िरें।> Bat ait FY sits & fae arrow Hr Waret He!
+Step 6: Flowchart AY si3etels Atl FiowChart * @ @ File Edit View insert Formet Arrange Tools Help Last coll was 2 menules ao ne New ° Fp f Open Ctrleo D Make acopy a Share. <2)
+JPEG image ( jpg).
+& Rename ft Move assent ~ I Scalable Vector Graphics ( svg)
+@ Add a shortcut to Drive.
+—— Come © Version history.
+@ Make available offline =.Step 7: Flowchart िी file िो open िरिे देखें।.
+Practice - 2.
+क्ा आपिो पिा है कि Computer, हमारी िरह ही, किसी भी िा््य िो Steps में िरिा है? हालाँकि, क्ोंकि Computer एि मशीन है, िो उसे िा््य िरने िे मलए जजन विमभनन तनददेशों िी आिश्ििा होिी है, िे किसी program िे दिारा प्रदान किए जािे हैं।.
+Computer program तनददेशों िा एि क्रम होिा है जजसिा उप्ोग Computer किसी विमशषट िा््य िो िरने िे मलए िरिा है। किसी Computer program िे मलए तनददेश मलखने िी प्रकक्र्ा िो programming िरना िहा जािा है।Computer Program.
+Programming.
+क्ा आप जानिे हैं कि Computer program एि विशेष प्रिार िी भाषा में मलखे जािे हैं जजसे programming भाषा िहिे हैं। आमिौर पर Computer आिुतनि programming भाषाओां िो एि उप्ुकि रूप में पररिति्यि िरने िे बाद समझिे हैं।.
+Programming Language.
+Logo, Scratch, C++, Java और Python िु् लोिवप्र् programming भाषाएां हैं।.
+Control Flow.
+प्ारे बचचो, हम programming िे िु् िलॉनसेप्टस िे बारे में पढ़ेंगे जैसे कि Control Flow और variable िे बारे में हम अध्ा् िे अांि में पढ़ेंगें।.
+Control Flow क्ा होिा है मैडम?जजस क्रम में Computer किसी program िे instructions िो run/execute िरिा है, उसे Control Flow िे रूप में जाना जािा है। अधििाांश programming भाषाओां में instructions/statements default रूप से sequential िरीिे से ऊपर से नीचे िी ओर एि िे बाद एि run/execute होिी हैं और इसे Sequence Flow िहा जािा है.
+Control Flow.
+Computer किसी program िे instructions िो जजस क्रम में run/execute िरिा है, उसे Control Flow िहा जािा है। ्ह िीन िरह िा हो सििा है.
+1. Sequence Control.
+2. Selection Control.
+3. Loop Control.
+क्ा Sequence Flow िे अलािा भी िोई और Control flow होिा है मैडम?
+िे execution िो बदलने िी आिश्ििा होने पर इसे Selection Control और Loop Control िा प्र्ोग िरिे बदला भी जा सििा है, जजसिे बारे में हम अगली िक्षा में पढ़ेंगे।.
+अपने दोसि िे घर पर रुिा। उसने आज िि metro से ्ात्रा नहीां िी थी, लेकिन िह इसिे मलए उतसुि था। उसने अपने दोसि से metro में ्ात्रा िे steps पू्े। उसिे दोसि ने उसे उसिे गांिव् सटेशन िि पहुँचने िे मलए step-by-step instructions प्रदान िी जो इस िरह थी।.
+1. घर से metro station िि पहुँचें ।.
+2. ्दद आपिे पास ्ात्रा िे मलए smart card नहीां है िो गांिव् सटेशन िि जाने िे मलए token खरीदें।.
+4. Smart Card ्ा token िे दिारा प्रिेश िरें।6. Metro train िे आने िि पलेटफाम्य पर बनी पीली रेखा िे पी्े खड़े रहें।.
+7. Metro train िे आने पर सां्म िा पालन िरिे हुए, उिरने िाले ्ाबत्र्ों िे उिरने िे बाद पांजकि िा पालन िरिे हुए, metro train में चढ़ें।.
+8. गांिव् सटेशन िी घोषणा सुनिे ही तनिास दिार पर खड़े हो जाएँ और सटेशन पर उिर जाएँ। सभी steps िा पालन िरिे रवि अपने गांिव् सटेशन िि आसानी से पहुँच ग्ा। जजस िरह रवि ने एि विमशषट क्रम में सभी instructions िो पूरा कि्ा, Sequential flow of control भी एि Program में तनददेशों िो step-by-step run िरिा है, जहाां प्रत्ेि तनददेश िो एि िे बाद एि उसी क्रम में run कि्ा जािा है जजस क्रम में िे मलखे होिे हैं।.
+Sequence Control.
+Sequential control में तनददेशों िो step-by-step execute कि्ा जािा है। प्रत्ेि तनददेश िो एि िे बाद एि उसी क्रम में execute कि्ा जािा है जजस क्रम में िे मलखे होिे हैं।.
+Scratch एि Programming Language है जजसे बचचों और beginners िो coding िी मूल बािें मसखाने िे मलए design कि्ा ग्ा है। ्ह एि block-based language है जहाँ users interactive animations, games और stories बनाने िे मलए block िो Drag and Drop िरिे हैं।Scratch.
+Scratch एि Programming Language है जजसे बचचों और beginners िो coding िी मूल बािें मसखाने िे मलए design कि्ा ग्ा है। ्ह एि block-based language है जहाँ users interactive animations, games और stories बनाने िे मलए block िो drag and drop िरिे हैं।.
+How to download Scratch.
+Step 1: Scratch िी आधििाररि website पर जाएँ। Step 2: प्रदान किए गए वििलपों में से operating system (जैसे विांडोज, मैि) िा च्न Step 3: Download शुरू िरने िे मलए ʺDownloadʺ बटन पर click िरें। एि बार download पूरा हो जाने िे बाद, अपने Computer पर download िी गई file िो locate िरें और installation process शुरू िरने िे मलए उस पर double-click िरें और installation process िो पूरा िरने िे मलए installer दिारा ददए गए तनददेशों िा पालन िरें।.
+Using Scratch Online.
+आप website पर जािर scratch िो बबना download कि्े ही इसिा उप्ोग िर सििे हैं.
+Starting Scratch.
+Step 1: Windows में सच्य बलॉकस में ʻScratchʼ टाइप िरें। Step 2: Scratch िे icon पर double click िरें।Getting familiar with the Scratch Environment (सक्रैच प्ा्यिरण से पररधचि होना।.
+Main components of Scratch Environment.
+Block Palette:
+Block Palette में िई प्रिार िे code block होिे हैं। हम इन code block िो script box में drag and drop िरिे script जोड़ सििे हैं। Block Pallette में code block िई श्ेणण्ों में व्िजसथि होिे हैं। प्रत्ेि श्ेणी िा अपना रांग होिा है। िु् श्ेणण्ाँ हैं.
+Motion blocks: ्े block sprite िी गति िो तन्ांबत्रि िरिे हैं।.
+Pen blocks: ्े block पेन िो तन्ांबत्रि िरिे हैं, जजसिा उप्ोग stage पर धचत्र बनाने िे मलए.
+Scripts area:
+Scripts area िह जगह है जहाँ आप Block Palette से code block िा उप्ोग िरिे अपने Project िे मलए जसक्रपट बनािे हैं।.
+Stage:
+Stage आपिे सकक्र् Project िे मलए display area है।.
+Sprite pane:
+Sprite pane िह जगह है जहाां आप अपने Project में sprites िा management िरिे हैं, जजसमें उनहें add और modify िरना शाममल है।Adding Sprite in Scratch.
+Scratch में, एि sprite एि graphic object है जो move िर सििा है, विमभनन inputs पर प्रतिकक्र्ा दे सििा है, इत्ादद। Sprites scratch projects में basic building blocks हैं, और िे users िो interactive िहातन्ाँ बनाने िी सुवििा प्रदान िरिे हैं।.
+अपने program में िई िरह िे sprite add िरने िे मलए आप Choose a sprite button िा प्र्ोग िर सििे हैं. इस button िो click िरने िे बाद आपिे सामने बहुि सारे sprites िी list आ जा्ेगी, जजसमें से आप, ज़रुरि िे अनुसार, िु् sprites चुन सििे हैं।Drawing Shapes using Scratch.Add Pen Extension.
+Shape draw िरने िे मलए Scratch में सबसे पहले ʻPenʼ Extention िो add िरें। पर click िरें।
+Step 1: Bottom-left में ʻAdd-Extensionʼ icon.
+Step 2: Pen Extension पर click िरें।Scratch से line draw िरना.
+Step 1: एि sprite चुनें। Step 2: Pen section से set pen size, pen down block िो drag and drop िरिे तनमन िरीिे से Script Area में जोड़ें। Step 3: Motion section से move block िो drag and drop िरिे धचत्र में ददखाए गए िरीिे से Script Area में जोड़ें और steps िी value िो ज़रूरि िे अनुसार बदलें। Step 4: Pen section से, pen up block िो drag and drop िरिे धचत्र में ददखाए गए िरीिे से Script Area में जोड़ें। Output िे मलए script पर double-click िरें।
+प्ारे बचचो, अब हम सक्रैच िी मदद से rectangle बनाना सीखेंगे। क्ा आप बिा सििे हैं कि rectangle क्ा होिा है?
+1. चार sides होिी हैं।.
+2. चारों angle 90 degree िे होिे हैं।.
+3. Opposite sides लांबाई में बराबर होिी हैं।बबलिुल सही चीिू। वप्ली activity में हमने scratch िी मदद से line draw िरना सीखा। Rectangle draw िरने िे मलए हम 4 line draw िरेंगे और सभी angles 90 डडग्ी िे होंगे. Angle िे मलए हम turn block िा इसिेमाल िरेंगे जो कि motion section में होिा है।.
+Scratch से rectangle draw िरना.
+Step 1: एि sprite चुनें। Step 2: Pen section से set pen size, pen down block िो drag and drop िरिे धचत्र में ददखाए गए िरीिे से Script Area में जोड़ें। Step 3: Motion section से move और turn block िो drag and drop िरिे तनमन िरीिे से Script Area में जोड़ें, steps िी value िो ज़रूरि िे अनुसार बदलें और turn िी value िो 90 degree set िरें। Rectangle िी 4 sides draw िरने िे मलए move और turn block िा 4 बार इसिेमाल िरना होगा, और चूँकि हम rectangle draw िर रहे हैं इसमलए opposite sides िी लमबाई बराबर रहेगी। Step 4: Pen section से, pen up block िो drag and drop िरिे धचत्र में ददखाए गए िरीिे से Script Area में जोड़ें।.
+Outputप्ारे बचचो, अब हम Scratch िी मदद से square बनाना सीखेंगे Square एि ऐसा shape होिा है जजसमें.
+1. चार sides होिी हैं।.
+2. चारों angle 90 degree िे होिे हैं।.
+3. सभी sides लांबाई में बराबर होिी हैं।.
+Scratch से square draw िरना.
+Step 1: एि sprite चुनें। Step 2: Pen section से set pen size, pen down block िो drag and drop िरिे धचत्र में ददखाए गए िरीिे से Script Area में जोड़ें। Step 3: Motion section से move और turn block िो drag and drop िरिे तनमन िरीिे से Script Area में जोड़ें, steps िी value िो ज़रूरि िे अनुसार बदलें और turn िी value िो 90 degree सेट िरें। Square िी 4 sides draw िरने िे मलए move और turn block िा 4 बार इसिेमाल िरना होगा, और चूँकि हम square draw िर रहे हैं इसमलए सभी sides िी लमबाई बराबर रहेगी। Step 4: Pen section से, pen up block िो drag and drop िरिे धचत्र में ददखाए गए िरीिे से Script Area में जोड़ें।.
+Outputप्ारे बचचो, अब हम Scratch िी मदद से triangle बनाना सीखेंगे triangle एि ऐसा shape होिा है जजसमें िीन sides और िीन angle होिे हैं।.
+Scratch से triangle draw िरना.
+Step 1: एि sprite चुनें। Step 2: Pen section से set pen size, pen down block िो drag and drop िरिे धचत्र में ददखाए गए िरीिे से Script Area में जोड़ें। Step 3: Motion section से move और turn block िो drag and drop िरिे तनमन िरीिे से Script Area में जोड़ें, steps और turn िी value िो ज़रूरि िे अनुसार बदलें। Triangle िी 3 sides draw िरने िे मलए move और turn block िा 3 बार इसिेमाल िरना होगा। Step 4: Pen section से, pen up block िो drag and drop िरिे धचत्र में ददखाए गए िरीिे से Script Area में जोड़ें।Practice - 3.
+Scratch िा use िरिे नीचे ददखाए गए triangle िो draw िरें।
+remember.
+1. Problem solving एि िला हैं जो हमें अपने दैतनि जीिन में आने िाले challenges और difficulties िे समिान में मदद िरिी है ।.
+2. Algorithm: किसी िा््य िो पूरा िरने िे मलए जरूरी तनददेशों िे sequence िो algorithm िहिे हैं।.
+3. Flowchart: Flowchart किसी algorithm िे steps िो graph िे रूप में दशा्यिा है।.
+4. Computer Program: Computer program तनददेशों िा एि क्रम होिा है जजसिा उप्ोग Computer किसी विमशषट िा््य िो िरने िे मलए िरिा है।.
+5. Programming: किसी Computer program िे मलए तनददेश मलखने िी प्रकक्र्ा िो programming िरना िहा जािा है.
+6. Programming Language: Computer program एि विशेष प्रिार िी भाषा में मलखे जािे हैं जजसे programming Language िहिे हैं।.
+7. Control Flow: Computer किसी program िे instructions िो जजस क्रम में run/execute िरिा है, उसे Control Flow िहा जािा है। ्ह िीन िरह िा हो सििा है 1. Sequence Control.
+2. Selection Control.
+3. Loop Control.
+8. Sequence Control: Sequence Control में तनददेशों िो step-by-step execute कि्ा जािा है। प्रत्ेि तनददेश िो एि िे बाद एि उसी क्रम में execute कि्ा जािा है जजस क्रम में िे मलखे होिे हैं।.
+9. Variable: Variable एि box िी िरह होिा है जहाँ आप िु् store िर सििे हैं, जैसे िोई सांख्ा ् ा शबद, िाकि आप बाद में इसिा उप्ोग िर सिें.
+10. Scratch: Scratch एि programming language है जजसे बचचों और beginners िो coding िी मूल बािें मसखाने िे मलए design कि्ा ग्ा है। ्ह एि block-based language है जहाँ users interactive animations, games और stories बनाने िे मलए block िो drag and drop िरिे हैं.
+11. Scratch में, sprites और blocks िा उप्ोग िरिे lines, triangles, rectangles, और squares बनाए जा सििे हैं।.
+Line draw िरने िे मलए sprite िो सीिे रासिे पर move िरना होिा है।.
+Triangle draw िरने िे मलए sprite िो िीन जुड़ी हुई lines draw िरनी होिी हैं।.
+Rectangles बनाने िे मलए sprite िो 90 ° angle िे साथ मुड़िे हुए चार भुजाएँ बनानी होिी.
+Square बनाने िे मलए sprite िो 90 ° angle िे साथ मुड़िे हुए चार बराबर भुजाएँ बनानी होिी हैं ।SeLF aSSeSSmeNt.
+Fill the following assessment sheet with the activity and grades awarded by the student(self) and
+peer group according to the grade scheme mentioned below.
+Note: Teachers shall supervise the completion of activities by all students and ensure that all
+activities are self-and peer-assessed. Peer assessment must be done by one peer from the
+student’s group.
+S.No; Activity; Student Assessment; Peer Assessment. Name of the Pear; Grade. 1; Rectangle िे क्षेत्रफल िी गणना िरने िे मलए एि algorithm मलखें। Rectangle िे क्षेत्रफल िी गणना िरने िे मलए flowchart बनाएँ।. 2. 3; Scratch िा use िरिे नीचे ददखाए गए triangle िो draw िरें।.
+Grade; Remedial Remarks. D; Need Teacher’s Help. C; Requires occasional peers’ help. B; Can work independently. A; Is able to help others.1. Computer programming में flowchart क्ों प्र्ोग होिा है?
+a. प्रिीिातमि रूप से algorithm िो दशा्यने िे मलए
+b. Program मलखने िे मलए
+c. किसी program में त्रुदट्ों िो पहचानने िे मलए
+d. User input िे मलए interface design िरने िे मलए.
+2. Computer programming में algorithm क्ा है?
+b. Code िा प्रतितनधिति िरने िे मलए एि flowchart
+c. एि programming भाषा
+d. एि debugging टूल.
+3. Computer programming में scratch िा उप्ोग िरने िा उददेश् क्ा है?
+a. Interactive animation और game बनाने िे मलए
+b. Code िा प्रतितनधिति िरने िे मलए एि flowchart
+c. किसी program में त्रुदट्ों िो पहचानने िे मलए
+d. User input िे मलए interface design िरने िे मलए.
+4. Scratch में Motion blocks िा उददेश् क्ा है?
+a. Stage पर Sprites िी गति िो तन्ांबत्रि िरने िे मलए
+b. Stage िे background िा रांग बदलने िे मलए
+c. Project में धितन प्रभाि जोड़ने िे मलए
+d. Stage पर Text जोड़ने िे मलए5. Scratch में Pen blocks िा उददेश् क्ा है?
+a. Project में धितन प्रभाि जोड़ने िे मलए
+b. Stage पर Sprites िी गति िो तन्ांबत्रि िरने िे मलए
+c. Sprites िे चलने पर Stage पर रेखाएँ और आिृति्ाँ बनाने िे मलए
+d. Stage िे background िा रांग बदलने िे मलए.
+6. Programming भाषा िी पररभाषा क्ा है?
+b. एि विमशषट software application
+c. मनुष्ों दिारा उप्ोग िी जाने िाली भाषा जजसमे मलखे हुए तनददेशों िो Computer तनषपाददि िर सििा है
+d. एि debugging टूल.
+7. Computer programming में Control of flow िी पररभाषा क्ा हैं। a. िह क्रम जजसमें किसी program में तनददेशों िा तनषपादन कि्ा जािा है
+b. किसी program में त्रुदट्ों िो debug िरने िी प्रकक्र्ा
+c. User input िे मलए interface design िरने िी प्रकक्र्ा
+d. Flowchart में code िो represent िरने िी प्रकक्र्ा.
+1. Algorithm और flowchart में क्ा अांिर है?
+2. Programming भाषा िो पररभावषि िरो.
+3. Computer programming में Control Flow िा क्ा concept है?
+1. Scratch िे प्र्ोग से नीचे ददखाई ग्ी आिृति draw िरें।

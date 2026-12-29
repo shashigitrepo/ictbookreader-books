@@ -1,19 +1,137 @@
+Installation of Industrial Control Panel.
+Introduction.
 On her way to Delhi with her father to visit the international science exhibition, Riya saw many medium and large-scale industries. Riya also saw a dedicated high power transmission line going towards the industrial area, which was the power distribution system. In commercial or industrial area, the point from where electric power is controlled and transmitted is known as the panel board. In this chapter, you will understand the distribution of power in a commercial or industrial area and the panel board system and its parts.
-While the load controlling point in a residential building is called a load centre, the power distribution controlling point in a commercial, industrial area is called a panel board. This type of distribution is more complex as the number of electrical appliances and users increase. A distribution system consists of metering devices to measure power consumption. It has main and branch protective devices, conductors,transformers and switching devices to start-stop electric power flow. Electric power may be distributed through various switchboards, transformers and panel boards as shown in Fig. 5.1.
-Electrical distribution systems, whether simple or complex, typically include panel boards. In the earlier Unit, we studied about the load centre, which is also a control unit. Load centre and panel boards are almost the same terms with a few differences. As a panel board is designed for industrial purposes, it must have a high rated overload protecting device, a more complex controlling circuit, which control all the heavy equipment, provide circuit control and overcurrent protection as shown in Fig. 5.2. A panel board is a single panel or a group of panels. A panel board includes buses, automatic overcurrent devices, equipped with or without switches, and power circuits. A panel board is generally designed to be placed in a cabinet. A panel board mounted on a wall or partition as shown in Fig. 5.4 is accessible only from the front.
-Panel boards basically fall into two categories, lighting and appliance panel boards, and power panel boards.Lighting and appliance panel board is a component of an electric power supply system. It divides electric power into sub-circuits with a separate fuse or circuit breaker provided for each circuit, in a common enclosure.
-Power panel board represents products of high-level engineering from different industrial manufacturers. The panel board is flexible and strengthens the industrial distribution system. These panel boards are easy to install. These newer designs also simplify wiring and reduce material requirements, saving additional installation time.
+Commercial and Industrial Power Distribution.
+While the load controlling point in a residential building is called a load centre, the power distribution controlling point in a commercial, industrial area is called a panel board. This type of distribution is more complex as the number of electrical appliances and users increase. A distribution system consists of metering devices to measure power consumption. It has main and branch protective devices, conductors,transformers and switching devices to start-stop electric power flow. Electric power may be distributed through various switchboards,
+transformers and panel boards as shown in.
+Panel Boards.
+Power panel board Fig. 5.1: Commercial and industrial distribution of power
+distribution systems, whether simple or complex,
+include panel boards. In the earlier Unit, we studied about the load centre, which is also a control unit. Load centre and panel boards are almost the same terms with a few differences. As a panel board is designed for
+purposes, it must have a high rated overload
+device, a more complex controlling circuit, which control all the heavy
+provide circuit control and overcurrent protection
+panel or a group of panels. A
+includes buses, automatic overcurrent devices,
+Fig. 5.2: Panel board
+or without switches, and power circuits. A panel board is generally designed to be placed in a cabinet. A panel board mounted on a wall or partition as shown in.
+Fig. 5.4 is accessible only from the front. Panel boards basically fall into two categories,
+lighting and appliance panel boards, and power panel boards.Used to control light, heat, or power circuits
+Mounted in or against a wall
+Placed in a cabinet cutout Box.
+Accessible only from the front.
+Fig. 5.3: Panel board in different sizes.
+Fig. 5.4: Panel board mounted on the wall.
+Lighting and appliance panel board is a component of an electric power supply system. It divides electric power into sub-circuits with a separate fuse or circuit breaker provided for each circuit, in a common enclosure. Power panel board represents products of high-level engineering from different industrial manufacturers. The panel board is flexible and strengthens the industrial distribution system. These panel boards are easy to install. These newer designs also simplify wiring and reduce material requirements, saving additional installation time.
 Panel Board Construction.
-Panel boards are available in different sizes with variation in construction. They contain a can, interior, circuit protection devices, label and trim.
-The can is constructed using galvanised steel, and houses other components. It is also referred to as the box or an enclosure. It is designed to provide component and personnel protection. Removable end panels allow the user to cut whatever conduit holes are necessary, as shown in Fig. 5.6. Mounting studs are used to support the interior or group mounted devices.The interior consists of several components, including overcurrent protection devices, busbars and insulated neutral busbars. The interior is mounted using four mounting studs in the can.
+Fig. 5.5: Power panel board.
+Panel boards are available in different sizes with variation in construction. They contain a can, interior, circuit protection devices, label and trim. The can is constructed using galvanised steel, and houses other components. It is also referred to as the box or an enclosure. It is designed to provide component and personnel protection. Removable end panels allow the user to cut whatever conduit holes are necessary, as shown in Fig. 5.6. Mounting studs are used to support the interior or group mounted devices.
+Fig. 5.6: CanThe interior consists of several components, including overcurrent protection devices, busbars and insulated neutral busbars. The interior is mounted using four mounting studs in the can.
+Busbars.
+Fig. 5.7: A schematic diagram of a busbar.
 A busbar is a conductor that serves as a common connection for two or more circuits. It is represented schematically by a straight line with a number of connections made to it as shown in Fig. 5.7. Busbars must be located in a place that is free from physical damage and should be held firmly in place. Standard busbars in panel boards are made up of aluminium, but copper busbars can also be used.
 Electrical Manufacturers Association Rule.
-Busbars are required to have phases in sequence, so that an installer can have the same fixed phase arrangement in each termination point in any panel board or switchboard. This is established by the Electrical Manufacturers Association. A phase sequence, which is not as per the Electrical Manufacturers Association must be marked on the panel board. It is assumed that busbars are arranged according to the Electrical Manufacturers Association rules. Fig. 5.8 illustrates the accepted phase arrangements of the Electrical Manufacturers Association. A high leg busbar or conductor is permanently marked with a finish that should be colour-coded as shown in Fig. 5.9. In a control panel board various power supplies are used. Some power supply systems use a transformer with a threephase, four-wire (3Ø4W), deltaconnected secondary. In these systems, the voltage of one phase is higher than the other two phases. This is called the high leg.Split neutral, an insulated neutral busbar means an equal number of neutral connections are available on both sides of the panel board. Split neutrals are connected together through a busbar. Insulation separates the neutral busbar from the power supply busbars.
-Fusible disconnect switch is a device used on panel boards to provide overcurrent protection. Properly sized fuses located in the switch open when an overcurrent condition exists. The switch and its outer handle are shown in Figs 5.12 and 5.13.
-Circuit protection devices mount directly to the busbars. Fig. 5.14 illustrates how a circuit breaker is mounted on the panel board bus.
-Dead front and trim are the front surfaces of a panel board that cover the interior. The trim includes an access door as shown in Fig. 5.15.These components provide access to the overcurrent devices while sealing offthe busbars and internal wiring from direct contact.
-Filler plates are used to cover any unused pole spaces not filled by a circuit breaker as shown in Fig. 5.16.Types of Panel Boards.
-There are two types of panel boards, the main breaker panel board, and the main lug only panel board.
-In the main breaker panel board, the incoming supply cables are connected to the line side of the main breaker as shown in Fig. 5.18. These cables feed power to the panel board and its branch circuits. The main breaker can disconnect power to the panel board. This way, it protects the system from short circuits, and overloads. Ground faults can be addressed if it is equipped with ground fault protection. Main breakers areconnected to the main busbars using the branch bus as shown in Fig. 5.19. This means there is no cable connection required from the main circuit breaker to the main busbars. Connecting the bus provides a higher degree of circuit integrity because there is less chance for loose connection, which leads to overheating.
-Depending on the panel board, the main breaker can either be mounted horizontally or vertically as shown in Fig. 5.20.
+Busbars are required to have phases in sequence, so that an installer can have the same fixed phase arrangement in each termination point in any panel board
+by the Electrical Manufacturers Association. A phase sequence, which is not as per the Electrical Manufacturers Association must be marked on the panel board. It is assumed that busbars are arranged according to the Electrical Manufacturers.
+Fig. 5.8: Vertical and horizontal alignment of a busbar.
+Fig. 5.9: High leg in a busbar.
+Fig. 5.8 illustrates the accepted phase arrangements of the Electrical Manufacturers Association. A high leg busbar or conductor is permanently marked with a finish that should be colour-coded as shown in Fig. 5.9. In a control panel board various power supplies are used. Some power supply systems use a transformer with a three-phase, connected
+deltathese systems, the voltage of one phase is higher than the other two phases. This is called the high leg.Split neutral, an insulated neutral busbar means an equal
+neutral connections are available on both sides of the panel board. Split neutrals are connected together through a busbar. Insulation
+the neutral busbar from the power supply busbars. Fusible disconnect switch is a device used on panel boards to provide overcurrent protection. Properly sized fuses located in the switch open when an overcurrent condition exists. The switch and its outer handle are shown in Figs 5.12 and 5.13.
+Fig. 5.10: Splitting of neutral busbar.
+Fig. 5.11: Fusible disconnect switch.
+Circuit protection devices mount directly to the busbars. Fig. 5.14 illustrates how a circuit breaker is mounted on the panel board bus. Dead front and trim are the front surfaces of a panel board that cover The
+interior. includes an access door as shown in Fig. 5.15.
+Fig. 5.12: Handle of fusible switch.
+Fig. 5.13: Outer covering of fusible switch.
+BL type circuit breaker.
+Fig. 5.14: Assembling a circuit protection deviceAccess, door, Trim, Dead, Front.
+These components provide access to the overcurrent devices while sealing off the busbars and internal wiring from direct contact. Filler plates are used to cover any unused pole spaces not filled by a circuit breaker as shown in.
+Practical Excercise.
+Fig. 5.15: Dead front and trim in the panel board.
+Activity 1.
+Installation of panel board.
+Material required.
+Can or enclosure, screwdriver, circuit breakers, combination plier.
+Procedure.
+Follow the following steps to install the panel board. Step 1. Take a can or enclosure as shown in Fig. a.
+Fig. 5.16: Filler plates in a panel board.
+Step 2. Remove the knockout using a screwdriver as shown in Fig. b.Step 3. Mount the main circuit breaker and branch circuit breaker in the enclosure as shown in Fig. c.
+Mounting circuit breaker in can or enclosure.
+Step 4. Connect the cable, using lugs, on to a different circuit breaker including the main and branch circuit breaker as shown in Fig. d.
+Branch circuit breaker Neutral bar Slots.
+Enclosures.
+The Electrical Manufacturers Association has established guidelines for electrical equipment enclosures. These enclosures are explained in Practical Activity 2.
+Fig. 5.17: Enclosure of a panel boardActivity 2.
+Identify the specifications of different enclosures.
+Material required.
+Different types of panel enclosures.
+Procedure.
+Step 1. Identify and name the type of enclosure given in Fig. a, and list its characteristics. Step 2. Identify and name the type of enclosure given in Fig.
+b and list its characteristics.
+Step 3. Identify and name the type of enclosure given inStep 4. Identify and name the type of enclosure given in Fig. d and list its characteristics.
+Types of Panel Boards.
+There are two types of panel boards, the main breaker panel board, and the main lug only panel board. In the main breaker panel board, the incoming supply cables are connected to the line side of the main breaker as shown in.
+Fig. 5.18. These cables feed power to the panel board and its branch circuits. The main breaker can disconnect power to the panel board. This way, it protects the system from short circuits, and overloads. Ground faults can be addressed if it is equipped with ground fault protection. Main breakers are.
+Fig. 5.18: Main breaker in the panel boardconnected to the main busbars using the branch bus as shown in Fig. 5.19. This means there is no cable connection required from the main circuit breaker to the main busbars. Connecting the bus provides a higher degree of circuit integrity because there is less chance for loose connection, which leads to overheating. Depending on the panel board, the main breaker can either be mounted horizontally or vertically as shown in.
+Fig. 5.19: Connection of bus in the panel board.
+Main breaker mounted horizontally
+Main breaker mounted vertically.
+Fig. 5.20: Horizontal and vertical mounting of the main breaker.
+Fig. 5.21: Main lug only breaker.
 A main lug only panel board does not have a main circuit breaker. The incoming supply cables are connected directly to the busbars as shown in Fig. 5.21. In this type of panel board, overload protection is not provided.
+Check Your Progress.
+A. Multiple choice questions.
+1. Which of the following components are used in the interior of the panel board?
+(a) Overcurrent protection devices.
+(b) Busbars.
+(c) Insulated neutral busbars.
+(d) All of the above2. Busbar is a conductor that serves as a common connection for blank circuit(s).
+(a) one.
+(b) two.
+(c) three.
+(d) two or more.
+3. Which of the following statements is true in the context of mounting a main breaker in the panel board?
+(a) Main breaker is mounted horizontally.
+(b) Main breaker is mounted vertically.
+(c) Main breaker can be mounted horizontally or vertically.
+(d) Main breaker is mounted separately.
+4. Which of the following is the front part of the panel board?
+(a) Access door.
+(b) Trim.
+(c) Dead front.
+(d) All of these.
+5. Which of the following is not a type of enclosure?
+(a) Type 1.
+(b) Type 3R/12.
+(c) Type 3.
+(d) Type 5R/12.
+6. Which of the following is a type of panel board?
+(a) Main breaker.
+(b) Main lug only.
+(c) Main breaker and main lug only.
+(d) None of the above.
+7. Which of the following is a type of enclosure?
+(a) Type 1.
+(b) Type 3R/12.
+(c) Type 3.
+(d) All of these.
+B. Fill in the blanks.
+1. A panel board is designed for the blank purpose.
+2. Standard busbars in panel boards are made of blank, but blank busbars can also be used.
+3. A blank is a type of device used on panel boards to provide overcurrent protection.
+4. A distribution system consists of metering devices to measure blank consumption.
+5. Panel boards basically fall into two categories, which are blank and blank.
+C. State whether the following statements are True or False.
+1. The interior of a panel board consists of several components, including overcurrent protection devices, busbars and insulated neutral busbars.
+2. A busbar is a conductor that serves as a common connection for two or more circuits. devices.
+3. Circuit the busbars.4. In a panel board an insulated neutral bus is provided.
+5. Load centre and panel boards are almost the same terms with few difference.
+D. Short answer questions.
+1. What is a service panel board?
+2. What are the types of service panel board?
+3. What are the types of enclosures?
+4. Write down the constructional details of the panel board.
+5. What is the use of fusible disconnect switch?
+6. Write down the classification of a panel board.

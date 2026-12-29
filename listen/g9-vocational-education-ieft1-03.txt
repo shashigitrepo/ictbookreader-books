@@ -1,17 +1,272 @@
-In the modern age  humans use various appliances at home, like, water purifier.  To install and maintain water purifier, various hand tools and equipment are required. Some of the hand tools are, screwdriver, phase tester, stripper, plier, etc. In this chapter, we will discuss the basic tools and equipment used by a field technician.
-Electrical quantities, such as, voltage, current, resistance and others can be accurately measured with electrical and electronic measuring instrument called meter. A meter can be of different kinds, such as, ammeter which measures current, a voltmeter which measures the potential difference (voltage) between two points, and an ohmmeter, which measures resistance. A multimeter combines all these functions and possibly some additional ones as well, into a single instrument.
-Multimeters are very useful test instruments. By operating a multi-position switch on the meter, they can be quickly and easily set to be a voltmeter, an ammeter or an ohmmeter. They have several settings (called ‘ranges’) for each type of meter and the choice of alternating current (AC) or direct current (DC). Some multimeters have additional features, such as,Construction of Phase or Line Tester.
-The main parts of a typical phase or line tester are: Metallic Rod and Mouth: It is a cylindrical metal rod. It has one flat end which is used to test the phase or live wire in power supply. The other end of the metal rod is connected in series with resistance and neon bulb. The flat end of cylindrical metal rod is also covered with the transparent insulated plastic for insulation purposes except around the mouth.Body and Insulation: All these components (resistance, neon bulb, element or metallic spring, and metallic cap screw) are covered in a transparent insulated body made of plastic. The flat end of cylindrical metal rod except the mouth is also covered with transparent insulated plastic for insulation purpose. Resistor: It is an element which opposes the flow of current through it. In a phase or line tester, the resistor is connected between cylindrical metal rod and neon bulb to prevent high current and reduces it to a safe value for neon bulb. In absence of a resistor, high current may damage the neon bulb. Moreover, it would not be safe to use this tool without a resistor. Neon Bulb: It is connected between Resistance and Element (metallic spring). It is used as a phase indicator bulb. When a small current flows through it, it glows. Due to neon bulb, a phase or line tester is also called a neon screw driver.
-Element (Metallic Spring): It is used to connect neon.
+Tools and Equipment.
+In the modern age humans use various appliances at home, like, water purifier. To install and maintain water purifier, various hand tools and equipment are required. Some of the hand tools are, screwdriver, phase tester, stripper, plier, etc. In this chapter, we will discuss the basic tools and equipment used by a field technician.
+Multimeter
+current, resistance and others can be accurately measured with electrical and electronic measuring instrument called meter. A meter can be of different kinds, such as, ammeter which measures current, a voltmeter which measures the potential difference (voltage) between two points, and an ohmmeter, which measures resistance. A multimeter combines all these functions and possibly some additional ones as well, into a single instrument. Multimeters are very useful test instruments. By operating a multi-position switch on the meter, they can be quickly and easily set to be a voltmeter, an ammeter or an ohmmeter. They have several settings (called ‘ranges’) for each type of meter and the choice of alternating current (AC) or direct current (DC). Some multimeters have additional features, such as,transistor testing and ranges for measuring capacitance and frequency. Multimeters are available in digital and analogue types.
+Practical Exercises.
+Use multimeter to measure the various electrical quantities.
+Material required.
+Digital multimeter, resistor, AC and DC power source, connecting cords.
+Procedure.
+(a) Measuring the resistance using digital multimeter.
+1. Digital multimeter has two probes which can be used to measure resistance. Insert the black probe into the common terminal and the red probe into the terminal marked for measuring volts and ohms. The terminal may also be marked for testing diodes.
+Common, Terminal, Volt-ohm, Terminal.
+Fig. 3.1(a): Volt-ohm and common terminals.
+Fig. 3.1(b): Red and black cord connected to the voltohm and common terminals respectively.
+2. Twist the selector knob to set the multimeter to measure resistance. This may be represented by the Greek letter Omega, which stands for ohms, the unit of resistance.
+3. Touch the tips of the probes to each side of the resistor.
+Fig. 3.2: Multimeter knob switched to measure the resistance value.
+Fig. 3.3: Measuring the resistance of resistor by
+touching the resistor terminal to the red and black probes4. Read the display, and note the units. A reading of 10 may indicate 10 ohms, 10 kilo-ohms or 10 mega-ohms.
+Fig. 3.4: Resistance value in Kilo-ohm.
+(b) Measuring AC and DC voltage using digital multimeter.
+1. Digital multimeter has two probes which can be used to measure voltage. Put the black probe in the common terminal and the red probe in the terminal marked for measuring volts and ohms.
+Fig. 3.5: Connecting the red probe to the volt terminal and black probe to the common terminal.
+2. Set the multimeter for the voltage you are measuring. You can measure volts DC, milli volts DC or volts AC. If your multimeter has an auto-range function, it is not necessary to select the voltage you are measuring.
+3. Measure AC voltage by placing the probes across the component. In case of AC, it is not necessary to observe polarity.
+Fig. 3.7: Measuring AC voltage using multimeter4. Observe the polarity while measuring DC voltage or milli voltage. Place the black probe on the negative side of the DC source and the red probe on the positive side of the DC source.
+Fig. 3.8: Measuring DC voltage using multimeter.
+5. Read the display, taking care to note the units. If you prefer, you can use the touch-hold feature to keep the reading on the display after you remove the probes. The multimeter will beep each time a new voltage is detected.
+Fig. 3.9: Holding the value in the display using hold button
+c) Measuring AC and DC current using multimeter.
+1. Choose either the terminal marked for measuring 10 amps or the one marked for measuring 300 milliampere (mA). If you are not sure of the current, start from the 10 ampere(A) terminal until you are sure the current is less than 300 milliampere (mA). Set the multimeter to measure current.
+Fig. 3.10: Choose either the terminal marked for measuring 10a or the one marked for measuring 200 mA2. Turn off the power to the circuit.
+Fig. 3.11: Turn off the circuit.
+3. Break the circuit. To measure current, you must place the multimeter in series with the circuit. Place the probes on either side of the break, observing polarity (black probe on negative side, red probe on positive side.).
+Fig. 3.12: Break the connect in order to connect the ammeter in series with the components.
+4. Turn ON the power. The current will flow through the circuit. Current will first enter through the red probe of the multimeter and then it will pass through the.
+Fig. 3.13: Turning ON the circuitmultimeter. After that it will enter into the circuit then it will return through the black probe. This path will be followed by the current.
+5. Read the display, while keeping in mind whether you are measuring amps or milliamps. You can use the touch-hold feature if required.
+Fig. 3.14: Hold button can be used to stabilise the value.
+To study and verify the functionality of diode.
+Material required.
+Diode, resistor, breadboard, digital multimeter as a voltmeter, digital multimeter as an ammeter, DC power supply, connecting wires.
+Circuit diagram.
+Equivalent of circuit of diode.
+Fig. 3.16: Diode in forward bias acts as a closed switchEquivalent of circut of diode.
+Fig. 3.17: Diode in reverse bias acts as an open switch.
+Fig. 3.18: Diode is in reverse bias mode.
+(a) Forward Bias Condition 1. Connect.
+Fig. 3.15 (PN Junction diode with milli-ammeter in series with the diode).
+2. Vary regulated power supply (RPS) voltage Vs in steps of 0.1 V. Once the current starts increasing, vary Vs in steps of 0.02V and note down the corresponding readings — forward voltage of diode (Vf) and forward current of diode If.
+3. Note down the different forward currents obtained for different forward voltages.
+4. Plot the voltage‑current characteristics.
+5. Compare the theoretical and practical values.
+(b) Reverse Bias Condition 1. Connect the circuit as shown in Fig. 3.17.
+2. Vary Vs in the regulated power supply (RPS) gradually in steps of 1V from 0V to 12V and note down the corresponding readings of reverse voltage of diode (Vr) and reverse current of diode (Ir).
+3. Note down different reverse currents obtained for different reverse voltages in a table.
+4. Plot the voltage‑current characteristics.
+5. Compare the theoretical and practical values.
+Forward bias; Reverse bias. VD (Volts); ID (mA); VD (Volts); ID (µA).Using the observed reading, draw the characteristic graph of forward and reverse bias in a diode.
+Result.
+Volt-Ampere characteristics of P-N Diode are studied.
+Identification of Bipolar junction transistor terminal using multimeter.
+Material required.
+Multimeter, NPN transistor, PNP transistor, connecting cords.
+Procedure.
+NPN and PNP are two types of BJT. Both are similar in physical appearance. Physically, they cannot be differentiated. Multimeter is used to identify the type of BJT. The following points illustrate the steps for the identification of BJT types:
+If we see the transistor internally, BJT has two junctions.
+(NPN ≡ N - P - N ≡ NP Junction + PN Junction and PNP ≡ P - N - P ≡ PN Junction + NP Junction).
+Emitter to base is one PN junction (diode) and base to
+collector is another PN junction (diode).
+When multimeter is set to diode mode, then the
+multimeter will show the voltage when we keep the positive probe of the multimeter to the anode of the diode and negative probe to the cathode.
+When multimeter is set to diode mode, then the
+multimeter will not show the voltage when we keep the positive probe of the multimeter to the cathode of the diode and negative probe to the anode.
+Steps to identify the NPN type transistor.
+1. Connect the red cord to the voltage measuring point.
+2. Connect the black cord to the common point.
+3. Turn the multimeter in the diode mode.
+4. Touch the red probe to the centre pin (base) of the transistor, black probe to either of pin-1 (Emitter) or pin- 3 (collector) of BJT.
+5. Look at the display of multimeter.
+6. It will point to NPN transistor. The logic behind this is, in NPN transistor.
+Emitter (E) - N type material - Equivalent to cathode.
+Base (B) - P type material - Equivalent to anode of.
+Collector (C) - N type material - Equivalent to cathode7. If positive probe of the multimeter is connected to anode and negative probe is connected to cathode, then it will show voltage. If the connections are interchanged, it will not show any value.
+Steps to identify the PNP type transistor.
+1. Connect the red cord to the voltage measuring point.
+2. Connect the black cord to the common point.
+3. Turn the multimeter in the diode mode.
+4. Touch the black probe to the centre pin (base) of the transistor, red probe to either of pin–1 (emitter) or pin- 3 (collector) of BJT.
+5. Look at the display of multimeter.
+6. It will point to PNP transistor. The logic behind this is, in PNP transistor.
+Emitter (E) - P type material - Equivalent to anode of.
+Base (B) - N type material - Equivalent to cathode of.
+Collector (C) - P type material - Equivalent to anode.
+7. If positive probe of the multimeter is connected to anode and negative probe is connected to cathode, then it will show voltage. If the connections are interchanged, it will not show any value.
+Line Tester or Phase Tester.
+Line or phase tester is a tool which is used to identify or test the phase, live, hot or positive wire or conductor. Phase or Line Tester is also called Neon Screw Driver or Test Pin (phase, line, hot, live and positive are the same terms).
+Construction of Phase or Line Tester.
+The main parts of a typical phase or line tester are: Metallic Rod and Mouth: It is a cylindrical metal rod. It has one flat end which is used to test the phase or live wire in power supply. The other end of the metal rod is connected in series with resistance and neon bulb. The flat end of cylindrical metal rod is also covered with the transparent insulated plastic for insulation purposes except around the mouth.
+Fig. 3.19: Phase testerBody and Insulation: All these components (resistance, neon bulb, element or metallic spring, and metallic cap screw) are covered in a transparent insulated body made of plastic. The flat end of cylindrical metal rod except the mouth is also covered with transparent insulated plastic for insulation purpose. Resistor: It is an element which opposes the flow of current through it. In a phase or line tester, the resistor is connected between cylindrical metal rod and neon bulb to prevent high current and reduces it to a safe value for neon bulb. In absence of a resistor, high current may damage the neon bulb. Moreover, it would not be safe to use this tool without a resistor. Neon Bulb: It is connected between Resistance and Element (metallic spring). It is used as a phase indicator bulb. When a small current flows through it, it glows. Due to neon bulb, a phase or line tester is also called a neon screw driver.
+Element (Metallic Spring): It is used to connect neon
 bulb and metallic cap screw.
-Metallic Cap Screw and Clip: Metallic.
+Metallic Cap Screw and Clip: Metallic
 cap screw is used to tighten all the components inside the phase tester slot. In addition, metallic cap screw is connected with spring (element) to neon bulb. Moreover, clip is used for holding the phase tester in pocket.
+Fig. 3.20: Internal parts of phase tester.
+Screwdriver.
+Fig. 3.21: Parts of screwdriver.
 A screwdriver is a basic tool used in an electrical panel installation. It is manual or powered, for inserting and removing screws. A typical simple screwdriver has a handle and a shaft. The ending tip of the driver is put into the screw head by the user before turning the handle. The shaft is usually made of tough steel. It is used to resist bending or twisting. The tip may be hardened to resist wear. Handles are made up of wood, metal or plastic. A handle is usually hexagonal, square, or oval in cross-section to improve grip. This will be helpful while twisting the screwdriver and will prevent the tool from rolling on the head of the screw. Somemanual screwdrivers have interchangeable tips that fit into a socket at the end of the shaft and are held in mechanically or magnetically. These often have a hollow handle that contains various types and sizes of tips.
+Combination Plier.
 Combination pliers, as the name suggests, perform various operations. It enables the user to perform the combined operation of cutting and gripping. Some combination pliers have other additions, especially if they are designed for use in particular industries or for specific tasks. Handles: The handles of combination pliers will usually have a plastic coating, for added comfort and grip. The size and length of the handles will depend on the size of the pliers. Pliers designed for use by technicians have insulated handles. Jaws: The jaws of combination pliers open and close along with the handles. They have flat edges for general gripping, which are often serrated for extra grip, although sometimes they are smooth. They usually have squared tips. Cutter: The cutters built into the jaws of combination pliers are usually designed to cut cables and wires. Pipe grip: The pipe grip is rounded, cut-out in the jaws. It is primarily used for gripping rounded stock, like pipes and cables. Pivot point: The pivot point is a kind of hinge that allows the handles and tips to open and close so that the jaws can grip or cut, and then be opened again.
-Drill bits are cutting tools used to remove material to create holes. Drill bits come in many sizes and shapes. Different sizes of holes can be made by using different sizes of bits. In order to create holes, drill bits are usually attached to a drill machine, which powers them to cut through the workpiece, typically by rotation. Step 1. Insert the chuck key. If your drill came with a chuck key, you will need to use this in order to loosen the chuck. To insert the chuck key, line up the teethso that they match the teeth on the chuck and insert the tip into one of the holes on the side of the chuck. (Fig. 3.23) Step 2. Turn the chuck key counter clockwise. As you turn the key, the jaws on the chuck will begin to open. Continue turning until the chuck opens enough to easily slide the drill bit out. The jaws are the three or four pieces in the mouth of the chuck that extend to hold the bit in place. (Fig. 3.24) Step 3. Remove the bit. Pull the bit out using your thumb and index finger once the chuck is loosened. If the chuck is opened wide and you turn the drill face down, it may just fall out. (Fig. 3.25) Step 4. Inspect the bit. Check for damage. If the bit is dull, bent or showing signs of cracking, replace it. Step 5. Insert a bit. While the jaw on the chuck is opened wide, insert a new bit. Hold the bit with your thumb and index finger so that the smooth part of the bit (the shank) is facing the jaws of the chuck and insert it. Step 6. Keep your fingers on the bit and the chuck since the bit is not secured and could fall out. (Fig. 3.26 (a) and (b))
+Fig. 3.22: Combination plier.
+Drill Bits.
+Drill bits are cutting tools used to remove material to create holes. Drill bits come in many sizes and shapes. Different sizes of holes can be made by using different sizes of bits. In order to create holes, drill bits are usually attached to a drill machine, which powers them to cut through the workpiece, typically by rotation. Step 1. Insert the chuck key. If your drill came with a chuck key, you will need to use this in order to loosen the chuck. To insert the chuck key, line up the teeth.
+Fig. 3.23: Insert the chuck to loosen the bit.
+Fig. 3.24: Counter clockwise rotate the chuck to loosen the bitso that they match the teeth on the chuck and insert the tip into one of the holes on the side of the chuck.
+Fig. 3.25: Pull out the bit.
+Fig. 3.26(a): Again tighten the bit using chuck.
+(Fig. 3.23) Step 2. Turn the chuck key counter clockwise. As you turn the key, the jaws on the chuck will begin to open. Continue turning until the chuck opens enough to easily slide the drill bit out. The jaws are the three or four pieces in the mouth of the chuck that extend to hold the bit in place. (Fig. 3.24) Step 3. Remove the bit. Pull the bit out using your thumb and index finger once the chuck is loosened. If the chuck is opened wide and you turn the drill face down, it may just fall out. (Fig. 3.25) Step 4. Inspect the bit. Check for damage. If the bit is dull, bent or showing signs of cracking, replace it. Step 5. Insert a bit. While the jaw on the chuck is opened wide, insert a new bit. Hold the bit with your thumb and index finger so that the smooth part of the bit (the shank) is facing the jaws of the chuck and insert it. Step 6. Keep your fingers on the bit and the chuck since the bit is not secured and could fall out.
+(Fig. 3.26 (a) and (b)).
+Fig. 3.26(b): Replace the bit.
+Wire Lugs.
+Fig. 3.27: Wire lug.
 Wire lugs are connecting terminals used to connect the conductor wire to the external world. Wire lugs are a class of electrical connectors which are used to transfer electrical current from a power or grounding source to a user. Terminals are joined by using crimping or soldering technique in which conductor of wire is connected to lug.
-A wire stripper is a portable handheld tool used by workers, especially electricians, for removing the protective coating of an electric wire in order to replace or repair the wire. It is also capable of stripping the end portions of an electric wire in order to connect them to other wires or to terminals. A wire stripper is often considered an important tool for professional electricians and other related personnel.Wire strippers are available in various shapes and sizes and are usually made of steel. They usually have serrated teeth, which comes handy while stripping wires. The handles can be either straight or curved and, in most cases, are covered with rubber coating to provide a secure grip. Wire strippers often have a wire cutter as well.
-Wire strippers can be categorised into two types — manual wire strippers and automatic wire strippers. A manual wire stripper is considered the most versatile; to use it, the user needs to manually rotate it while applying pressure around the insulation in order to cut or adjust the wires. In case of an automatic wire stripper, one side is held tight and, simultaneously, the other side is cut and removed. An automatic wire stripper can help to cut and strip most wires quickly. However, it only works for certain size ranges of wires.
-The pipe wrench is an adjustable wrench or spanner used for turning soft iron pipes and fittings with a rounded surface. The design of the adjustable jaw allows it to lock in the frame, such that any forward pressure on the handle tends to pull the jaws tighter together. Teeth angled in the direction of the turn, dig into the soft pipe. They are not intended for use on hardened steel hex nuts or other fittings because they would ruin the head; however, if a hex nut is soft enough that it becomes rounded beyond use with standard wrenches, a pipe wrench is sometimes used to break the bolt or nut free. Pipe wrenches are classified by the length of the handle; they can be available in any size from as small as 3 inches up to 48 inches or larger. They are usually made of cast steel.
-A present, aluminium is also used to construct the body of the wrench, while the teeth and jaw remain of steel. Teeth and jaw kits (which also contain adjustment rings and springs) can be bought to repair broken wrenches, as this is cheaper than buying a new wrench.A tool consisting of a piece of metal with a flat end that is fixed onto the end of a long, thin, usually wooden handle, used for hitting things, shaping of metal sheets, etc., is called a hammer.
-A ladder is a vertical or inclined set of steps. There are two types: rigid ladders that are self-supporting or that may be leaned against a vertical surface, such as, a wall, and rollable ladders, such as, those madeup of rope or aluminium that may be hung from the top. The vertical rods of a rigid ladder are called stringers or rails. Rigid ladders are usually portable, but some types are permanently fixed to a structure, building or equipment. They are commonly made of metal, wood or fiberglass, but they have also been known to be made of tough plastic.A clamp meter is a tool for measuring current in a wire. A typical clamp meter is shown in Fig. 3.38. When compared to multimeter, the clamp meter does not need to be connected to the circuit in order to read the current. Clamp meter does not require unnecessary procedure of breaking the circuit to measure the amount of current. The clamp on the device is simply placed around a live wire. This allows one to measure the current in a wire without interrupting the operation of the electrical appliance.
+Wire Stripper.
+Blade for stripping wire insulation.
+Fig. 3.28: Wire stripper.
+A wire stripper is a portable handheld tool used by workers, especially electricians, for removing the protective coating of an electric wire in order to replace or repair the wire. It is also capable of stripping the end portions of an electric wire in order to connect them to other wires or to terminals. A wire stripper is often considered an important tool for professional electricians and other related personnel.Wire strippers are available in various shapes and sizes and are usually made of steel. They usually have serrated teeth, which comes handy while stripping wires. The handles can be either straight or curved and, in most cases, are covered with rubber coating to provide a secure grip. Wire strippers often have a wire cutter as well. Wire strippers can be categorised into two types — manual wire strippers and automatic wire strippers. A manual wire stripper is considered the most versatile; to use it, the user needs to manually rotate it while applying pressure around the insulation in order to cut or adjust the wires. In case of an automatic wire stripper, one side is held tight and, simultaneously, the other side is cut and removed. An automatic wire stripper can help to cut and strip most wires quickly. However, it only works for certain size ranges of wires.
+Wrench.
+The pipe wrench is an adjustable wrench or spanner used for turning soft iron pipes and fittings with a rounded surface. The design of the adjustable jaw allows it to lock in the frame, such that any forward pressure on the handle tends to pull the jaws tighter together. Teeth angled in the direction of the turn, dig into the soft pipe. They are not intended for use on hardened steel hex nuts or other fittings because they would ruin the head; however, if a hex nut is soft enough that it becomes rounded beyond use with standard wrenches, a pipe wrench is sometimes used to break the bolt or nut free. Pipe wrenches are classified by the length of the handle; they can be available in any size from as small as 3 inches up to 48 inches or larger. They are usually made of cast steel. A present, aluminium is also used to construct the body of the wrench, while the teeth and jaw remain of steel. Teeth and jaw kits (which also contain adjustment rings and springs) can be bought to repair broken wrenches, as this is cheaper than buying a new wrench.
+Fig. 3.29: Pipe wrenchHammer.
+Fig. 3.30: Claw hammer.
+A tool consisting of a piece of metal with a flat end that is fixed onto the end of a long, thin, usually wooden handle, used for hitting things, shaping of metal sheets, etc., is called a hammer.
+Ladder.
+Fig. 3.31: Ladder.
+A ladder is a vertical or inclined set of steps. There are two types: rigid ladders that are self-supporting or that may be leaned against a vertical surface, such as, a wall, and rollable ladders, such as, those madeup of rope or aluminium that may be hung from the top. The vertical rods of a rigid ladder are called stringers or rails. Rigid ladders are usually portable, but some types are permanently fixed to a structure, building or equipment. They are commonly made of metal, wood or fiberglass, but they have also been known to be made of tough plastic.
+Identify and name the various tools and their partsAssignment.
+List the names of general hand tools and write down the use of listed tools.
+Clamp Meter.
+A clamp meter is a tool for measuring current in a wire. A typical clamp meter is shown in.
+Fig. 3.38. When compared to multimeter, the clamp meter does not need to be connected to the circuit in order to read the current. Clamp meter does not require unnecessary procedure of breaking the circuit to measure the amount of current. The clamp on the device is simply placed around a live wire. This allows one to measure the current in a wire without interrupting the operation of the electrical appliance.
+Fig. 3.38: Clamp meter.
+Practical Exercises.
+Measure the current using clamp meter.
+Material required.
+Wire in which current flow is to be measured, clamp meter.
+Procedure.
+Follow the steps for measuring AC or DC current by using a clamp meter’s jaws:
+Choose an electrical conductor to test.
+The clamp can easily measure the current on a load without the need to disconnect the electrical conductor from the circuit. To get reading, the electrical wire should be connected to an electrical appliance that is running or operating.
+Choose the appropriate function and range.
+Set the rotary selector on the clamp meter to the correct function and range. Measuring current that is higher than that specified in the range can damage the device. If you are not sure about the range of current which is to be measured, choose a high range and decrease it as needed.
+Clamp the conductor.
+Push the trigger on the device to open the jaw. Clamp the device around the conductor and close it. If the electrical conductor is not yet connected to a power source, connect it. Note the reading on the display of the clamp meter.Use an AC line separator.
+When measuring AC current, the device may give a false reading. Hot and neutral current cancel each other out, which causes the device to display nothing on the LCD screen. To correct the problem, connect the AC line separator between the electrical conductors, i.e., phase and neutral.
+Measure Voltage.
+Set the clamp meter to the voltage symbol “V” to read the voltage on the conductor. Plug the probes to the meter as well. Connect the black probe to the Common (COM) jack and the red probe to the Voltage (V) Jack. Select the correct range and make sure not to measure voltages above the maximum range of the clamp meter. Touch the tips of the probes to the electric conductor to get a voltage reading. Read the voltage on the LCD screen. A clamp meter will save you time during an electrical repair work, will help you get more efficient with your wiring projects, and will protect you from electrical-related accidents.
+Megger.
+Insulation resistance (IR) quality of an electrical system degrades with time, environment condition, i.e., temperature, humidity, moisture and dust particles. It also gets impacted negatively due to the presence of electrical and mechanical stress, so has become necessary to check the IR (Insulation resistance) of equipment at a constant regular interval to avoid any fatal or electrical shock. Megger meter is used as a measuring instrument for insulation resistance tester.
+Uses of Megger.
+The device enables us to measure electric current leakage in wire. The results are reliable as we pass electric current through the device while we are testing. The equipment is basically used for verifying the electric insulation level of any device such as motors, cables, generators, windings, etc. However, it may not necessarily show us the exact area of electrical puncture but shows the amount of leakage current and level of moisture within the electrical equipment and winding system.Types of Megger.
+This can be separated into mainly two categories:
+Electronic megger (battery operated).
+Manual megger (hand operated) There is also another type of megger
+which is motor operated type which does not use battery to produce voltage. It requires external source to rotate an electrical motor which in turn rotates the generator of the megger.
+Fig. 3.39: Electronic megger.
+Electronic megger.
+Digital display: A digital display is to show IR value in digital form. Wire leads: Two wire leads are used to connect megger with an electrical external system to be tested. Selection switches: Switches used to select electrical parameters. Indicators: To indicate various parameters status i.e. On-Off. For example power, hold, warning, etc.
+Fig. 3.40: Analog megger.
+Manual megger.
+Analog display: Analog display provided on front face of tester for IR value recording. Hand crank: Hand crank is used to rotate and helps to achieve the desired RPM (rotation per minute) required to generate voltage, which runs through electrical system. Wire leads: Used in the same way as in electronic tester, i.e., for connecting tester with electrical system.
+Soldering.
+Soldering is the process of melting a metal onto other metal components in order to bind them. Soldering differs from welding.
+Soldering paste Soldering iron stand.
+Fig. 3.41: Soldering KitIn welding, the component pieces are melted together; in soldering, a softer metal with a lower melting point is used to connect them. Because soldering does not melt components, it is useful for more delicate applications, such as, electronic works, or plumbing. The purpose of soldering is to bind two components together. Solder can be thought of as a sort of metal glue. It can be used to fill in gaps or hold pieces in place, but does not serve any more complicated purpose. Since the solder is metallic, it conducts electricity, which is another reason it is popular for connecting electronic components.
+Practical Exercises.
+Demonstrate the soldering and de-soldering techniques. To practise soldering and de-soldering for the given electronic circuit in a general purpose printed circuit board (PCB).
+Material required.
+PCB board for a given circuit, soldering iron, solder, copper plate, flux, connecting wires, lead and nose plier.
+Procedure.
+Follow the procedure given below to perform the soldering operation.
+Soldering.
+1. Clean the given PCB board.
+2. Clean the tip of the soldering iron before heating and also clean the components which are to be soldered.
+3. Heat the soldering iron and apply solder to the tip as soon as it is hot to melt on it.
+4. Considering the given circuit, the components are to be soldered in their respective places by applying hot tip to the joints.
+5. Trim the excess component lead with a side cutter.
+De-soldering.
+1. Hold the component to be unsoldered by a nose plier.
+2. Place the tip of the soldering iron on the joint until the solder is melted.
+3. When the solder is melted, remove the component with a tweezer and brush away the molten solder.
+4. Clean the components so that they can be used to make other circuits.
+Result: Thus the soldering and de-soldering practice is done for the given electronic circuit successfully.Total Dissolved Solids (TDS) Meter.
+Total Dissolved Solid (TDS) meter specifies the purity of water. It defines the total amount of mobile charged ions, including minerals, salts or metals dissolved in a given volume of water. It is expressed in units of mg per unit volume of water (mg/L), also referred to as parts per million (ppm). TDS is directly related to the purity of water and the quality of water purification systems.
+Check Your Progress.
+A. Multiple Choice Questions.
+1. A screw is made up of blank wrapped around a post or rod.
+Fig. 3.42: Total Dissolved Solids meter.
+(a) springs.
+(b) threads.
+(c) switches.
+(d) knob.
+2. Which of the following tools is used for shaping the metal into a sheet?
+(a) Hammer.
+(b) Screwdriver.
+(c) Stripper.
+(d) Wrench.
+3. Pipe wrenches are available in sizes of blank inches up to blank inches.
+4. Wire stripper is categorised as blank and blank.
+(a) vertical and horizontal.
+(b) straight and aligned.
+(c) manual and automatic.
+(d) fix and movable.
+5. Which of the following is used as a wire connector?
+(a) Lugs.
+(b) Screwdriver.
+(c) Stripper.
+(d) Hammer.
+6. Which of the following meters is used for insulation resistance testing?
+(a) Ammeter.
+(b) Voltmeter.
+(c) Wattmeter.
+(d) Megger meter7. Which of the following equipment is used to measure AC voltage?
+(a) Tachometer.
+(b) Multimeter.
+(c) Ammeter.
+(d) Megger meter.
+8. Which of the following is used to measure insulation resistance?
+(a) Tachometer.
+(b) Multimeter.
+(c) Ammeter.
+(d) Megger meter.
+9. Which of the following tools is used for turning soft iron pipes and fittings with a rounded surface?
+(a) Wrench.
+(b) Plier.
+(c) Wire stripper.
+(d) Screwdriver.
+10. Which of the following tools is used for the removal of insulation of wire?
+(a) Plier.
+(b) Wrench.
+(c) Wire stripper.
+(d) Hammer.
+B. Fill in the Blanks.
+1. Combination plier is used for blank and blank.
+2. Pipe wrench is classified by the length of the handle; they are available in sizes from blank inches up to blank inches.
+3. The process of melting a metal onto other metal components in order to bind them is called blank.
+4. Tong meter is also known as blank meter.
+5. Megger meter is classified as blank and blank.
+6. Soldering is also known as blank.
+7. Ladder is classified as blank and blank.
+8. In line tester, blank bulb is used for the indication of live wire.
+9. In drilling practice, blank is used for making a hole on the wall or wood.
+10. Multimeter is used for the measurement of resistance, voltage and blank.
+C. State whether True or False.
+1. Soldering is known as glue.
+2. Clampmeter is used to measure the current flowing inside the wire.3. Multimeter is used for the testing of diode.
+4. Combination plier is used for stripping of insulation in the wire.
+5. Line tester is used for testing diode.
+6. Multimeter can measure AC and DC voltage.
+7. Lugs are used as a wire connector.
+D. Match the Columns.
+1. Hammer; (a) to check the line or live wire. 2. Screwdriver; (b) grip and twist the pipe. 3. Phase tester; (c) tighten the screw. 4. Plier; (d) shaping of metal sheet. 5. Wrench; (e) used for cutting, stripping of wires and holding wire.
+E. Short Answer Questions.
+1. List out the uses of a screwdriver.
+2. Does a screwdriver have insulator and conductor? If yes, identify the parts which are insulator and conductor.
+3. Write down the electrical quantities which can be measured using multimeter.
+4. Write down the different parts of a combination plier. Mention its specific use.
+5. What is the purpose of a line tester in electrical network?
+6. What material is required to solder a wire?
+7. What functionality can be performed using total dissolved solids meter?
+8. What is the benefit of clampmeter over multimeter?
+9. What steps are to be used to find the anode and cathode of the diode?
+10. What precautions need to be taken during soldering?
