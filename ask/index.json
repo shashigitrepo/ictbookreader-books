@@ -1,5 +1,5 @@
 {
-"version": 6,
+"version": 8,
 "files": {
 "g10-employability-skills-en": "51fd59fc32",
 "g10-employability-skills-hi": "6bb5048b0e",
@@ -108,8 +108,8 @@
 "g6-sanskrit-hi": "7334d57e01",
 "g6-science-en": "a284dc2970",
 "g6-science-hi": "4d90655a7b",
-"g6-social-science-en": "46e9fa2492",
-"g6-social-science-hi": "214374cc0d",
+"g6-social-science-en": "7de461e17e",
+"g6-social-science-hi": "cf6cd381c9",
 "g6-vocational-education-en": "25f8b23479",
 "g6-vocational-education-hi": "6edb1db37f",
 "g7-arts-en": "2c82f63db8",
@@ -154,8 +154,8 @@
 "g9-mathematics-hi": "78d71ed4f6",
 "g9-physical-education-and-well-being-en": "590e0a1538",
 "g9-sanskrit-hi": "9fcd2f03a0",
-"g9-science-en": "aafad741dc",
-"g9-science-hi": "4f2fbf8cfc",
+"g9-science-en": "2fcc8b5943",
+"g9-science-hi": "cf8055a1ea",
 "g9-skill-education-en": "d912af0564",
 "g9-social-science-en": "ab79b4e28d",
 "g9-social-science-hi": "51c0e166fa",

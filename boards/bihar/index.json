@@ -1,0 +1,78 @@
+{
+ "version": 1,
+ "hide_subjects": [
+  "teacher-resources-cbse-circulars"
+ ],
+ "classes": {
+  "11": [
+   {
+    "use": "g11-physics"
+   },
+   {
+    "use": "g11-chemistry"
+   },
+   {
+    "use": "g11-mathematics"
+   },
+   {
+    "use": "g11-biology"
+   },
+   {
+    "use": "g11-accountancy"
+   },
+   {
+    "use": "g11-business-studies"
+   },
+   {
+    "use": "g11-economics"
+   },
+   {
+    "use": "g11-history"
+   },
+   {
+    "use": "g11-geography"
+   },
+   {
+    "use": "g11-political-science"
+   },
+   {
+    "use": "g11-psychology"
+   }
+  ],
+  "12": [
+   {
+    "use": "g12-physics"
+   },
+   {
+    "use": "g12-chemistry"
+   },
+   {
+    "use": "g12-mathematics"
+   },
+   {
+    "use": "g12-biology"
+   },
+   {
+    "use": "g12-accountancy"
+   },
+   {
+    "use": "g12-business-studies"
+   },
+   {
+    "use": "g12-economics"
+   },
+   {
+    "use": "g12-history"
+   },
+   {
+    "use": "g12-geography"
+   },
+   {
+    "use": "g12-political-science"
+   },
+   {
+    "use": "g12-psychology"
+   }
+  ]
+ }
+}
