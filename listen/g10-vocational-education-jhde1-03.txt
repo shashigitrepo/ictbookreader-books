@@ -719,7 +719,7 @@ Numeric Data Type – Numeric data types
 consists of numbers. The numbers can be integer
 or real numbers on which any type of arithmetic
 calculations can be performed. For example, 10,
--34.8, 90.6789 , -86 are of numeric data type.
+-34.8, 90.6789, -86 are of numeric data type.
 Table 9.2 lists different numeric data types along
 with the number of bits/bytes it uses and its range.
 Table 9.2: Numeric data types
@@ -1254,7 +1254,7 @@ Database Management System Using LibreOffice Writer
 •
 •
 •
-Various in Base can be categorized into Text ,
+Various in Base can be categorized into Text,
 Numeric, Currency and Date.
 LibreOffice Base is the collection of related data
 objects known as Tables, Forms, Queries, Reports
@@ -2279,7 +2279,7 @@ of only Athletics category will be displayed as shown in
 Fig. 11.18.
 We can use the Criterion row to apply multiple
 conditions as well. Also note that we can apply all
-relational operators like <, >, <=, >=, != and = for all
+relational operators like <, >, <=, >=,!= and = for all
 conditions that can be given in Criterion row. For
 example, if you want to see only those records where
 points scored are more than 10, then add Points field
@@ -2455,7 +2455,7 @@ to set the criterion while designing a query in LibreOffice
 Base?
 (a) >
 (b) =
-(c) !=
+(c)!=
 (d) Add Form
 10. Which of the following dialog box is present when the
 Query Design window is opened for the first time to design

@@ -1,0 +1,101 @@
+Learn to Code-02.
+Learning Outcomes.
+Problem Solving approach को समझ सकेंगे, Programming में decision making को समझ सकेंगे, Programming में loops को use कर पाएंगे, Scratch Tools से decision making और loops implement कर पाएंगेककवी, कुछ ददन पहले मैं भी सारा ददन mobiles पर games खेलने में बबताता था और उसका नतीजा ये हुआ कक मेरे दो्त मुझसे छू्ट गए, मैं अपने माता-प्पता के साथ बहुत ही कम समय बबताता था इससे मेरी पढ़ाई पर भी बुरा असर पड़ने लगा था। अचछा किर तुमने कया ककया? Games खेलना छोड़ ददया?
+कया आप जानते हैं कक games बनाने के ललए भी Programming की जानकारी होना ज़रूरी ह़ै और लसफ्ध games ही नहीं, Programming के बबना कोई भी Computer Application या Mobile Application (App) नहीं बन सकता ।पयारे बचचो, कक्ा VI में आपने Programming के दवारा Scratch में rectangle, square,triangle drag and drop से बनाना सीखा ह़ै |.
+कक्ा VI में scratch में आपने जो rectangle, square और circle बनाए थे, उसे किर से बनाके ददखाओ |
+programming का अभयास करने में बहुत मज़ा आया | अब हम Programming में Decision Making and Looping के बारे में सीखेंगे |इसललए रनण्धय लेना हमारे द़ैरनक जीवन में बहुत महतवपूण्ध भूलमका रनभाता ह़ै। Computer programming में भी decision Making एक अहम भूलमका रनभाता ह़ै| Decision Making का Flowchart इस रिकार ह़ै:
+दी गयी Condition यदद सही ह़ै तो Statement 1 execute होती ह़ै और यदद सही नहीं ह़ै तो Statement 2 execute होती ह़ै |.
+Condition 1. False. Condition 1. False. Statement 3.Ma'am Scratch में हम इसे क़ैसे apply करेंगे?
+एक flowchart बनाकर ददखाओ लजसमें student के marks के आरार पर उसका ग्ेड बताना ह़ै|. If the percentage is above 90, display grade A. If the percentage is above 75, display grade B. If the percentage is above 65, display grade Cआइए देखें कक Scratch का उपयोग करके Decision Making को क़ैसे लागू ककया हम Scratch को से download कर सकते हैं या address bar में सीरे Scratch 3.0 को online खोल सकते हैं। Scratch 3.0 को desktop पर download करने के ललए इस QR code को Scan करें |.
+Scratch Interface इस तरह ददखता ह़ै:
+Note: Image credit: scratch-wiki.info.
+Scratch एक Visual Programming भाषा ह़ै जो coding सीखने वाले ककसी भी वयलकत के ललए एकदम सही ह़ै। Scratch एक drag-and-drop GUI (Graphical User Interface) का उपयोग करके code के बलॉक को जोड़कर रिोग्ाम बनाता ह़ै ताकक user को instructions type करने की आव्यकता न हो। User बस कोड के coloured blocks का चयन कर सकते हैं, जो एक-दूसरे के साथ जुड़ने पर, एक script का एक से्ट बनाते हैं | इस script के अनुसार sprites एक ्थान से दूसरे ्थान पर move कर सकते हैं और बोल सकते हैं| user एक Button के click के साथ इं्टऱैलक्टव कहारनयाँ, game और animation बना सकते हैं। यह एक Open Source software Application ह़ै।Decision Making in Scratch.
+Scratch Programming में हम क़ैसे decision लेते हैं, कया हमारे पास इसके ललए कोई फीचर ह़ै?
+Block Palette में, हमारे पास Control Block होता ह़ै लजसमें if…then, और if….then…..else मौजूद होता ह़ै जो Scratch Programming में Decision Making में मदद करता ह़ै।.
+Scratch में if…else की coding क़ैसे करेंगे Ma'am?
+आइए हम एक Program Situation लेते हैं और इसे Scratch का उपयोग करके कोड करते हैं, एक लड़का गुबबारे के साथ खड़ा ह़ै| अब अगर वह गुबबारे को छूता ह़ै तो background, party background में बदल जाता ह़ै।उकत Program के ललए steps में Coding नीचे ददखाई गई ह़ै:
+Step 1: Sprite Boy Ben, Balloon 1 और Blue Sky 2 को Background के रूप में लें ज़ैसा कक नीचे ददए गए चचत्र में ददखाया गया ह़ै:
+Step 2: Events Block के अंदर, Drag and drop.
+Step 3: अब Ben को Motion block का उपयोग करके 60 कदम आगे बढ़ाएँ (Text Box में default value 10 को 60 से बदलें) ज़ैसा कक नीचे ददखाया गया ह़ै:Step 4: अब Control Block Palette से If…Then को Drag and Drop से code area में डाल दे. In the under Sensing Block Palette, and
+box provided after If, place touching change its default value to Balloon 1 as shown below:
+Step 5: If के बाद ददए गए ्थान में, Looks block palette से "switch backdrop to" प्वक्प रखें। आप "Party" के रूप में एक नए background का चयन कर सकते हैं| ज़ैसे ही green flag पर लकलक करने पर लड़का Balloon को छूता ह़ै, background पा्टटी में बदल जाती ह़ै, ज़ैसा कक नीचे ददखाया गया ह़ै:
+अब हम एक Code देखते हैं जहाँ कई options उपलबर हैं। मान लीलजए एक बंदर ह़ै और तीन व्तुएँ हैं- एक ball, एक balloon और एक apple। यदद बंदर ball के पास जाता ह़ै, तो वह कहता ह़ै कक “It’s a Ball” और "It’s a ball" धवरन बजाता ह़ै। यदद बंदर balloon के पास जाता ह़ै, तो वह कहता ह़ै कक “It’s a Balloon” और धवरन बजाता ह़ै "It's a balloon"। यदद बंदर सेब के पास जाता ह़ै, तो वह कहता ह़ै “It’s an apple ”और धवरन बजाता ह़ै “It’s an Apple”The code Steps to implement the said situation looks like this:
+Step 1: Four sprites monkey, apple, balloon and ball को नीचे ददखाए गए चरण के अनुसार रखें।.
+Step 2: अब रनमन code को ददखाए गए Code area में रखें। Click on monkey sprite and write the above code under the Flag
+event as shown below: Code को पूरा करें और देखें कक यह आ्चय्धजनक पररणाम देता ह़ै।Looping.
+Loop, यह कया होता ह़ै Ma'am, इसके बारे में तो हमने कभी नहीं पढ़ा और सुना? बचचो, loop शबद आपने पहली बार सुना होगा आज, परनतु इसका उपयोग आप अपने जीवन में, द़ैरनक काययो में करते रहते हो | उदाहरण के ललए, एक पौरे को उगाने के ललए आप कया-कया steps िाॅलो करते हो-पहले ज़मीन को खोदते हो, किर उसमे पौरे को लगाते हो, किर पानी डालते हो | अगर हमें 10 पौरे लगाने हैं, तो यह सारी कक्या आप 10 बार करोगे | इसी को हम Loop का नाम देते हैं| Computer एक machine होती ह़ै जो instructions की भाषा ही ह़ै, उससे कोई भी ऐसा काय्ध कराना जो repeat होता ह़ै, वो हम loop की मदद से ही कर सकते हैं |
+Loop का उपयोग एक रनल्चत कक्या को कई बार दोहराने के ललए ककया जाता ह़ै, इससे code को पढ़ना और ललखना आसान हो जाता ह़ै। Loops code और Project के भीतर एक कक्या को कई बार दोहराने के ललए उपयोग करने के ललए ककया जाता ह़ै । Block Code के 'Control' सेकशन में, तीन रिकार के लूप होते हैं: repeat x number of times, repeat until, and forever। रितयेक रिकार के Loop का एक अलग उददे्य होता ह़ै और यह जानना कक वे कया करते हैं, Code ललखने में महतवपूण्ध होता ह़ै!
+Ma'am, Repeat x Number of Times Loop क़ैसे काम करता ह़ै?यह Loop मुखय रूप से ककसी काय्ध को एक finite संखया में दोहराने के ललए उपयोग ककया जाता ह़ै। इसे समझाने के ललए मैं आपको एक उदाहरण दूँगी| आपने कक्ा VI में Scratch का उपयोग करके Rectangle बनाया था| उसकी Coding कुछ इस तरह थी:
+अब इसी code को Loop का उपयोग करके हम कम कर सकते ह़ै, देखो क़ैसे:
+Repeat X number of times का उपयोग करने से हमारा code छो्टा भी हो जाता ह़ै और आसानी से समझ भी आ जाता ह़ै, errors भी आसानी से ठछीक की जा सकती हैं| समझ में आया बचचो|.
+अरे वाह, Loop की coding तो बड़ी ही रोचक ह़ै, ma’amमान लीलजए एक लड़की Dani को 20 सेकंड के ललए एक संदेश कहना ह़ै, तो हम इस रिकार scratch में उसे code कर सकते हैं:
+जब आप code execute करते हैं तो संदेश "Welcome to scratch loops" ्क्ीन पर 20 सेकंड के ललए रिदलश्धत ककया जाएगा ज़ैसा कक नीचे ददखाया गया ह़ै:
+Ma'am मैं इस code को अव्य करके देखूँगा, बहुत रोचक लग रहा ह़ै Scratch Loops|Repeat x number of times Control Block का उपयोग करके एक square आकार बनाएँ?
+आपने जो Control Block ददखाया था उसमें एक Repeat Until Loop था, वह कया रियोग में आता ह़ै Ma'am.
+यह Loop तब उपयोगी होता ह़ै जब Loop के रुकने से पहले कुछ होने की आव्यकता होती ह़ै। उदाहरण के ललए नीचे ददखाया हुआ code देखो | हाथी ज़ैसे ही screen की edge पर आएगा, वह screen के बीचों-बीच आ जायेगा | तो यहाँ पर पररल्थरत कया बनती ह़ै कक हाथी तब तक move होता रहेगा जब तक वो ककसी edge पर नहीं पहुँच जाता|RemembeR.
+Block Palette में, हमारे पास Conrol Block होता ह़ै लजसमें if…then, और if….then…..else मौजूद होता ह़ै जो scratch Programming में decision making में मदद करता ह़ै।.
+Loop का उपयोग एक रनल्चत कक्या को कई बार दोहराने के ललए ककया जाता ह़ै |.
+Block Code के 'Control' सेकशन में, तीन रिकार के लूप होते हैं: repeat x number of times, repeat until, and forever.
+नीचे ददए गए ललंक पर समुरि का पानी साफ करने के ललए Scratch में एक game develop करें
+(References taken from Internet)Self ASSeSSmeNt.
+Fill the following assessment sheet with the activity and grades awarded by the student(self)
+and peer group according to the grade scheme mentioned below:
+S.No; Activity; Student Assessment; Peer Assessment. Name of the Pear; Grade. 1; एक Student के 5 subjects के marks लें, percentage calculate करें| पता लगाएँ कक student pass ह़ै या fail. अगर 40% या उससे ज़यादा percent ह़ै तो pass ह़ै, नही तो fail | इसके ललए flowchart बनाएँ. 2; एक script बनाएँ लजसमें 4 cars की रेलसंग हो रही ह़ै|.
+Grade; Remedial Remarks. D; Need Teacher’s Help. C; Requires occasional peers’ help. B; Can work independently. A; Is able to help others.
+Note: Peer Assessment must be done by any one peer from the student’s group.
+1. Scratch में Background को कया कहते हैं?
+a. Stage
+b. Script
+c. Control
+d. Event2. "When Green Flag clicked " कमांड बलॉक का कया काय्ध ह़ै?
+a. यदद Function True ह़ै तो यह Block के अंदर के Code को चलाता ह़ै।
+b. Runs the script।
+c. Sprite को आगे की ददशा में ले जाता ह़ै।
+d. Sprite को पीछे की ददशा में ले जाता ह़ै।.
+3. "Forever" कमांड बलॉक का काय्ध कया ह़ै?
+a. यदद Function True ह़ै तो यह बलॉक के अंदर के Code को चलाता ह़ै।
+b. बलॉक के अंदर की script को बार-बार चलाता ह़ै।
+c. Sprite को आगे की ददशा में ले जाता ह़ै।
+d. Sprite को पीछे की ददशा में ले जाता ह़ै।.
+4. एक Loop को 10 बार चलाने के ललए आप ककस command का रियोग करेंगे?
+a. If ….then
+b. Forever
+c. Glide
+d. Repeat (10).
+5. यह code एक shape बनायेगा, वह कया ह़ै?
+a. Square
+b. Rectangle
+c. Triangle
+d. Hexagon.
+6. Programming में, if statement आपको ककस पर आराररत एक रनल्चत कक्या करने की अनुमरत देता ह़ै?
+a. Condition
+b. Character name
+c. Variable
+d. None of the above.
+7. नीचे ददए गए code को देखें, यह कया करेगा?
+a. sprite केवल तभी move करेगा जब वह orange colour को touch कर रहा होगा
+b. sprite केवल तब तक move करता रहेगा जब तक कक वह orange colour को touch न करले।c. रनंरतर sprite move करता रहेगा।
+d. sprite क्थर रहेगा और orange colour का हो जाएगा।.
+8. नीचे ददए गए कोड बलॉक ककस रिकार के action का एक उदाहरण हैं?
+a. Pen
+b. Events
+c. Looks
+d. Control.
+9. इस picture में condition कया ह़ै?
+a. When flag clicked
+b. Touching paddle
+c. Forever if
+d. Move 5 steps.
+10. Flowchart में condition को ददखने के ललए कौन-सा shape use ककया जाता ह़ै?
+a. Rectangle
+b. Parallelogram
+c. Diamond
+d. Square.
+Output Based Questions on Scratch.
+1. Sprite कया बोलेगा अगर variable A की value 50 set कर दें?2. Green flag को लकलक करने पर कया होगा?
+3. Sprite कया बोलेगा अगर variable Age की value हो a. 50
+pRoject WoRk.
+Scratch या ककसी अनय tool में एक game बनांए जो वा्तदवक दुकनया की Problem को सबोंकरत करता ह़ैं। example problem (based on SDGS):
+1. ्नदपी/ िया्ु/ भ डम प्रदूषयाण ः बचचेएक game बना सकते ह़ै जहाँ एक त़ैराक को नदी के रिदूषाणको साि करता हुए कदखाना हो। game के कई level हो सकते ह़ै।.
+2. Education for the CWSN (slow learners, ADHD etc.) through simple
+games:

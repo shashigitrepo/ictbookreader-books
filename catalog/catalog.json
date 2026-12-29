@@ -8346,6 +8346,214 @@
       ]
     },
     {
+      "id": "g9-arts-ihmr1",
+      "gradeId": "g9",
+      "subjectId": "g9-arts",
+      "title": "Madhurima (Hindi)",
+      "order": 2,
+      "publisher": "NCERT",
+      "medium": "hi",
+      "chapters": [
+        {
+          "id": "g9-arts-ihmr1-ps",
+          "title": "विषय सूची एवं प्राक्कथन",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://ncert.nic.in/textbook/pdf/ihmr1ps.pdf"
+          },
+          "needsVerification": true
+        },
+        {
+          "id": "g9-arts-ihmr1-01",
+          "title": "अध्याय 1 – कला के इतिहास का परिचय",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://ncert.nic.in/textbook/pdf/ihmr101.pdf"
+          },
+          "number": 1,
+          "needsVerification": true
+        },
+        {
+          "id": "g9-arts-ihmr1-02",
+          "title": "अध्याय 2 – मंच आपका है",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://ncert.nic.in/textbook/pdf/ihmr102.pdf"
+          },
+          "number": 2,
+          "needsVerification": true
+        },
+        {
+          "id": "g9-arts-ihmr1-03",
+          "title": "अध्याय 3 – मंच पर प्रतीक एवं रूपक",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://ncert.nic.in/textbook/pdf/ihmr103.pdf"
+          },
+          "number": 3,
+          "needsVerification": true
+        },
+        {
+          "id": "g9-arts-ihmr1-04",
+          "title": "अध्याय 4 – प्रकाश एवं ध्वनि में रचनात्मकता",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://ncert.nic.in/textbook/pdf/ihmr104.pdf"
+          },
+          "number": 4,
+          "needsVerification": true
+        },
+        {
+          "id": "g9-arts-ihmr1-05",
+          "title": "अध्याय 5 – कल्पना से प्रदर्शन तक — निर्देशन एवं अभिनय",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://ncert.nic.in/textbook/pdf/ihmr105.pdf"
+          },
+          "number": 5,
+          "needsVerification": true
+        },
+        {
+          "id": "g9-arts-ihmr1-06",
+          "title": "अध्याय 6 – संगीत एवं हम",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://ncert.nic.in/textbook/pdf/ihmr106.pdf"
+          },
+          "number": 6,
+          "needsVerification": true
+        },
+        {
+          "id": "g9-arts-ihmr1-07",
+          "title": "अध्याय 7 – संगीत का विज्ञान",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://ncert.nic.in/textbook/pdf/ihmr107.pdf"
+          },
+          "number": 7,
+          "needsVerification": true
+        },
+        {
+          "id": "g9-arts-ihmr1-08",
+          "title": "अध्याय 8 – राग एवं ताल",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://ncert.nic.in/textbook/pdf/ihmr108.pdf"
+          },
+          "number": 8,
+          "needsVerification": true
+        },
+        {
+          "id": "g9-arts-ihmr1-09",
+          "title": "अध्याय 9 – संगीत का संपूर्ण विश्व में भ्रमण",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://ncert.nic.in/textbook/pdf/ihmr109.pdf"
+          },
+          "number": 9,
+          "needsVerification": true
+        },
+        {
+          "id": "g9-arts-ihmr1-10",
+          "title": "अध्याय 10 – नृत्य के घटक",
+          "order": 11,
+          "source": {
+            "type": "remote",
+            "url": "https://ncert.nic.in/textbook/pdf/ihmr110.pdf"
+          },
+          "number": 10,
+          "needsVerification": true
+        },
+        {
+          "id": "g9-arts-ihmr1-11",
+          "title": "अध्याय 11 – नृत्य — दृश्य कथावाचन",
+          "order": 12,
+          "source": {
+            "type": "remote",
+            "url": "https://ncert.nic.in/textbook/pdf/ihmr111.pdf"
+          },
+          "number": 11,
+          "needsVerification": true
+        },
+        {
+          "id": "g9-arts-ihmr1-12",
+          "title": "अध्याय 12 – नृत्य के माध्यम से सांस्कृतिक संबंध",
+          "order": 13,
+          "source": {
+            "type": "remote",
+            "url": "https://ncert.nic.in/textbook/pdf/ihmr112.pdf"
+          },
+          "number": 12,
+          "needsVerification": true
+        },
+        {
+          "id": "g9-arts-ihmr1-13",
+          "title": "अध्याय 13 – नृत्य संरचना",
+          "order": 14,
+          "source": {
+            "type": "remote",
+            "url": "https://ncert.nic.in/textbook/pdf/ihmr113.pdf"
+          },
+          "number": 13,
+          "needsVerification": true
+        },
+        {
+          "id": "g9-arts-ihmr1-14",
+          "title": "अध्याय 14 – दृश्य कला के मूल सिद्धांतों का अन्वेषण",
+          "order": 15,
+          "source": {
+            "type": "remote",
+            "url": "https://ncert.nic.in/textbook/pdf/ihmr114.pdf"
+          },
+          "number": 14,
+          "needsVerification": true
+        },
+        {
+          "id": "g9-arts-ihmr1-15",
+          "title": "अध्याय 15 – दृश्य कला के माध्यम एवं तकनीक",
+          "order": 16,
+          "source": {
+            "type": "remote",
+            "url": "https://ncert.nic.in/textbook/pdf/ihmr115.pdf"
+          },
+          "number": 15,
+          "needsVerification": true
+        },
+        {
+          "id": "g9-arts-ihmr1-16",
+          "title": "अध्याय 16 – दृश्य-संयोजन",
+          "order": 17,
+          "source": {
+            "type": "remote",
+            "url": "https://ncert.nic.in/textbook/pdf/ihmr116.pdf"
+          },
+          "number": 16,
+          "needsVerification": true
+        },
+        {
+          "id": "g9-arts-ihmr1-17",
+          "title": "अध्याय 17 – दृश्य कला की शाखाएँ",
+          "order": 18,
+          "source": {
+            "type": "remote",
+            "url": "https://ncert.nic.in/textbook/pdf/ihmr117.pdf"
+          },
+          "number": 17,
+          "needsVerification": true
+        }
+      ]
+    },
+    {
       "id": "g9-employability-skills-iees1",
       "gradeId": "g9",
       "subjectId": "g9-employability-skills",
@@ -9069,6 +9277,93 @@
             "url": "https://ncert.nic.in/textbook/pdf/ihmh108.pdf"
           },
           "number": 8,
+          "needsVerification": true
+        }
+      ]
+    },
+    {
+      "id": "g9-mathematics-ihmh2",
+      "gradeId": "g9",
+      "subjectId": "g9-mathematics",
+      "title": "Ganita Manjari (Hindi) PART-II",
+      "order": 4,
+      "publisher": "NCERT",
+      "medium": "hi",
+      "chapters": [
+        {
+          "id": "g9-mathematics-ihmh2-ps",
+          "title": "विषय सूची एवं प्राक्कथन",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://ncert.nic.in/textbook/pdf/ihmh2ps.pdf"
+          },
+          "needsVerification": true
+        },
+        {
+          "id": "g9-mathematics-ihmh2-01",
+          "title": "अध्याय 9 – साध्य एवं उनके विलोम",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://ncert.nic.in/textbook/pdf/ihmh201.pdf"
+          },
+          "number": 9,
+          "needsVerification": true
+        },
+        {
+          "id": "g9-mathematics-ihmh2-02",
+          "title": "अध्याय 10 – राशियों का संयोजन — आँकड़ों को समझना",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://ncert.nic.in/textbook/pdf/ihmh202.pdf"
+          },
+          "number": 10,
+          "needsVerification": true
+        },
+        {
+          "id": "g9-mathematics-ihmh2-03",
+          "title": "अध्याय 11 – एल्गोरिथ्म का संसार",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://ncert.nic.in/textbook/pdf/ihmh203.pdf"
+          },
+          "number": 11,
+          "needsVerification": true
+        },
+        {
+          "id": "g9-mathematics-ihmh2-04",
+          "title": "अध्याय 12 – चतुर्भुज",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://ncert.nic.in/textbook/pdf/ihmh204.pdf"
+          },
+          "number": 12,
+          "needsVerification": true
+        },
+        {
+          "id": "g9-mathematics-ihmh2-05",
+          "title": "अध्याय 13 – दो चर, एक रेखा",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://ncert.nic.in/textbook/pdf/ihmh205.pdf"
+          },
+          "number": 13,
+          "needsVerification": true
+        },
+        {
+          "id": "g9-mathematics-ihmh2-06",
+          "title": "अध्याय 14 – समष्टि का गणित — पृष्ठीय क्षेत्रफल और आयतन",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://ncert.nic.in/textbook/pdf/ihmh206.pdf"
+          },
+          "number": 14,
           "needsVerification": true
         }
       ]
@@ -10033,6 +10328,126 @@
             "url": "https://ncert.nic.in/textbook/pdf/iest206.pdf"
           },
           "number": 6,
+          "needsVerification": true
+        }
+      ]
+    },
+    {
+      "id": "g9-social-science-ihst1",
+      "gradeId": "g9",
+      "subjectId": "g9-social-science",
+      "title": "Samaj ki Samajh: Bharat aur Uske Aage PART-I",
+      "order": 3,
+      "publisher": "NCERT",
+      "medium": "hi",
+      "chapters": [
+        {
+          "id": "g9-social-science-ihst1-ps",
+          "title": "विषय सूची एवं प्राक्कथन",
+          "order": 1,
+          "source": {
+            "type": "remote",
+            "url": "https://ncert.nic.in/textbook/pdf/ihst1ps.pdf"
+          },
+          "needsVerification": true
+        },
+        {
+          "id": "g9-social-science-ihst1-01",
+          "title": "अध्याय 1 – सामाजिक विज्ञान की समझ",
+          "order": 2,
+          "source": {
+            "type": "remote",
+            "url": "https://ncert.nic.in/textbook/pdf/ihst101.pdf"
+          },
+          "number": 1,
+          "needsVerification": true
+        },
+        {
+          "id": "g9-social-science-ihst1-02",
+          "title": "अध्याय 2 – पृथ्वी की सतह का निर्माण",
+          "order": 3,
+          "source": {
+            "type": "remote",
+            "url": "https://ncert.nic.in/textbook/pdf/ihst102.pdf"
+          },
+          "number": 2,
+          "needsVerification": true
+        },
+        {
+          "id": "g9-social-science-ihst1-03",
+          "title": "अध्याय 3 – वायुमंडल और जलवायु",
+          "order": 4,
+          "source": {
+            "type": "remote",
+            "url": "https://ncert.nic.in/textbook/pdf/ihst103.pdf"
+          },
+          "number": 3,
+          "needsVerification": true
+        },
+        {
+          "id": "g9-social-science-ihst1-04",
+          "title": "अध्याय 4 – प्रारंभिक मानव और सभ्यता का आरंभ",
+          "order": 5,
+          "source": {
+            "type": "remote",
+            "url": "https://ncert.nic.in/textbook/pdf/ihst104.pdf"
+          },
+          "number": 4,
+          "needsVerification": true
+        },
+        {
+          "id": "g9-social-science-ihst1-05",
+          "title": "अध्याय 5 – 1000 सामान्य संवत तक राज्य और समाज",
+          "order": 6,
+          "source": {
+            "type": "remote",
+            "url": "https://ncert.nic.in/textbook/pdf/ihst105.pdf"
+          },
+          "number": 5,
+          "needsVerification": true
+        },
+        {
+          "id": "g9-social-science-ihst1-06",
+          "title": "अध्याय 6 – लोकतंत्र",
+          "order": 7,
+          "source": {
+            "type": "remote",
+            "url": "https://ncert.nic.in/textbook/pdf/ihst106.pdf"
+          },
+          "number": 6,
+          "needsVerification": true
+        },
+        {
+          "id": "g9-social-science-ihst1-07",
+          "title": "अध्याय 7 – निर्वाचन",
+          "order": 8,
+          "source": {
+            "type": "remote",
+            "url": "https://ncert.nic.in/textbook/pdf/ihst107.pdf"
+          },
+          "number": 7,
+          "needsVerification": true
+        },
+        {
+          "id": "g9-social-science-ihst1-08",
+          "title": "अध्याय 8 – अर्थशास्त्र के आधारभूत तत्त्व — चयन की समस्या",
+          "order": 9,
+          "source": {
+            "type": "remote",
+            "url": "https://ncert.nic.in/textbook/pdf/ihst108.pdf"
+          },
+          "number": 8,
+          "needsVerification": true
+        },
+        {
+          "id": "g9-social-science-ihst1-09",
+          "title": "अध्याय 9 – कीमत की पहेली — बाजार को क्या संचालित करता है",
+          "order": 10,
+          "source": {
+            "type": "remote",
+            "url": "https://ncert.nic.in/textbook/pdf/ihst109.pdf"
+          },
+          "number": 9,
           "needsVerification": true
         }
       ]

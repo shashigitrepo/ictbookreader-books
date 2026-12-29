@@ -1,1 +1,438 @@
-This unit deals with the operation and maintenance of drip irrigation system. In Session 1 on Operation of Drip Irrigation System, you will learn the fundamental principles of how drip irrigation delivers water directly to the plant root zone, covering the key components involved, such as main lines, emitters, and filters. Session 2 on Monitoring Drip Irrigation System focuses on the techniques and tools necessary to regularly assess the systems performance, ensuring proper flow rates, pressure levels, and emitter functionality to prevent issues like clogging and uneven distribution. Session 3 on Maintenance of Head Unit deals with essential maintenance tasks for the head unit, including the pump, filters, and valves, emphasising routine inspections and cleaning procedures to maintain optimal operation. Session 4 on Maintenance of Pipe Distribution Network and Emission Devices explains the upkeep of the distribution network and devices like drippers and micro-sprayers, highlighting best practices for inspecting and repairing leaks and ensuring effective water application. This unit will equip you with the practical knowledge and skills needed to maintain drip irrigation systems, promoting efficient water use and enhancing crop productivity.
+Maintenance of Drip Irrigation System.
+This unit deals with the operation and maintenance of drip irrigation system. In Session 1 on Operation of Drip Irrigation System, you will learn the fundamental principles of how drip irrigation delivers water directly to the plant root zone, covering the key components involved, such as main lines, emitters, and filters. Session 2 on Monitoring Drip Irrigation System focuses on the techniques and tools necessary to regularly assess the systems performance, ensuring proper flow rates, pressure levels, and emitter functionality to prevent issues like clogging and uneven distribution. Session 3 on Maintenance of Head Unit deals with essential maintenance tasks for the head unit, including the pump, filters, and valves, emphasising routine inspections and cleaning procedures to maintain optimal operation. Session 4 on Maintenance of Pipe Distribution Network and Emission Devices explains the upkeep of the distribution network and devices like drippers and micro-sprayers, highlighting best practices for inspecting and repairing leaks and ensuring effective water application. This unit will equip you with the practical knowledge and skills needed to maintain drip irrigation systems, promoting efficient water use and enhancing crop productivity.Session 1: Operation of Drip Irrigation System.
+The efficient and effective operation of a drip irrigation system depends mainly on the ability of the farmer to make the best use of it. The farmers should have a sketch of the irrigated area showing the locations of all the systems’ parts in the field. Starting and shutting down the pressurised irrigation installation needs to be done very carefully to prevent surges and water hammering and to avoid air pockets in the pipelines. Fig. 2.1 shows a drip irrigation system. The drip irrigation system consists of the following components:
+1. Pump.
+2. Bypass valve.
+3. Filters.
+4. Fertigation unit.
+5. Main and sub-main line.
+6. Laterals and emitters.
+Fig. 2.1: Drip irrigation system (Note: The pressure ratings shown in the figure are only indicative).
+Pump Unit: The pump unit takes water from the water source and supplies it to the main line. Water should be delivered to the mainline at the right pressure.While operating a pump, the operator should confirm whether the pump is delivering proper discharge and developing the necessary pressure. For this, the operator has to measure the discharge on a volumetric basis and the pressure by observing the value on the pressure gauge installed at the outlet of the delivery side. Pump discharge (flow rate) defines the quantity of water supplied by the pump per unit of time (units: m cubed/hour, litre/second, or gallons/hour). If the discharge of the pump set is greater than the designed value, the bypass valve mechanism is used to divert the excess water to the water source. One can also adjust the pressure head at the end of the lateral by adjusting the bypass valve. The pressure (pressure head) defines the internal energy of a fluid due to the pressure exerted on its container’s walls (also known as static pressure head or static head) (units: bar or psi; 1 bar = 14.5 psi). The output pressure of a pump is dependent on the pressure head and flow rate. A higher flow rate causes a lower pressure and vice versa, provided that all other variables remain unchanged. The pump operator should strictly follow the manufacturer’s detailed instructions for starting and operating each pumping unit. The pump operator has to make sure that the pump can deliver an adequate flow rate and pressure for irrigation. Some control heads also contain a fertiliser tank or fertigation unit, and valves control the discharge and pressure of water in the system. Bypass valves: These are specialised valves used in microirrigation set-ups, to allow water to flow around a specific section of the system. They provide a way to divert flow from the main line to another route, ensuring that water can continue to move even if a part of the system is shut off for maintenance or repair. Whereas isolation valves are used to shut off water supply for maintenance and repair and also during off-seasons. These are generally manually operated. Control valves, on the other hand, are used to irrigate individual areas that are separate from each other. There can be automatic or manual backflow preventers that prevents the water from being siphoned back. The opening and closing of thevalves at the head of the system, the main and sub-main pipelines, should always be done slowly. Filters: These are designed to operate at a clear pressure drop, which may vary from 0.2 kg/cm squared to 0.5 kg/cm squared, but when the pressure difference between the inlet and outlet of filter exceeds 0.5 kg/cm squared, it is an indication that the filter needs to be flushed or cleaned. With the system in operation, pressure measurements are taken at various points on the piping network, preferably at the beginning and at the end of the main and sub-main pipelines. The pressures of the first and last emitters in each lateral line should be measured. All pressures should be within the designed range. During operation, check for the minimum difference in pressure between the inlet and the outlet of the main filter. Unit: The different fertigation
+units explained in the previous sections are operated based on the differential pressure created by the throttling process. For example, when a venturi injector is used for fertigation, a minimum pressure difference of 0.5–0.7 kg/cm squared is to be maintained to inject fertiliser solution into the pipeline. When fertiliser tank is used for fertigation, a minimum pressure difference of 0.2–0.3 kg/cm squared is to be maintained for injecting the fertiliser solution into the pipeline. When fertiliser injection pump injector is used for fertigation, a minimum pressure difference of 0.3–0.5 kg/cm squared is to be maintained for injecting the fertiliser solution into the pipeline.
+Fertigation.
+Mainline and Sub-main pipelines: The water carrying
+pressure in main and sub-main pipelines is to be maintained between 2.4–1.4 kg/cm squared, for this, the operator has to manage the valves provided on these lines so that the laterals get proper discharge at the rated pressure. However, the pressure to be maintained across the main line as well as sub-main line depends upon the design, layout, and size of the farm. Laterals and Emitters: In general, the drip laterals are to be operated at a pressure of around 1.0 kg/cm squared at the end of the lateral for uniformity of application by emitters.In this case, the pressure loss should be within 20 per cent and the discharge variation should be within 10 per cent in regular operation. The discharge of randomly selected twenty-five emitters was measured using catch cans for a known time period covering all the portions of the field, and the average of this discharge rate should be within 10 per cent of the rated discharge. The above pressure values will differ depending on the location of the water source, topography, filtration rate, length of pipes, etc. Emitters are critical components in microirrigation systems designed to deliver water directly to the plants’ root zones. They regulate the flow of water, ensuring that it is applied efficiently and uniformly.
+Practical Exercises.
+Pump flow rate and pressure measurement.
+Material Needed.
+Flow meter.
+Pressure gauge.
+Pump.
+Water source.
+Pressure adjustment valve.
+Procedure.
+1. Set up the pump and connect it to the water source.
+2. Install the flow meter and pressure gauge at the pump’s discharge outlet.
+3. Start the pump and record the flow rate and pressure readings.
+4. Adjust the pressure using the bypass valve and recheck the flow rate.
+5. Compare the measurements with the required flow rate and pressure for the system.
+Filter pressure and efficiency check.
+Material Needed.
+Pressure gauges.
+Water filter.
+Cleaning tools.
+Procedure.
+1. Install pressure gauges at the inlet and outlet of the filter.
+2. Measure the pressure difference before and after the filter while the system is running.3. If the pressure difference exceeds 0.5 kg/cm², flush the filter to clean it.
+4. Recheck the pressure difference to ensure it falls within the optimal range.
+Visit a farmland to discuss challenges farmers face during the operation of drip irrigation system.
+Materials Required.
+Checklist of common drip issues.
+Smartphone or camera (optional).
+Procedure.
+1. Walk the field with the farmer and check for problems (clogging, pressure loss, etc.).
+2. Use the checklist to identify issues.
+3. Document and discuss potential solutions with the farmer.
+Check Your Progress.
+A. Multiple Choice Questions.
+1. What is the primary function of a pump unit in a microirrigation system?
+(a) To filter water.
+(b) To supply water to the mainline at the correct pressure.
+(c) To inject fertilisers.
+(d) To regulate the flow of water through emitters.
+2. What is the main purpose of a bypass valve in a microirrigation system?
+(a) To disconnect the power supply to the pump.
+(b) To shut off water during maintenance.
+(c) To allow water to flow around a specific section of the system.
+(d) To measure the pressure in the pipes.
+3. When should a filter in a microirrigation system be cleaned or flushed?
+(a) When the flow rate is low.
+(b) When the pressure difference between the inlet and outlet exceeds 0.5 kg/cm².
+(c) After each irrigation cycle.
+(d) When the fertiliser solution needs to be changed.
+4. What is the recommended operating pressure at the end of a lateral for uniformity of application by emitters?5. What is a critical requirement for the effective operation of the fertigation unit using a venturi injector?
+(a) A pressure difference of 0.5–0.7 kg/cm².
+(b) A temperature difference of 10°C.
+(c) A flow rate of at least 500 liters/hour.
+(d) A pH level between 6 and 7.
+6. Filters are designed to operate at clear pressure drop which may vary between blank.
+7. When venturi injector is used for fertigation, a minimum pressure difference of blank kg/cm squared is to be maintained for injecting the fertiliser solution into the pipeline.
+B. Fill in the Blanks.
+1. The operator has to measure the discharge on volumetric basis and pressure by observing the blank value on the pressure gauge installed on the outlet of pump delivery.
+2. If the discharge of the pump set is greater than the designed value, the blank valve mechanism is used to divert the excess water to the water source.
+3. When the pressure difference between the blank and outlet of the filter exceeds 0.5 kg/cm squared, it is an indication that the filter needs to be flushed or cleaned.
+C. Subjective Questions.
+1. Explain the importance of the bypass valve mechanism in the drip irrigation system.
+2. What is the main advantage of drip irrigation?
+3. How do you prevent clogging in a drip irrigation system?
+4. What is the importance of pressure regulation in drip irrigation?
+What have you learned?
+After completing this session, you will be able to:
+identify the key components of a drip irrigation system,
+including pumps, mainlines, sub-mainlines, filters, valves, laterals, emitters, and pressure regulators.explain the principles, benefits, and operational factors
+affecting drip irrigation systems.
+demonstrate the proper installation of a drip irrigation
+system, including pipeline connections and emitter placement.
+operate the drip irrigation system safely and effectively,
+following correct start-up, operation, and shutdown procedures.
+adjust and regulate system pressure and flow rates
+according to crop and soil requirements.
+monitor and evaluate system performance to ensure
+uniform water distribution and efficient irrigation.
+Session 2: Monitoring of Drip Irrigation System.
+In this session, you will learn about the monitoring of a drip irrigation system. A checklist for timely inspection of the various components and their working should be prepared. The checklist may include flow, pressure, and condition of flush water, the overall condition of the pump station and distribution system that should be routinely inspected and/or calibrated, including control equipment, engines, motors, reservoirs, injectors, pipelines, valves, fittings, flow meters, and pressure gauges. Broken or non-functional equipment is to be replaced or repaired immediately with equipment that could perform the same function according to the system design criteria. After the irrigation system pressure gets stable for some time, the following few parameters should be monitored regularly to ensure the system’s functioning.
+Differences in system pressure and flow.
+Once the drip irrigation system stabilises, the discharge and pressure should be monitored and compared with the previous readings recorded. This makes sure that the system is operating as designed. It may be noted that flow and pressure are related in microirrigation systems, therefore a difference in the observed and benchmark readings would indicate the following:
+Incorrect setting of control equipment or its failure.Clogging of the filters or emission devices due to inorganic or organic impurities and mineral precipitants.
+Leaks from pipe breaks, loose fittings, rodent or insect damage.
+Water quality.
+Water contains dissolved substances, which include ions of dissolved salts, such as, chloride, sodium, and nutrient elements like nitrogen, phosphorous, potassium, etc. Calcium and magnesium influence the hardness of the water, iron and manganese are liable to be found either dissolved or as residues, along with other dissolved organic compounds. Water from the source must be tested regularly for its quality, mainly during seasonal and annual changes, and/or whenever the water source changes. Water quality parameters may be as per the ‘Normal Level’ mentioned (Clause 4.3 of IS 14791). The water testing should be done to determine its electrical conductivity, pH, calcium, magnesium, sodium, potassium, bicarbonates, carbonates, chloride, sulphate, phosphate, nitrogen-ammonium, nitrate, boron, iron, manganese, total soluble solids, total dissolved solids, etc.
+Flush water quality.
+Flush water quality refers to the specific characteristics of the water used during the flushing process in irrigation systems. This process is essential for maintaining system efficiency, as it removes debris, sediment, and potential contaminants that can clog emitters and reduce water flow. The quality of flush water is crucial; if it is contaminated or contains high levels of sediments, it can exacerbate existing issues within the irrigation system rather than resolve them. Ideal flush water should be clear and free from pollutants, ensuring that the flushing process effectively cleans the system without introducing new contaminants. Monitoring and maintaining high flush water quality is vital for the longevity and optimal performance of irrigation systems, ultimately supporting healthy plant growth and maximising agricultural productivity.
+Clause 4.3 of IS 14791 outlines the specific classification
+table outlining permissible water quality limits to prevent chemical, physical and biological clogging.Mechanical damage.
+Drip main, sub-main, and lateral pipes, etc., may be damaged for several reasons, including installation of equipment, tillage equipment, insects, birds, rodents, excessive pressure, or the lens effect of sunlight when magnified through the water beneath clear plastic mulch. Routine inspections may be made for the evidence of mechanical damage, indicated by puddles of water, squirting, loss of pressure, or crop loss. If such damage occurs, pests must be controlled or managed or equipment adjustments should be made to avoid future problems. The following measures may be followed for proper monitoring of the drip irrigation systems.
+1. After starting the pump, the pressure should be stabilised after a short time. If pressure is inadequate adjust it by throttle or bypass valve. It should be as per the design. If not being controlled, check for leaks and adjust the pressure at the sub-main.
+2. Inspect the drip and ensure that water is reaching the nooks and corners of the plot or field. If at some point water is not dripping correctly, find the cause and correct it.
+3. A twist, fold, cut, puncher, etc., in a lateral may cause discharge variation that should be corrected immediately.
+4. Detect the clogging, scaling, precipitation, and mechanical damage due to intercultural equipment, animals, or rodents. Once found, take corrective measures immediately.
+5. Flush each sub-main at the end of every section till clean water starts flowing.
+6. Flush the laterals by opening the end plugs of about a quarter (i.e., 25 per cent) of the total number of laterals installed in a group so that the pressure drop does not go beyond permissible limits. Close them in the same sequence, allowing flushing for a few minutes until clean water starts flowing.7. Check the inlet and outlet filter pressures. Remove debris from hydrocyclone filter, back flush sand filter, and flush screen or disc filters at the end of the day’s operation.
+Practical Exercises.
+Visit a farmland to understand drip irrigation in relation to pressure, flow, water quality, and mechanical damage.
+Material Needed.
+Pressure gauge.
+Flow meter.
+Water testing kit.
+Notebook and pen.
+Procedure.
+1. Visit the farmland with a drip irrigation system.
+2. Measure system pressure and flow rate at key points.
+3. Compare readings with expected values to identify discrepancies.
+4. Test water quality (pH, conductivity, etc.).
+5. Inspect for mechanical damage (leaks, blockages, etc.).
+6. Record observations and corrective actions.
+Water quality and flush water monitoring.
+Material Needed.
+Water testing kit (for pH, electrical conductivity, nutrients,
+Clean containers.
+Notebook and pen.
+Procedure.
+1. Collect water samples from the source and from the flush water.
+2. Test the water for quality parameters (for example, pH, conductivity, calcium, sodium, etc.).
+3. Compare the test results with normal levels to ensure quality is within acceptable limits.
+4. Inspect flush water for clarity and absence of contaminants.
+5. Record the results and take corrective action if necessary, such as flushing the system or adjusting water source intake.Check Your Progress.
+A. Multiple Choice Questions.
+1. What is the primary purpose of regularly monitoring the pressure and flow in a drip irrigation system after it has stabilised?
+(a) To monitor the amount of fertiliser used.
+(b) To ensure the system operates as designed and identify potential issues.
+(c) To check the temperature of the water.
+(d) To determine the soil moisture content.
+2. Which of the following could indicate an issue with the drip irrigation system based on differences in system pressure and flow?
+(a) Normal operation of the pump station.
+(b) Correct water quality and pH levels.
+(c) Clogging of filters or emission devices, or leaks from pipe breaks.
+(d) Proper flushing of the laterals.
+3. Why is water quality testing important for a drip irrigation system?
+(a) To determine the temperature of the water.
+(b) To check for potential contaminants and ensure the water is suitable for irrigation.
+(c) To check the mechanical condition of the pump station.
+(d) To measure the volume of water used.
+4. What is flush water used for in a drip irrigation system?
+(a) To control pests.
+(b) To clean debris, sediment, and potential contaminants from the system.
+(c) To increase water pressure.
+(d) To test the quality of the soil.
+5. If mechanical damage occurs in a drip irrigation system due to insects, rodents, or equipment, what should be done?
+(a) Ignore the issue as it does not affect system performance.
+(b) Routine inspections should be conducted to identify damage and take corrective measures.
+(c) Increase the pressure of the system to compensate for the damage.
+(d) Change the water source immediately.
+6. What action should be taken if pressure is inadequate in a drip irrigation system after starting the pump?
+(a) Increase the water flow rate.
+(b) Adjust the pressure using the throttle or bypass valve.
+(c) Turn off the pump immediately.
+(d) Change the water sourceB. Fill in the Blanks.
+1. The overall condition of the blank station and distribution system should be routinely inspected and/or calibrated.
+2. Differences in blank and flow should be compared with previous readings recorded.
+3. Leaks from blank breaks, loose fittings, rodent or insect damage are common causes of malfunction in drip irrigation systems.
+4. Water contains dissolved substances, including ions of dissolved blank such as chloride, sodium, and nutrient elements.
+5. Water testing should determine its blank conductivity, pH, calcium, magnesium, sodium, potassium, bicarbonates, and other elements.
+C. Subjective Questions.
+1. Why water quality needs to be tested in a drip irrigation system?
+2. Why is monitoring important in a drip irrigation system?
+3. How do you check for clogs in a drip irrigation system?
+4. What should be inspected during routine monitoring of a drip system?
+What have you learned?
+After completing this session, you will be able to:
+describe the importance of regular monitoring in a drip
+irrigation system.
+identify system pressure and flow issues, such as leaks
+and clogging.
+explain the relationship between water quality and
+irrigation system performance.
+differentiate between mechanical damage and system
+inefficiency in drip irrigation.
+Session 3: Maintenance of Head Unit.
+Maintaining a drip irrigation system is crucial for ensuring its efficiency, longevity, and optimal performance. The first step in effective maintenance is regular inspection. This involves visually checking the entire system for signs of leaks, damage, or wear, particularly looking for broken pipes, clogged emitters, and damaged fittings. Testing each emitter to ensure it functions properly and delivers the correct flow rate is also essential.Another key aspect of maintenance is cleaning the filters. It is advisable to clean filters every few weeks, or more frequently if the water quality is poor. To clean, remove the filter and rinse it with clean water. For a thorough cleaning, soaking it in a mild detergent solution can be effective, followed by a thorough rinse to remove any residue. Flushing the system is equally important; this should be done at the beginning and end of each irrigation season, as well as periodically throughout. Opening the flush valves at the lowest points allows debris to exit, helping maintain system integrity.
+Maintenance of a drip irrigation system.
+Inspecting pressure regulation is vital for optimal performance. Use a pressure gauge to check that the system pressure is within the recommended range. If necessary, make adjustments or replace pressure regulators to ensure the system operates efficiently. Additionally, inspecting emitters for clogs is essential. Periodically removing and checking emitters can help identify blockages; clean or replace any that are not functioning correctly. Measuring the flow rate of each emitter can also ensure it meets specifications. Beyond these tasks, regular checks of system components are necessary. Inspect all pipes and fittings for leaks or damage, replacing any cracked or broken sections immediately. Ensure that valves are operational and free of leaks to maintain proper flow control. Adjusting the irrigation schedule based on seasonal changes, crop needs, and soil moisture levels is also beneficial, and utilising moisture sensors can help optimise timing.
+Maintenance of filters.
+The filtration system is the heart of microirrigation systems. Properly maintained filters can maximise the efficiency of irrigation system by preventing clogging of pipes and emitters or sprinklers. Install the filter on a properly constructed platform. Connect all the assemblies properly. Ensure that all the filter candles inside the sand or media filters are at their place before filling up the sand. If the hydrocyclone is to be connected before thesand filter, install an air release valve at the highest point of the fitting.
+(1) Outlet.
+Maintenance filter
+hydrocyclone.
+Hydrocyclone filter requires the least maintenance by cleaning the dirt inside the under-flow chamber daily (Fig. 2.2). Flush the chamber by opening the flush valve or cap or opening the main valve for thorough cleaning. It may be noted that the hydrocyclone filter becomes ineffective once the dirt collection chamber is full. Always run the hydrocyclone filter at nominal.
+Excess pressure on dirt chamber may lead to erosion of walls.
+(3) Vortex finder.
+(10) Chamber cover.
+(2) Cylindrical vessel.
+(4) Pressure gauge port.
+(5) Inlet.
+(6) Swirling water.
+(7) Cyclone vessel.
+(8) Apex.
+(9) Underflow chamber.
+(11) Particulate matter.
+(12) Drainport.
+(13) Ball valve.
+Maintenance of media filters.
+Fig. 2.2: Hydrocyclone filter.
+Media filters (gravel or sand) consist of a metal or plastic enclosure incorporating small gravel stones or sand, which traps the dirt. This filter includes a flushing system for washing the gravel or sand. Sand filters are effective for removing heavy organic and inorganic pollutants. Over time, the contaminants present in water accumulate and clog the pore space of the sand bed reducing the filter efficiency. Therefore, daily backwashing of the sand filter is desired. Backwashing is a process in which the direction of water flow is reversed and the sand bed is lifted and expanded, allowing it to release the collected dirt mainly from the top. The dirt is carried away through the backwashing valve opening. Backwash flow should be adjusted properly because excessive backwash flow may lead to the removal of sand from the filter, while insufficient backwash flow would not clean the sand properly (Fig. 2.3). The steps of the backwash operation are as follows: Step 1: Open the backwash valve Step 2: Close the outlet valve Step 3: Open the bypass valve Step 4: Close the inlet valveClosed valve Open valve.
+Fig. 2.3: Filtering and backflush operations.
+The steps to resume filtration operation are as follows: Step 1: Open the inlet valve Step 2: Open the outlet valve Step 3: Close backwash valve Step 4: Close bypass valve Few installations come with a semi-automatic and automatic backwash option, where opening and closing of the valve are done at the same time. The sand filter should also be cleaned regularly, as follows:
+(i) Open the cap of the sand filter.
+(ii) Start the backflush operation.
+(iii) Put the hand inside the sand filter and stir the sand thoroughly.
+(iv) Allow all the water, along with the dirt, to flow through the main hole of the sand filter.
+(v) Close the cap for normal operation.
+Maintenance of screen filter.
+Flushing at a scheduled daily interval is necessary to maintain the screen filter. It is recommended to flush the screen filter when the pressure drops more than.
+0.5 kg/cm squared (5 m at the water head). The pressure difference can be observed by checking inlet and outlet pressure by using a single 3-way control valve at regular intervals. Flushing of a screen filter is done by simply opening the drain valve (flush outlet), allowing the force of water to flush the dirt out through drain valve. The procedure for cleaning the screen filter is as follows: (i) Open the screen filter lid, and (ii) Remove the screen and clean itin running water by rubbing with a cloth or soft nylon brush (Fig. 2.4).
+Fig. 2.4: Flushing of screen filter.
+Maintenance of disc filter.
+Disc filters are designed for use as a primary or secondary filter, especially when water contains high amounts of organic or inorganic matter. These are generally made of nylon-reinforced plastics and are available in 50 to 200 mesh sizes. The grooves made in a sinusoidal or concentric fashion on both sides of the disc enhance the surface area, which is unachievable by any other filter. The disc filter requires less maintenance, as the grooves provide a longer duration between two cleanings and more durability or reliability for an extended life of the filter. Flushing of a disc filter is done by simply opening the drain valve if provided, or else by back flushing. The procedure for cleaning a disc filter is very simple. Open the disc filter lid, remove the disc, and clean it in running water by rubbing it with a cloth or soft nylon brush. Discs are easy to dismantle. The discs can be cleaned at a desired concentration of a cleanser, acid, or chlorine solution using a nylon brush.
+Maintenance of pump unit.
+The pumps have to be maintained for parameters like intake pressure, outlet pressure, flow rate, pump speed (revolutions per minute), pump efficiency, and power requirement. One should also monitor the pump for vibration and noise levels. The performance of these parameters of the pumps should be inspected manually weekly.Routine inspection should include checking of oil level, noise, vibration, bearing temperatures, leaks from the pump housing, leaks from pipe connections, discharge pressure, operating temperature, and shaft alignment should be done quarterly. The following checks and inspections should be done weekly:
+Check for unusual noise, vibration, leakages, and check temperature of bearings and windings.
+Ensure that the electric connections and voltage are proper.
+Check if fuel or power consumption.
+Look for leakages in pipes, seal and shiffing box.
+Capacity and output (water discharge and dynamic head).
+Measure oil pressure.
+Proper maintenance of the head unit is essential for the efficient functioning and longevity of a drip irrigation system. Regular inspection and maintenance of pumps, filters, valves, pressure gauges, and other components help prevent clogging, reduce system failures, and ensure uniform water distribution. Cleaning filters, checking pressure levels, and replacing worn-out parts at the appropriate time improve system performance and minimise operational disruptions. A well-maintained head unit contributes significantly to efficient water use, reduced maintenance costs, and enhanced crop productivity.
+Practical Exercises.
+Study the various parts of the filter used in drip irrigation system or a filter used in water filter system.
+Material Needed.
+Drip irrigation system filter (or a model of one).
+A small tub or bucket of water.
+Brushes or sponges for cleaning.
+Safety gloves.
+Procedure.
+1. Disassemble the filter, if possible or otherwise study without disassembling it.
+2. Inspect the filter for blockages, debris, or damage.
+3. Brush and water and clean the filter parts.4. Reassemble the filter and check if water flow improves.
+5. Record your observations regarding types of debris that clogged the filter, how often the filter was checked, what problems arised from a poorly maintained filter, what actions were taken to clean the clogged filters, etc.
+Drip irrigation system inspection.
+Material Needed.
+Pressure Gauge.
+Flow Meter.
+Wrench.
+Cloth or Soft Nylon Brush.
+Water source.
+Procedure.
+1. Check the system pressure using a pressure gauge and compare it with the recommended pressure range.
+2. Inspect pipes and fittings for leaks, cracks, or wear and replace as needed.
+3. Test each emitter for proper flow and ensure there is no clogging.
+4. Flush the system at the beginning and end of the irrigation season.
+5. Use a soft brush to clean clogged emitters and filters.
+Cleaning and maintaining a sand filter.
+Material Needed.
+Sand Filter.
+Backwash Valve.
+Water Source.
+Hand Gloves.
+Procedure.
+1. Open the backwash valve and close the outlet valve.
+2. Open the bypass valve and close the inlet valve.
+3. Run the backwash process to remove dirt from the sand.
+4. Stir the sand manually and ensure proper cleaning of the sand bed.
+5. Close all valves and resume normal filtration operations after cleaning.
+Check Your Progress.
+A. Multiple Choice Questions.
+1. What is the process in which the direction of water flow is reversed, causing the water to flow upwards through the sand bed called?
+(a) Backwashing.
+(b) Flushing.
+(c) Cleaning.
+(d) Pumping2. Disc filters are designed for use as a primary or secondary filter when water contains a high amount of blank.
+(a) Organic matter.
+(b) Inorganic matter.
+(c) Both (a), (b).
+(d) None of the above.
+3. Disc filters are generally made of nylon-reinforced plastics and available in 50 to blank mesh sizes.
+4. It is recommended to flush screen filter when the pressure drops more than blank kg/cm squared.
+B. Fill in the Blanks.
+1. If hydrocyclone is to be connected before the blank, install air released valve at highest point of the fitting.
+2. The hydrocyclone filter becomes ineffective once the blank collection chamber is full.
+3. Backwashing is a process in which blank flow direction is reversed and sand bed is lifted and expanded allowing it to release the collected dirt mainly from top.
+C. Subjective Questions.
+1. Why is proper maintenance of the filters necessary in drip irrigation system?
+2. State the reasons for regular backwashing of the sand filter in drip the irrigation system.
+3. How often should filters in the Head Unit be cleaned?
+4. How do you prevent clogging in the fertigation injector?
+5. What should be done if the Head Unit malfunctions?
+What have you learned?
+After completing this session, you will be able to:
+describe the process of maintaining a drip irrigation
+system for optimal performance.
+identify potential issues in the pump unit and how to
+troubleshoot them.
+explain the role of different filter types in maintaining
+system efficiency.
+demonstrate the steps to clean and maintain a sand filter
+or screen filter.Session 4: Maintenance of Pipe Distribution Network and Emission Devices.
+A drip irrigation system requires more careful attention and proper maintenance compared to other irrigation systems. Properly designed, installed, operated, and maintained drip irrigation systems may last pretty long. However, drip irrigation systems are vulnerable to over-pressurisation and clogging, both of which can drastically reduce the system’s life and performance. The best way to determine whether the maintenance programme monitoring
+constantly system flow rates and pressures at various locations and comparing it with previously recorded data after installation. Drip maintenance could be preventive as well as corrective type. In preventive maintenance, a procedure or group of procedures are adopted to prevent obstructions from plugging, clogging, or blocking the drippers, provided these procedures have been conducted accurately. While in the corrective maintenance, the removal of obstructions that have caused the dysfunction in the system was the major action.
+System flushing.
+System flushing is a procedure of opening flush valves on the mainline, sub-mains, or laterals while under pressure. Flushing increases the water velocity inside the pipeline or dripper line which scours and removes contaminants off the walls or from individual emitter. The pressure of the regulating valve is increased to achieve enhanced velocities, nevertheless, care is required not to exceed the burst pressure of the emitter (lateral) line and take-off adapters. Recommended flushing velocities are as follows:
+Mainline: 1.0 metre per second.
+Sub-main: 1.0 metre per second.
+Laterals: 0.5 metre per second.
+System flushing should be done at regular intervals. The frequency of the flushing depends mainly on waterquality, loading, and the weather. Table 2.1 indicates a starting point for the maintenance of flushing. However, the increase or decrease in flushing intervals mainly depends on the individual site conditions.
+Table 2.1: Flushing interval based on water quality.
+Quality; Water source; Flushing interval. Good; Municipal water supply Borewell water with no presence of iron or magnesium; 6 Months. Average; Rivers, dams, or lagoons especially those that are slow-flowing Possibility of sedimentation Effluent water after Class A treatment; 4 Months. Poor; Bore water which is drawn from a poor-quality aquifer Rivers, creeks, or canals found in hot climates with increased biological growth and no chemical treatment Dams or lagoons in a hot climate. Poor placement of the pumping point in the direction of the wind with little or no sedimentation or a soluble content that enables the development of a high organic load Effluent water after effective sedimentation with little or no biological treatment; Monthly. Very Poor; Borewell water which has a high load of iron or magnesium Rivers, creeks or canals affected by flood flows and having a shortage of sedimentation facilities Dams or lagoons, where the water source has been mixed with effluent or flood waters and the pumping point is poorly placed Effluent water without sedimentation due to water flow and added oxygen; Fortnightly. Daily maintenance at the sub-main. find the cause and fix it.
+For daily maintenance, carry out the following operations:
+1. After starting the pump, the pressure should be stabilised after a short time. If pressure is inadequate, adjust it by throttle or bypass valve. It should be as per the design. If not being controlled, check for leaks and adjust the pressure.
+2. Inspect the dripping and ensure that water is reaching the nooks and corners of the plot/field. If water is not dripping correctly in any area, then.
+3. A twist, fold, or lateral may cause discharge variation. It should be corrected immediately.4. Search
+scaling, precipitation, and mechanical damage due to intercultural equipment, animals, or rodents. If found, take corrective measures immediately.
+5. Flush the laterals by opening the end cap of the first 3–5 laterals so that the pressure drop does not go beyond permissible limits, then close them in the same sequence allowing flushing for a few minutes until clean water starts flowing.
+6. Flush each sub-main at the end of every section till clean water starts flowing.
+7. Check the inlet and outlet filter pressures. Remove debris from hydrocyclone filter, backflush sand filter, and flush screen or disc filters at the end of the day’s operation.
+Weekly or fortnightly periodic maintenance.
+1. Repeat daily maintenance operations as stated above and take corrective measures.
+2. Remove the element of the screen or disc filter and clean it thoroughly.
+3. Open the cap of the sand (media) filter, allow the water to come out through the manhole, and stir the sand thoroughly by moving the hand in between the filter candles without disturbing the position for thoroughly separating accumulated foreign material with media.
+4. Open the inlet and outlet of the venturi without disturbing its settings.
+5. Maintain an appropriate pressure difference between the inlet and outlet of a fertiliser tank by adjusting the throttle valve.
+To prevent emitter clogging, chemical treatments (acid and/or chlorine treatment) are provided. Detailed procedures provided in the Indian Standard (IS 14791) must be followed for this purpose. Though many chemicals are used for treatments of the drip irrigation system, the following major groups of chemicals should never be used in a drip irrigation system: Poly-phosphates, red potassium chloride, red potassium sulphate, borax,
+“Prevention and Treatment of Blockage Problem in Drip Irrigation System — Code of Practice”. The standard provides guidelines for:
+1. Preventing clogging/ blockage in drip irrigation systems.
+2. Diagnosing blockage problems.
+3. Treating clogging caused by:
+a. Suspended solids and sediments
+b. Organic matter (algae, bacteria, biofilm)
+c. Chemical precipitates and mineral scaling.
+4. Maintaining emitters, driplines, filters, and related components to ensure uniform water distribution.organic products with high contents of suspended solids (without preliminary treatment), products and fertilisers with low solubility, for example, gypsum, waxy chemicals, oil solvents, petroleum products and detergents; active chlorine (at the injection point) with more than 40 ppm; and acid with a pH <2.0.
+Permitted chemicals.
+It is important to know a chemical’s quality, purity, recommended dosage, solubility, Electrical Conductivity (EC), pH and application method as well as its order of preparation for application before using it. The following chemicals (liquid or highly soluble) are permitted for
+injection in drip irrigation systems (Table 2.2). Table 2.2: Chemicals permitted for injection in drip irrigation system. Chemical/groups; Names/Types. N – Nitrogen; Urea Ammonium Nitrate Nitrate Acid. P – Phosphorus; Phosphoric Acid MAP (Mono Ammonium Phosphate) (with high solubility) Ammonium Phosphate. K – Potassium; Potassium Nitrate Potassium Chloride. Microelements; Chelates, Ethylene-Diamine-Tetra-Acetate (EDTA), Diethylene Triamine Pentacetic (Acid DTPA) Ethylene diamine di-2-hydroxyphenyl acetate ferric (EDDHA), N-(2-Hydroxyethyl) ethylenediaminetriacetic acid (HEDTA), Boric acid, etc. Acid treatment.
+Acids are used to lower the pH of irrigation water and descale chemical precipitation by dissolving chemical contaminants, such as carbonates, calcium, phosphate, hydroxide deposits, etc., which further enhance the effectiveness of chlorine injection. If acid is injected on a continuous basis to prevent calcium and magnesium precipitates from forming, the injection rate should be adjusted until the pH of the irrigation water is just below 7.0. The pH can be tested using a pH meter or a pH paper.
+(Fig. 2.5). The pH paper can help us know if a solutionis basic, acidic, or neutral. When the pH paper is dipped into a solution whose pH has to be determined, a colour will develop. This colour is compared with the standard pH colour chart. The pH paper will turn red in acid and blue in bases.
+Fig. 2.5: pH testing of water.
+Acids are dangerous and toxic to humans and animals. Eyes, skin contact, and swallowing or inhaling acid fumes should be avoided. For this, protective clothing and gear like gloves, masks, goggles, and closed heeled shoes are recommended. When diluting an acid, it is to be added in small quantities to water, and water should not be poured over or added to the acid. Treatments of acids should never be administered or in a mix with fertigation or chlorination. The use of acids should be restricted to non-reactive materials (like PVC, polyethylene, etc.), while corrosive or reactive metals (like aluminium, iron, etc.) or asbestos-cement, concrete pipes, or fittings made thereof should be avoided. Acids come in various forms and at different concentration levels (Table 2.3). The level of acid concentration added to the irrigation water depends on the type of acid being used, its percentage, and its valence. The amount of acid to be injected depends on the buffering capacity or basic nature of irrigation water as well as the concentration of the acid to be injected. One milli-equivalent of acid completely neutralises one milli-equivalent of base. The acid injection port should be beyond any metal connections or filters to avoid corrosion. Generally, 0.5 ppm acid may lower the pH of water to nearly 1.0.Table 2.3: Typical acid concentrations.
+Acids (Percentage); Commercial Grades Available (percentage); Recommended Concentration in Treated Water (percentage). Hydrochloric acid, 20–40; 35; 0.6. Phosphoric acid, 60–85; 85; 0.6. Nitric acid, 33–90; 33; 0.6. Sulphuric acid, 30–98; 65; 0.6.
+Acid injection.
+Acid injection is the process of injecting specific concentrations of acid into the irrigation system during regular system operation to lower the pH level in the water, which dissolves calcium, magnesium carbonates, iron, and manganese sulphides. Acid injection can also be used to burn plant roots that have entered the dripper. Generally, the use of acid treatment can be divided into two types:
+1. Chemical Clogging Treatment: The treatment is
+typically considered for dissolving minerals and iron. The pH level should be between 2.5–5.
+2. Root Intrusion Treatment: It is considered for
+burning roots that have entered the dripper passages. The pH level should be between 2–2.5. Several heavy treatments may be required, depending on the intensity of root infiltration. Acid treatment is done to lower the pH of the water sufficiently and to treat the desired problem. While minimising the amount of acid to be used, the pH can be lowered to a level of 2.0 for the treatment of dissolving calcium carbonates. The duration of acid injection depends on the flow rate of the system as well as the quantity of acid being injected. In practice, the actual injection time may vary from the calculated one. The measurement should be taken at the last dripper in the system while the pH is in the range of 2.5 for at least 5 minutes.Chlorine treatment.
+Chlorine is a common biocide used to control microorganisms such as bacteria and algae. As a strong oxidiser, it prevents the growth of organic, bacterial, and inorganic slimes. It oxidises iron, sulphur, and manganese and as a result, it improves filtration efficiency. A continuous residual rate of 1 to 2 ppm of free available chlorine at the distant end of the irrigation system or an intermittent rate of 10 to 20 ppm for 30 to 60 minutes per treatment cycle is effective.
+Precautions.
+Chlorine liquid, solid, or gas is dangerous and toxic to humans and animals. Eye, skin contact, or inhaling fumes should be avoided. Use of guards like gloves, masks, goggles, full-length trousers and sleeves, and closedheeled shoes are recommended. Before using chlorine all safety instructions provided by the manufacturer must be gone through. Nitrogenous fertilisers should not be applied during chlorination to avoid the formation of sublime compounds like ammonium chloride. Never mix acid in chlorine solution; instead, use another device of injection for acid before chlorine. While making or diluting the solution, add chlorine product into water but do not pour water in chlorine substance or solution.
+Application.
+Chlorine is commonly available for use in the following three forms:
+1. Solid chlorine (Calcium Hypochlorite): Solid
+chlorine have 65 per cent available chlorine. When both the calcium level and alkalinity of the water are above medium and the pH is above 8.0.
+2. Liquid chlorine (Sodium Hypochlorite): Liquid
+chlorine have 10–12 per cent available chlorine. Liquid chlorine is unstable and decomposes spontaneously in the storage tank with time, temperature, and radiation. It is the most commonly used and easily available material.3. Chlorine gas: Chlorine gas have 100 per cent available chlorine. Chlorine in its gaseous form is a stable, pure, and effective chlorine source for injection. It requires specialised controllers and equipment. However, it is very dangerous, poisonous, and corrosive.
+Generally, there are two methods of chlorination. Chlorine.
+Continuous
+injected throughout irrigation cycle. This is the most efficient method, but chlorine consumption is the highest.
+Intermittent injection: Chlorine is injected at a
+regular interval. Depending on the water quality, the interval will be decided, i.e., higher with sources that contain a large proportion of organic material. Usually, chlorine is injected until it reaches the furthest point in the valve. The valve is turned off and left to allow contact time between the chlorine and the organic matter. A higher organic load will require a longer contact time. The system is then flushed, in the order of mainlines, sub-mains, and then laterals.
+Maintenance after chemical treatment.
+Chlorine can be injected at two different points in a system (as shown in Table 2.4). Each position has its advantages and disadvantages.
+Table 2.4: Chlorine-injection point.
+Injection Point Location; Remarks. As close as possible to the main pump of the water source (for example, river, dam, well, etc.); It prevents the growth the water source; of. Far from the main pump and as close as possible to the irrigated plot; sulphur, iron and manganese.
+bacterial slime in the main pipe and protects the drip system much better than when the injection point is far away from
+It does not protect the main pipe and is not recommended in cases of effluent, or water with.
+After the injection of acid, allow acidified water to react with precipitated salts for 4–6 hours. It is desirable to prolong the period for 24 hours.Then open the ends of the laterals and the sub-main flush valve. Start the pump and allow all the water to flow out. Measure the discharges of selected emitters. Flush the main, sub-main, and lateral pipes. If there is no significant improvement, repeat the treatment.
+At the end of the acid treatment, wash the equipment and vessels with clean water. If clogging is observed due to algae or other causes, carry out chlorination treatment.
+Run the system for half an hour more than the normal irrigation period so that an extra quantity of acid is taken away from the root zone.
+Practical Exercises.
+Flushing the drip irrigation system.
+Material Needed.
+Flush Valves.
+Pressure Gauge.
+Water Source.
+Procedure.
+1. Ensure the system is under pressure and turn off the water supply.
+2. Open the flush valves on the mainline, sub-main, and laterals.
+3. Adjust the pressure if needed to reach the recommended velocities.
+4. Allow water to flow for a few minutes, then close the valves in the same sequence.
+5. Repeat the process for each section of the system.
+6. Check the water clarity to ensure contaminants are flushed out.
+Chemical treatment of drip irrigation system.
+Material Needed.
+Acid or chlorine solution
+pH meter.
+Safety gear (for example, gloves, goggles).
+Injection equipment.
+Procedure.
+1. Select the appropriate chemical (acid for scaling, chlorine for microbial control).2. Prepare.
+3. Inject the solution into the system using an injection device.
+4. Monitor the pH level and adjust as necessary to the required range.
+5. Let the chemical solution circulate for the recommended time.
+6. Flush the system thoroughly to remove any remaining chemical residue.
+7. Inspect emitters for any signs of clogging or damage after treatment.
+Check Your Progress.
+A. Multiple Choice Questions.
+1. What is the primary purpose of system flushing in a drip irrigation system?
+(a) To increase the water temperature for better irrigation.
+(b) To remove contaminants from the pipeline and dripper lines.
+(c) To reduce water consumption in the system.
+(d) To check the pressure of the irrigation system.
+2. Which of the following is a chemical treatment used to prevent emitter clogging in drip irrigation systems?
+(a) Poly-phosphates.
+(b) Chlorine treatment.
+(c) Red potassium chloride.
+(d) Organic products with high suspended solids.
+3. What precaution should be taken when injecting acid into a drip irrigation system?
+(a) Acids should be mixed with chlorine before injection.
+(b) Always add water to acid to dilute it before injection.
+(c) Acids should never be used with fertigation or chlorination.
+(d) Acid injection should be done during peak irrigation hours.
+4. If acid is injected on a continuous basis to prevent calcium and magnesium precipitates from forming, the injection rate should be adjusted until the pH of the irrigation water is just below blank.
+5. Acid injection can also be used to burn plant blank that have entered the dripper.
+(a) Leaves.
+(b) Roots.
+(c) Flower.
+(d) BranchB. Fill in the Blanks.
+1. blank is a procedure of opening flush valve on the mainline, sub-main or lateral while under pressure.
+2. Acids are used to blank the pH of irrigation water and descale chemical precipitation by dissolving chemical contaminants.
+C. Subjective Questions.
+1. What is the difference between preventive and corrective maintenance in drip irrigation system?
+2. How can clogging in the pipe network be prevented?
+3. What steps should be taken if multiple emitters are malfunctioning?
+What have you learned?
+After completing this session, you will be able to:
+classify the different types of filters and their maintenance
+describe the process of flushing a drip irrigation system and
+identify common issues in drip irrigation systems that
+demonstrate the process of backflushing a sand or screen
+differentiate between preventive and corrective maintenance
+in drip irrigation systems.

@@ -1,31 +1,1000 @@
-In biometrics system the individual’s identity is authenticated based on unique personal characteristics. Authentication is an essential component of network security. The use of networks is growing at an exponential rate. With the advancement and cost-effectiveness of network technology it becomes easy for biometrics to control identification and authentication for all internal networks. Biometrics are significantly used in commercial networks accessed by the general public to reduce fraud. The biometric attendance system mostly works on Internet technology. The biometric data presented by the user is stored on the server or cloud. In Aadhaar enrolment also the enrolee’s data gets stored in the cloud server. In the modern era any application uses network-based infrastructure or cloud-based infrastructure to store the biometric data. Therefore, it is essential to understand the network technology and Internet for biometric systems.
-Many biometric-based identity documents, such as electronic passports, ID cards and visas are used at international level as the people travel across the world.These documents should follow the biometric standards to ensure interoperability, reliability, security and scalability. With international standards, it is possible to use the biometric system in wide range of applications.
-Biometric systems deal with the human biological data. The technology should deal with the ethical and legal aspects of usage and protection of personal biometric data.
-In this unit we will understand the basic concept of computer network, network technology, Internet and its application, national and international standards of biometric data and IT practices to protect the biometric data.
-As you talk to different people in your area, around the world, discussing common issues, you are in a network. It is a network of people talking to each other. Fig. 4.1 shows a network of friends.
-We use social networking sites, such as Facebook. In Facebook, one can connect with their friends by creating an account on Facebook, share images and videos with them too. Similarly, computer is also connected by a network made up of wires or frequencies through air that is wireless. It allows the computers to communicate with each other. When the computers in this network are connected to Internet then all the computers of this network can communicate with the other computers connected to the Internet across the globe. Even a single computer connected to Internet can communicate with other computers, which are connected to the Internet.
-Need and Importance of Networking in.
-Biometric System.
+Computer Networks, Internet and Standards of Biometric Data.
+Introduction.
+In biometrics system the individual’s identity is authenticated based on unique personal characteristics. Authentication
+of network security. The use of networks is growing at an exponential rate. With the advancement and cost-effectiveness of network technology it becomes easy for biometrics to control identification and authentication for all internal networks. Biometrics are significantly used in commercial networks accessed by the general public to reduce fraud. The biometric attendance system mostly works on Internet technology. The biometric data presented by the user is stored on the server or cloud. In Aadhaar enrolment also the enrolee’s data gets stored in the cloud server. In the modern era any application uses network-based infrastructure or cloud-based infrastructure to store the biometric data. Therefore, it is essential to understand the network technology and Internet for biometric systems. Many biometric-based identity documents, such as electronic passports, ID cards and visas are used at international level as the people travel across the world.These documents should follow the biometric standards to ensure interoperability, reliability, security and scalability. With international standards, it is possible to use the biometric system in wide range of applications. Biometric systems deal with the human biological data. The technology should deal with the ethical and legal aspects of usage and protection of personal biometric data. In this unit we will understand the basic concept of computer network, network technology, Internet and its application, national and international standards of biometric data and IT practices to protect the biometric data.
+Session 1: Computer Networks.
+As you talk to different people in your area, around the world, discussing common issues, you are in a network. It is a network of people talking to each other. Fig. 4.1 shows a network of friends. We use social networking sites, such as Facebook. In Facebook, one can connect with their friends by creating an account on Facebook, share images and videos with them too. Similarly, computer is also connected by a network made up of wires or frequencies through air that is wireless. It allows the computers to communicate with each other. When the computers in this network are connected to Internet then all the computers of this network can communicate with the other computers connected to the Internet across the globe. Even a single computer connected to Internet can communicate with other computers, which are connected to the Internet.
+Fig. 4.1: Chain or group of friends.
+Need and Importance of Networking in Biometric System.
 The biometric attendance system is commonly used in every organisation to record the attendance of employees. We have seen that the biometric attendance system normally works on wireless network. It takes the input from the user only when it is connected to Internet through Wi-Fi network. This is because anyinput provided to the biometric devices gets stored in the server, which provides services to clients. Biometric system architecture allows the use of networking. This is quite useful in large scale biometrics implementation. There could be a combination of biometric modalities to be used with another. It is possible to network these biometric modalities. All these are networked together and connected to a central server. In some application it may require utmost security. Biometric systems consist of many devices interlinked together due to which biometric devices can communicate with each other and can share the biometric templates within few seconds.
 Network Processing Loads.
 This is the concept of properly balancing the network load. It ensures the workload of all the devices connected to network is proportionately equal to avoid the delays.
-Client.
-When the biometric devices are connected with one another, the transaction processing load for the verification and identification based applications can be shared with distributed network resources. For example, in international airport, the identity of the passengers is tracked by the facial and iris recognition. For the large number of passengers many such devicesare required which are placed on different locations throughout the airports. These biometric devices are networked together.
-Another advantage with networking is that if there is a system failure in one segment, the other modalities will be able to quickly make up for any downtime in just a matter of a few minutes. Fig. 4.2 shows that when a client sends a request to the system and when there are various terminals networked in the system, there is at least one terminal, which can respond to the client if others are bust or not working.
+Fig. 4.2: Network processing loads.
+When the biometric devices are connected with one another, the transaction processing load for the verification and identification based applications can be shared with distributed network resources. For example, in international airport, the identity of the passengers is tracked by the facial and iris recognition. For the large number of passengers many such devicesare required which are placed on different locations throughout the airports. These biometric devices are networked together. Another advantage with networking is that if there is a system failure in one segment, the other modalities will be able to quickly make up for any downtime in just a matter of a few minutes. Fig. 4.2 shows that when a client sends a request to the system and when there are various terminals networked in the system, there is at least one terminal, which can respond to the client if others are bust or not working.
 Computer Networks.
-A computer network consist of computers, printers, scanners and other hardware interconnected by communication channels. The network is used for sharing of resources, such as printer, scanner or storage devices and services, such as mail and web services. The computers on a network may be linked through cables or wirelessly. Fig. 4.3 shows a simple computer network.
-The network infrastructure is created in the organisation as per the requirement, and accordingly the computer network is classified as local, wide and metropolitan area network.
+Fig. 4.3: Simple computer network.
+A computer network consist of computers, printers, scanners and other
+interconnected by communication channels. The network is used for sharing of resources, such as printer, scanner or storage devices and services, such as mail and web services. The computers on a network may be linked through cables or wirelessly.
+Types of networks
+is created in the organisation as per the requirement, and accordingly the computer network is classified as local, wide and metropolitan area network.
 LAN (Local Area Network).
-Most of the organisations create a simple network of computers within the building or campus by connecting computers and peripherals to serve the purpose of sharing computing infrastructure within the organisation. This type of network is called local area network (LAN) (Fig. 4.4).LAN operate in a limited geographical area, such as schools, colleges, offices, etc. Computers and other network devices are connected in the network by using a wired media. It also uses a WAN wireless connection.
-When an organization needed to provide a network in different locations across large geographical areas then WAN is created. WAN connect LAN's between different locations. For example, computers or devices in a branch office could connect to the computer networks at the head office through telephone lines or satellites. Apart from distance, the other feature that distinguishes a WAN from a LAN is that the WAN would make use of a range of communication technology, such as telephone, microwave and satellite links. WANs are also used in biometric systems to communicate with the remote server as in the case of Aadhaar, biometric data is saved and retrieved from server through biometric device. Fig. 4.5 shows the WAN network.
-A MAN is a network that connects two or more LAN or CAN (Campus Area Network) together but does not extend beyond the boundaries of metropolitan area. Multiple routers, switches and hubs are connected to create a MAN. MAN is operated by a government body or corporation. Fig. 4.6 shows the MAN.Biometric Networking Topologies.
+Most of the organisations create a simple network of computers within the building or campus by connecting computers and peripherals to serve the purpose of sharing computing infrastructure within the organisation. This type of network is called local area network (LAN) (Fig. 4.4).
+Fig. 4.4: Local Area Network (LAN)LAN operate in a limited geographical area, such as schools, colleges, offices, etc. Computers and other network devices the
+using wired media. It also uses a wireless connection.
+Wide Area Network (WAN).
+When an organization needed to provide a network in different large
+across areas then WAN is created. WAN connect LAN's between different locations. For example, computers or devices in a branch office could connect to the computer networks at the head office through telephone lines or satellites. Apart from distance, the other feature that distinguishes a WAN from a LAN is that the WAN would make use of a range of communication technology, such as telephone, microwave and satellite links. WANs are also used in biometric systems to communicate with the remote server as in the case of Aadhaar, biometric data is saved and retrieved from server through biometric device.
+Fig. 4.5: Wide Area Network (WAN).
+Metropolitan Area Network (MAN).
+A MAN is a network that connects two or more LAN or CAN (Campus Area Network) together but does not extend beyond the boundaries of metropolitan area. Multiple routers, switches and hubs are connected to create a MAN. MAN is operated by a government body or corporation. Fig. 4.6 shows the MAN.
+Fig. 4.6: Metropolitan Area Network (MAN)Practical Activity 1.
+Draw the diagrams of different types of network—simple computer network and biometric system network.
+Material required.
+Procedure.
+1. Visit the various computer network infrastructure.
+2. Observe the computer network carefully.
+3. Draw the diagram of each network on paper as shown in Fig. a.
+Biometric Networking Topologies.
 Biometric operator must have a broad understanding of the various networking topologies that are used in biometric system. However, it is important to know some key concepts of network in general.
 Data Packets.
-Data Packet is one of the most fundamental unit in the world of networking. For example, every time a biometric template is sent to a central server for storage and verification or identification processing, it is done via the data packet as shown in Fig. 4.7.
-Communication process in network involves the sending and receiving of data packets. In biometric system, the biometric devices can communicate between each other or with server. The biometric data is image data and hence its size is large. So the biometric template is broken down into bits, known as ‘Data Packets.’ Thesedata packets then travel across the network and are then reassembled back again into their original format after arriving at their point of destination. The server then processes the data.
-A data packet consists of a header, packet and trailer as shown in Fig. 4.8. The header specifies the final destination of the biometric template. The trailer possesses the ability to ensure that the data packet gets to the right destination during the intended time frame.
+Fig. 4.7: Data packet.
+Data Packet is one of the most fundamental unit in the world of networking. For example, every time a biometric template is sent to a central server for storage and verification or identification processing, it is done via the data packet as shown in Fig. 4.7. Communication process in network involves the sending and receiving of data packets. In biometric system, the biometric devices can communicate between each other or with server. The biometric data is image data and hence its size is large. So the biometric template is broken down into bits, known as ‘Data Packets.’ Thesedata packets then travel across the network and are then reassembled back again into their original format after arriving at their point of destination. The server then processes the data. A data packet consists of a header, packet and trailer as shown in Fig. 4.8. The header specifies the final destination of the biometric template. The trailer possesses the ability to ensure that the data packet gets to the right destination during the intended time frame.
+Fig. 4.8: Formatting data for transmission.
 Data Packet Switching.
-Data packet switching is an important aspect of biometric network design. For example, when more than three biometric devices are connected to the server, different network routes may be used to reach the destination. This is done to optimise the flow of data packets in biometric network system.Networking Models.
+Data packet switching is an important aspect of biometric network design. For example, when more than three biometric devices are connected to the server, different network routes may be used to reach the destination. This is done to optimise the flow of data packets in biometric network system.
+Fig. 4.9: Formatting data for transmissionNetworking Models.
 There are basically two network models—peer-to-peer and client/server. The computer network can have the combination of both peer-to-peer and client/server models. For example, you may be using a centralised mail server and/or access files from other machines in the network.
-In a peer‑to‑peer biometric network, the clients are all networked to one another without having the need of main hosts. The computers communicate with each other by using a protocol. The biometric devices known as ‘Peers.’ Fig. 4.10. shows an example of a peer to peer network. For example, if the processing of verification and/or identification transactions become too much for one peer to handle, then the workload can be transmitted across to the other peers since they are all networked together.
-Client/server network consists of one central server and several client computers connected to the server. The server is a powerful computer with high processing speed and high storage capacity, while the clients are less powerful with either personal computers or workstations. In client/server networking of biometric system all biometric devices are interlinked with another and the overall system is connected to a central server. The server is known as the ‘Host,’ and the connected biometric devices are called ‘Clients.’ The clients transmit the biometric templates and other relevant information to the host. The host then conducts the verification and/or identification at database level. The transmission of the biometric templates to the host is known as ‘Network Requests.’ The client asks the host to confirm the identity of the individual and to send the result of this transaction back to the client.
+Peer-to-peer (P2P) model.
+Fig. 4.10: Peer-to-Peer (P2P) Model.
+In a peer‑to‑peer biometric network, the clients are all networked to one another without having the need of main hosts. The computers communicate with each other by using a protocol. The biometric devices known as ‘Peers.’ Fig. 4.10. shows an example of a peer to peer network. For of
+processing identification transactions become too much for one peer to handle, then the workload can be transmitted across to the other peers since they are all networked together.
+Client/server model.
+Client/server network consists of one central server and several client computers connected to the server. The server is a powerful computer with high processing speed and high storage capacity, while the clients are less powerful with either personal computers or workstations. In client/server networking of biometric system all biometric devices are interlinked with another and the overall system is connected to a central server. The server is known as the ‘Host,’ and the connected biometric devices are called ‘Clients.’ The clients transmit the biometric templates and other relevant information to the host. The host then conducts the verification and/or identification at database level. The transmission of the biometric templates to the host is known as ‘Network Requests.’ The client asks the host to confirm the identity of the individual and to send the result of this transaction back to the client.For example, in a large organisation where thousands of employees are working, one fingerprint scanner cannot do all of the work of confirming the identity of each and every employee. The scanners are installed all over the organisation and all networked together to the central server. Fig. 4.11 shows that the computers, printer and scanner are connected to the central server.
+Intranet.
+Intranet provides access to the web applications within the organisation. The websites created for Internet.
+Extranet, Server, Application, Server.
+Fig. 4.11: Intranet
+provide global access, while internal web application is set up to be used by the employee of the organisation. This internal web application is called Intranet. Web pages on the Intranet are not accessible to an employee who tries to access them from outside the company’s network.
+Extranet.
+Extranet is a part of the company’s network that can be made available to use securely by an employee through outside. For example, an organisation may allow a vendor to view or access their resources, such as their internal website for updating a product catalogue, or training material. However, this is highly restricted to Internet users that are public. Some organisations allowConnection, Node, Domain, Resource.
+Fig. 4.12: Extranet
+provision to access through virtual private network (VPN). Fig. 4.12 shows the extranet infrastructure.
+Internet
+global system of interconnected networks and uses TCP/ IP (Transmission Control Protocol/Internet Protocol) protocol consists
+billions computing devices and is the largest network in the world. Internet is used for various purposes, such as browsing, e-mail, chatting, social.
+Fig. 4.13: Internet
+and online shopping, etc. Fig. 4.13 shows the diagram of Internet.
+Network Devices.
+The physical devices called nodes, which help computers to communicate with each other are called network devices. These devices are used for connecting two different network models. In a network, the devices,which receive or generate data are called hosts and the intermediate devices are called nodes. There are different types of networking devices, which are listed as follows.
+Network Interface Card (NIC).
+Repeaters.
+Network Bridge.
+Network Hubs.
+Network Switches.
+Routers.
+Network Gateways.
+Modem.
+Access Point.
+Wi-Fi Router.
+Network interface card (NIC).
+It is the essential hardware required to connect the computer to a network. NIC is an expansion card either ISA or PCI, or can be on-board integrated on a chipset. NIC has an appropriate connector to connect the cable to it. The MAC address is a globally unique hardware number present on the NIC and is specified by the NIC manufacturer. Fig. 4.14 shows the typical NIC card.
+Fig. 4.14: Network Interface Card (NIC).
+Repeaters.
+Repeaters is a two port device. In a long distance network, when the signal becomes weak, a repeater is used to regenerate the signal. When the signal becomes weak, they copy the signal bit by bit and regenerate it at the original strength. The signal can be transmitted over the same network. Repeaters can be both wired and wireless, if it is wireless then we call it a range extender.
+Fig. 4.15: Repeater in joining the network.
+Network bridge.
+A network bridge is a repeater, which joins two physical segment of a same network. It filters content by readingFig. 4.16: Bridge connecting the physical segment of a network
+the MAC addresses of source and destination. It is also used for interconnecting two LANs working on the same protocol. It has a single input and single output port, thus making it a 2‑port device. Fig. 4.16 shows a connecting the physical segment of a network.
+Network hubs.
+Fig. 4.17: Computers connected to hub in a network.
+It is used to connect multiple nodes in the network. In a hub, the data received in one port, replicates to all of its port except the receiving port. The entire node attached to this hub, receives the same data. Fig. 4.17 shows
+how connected to hub.
+Network switches.
+It is the combination of a network hub and a network bridge. A switch can perform packet forwarding and bridging at the same time. Switches are similar to hub but manage traffic based on MAC address and are efficient in large networks. Switches are considered intelligent as they build a table of MAC addresses of devices connected to it and when each packet is received, they are analysed and forwarded to the device with matching MAC address. Fig. 4.18 shows connectivity of computers and devices with the switches. Switches are of two types — managed and unmanaged. The Unmanaged switches are used for networking at homes or small offices where administrative configuration is not required. The managed switches are used in enterprise networks and ISP’s, which are required to be configured by the network administrator before it is used in a network.
+Fig. 4.18: Connectivity of computers and devices with the switchesRouters.
+A router is a device like a switch that routes data packets based on their IP addresses. Router is mainly a Layer 3 or Network Layer device. Routers are used for connecting various networks (LAN or WAN). A router transmits data from incoming network to another network. A router maintains a routing table of various networks. For biometric device, router should support port forwarding after which one should ensure that the router has access to it. Based on the destination address, the router determines to which network the incoming packet should be transmitted. Fig. 4.19 shows how the router is used to connect heterogeneous networks.
+Fig. 4.19: Router to connect heterogeneous networks.
+Network gateways.
+A gateway is a passage to connect two networks together that may work upon different networking models. They take data from one system, interpret it and transfer it to another system. Gateways are also called protocol converters and can operate at any network layer. Gateways are generally more complex than switch or router. Fig. 4.20 shows Gateway.
+Modems.
+Gateway Convert from one protocol to other SNA to TCP/IP etc.
+Fig. 4.20: Gateway.
+Modems, also called as modulator and de-modulator, are the device that modulates one or more carrier waves to encode data and demodulates the carrier wave to decode that data. The modems provide the cheapest way to send and receive data, like the telephone lines. Modem is used in dial-up network Internet connection at home. Fig. 4.21 shows a modem.
+Fig. 4.21: Modem.
+Access points.
+Wireless access points, which are commonly known as access points, are the devices that allow wireless (or Wi-Fi) devices to connect with a wired network. It is a device which converts the wired signal to a wireless form so as to access by smartphone, laptops and tablets.Wi-Fi routers.
+Fig. 4.22: Wi-Fi router.
+Wi-Fi routers are used at homes, offices, etc., for high speed broadband connection. It is the combination of a router, an access point, a gateway and a modem. Wi-Fi routers can perform routing, switching, giving a gateway to the data and granting access to the wireless devices. A Wi-Fi router is shown in Fig. 4.22.
+Practical Activity 2.
+Demonstrate the working of network devices.
+1. Visit a computer network centre and observe the various network devices installed in the network.
+2. Identify and name the various network devices.
+3. Observe the working of various network devices in the network.
+Network Protocol.
+Protocols are a set of rules or standards that allow network devices to communicate and exchange information. The biometric devices connected in network also have to use network protocols to transmit the information through data packets. Some examples of protocols at the network layer are NetBEUI, IPX/ SPX, TCP/IP, AppleTalk. The NetBEUI protocol is used to connect and communicate.
+Microsoft Windows. AppleTalk protocol is used to connect and communicate among computers with MAC OS. However, when connecting computers with different operating systems you need to use the TCP/IP protocol.
+TCP/IP (Transmission Control Protocol/ Internet Protocol).
+TCP/IP is a combination of two protocols. TCP stands for Transmission Control Protocol, and IP stands for Internet Protocol. Biometric systems most commonlyuse TCP/IP protocol. It is the most widely used protocol for data transfer over Internet. TCP offers connectionbased services. Most operating systems support TCP/.
+IP. TCP/IP consists of four distinct network layers:
+Link layer.
+This layer consists of the communication tools used in the biometric network. The data packets containing biometric templates travel from one link to the next till they reach the server.
+Internet protocol.
+This is responsible for the internal communications between the various network links that make up the entire network segments between the biometric devices and the server.
+Transport layer.
+This is primarily responsible for overall communication between the biometric devices and server.
+Application layer.
+This is responsible for the processing services, such as the verification and/or identification transaction processing. TCP/IP is the most widely used protocol in LAN, WAN and Internet because is open standard can be used in different operating systems, runs on any network framework, such as ethernet, token ring, dial-up connections, follow routable and a common addressing scheme.
+IP Address.
+Every computing device, such as computer, tablet, smartphone, that communicates on the Internet, is assigned a unique identifying number called IP (Internet Protocol) address. Currently there are two standards of IP-address — IPv4 and IPv6. IPv4 (version 4), has the format of four numbers between 0 and 255 separated by a period. These IP addresses are assigned by an Internet Service Provider (ISP). The ISP charges a fee for the service. Example of IP address are:193.213.78.154 The IPv4 standard has
+a limit of 4,294,967,296 possible addresses. The IPv6 standard is eight groups of four hexadecimal digits, such as 2001:0db8:85a3:0 042:1000:8a2e:0370:7334. The IPv6 standard has a limit of 3.4×1038 possible addresses are stored in text files and displayed in human-readable notations, such as.
+Fig. 4.23: Sample IP address addresses. IP 10.3.5.10 as shown in Fig. 4.23. Classful Network of hosts within networks. addressing:. Class; Range; Subnet; No. of Networks; No. of Hosts/ N. A; 0.0.0.0 – 126.255.255.255; 255.0.0.0; 126; 16777214. B; 128.0.0.0 – 191.255.255.255; 255.255.0.0; 16384; 65532. C; 192.0.0.0-223.255.255.255; 255.255.255.0; 2097152; 254. D; 224.0.0.0 – 239.255.255.255; Multicast. E; 240.0.0.0 – 255.255.255.255; Reserved for future use.
+Classful network is an addressing schedule originally introduced in 1981 and used for several years until the introduction of Classless Inter-Domain Routing (CIDR) method. In this method, the 32-bit address space is divided into five address classes, namely A, B, C, D and.
+E. Each class defines a fixed network size and number.
+Following table summarises the classes of IPv4.
+Examples of Class A, B, & C type IP address are:
+Class A; Class B; Class C. 5.2.2.1; 129.1.2.3; 200.12.3.4. 12.1.1.14; 160.2.3.34. 72.34.23.23; 190.2.3.4; 220.3.2.3.Practical Activity 3.
+Check IP address of computer connected in network.
+Material required.
+Computer system connected in network, writing material.
+Procedure.
+To find the IP address on Windows 10 using GUI:
+1. Visit the computer network lab and start
+the network.
+2. Click on Start button and choose All apps.
+3. Click on the command prompt or press WinKey+R to enter command (Figs a and b).
+Fig. (a).
+Fig. (b).
+4. Type ipconfig/all and press Enter. Find your Ethernet adapter Ethernet, locate row IPv4 Address and IPv6.
+Fig. (c).
+1. Find internal (network) IP address.
+1. Start the computer with Ubuntu Linux.
+2. Open the Activities overview and start typing Network.
+3. Click on Network to open the panel.4. Choose which connection, Wi-Fi or Wired, from the left pane.
+5. The IP address for a wired connection will be displayed on the right. Click the details button to see the IP address for the wireless network in the details panel.
+6. It will display the internal (network) IP address as shown in Fig. d.
+2. Find external (Internet) IP address.
+1. To find the external or Internet IP address, open the site whatismyipaddress.com.
+2. The site will display external IP address of your computer.
+3. Thus you can find local or remote IP addresses.
+Wireless Networking.
+Wireless networking is the wireless technology to establish a wire-free connection or communication between two or more devices. In wired technology data is encoded as electric current and signals travel through wires, while in wireless technology data is encoded on electromagnetic waves that travel through air. Today, we are using wireless communication in laptop, iPad, and smartphones to access the Internet. The wireless technologies have made these devices more functional. The wireless networks have two main components — the wireless access points that include the transmitter along with the area it can cover, and the wireless clients like mobile handsets, laptops with Ethernet cards,
+etc. The access point receives data frames from thecomputers attached to it wirelessly, checks the frames and transmits them to their destination. The speed of wireless connection is determined by the distance of the wireless client device from the access point, the obstruction-free path interference, and the number of users using the network at a given time. Following are the most common wireless technology.
+Wi-Fi is a technology that takes an Internet signal and converts it into radio waves. These radio waves are picked up by wireless adapter. The devices in the radius of approximately 50–60 feet can catch the signal. Wi-Fi routers are used for broadband connections at home.
+Mobile network.
+Mobile phone technologies have evolved different communication standards for their networks. GSM is used by AT&T and T-Mobile and CDMA is used by other major carriers. It is possible for a mobile phone using one type of network to switch to the other type of network by switching out the SIM card, which controls your access to the mobile network. With the release of 4G networks, it has become easy and fast to access Internet over a smartphone and other cellular devices. Currently wireless carriers began to offer 4G data speeds, giving the cellular networks the same speed that customers were used to get via their home connection.
+Bluetooth.
+Bluetooth technology is used to connect the different components wirelessly. Bluetooth has a range of approximately 300 feet and consumes little power. The printer, wireless keyboard and mouse can be connected to computer through Bluetooth.
+Biometric Attendance System (BAS).
+Biometric attendance system is used in most of the organisations. Biometric attendance machine captures fingers or iris for identity verification. Biometric time attendance machines also counts employees’ work schedule, based on the report. Biometric attendancesystems ensure the accuracy of attendance and is useful in the organisations with large number of employees.
+Internal Structure of Biometric Attendance System (BAS).
+1. The Biometric Attendance System (BAS) supports TCP/IP protocols for communication. It also supports Wi-Fi, GPRS and GPS.
+2. The BAS can store 8000 to 10000 unique biometric fingerprints records and up to 1,00,000 total transactions in their storage.
+3. BAS works over push data technology and also supports both static and dynamic IP address.
+4. Biometric attendance system has a 800 MHz 32- bit microprocessor.
+Practical Activity 4.
+Establish connectivity of biometric attendance system.
+Material required.
+Biometric attendance system, computers connected in LAN.
+Procedure Step 1. Connectivity of Biometric Attendance System (BAS):
+The Biometric Attendance System (BAS) is connected to the computer system either in a LAN via Ethernet port or through a USB port. We can also connect the Pendrive directly to the BAS using its USB port also. It uses Wi-Fi as well as GPRS with an auto switch mechanism. The desktop application can be used over Wi-Fi, Ethernet or Data Card connectivity option. The possible connectivity of the BAS to the PC or the USB drive is shown in Fig. a.Step 2. BAS Connectivity either with PC in LAN or with USB Pendrive.
+If the PC and the BAS machine both are connected
+in LAN using Ethernet port, then such a network is shown in Fig. b.
+If the PC and the BAS machine both are connected
+directly via USB Cable using USB port, then such a network is shown in Fig. c.
+Step 3. Connectivity and Configuration of the BAS to the PC.
+After having the physical connection of BAS in LAN
+as explained above, the BAS has to be configured in the network to function as a node.
+To connect the BAS machine to the PC in LAN,
+it is necessary to assign the IP address of same series. Assign the IP address 192.168.1.5 and.
+192.168.1.201 to BAS machine.
+Step 4. To configure manual IP address to the PC do the following.
+First right
+click on the network icon on lower right corner of taskbar area (Fig. d).
+When this icon is right-clicked the option to Open.
+‘Network and Internet’ settings will appear below. Click on ‘Open Network and Internet’. (Fig. e)Once ‘Network and Internet Settings’ appears, go ahead to click on ‘Change adapter settings’ on top of right corner under ‘Related settings’. Step 5. Here you can see Ethernet adapters installed on your computer. You can change the network settings by right clicking on the connection and then selecting the option Properties, as shown in the Fig. f and g.
+Step 6. In the Network Connection Properties window, put a tick ( square root of) on Internet Protocol Version 4 (TCP/IPv4) and click on ‘Properties’. Step 7. If you have DHCP server configured, you can configure the computer to get IP address and other network information automatically by selecting ‘Obtain an IP address automatically’. Step 8. To assign static IP address or do manual network configuration, click on the ‘Use the following IP addresses’, as shown in Fig. i and j.Step 9. Now login in eSSL desktop, based application using default login credentials as shown in Fig. k.
+Step 10. To configure IP address to BAS, click on ‘Utilities Tab’ and select ‘Device Management’ as shown in Fig. l.
+Step 11. The TD and USB options are displayed under Device, Name, where TD works on LAN (Ethernet) port and, USB on USB port as shown in Fig. m.
+To assign or edit IP address, right click on TD and select ‘Edit’ option as shown in Fig. n.Assign the IP address and click on ‘Save’ button as shown in Fig. o.
+Testing of BAS Using Ping command.
+Ping is a utility used to test network connectivity. The ping utility is commonly used to check for network errors and network connectivity. After assigning the IP address of same series to the PC and BAS, check whether it is communicating to each other or not. To confirm that both devices are in same network, run a command ping <BAS_Machine_IP> to the terminal of a PC.
+Practical Activity 5.
+Test BAS using Ping command.
+Biometric attendance system, computers connected in LAN1. Open the command line terminal window of PC using run command as shown in Fig. a.
+2. Click on ‘OK’ button.
+3. At the command prompt type ping <BAS_Machine_IP> -t, i.e. 192.168.1.201, as shown in Fig. b.
+4. Press Enter key. The time between these two transmissions is calculated to generate an average response or latency time as shown in Fig. c.
+Thus we have tested the proper network connectivity between BAS machine and PC Fig. d.Practical Activity 6.
+Draw the diagram of client server networking. Identify and name the various tools used in networking from the given pictures.
+Materials required.
+Pen, Pencil, Paper, Pictures of various networking tools.
+Procedure.
+1. Visit the computer laboratory where client server network is installed.
+2. Observe the network carefully and draw the diagram of client server network.
+Basic Tools for Networking.
+Name of the toolCheck Your Progress.
+A. Fill in the blanks.
+1. Collection of computers and other hardware components interconnected by communication channel is called blank.
+2. Computer network allows sharing of blank and blank.
+3. Computers can be connected through blank or blank.
+4. Resources in computer network include devices, such as blank.
+5. Printer sharing is possible through blank.
+6. There are blank types of computer networks.
+7. LAN stands for blank.
+8. Computers networked within a limit of geographical area are called blank.
+9. WAN means blank.
+10. LANs at different locations, when connected together are called blank.
+11. MAN stands for blank.
+12. LANs beyond the boundaries of a city, when connected together are called blank.
+13. P2P networking model stands for blank model.
+14. When each computer can act both as a server and client, then that networking model is called blank model.
+15. HTTP stands for blank.
+16. IP address means blank address.
+17. When there is one server and many clients, then such networking model is called blank model.
+18. In Aadhaar card biometric data the blank networking model is used.19. Internal network of an organisation is called blank.
+20. The network that is not accessible to the public is known blank.
+21. The network that is accessible to the public is known blank.
+B. Multiple choice questions.
+1. The computer network that is used outside the Intranet is known as blank.
+(a) Internet.
+(b) Extranet.
+(c) Cable.
+(d) Router.
+2. The global system of interconnected networks that use TCP/IP protocol is known as blank.
+(a) Internet.
+(b) WAN.
+(c) Intranet.
+(d) LAN.
+3. The largest network of the computers in the world is blank.
+(a) Internet.
+(b) Extranet.
+(c) MAN.
+(d) LAN.
+4. Which of the following are network devices?
+(a) Repeater.
+(b) Modem.
+(c) Router.
+(d) All of these.
+5. blank is used to regenerate the signal when it becomes weak.
+(a) Network hub.
+(b) Network switch.
+(c) Repeater.
+(d) Router.
+6. To join the two physical segments of the same network blank is used.
+(a) Network bridge.
+(b) Network switch.
+(c) Repeater.
+(d) Router.
+7. Multiple nodes in the network are connected by using the blank.
+(a) Network hub.
+(c) LAN.
+(d) router.
+8. The combination of network hub and network bridge can be performed by using blank.
+(a) Bluetooth.
+(b) network switch.
+(c) gateway.
+(d) modem.
+9. The device that routes the data packets based on their IP addresses is blank.
+(a) UTP cable.
+(b) telephone.
+(c) repeater.
+(d) router.
+10. Two networks working on different networking models can be connected together by using a blank.
+(a) network gateways.
+(b) desktop.
+(c) Internet11. Modem means blank.
+(a) modulator demodulator.
+(b) modulator.
+(c) de-modulator.
+(d) router.
+12. The cheapest way to send and receive the data through the telephone lines can be performed by using a blank.
+(a) modulator demodulator.
+(b) modulator.
+(c) de-modulator.
+(d) modem.
+13. Wireless access point is also known as blank.
+(a) spot.
+(b) soft spot.
+(c) hot spot.
+(d) Wi-Fi spot.
+14. The device that is a combination of router and an access point is blank.
+(a) modem.
+(b) hot spot.
+(c) Wi-Fi router.
+(d) repeater.
+15. The set of standards that allow network devices to communicate.
+(a) Wi-Fi router.
+(c) repeater.
+(b) protocol.
+(d) modem.
+C. State whether the following statements are True or False.
+1. Protocols are the set of rules for communication.
+2. In a computer network, all computers need not use the same protocol for communication.
+3. Protocols may include signaling, authentication, error detection and correction.
+4. TCP/IP stands for Transmission Control Protocol/Internet Protocol.
+5. TCP/IP is not a core protocol of Internet.
+6. IP is the primary protocol used for relaying data across the network boundaries.
+7. Ipv4 uses 64 bit addressing scheme.
+8. Ipv4 provides 232 possible addresses.
+9. IANA means Internet Assigned Numbers Authority.
+10. Ipv6 uses 64 bit address.
+11. Ipv6 address consists of 8 groups of four hexadecimal digits.
+12. Most of the operating systems support Ipv4 and Ipv6.
+D. Short answer questions.
+1. What is a computer network?
+2. List the advantages of a computer network.
+3. What are the different types of computer networks?
+4. Write the features of LAN.5. Write the features of WAN.
+6. State the networking models used in computer networks.
+7. Give the diagrams of networking models.
+8. What is Intranet?
+9. What is Internet?
+10. Explain the function of the following network devices— (a) repeaters.
+(b) router.
+(c) modem.
+11. What is network protocol? Explain TCP/IP network protocol.
+Session 2: Internet and its Application.
+Each one of you must have heard about the Internet and most of you would be using it on your smartphone. We connect to the Internet from home, school, or a cyber café. Once connected to Internet we can go around the world, communicate with others, order our food, clothes and everything. In this session we will learn the basic concept of Internet, and the the various application of Internet in our daily life.
+Introduction to Internet.
+Internet is the largest computer network in the world, connecting billions of computers and other computing devices. It is possible to access any information on the Internet as well as communicate with anyone. Internet is
+highway and fastest available way to share information with the world community. Internet allows computers on different kinds of networks to interact with each other. Any two computers, having different
+hardware, can exchange information over the Internet. The exchange of information may be among connected computers located anywhere, like military and research institutions, different and organisations, banks,
+Fig. 4.24: Internet
+educational commercial sectors.How Internet Works.
+Internet is a network of interconnected networks and is designed to operate without a central control. It consists of clients, servers and Internet Service Provider (ISP). The architecture of Internet is hierarchical in nature.
+Clients.
+They are the end users. These are computer or any computing device connected to the Internet to access web pages from the server. They use browsers, such as Mozilla Firefox, Internet Explorer, Google Chrome, to access the web pages.
+Internet Service Provider (ISP).
+The next level is the local Internet Service Provider (ISP). There are two levels of ISP — local and regional. Local, ISP is connected to Regional ISP.
+(i) Local ISP is the local telephone company, such as Bharat Sanchar Nigam Ltd. (BSNL), Mahanagar Telephone Nigam Ltd. (MTNL), and Airtel. The client can call local ISP using a modem.
+(ii) Regional ISP is at next level, which connects the local ISP’s located in various cities via routers. A router can interconnect networks having different technologies, different media and physical addressing schemes. If the packet received by the concerned regional ISP is for a client connected to that regional ISP, then the packet is delivered, otherwise, packet is sent to the backbone.
+Backbone.
+The backbone networks are connected to Regional ISP’s with a large number of routers through high speed fiberoptics. The backbones are connected to Network Access Point (NAP), so that packets travel across different backbones. The packet traverses different backbones until it reaches the backbone of regional ISP for whichit is destined. The Internet hierarchy is shown in.
+Fig. 4.25: Internet hierarchy.
+When the client requests a webpage to access through the browser, the browser sends a request to ISP server asking the requested web page. The ISP server looks the requested web page in the database and finds the exact host server containing the requested website or web page. The host server sends the requested page to the ISP server. The ISP sends the page to browser, thus you can see the requested information.
+Internet Connection.
+There are various types of Internet connections provided by ISPs. Bandwidth and cost are the two factors to decide to take Internet connection to use. The speed of Internet access depends on the bandwidth. ISPs offer various services to connect with the Internet, such as Dial-up connection, DSL, Cable modem and Integrated Services Digital Network (ISDN) connections. Most of the dial-up and ISDN connections are now replaced by high speed broadband Internet connection, as many ISPs, such as BSNL, Airtel are offering high speed broadband connections in low cost. Its speed is ranging from 4 MBPS to 40 MBPS (Megabytes per second).Internet connection through LAN.
+Many organisation are using, LAN to share the resources. Internet
+can be made available to the computers
+in LAN if the LAN is provided an Internet connection. A network router is used to provide the interface between the LAN and the Internet. The Internet connection to LAN is provided by an ISP. The clients on the network are.
+Internet connection bandwidth, hence the.
+Fig. 4.26: A typical LAN Internet connection
+becomes slow in network. The LAN Internet infrastructure is shown in Fig. 4.26.
+Downloading and Uploading.
+The transfer of information between server and client takes place in two ways — downloading and uploading. The process of retrieving information from the server computers to client computers is called downloading. The process of providing information from client computers to server computers is called uploading. The various types of servers are used in the Internet world. Some names of the server computers are web server, mail server, print server and DNS server.
+Web server – used for storing web pages and
+providing these to the client computers.
+Mail server – used for electronic mail and
+providing them to the client computers.
+Print server – used to manage the printing
+services of client computers.
+DNS Server – used for translating URL to IP
+addresses.Practical Activity 7.
+Draw the logical diagram of Internet.
+Material required.
+Computer with Internet connectivity, writing material.
+Procedure.
+1. Visit any computer laboratory or organisation where Internet is working.
+2. Carefully observe the Internet connections.
+3. Draw the logical diagram of Internet and explain its components.
+4. Observe the computer and explore browsers. List such three browsers.
+5. Open a browser, such as Google Chrome and visit any website in the browser.
+6. Open a browser, such as Internet Explorer and visit any website in the browser.
+Protocols.
+The Internet is controlled by protocols. A protocol can be seen on a system of law operated in computer networks. Following are some of the protocols used in the Internet.
+Hypertext Transfer Protocol (HTTP).
+Hypertext Transfer Protocol or HTTP is the connectionless text based application protocol used to communicate with web browsers and web servers with each other. It means the connection is disconnected after fetching the requested page. A new connection is made for each request. When you type the URL on the address bar of browser, the following process takes place.
+1. If the URL contains a domain name, the browser first connects to a domain name server and retrieves the corresponding IP address for the web server.
+2. The web browser connects to the web server and sends an HTTP request for the desired web page.
+3. The web server receives the request and checks for the desired page. If the page exists, the web server sends it. If the server cannot find the requested page, it will send an HTTP 404 error message.4. The web browser receives the page back and the connection is closed.
+5. The browser then passes through the page and looks for other elements, such as images applets.
+6. For each element, the browser makes additional connections and HTTP requests to the server for each element.
+7. When the browser has finished loading all images. The page will be completely loaded in the browser window.
+Simple Mail Transfer Protocol (SMTP).
+Simple Mail Transfer Protocol (SMTP) is used for electronic mail. SMTP is connection oriented text-based protocol. When you open your mail client to read your e-mail, typically the following happens:
+1. The e-mail client software, such as Microsoft Outlook opens a connection to it default mail server. The mail server’s IP address or domain name is typically setup when the mail client is installed.
+2. The mail server will always transmit the first message to identify itself.
+3. The client will send an SMTP HELO command to which the server will respond with a 250 OK message.
+4. The appropriate SMTP commands will be sent to the server depending on whether the client is checking mail sending mail.
+5. This request/response transaction will continue until the client sends an SMTP QUIT command. Then the connection will be closed.
+Transmission Control Protocol (TCP).
+TCP is a connection-oriented, reliable, byte stream service. Connection-oriented means the applications first establish a connection and then exhibit the exchange of data. TCP is reliable as it sends acknowledgment to the sender to confirm the delivery.Internet Protocol (IP).
+IP is an unreliable, connection-less protocol. IP’s job is to send and route packets to other computers. It does not care whether a packet gets to its destination or not. IP packets are independent entities and may arrive out of order or not at all. It is TCP's job to make sure packets arrive and are in the correct order.
+File Transfer Protocol (FTP)
+e-mail client software have a limited capacity of sending a file of upto 25 MB in size) as an attachment. The files exceeding the size of 25 MB cannot be sent as e-mail attachments. FTP is used to transfer large files of one computer to another computer over the Internet. This protocol is operated on TCP/IP and used to upload files on the Internet as well as to download files from Internet.
+Fig. 4.27: File transfer system.
+Important Terms Used in Internet.
+World Wide Web (WWW).
+World Wide Web is a service provided by Internet and it is a large collection of electronic documents saved in computers all around the world connected to the Internet. Sir Tim Berners Lee is considered the father of world wide web.
+Website.
+A website consists of several webpages. The web page consists of text, images, videos and other multimedia and hyperlinks. The hyperlinks provide links to other web pages or websites. Using hyperlinks makes browsing websites easy. To access a website, we need to enter the website address on the address bar of the web browser and then press the Enter key. The first page of the website which contains the basic information about the website is called the Home Page. The other pages of the website can be accessed through the hyperlinksincluded in it. Fig. 4.28 shows the home page of the website of NCERT.
+Fig. 4.28: Home page of NCERT website.
+Website address or URL: Internet has a having
+lot of information which is available different websites. The system used to uniquely identify various resources in websites is the Uniform Resource Locator (URL). The URL must have HTTP protocol to domain name. To browse the website or webpage, you have to type the URL in the address bar of the browser or click on the link of the web page. Given below are some URLs related to the field of education.
+Path where resource is located.
+Fig. 4.29: Uniform Resource Locator.
+Ministry of Human Resource Development.
+National Institute of Open Schooling.
+Indira Gandhi National Open University.
+Consider the following example of URL.Web browser.
+A Web Browser is an application software used to access the World Wide Web. There are several web browsers developed by different companies. Internet.
+Google Chrome, Safari, Opera are some of the popular web browsers. They may differ in look and feel, but does the same work of displaying web pages. Modern websites are designed to support most of these web browsers. To work with most of the browsers, you need to be familiar with some basic concepts.
+Fig. 4.30: Web browsers.
+Address bar.
+All the browsers have an address bar where the user enters the web address or URL. For website of web page, type website address in the address bar and then press Enter
+key. The address bar is shown in.
+Fig. 4.31: Browser showing the address bar, search bar and navigation buttons.
+Navigation buttons.
+These are buttons on the browser to go back or forward of the current web page. When you go on navigating the web pages, you can press the back button to go to the previous page. If you move to the previous page the forward button gets activated through which you can move forward. When using the Back and Forward buttons, the browser may use its web cache to display the page. The web cache stores recently-viewed web pages so that they need not be downloaded again. It speeds up your web browsing, but sometimes you want to see the most up-to-date information on the page. In this situation you can use the Refresh or Reload button to load the page again.
+Search bar.
+The browsers have a search bar for performing web searches. Many browsers have combined the addressbar and the search bar into a single bar to type web addresses or search terms.
+Links.
+In websites you will find the links given to various pages or images. The text links appear in blue colour and are underlined. The link will open a web page in a new window. It may lead to another web page, document, video, or any other type of file.
+Search Engines.
+Search engines are the websites used to search the information on the Internet. It is not always possible to know the website address of all the websites. Search engines make it possible to search the required information based on the search criteria. Search engines are designed for the Internet users to find any information easily. After typing the keywords in the search box of the search engine and clicking the search button, you will get a number of websites matching your requested information. You can obtain the necessary information by clicking one or several hyperlinks.
+Fig. 4.32: Search enginesSome examples of search engines are as listed below.
+Domain Name.
+It is difficult to remember the IP address of every web
+server. A domain name is a human-friendly name for a device on the Internet. Domain name gives an identity to all the websites, which exist on the Internet. For example, the domain name <psscive.ac.in> has the IP address 164.100.60.91. Following are the names used to represent the fields, which the domains belong to. Domain; Meaning; Example. com; Commercial (for-profit) websites; org; Non profitable organisations; gov; Government organisations; edu; Educational institutions; net; Network-related domains; The following country domains are used to represent the country related to the domain. Domain; Meaning; Example. India; (.in) over (.au); Australia; United States; (.us) over (.uk); United Kingdom; Canada; (.ca) over (.nz); New Zealand; The last part of the domain name is called the top level domain. URL; Domain; Top Level Domain. google.com; com. Mhrd.gov.in; in.researchgate.net; net. Amazon.in; in. Facebook.com; com. wikipedia.org; org.
+Practical Activity 8.
+Browsing and searching on the Internet.
+Material required.
+Computer with Internet connectivity, writing material.
+Procedure.
+1. Identify the browser and start the browser on your computer.
+2. Search the various types of browsers.
+3. Identify and name the various parts of a browser.
+4. Browse the various websites and identify the top level domain.
+5. Browse the various search engines and search on the topic from the search box.
+6. Search the websites that belong to India.
+7. Identify the name of the country it belongs to from the URL of a website.
+Application of Internet in Social Networking.
+The Internet can also be used to connect and interact with people around the world with the help of social networking sites. It is about connecting with friends, family and people you have never met before. There are many different ways to communicate online, including social networking, chat, VoIP and blogging. Social networking has become one of the main ways people keep in touch. Some of the most popular social networking sites are Facebook, Twitter, LinkedIn, etc.
+Fig. 4.33: Social networking.
+Facebook is used by around one billion people
+around the world to interact with your family or friends that live far away. You can also share your photos and videos on Facebook to be viewed by public or your close friends.Twitter allows you to share brief messages called.
+‘tweets’ with the entire world, or with just your circle of friends. By following people with similar interests, you can discover new things that you would not have found otherwise.
+LinkedIn is a site that you can use for business
+networking. It allows you to connect with other people in your field and find out about new job opportunities.
+Electronic Mail.
+Electronic mail or e-mail enables exchanging messages as electronic mails or files between two or more people. e-mail is a way to send and receive messages across the Internet. There are several organisations, which provide e-mail service free of charge through the Internet. Hence, the cost is only for the use of the Internet. This is the cheapest and fastest communication method in the world. Any person in the world can create an electronic mail account with the help of Internet and this can also be used to find this person on the Internet. e-mail messages received are stored in the mailbox.
+Fig. 4.34: Exchange of e-mails on the Internet
+e-mail address.
+You must have an e-mail address to use e-mail. e-mail addresses can be web based or hosted internally like Outlook Express. Anyone of you can create an e-mail account through websites of e-mail providers such as Gmail, Yahoo, Hotmail, Rediffmail, etc. An electronic mail address consists of user name, @ sign and domain name. For example, dds@yahoo.com, xyz@hotmail.com, abc@gmail.com and ab.cd@rediffmail.com
+e-mail etiquettes.
+When using e-mail there are several rules that you should follow.These are as follow:
+Avoid typing the complete message in capital
+letters. This is referred as shouting.
+Always include the subject in the subject line. It
+gives an information about the content.
+Do not use a very small or very much large
+font size, coloured text and background in the message body.
+When sending a message to a number of users
+at the same time use Bcc-rather than Cc, as it helps in protecting their e-mail addresses being passed on.
+Do not open and or forward junk mail and chain
+letters.
+Do not give out any personal information, such
+as phone numbers, passwords, bank account details in emails.
+Keep e-mail communications private. It is illegal
+to post the content of a private e-mail in a public domain.
+Send the e-mail attachments in compress (zip)
+form. This allows to send larger documents quickly and consumes less space in inbox.
+Creating an e-mail Account.
+It is essential for the sender as well the receiver to have e-mail accounts. You can create your e-mail account under any domain you like. There are various websites, such as yahoo, google offering free e-mail services. The following activity will illustrate how to create an e-mail account in Gmail.
+Practical Activity 9.
+Creating an e-mail account in Gmail.
+Material required.
+Computer with Internet connectivity.
+Procedure.
+1. Open up the Internet browser and type the address as in the address bar. The Gmail creation web page will open as shown in Figure a.2. Observe that there is an option ‘Get Gmail’ located in the upper right and lower left corner of the web page. Click on any one option to proceed with the creation of e-mail account.
+3. Then click on the ‘Sign up’ option.
+4. Then click on the ‘Create account’ and select the option ‘For myself’ to create your personal e-mail account as shown in Fig. b.
+5. Fill.
+Lastname, Username and Password. Then click on the Next button.
+6. If the username provided is already used by others then the e-mail will not be created with this name. You can select any of the suggested usernames or provide other username of your choice. For example, in our case since the username ‘falgun’ is already used we have use another user name ‘mailtofalgun’ instead of picking the suggested one. Then click on Next button.7. Then you need to provide your phone number to verify yourself. Provide the phone number as shown in Fig. c, and click on Next button.
+8. A 6‑digit verification code will come as a message on your mobile. Enter the verification code as shown in Fig. d below and click on Verify button to verify yourself.
+9. Your e-mail id will be created.
+Sending an e-mail.
+A message can be sent through e-mail just like a postal mail. To send e-mail, the sender and receiver must have an e-mail address and Internet connectivity. So ifyou have an e-mail address and want to send e-mail to others who are also having e-mail address, the following activity will illustrate the sending and receiving of e-mail.
+Practical Activity 10.
+Computer with Internet connectivity, e-mail address of sender and receiver.
+1. Open your e-mail account by providing the correct e-mail ID and password.
+2. Click on Compose Message to create a new e-mail message.
+3. This opens the New Message window as shown in figure a. A message window will open, which will allow you to enter the e-mail ID of the recipient.
+4. Enter the receiver’s e-mail address in To (sales@wyse. co.in) as shown in Fig. a.
+5. Make sure that the e-mail address is typed carefully and accurately with correct spelling and punctuation. One typing error will mean that the message will not be sent to the correct person.
+6. If you wish to send a copy of the message to another person, add their names to the Cc: box. Type the e-mail address of others (yd@wyse.co.in) who should receive the copies of the e-mail in Cc (Carbon copy)7. You can also copy and send the message to another person using Bcc (Blind Carbon Copy). Type the e-mail addresses of those who should receive the mail without the awareness of those receivers typed under To and Cc in Bcc (Blind carbon copy). Those who receive Bcc copies can view all the receivers of the mail. However, the receivers typed under To and Cc cannot view the receivers of Bcc copies (dds.ncert@nic.in). This prevents the Bcc e-mail addresses from being passed on to other people.
+8. The person who receives Bcc copy (dds.ncert@nic.in), can see all the e-mail addresses (sales@wyse.co.in) and (yd@wyse.co.in) that this letter is sent to. Persons under To and Cc i.e., (yd@wyse.co.in) and (sales@wyse.co.in) cannot see the e mail address of Bcc.
+9. Type the title or relevant subject related to the mail in Subject. The subject line of a message helps to know about the message. This allows them to read the most urgent messages first.
+10. Enter the content of the message into the main box. Use a greeting at the start of the message and a salutation at the end.
+11. Attach the other file or files which should be sent with the e-mail by clicking the attachment button with the paper clip icon. (Letter.pdf).
+12. Send the e-mail by clicking ‘Send’ button. The e-mail will then be sent to the mailbox of each account in the To:, Cc: and Bcc: boxes.
+Receiving and Replying to an e-mail.
+The e-mails sent by others to you are received in the Inbox of your e-mail account. The e-mails are categorised inside an e-mail account for easy use. There are other mailboxes also for other purpose as explained below and shown in Fig. 4.35. Inbox – to store mails received Drafts – to store mails that are composed to be sent but could not be completed Sent – to store mails sent Trash/Deleted – to store mails for a certain period that.
+Fig. 4.35: Mailbox.
+Spam/Junk – to store mails that are unwanted Unwanted emails stored in a separate folder without disturbing the Inbox are known as spam.Practical Exercise.
+Receiving and replying to an e-mail.
+Material required.
+Computer with Internet connectivity.
+Procedure.
+1. Click on the Inbox for your e-mail account.
+2. The new e-mails received will appear in bold.
+3. Clicking on the message will open it in a message window.
+4. To reply to a message from the original sender click on Reply.
+5. To reply to all address placed in the To: box and Cc: box, click on Reply all.
+6. To send the message to another person without adding the contents use Forward as shown in Fig. a.
+Check Your Progress.
+A. Fill in the blanks.
+1. The blank is the largest network in the world.
+2. Internet is run by a non-profitable organisation called blank.
+3. Every website address starts with blank.
+4. WWW stands for blank.
+5. URL means blank.6. The domain name.gov indicates that it is a blank website.
+7. Every computer connected to the Internet is identified by its blank address.
+8. IP address contains blank numbers.
+9. ISP stands for blank.
+10. IP addresses are stored in blank.
+11. Testing of the network can be performed by using blank command.
+12. Domain name gives blank to all the websites on the Internet.
+13. Commercial websites are indicated by blank in the domain name.
+B. Multiple choice questions.
+1. Normally all Indian websites are indicated by blank in the domain name.
+2. Which of these is a protocol used in the Internet?
+(a) TCP/IP.
+(c) FTP.
+(b) HTTP.
+(d) All of these.
+3. FTP stands for blank.
+(a) File transfer protocol.
+(c) File to punch.
+(b) File transfer practice.
+(d) Former transfer protocol.
+4. The main usage of FTP protocol is blank.
+(a) electronic mail exchange.
+(b) file exchange.
+(c) informing and controlling messages.
+(d) HTML document exchange.
+5. The main usage of HTTP protocol is blank.
+(a) controlling IP addresses.
+(b) file exchange.
+(c) electronic mail exchange.
+(d) HTML document exchange.
+6. The main usage of TCP/IP protocol is blank.
+(a) controlling the exchange of IP addresses.
+(b) file exchange.
+(c) electronic mail exchange.
+(d) HTML document exchange.
+7. Electronic mail exchange can be achieved by using blank protocol.
+(a) FTP.
+(c) HTTP.
+(b) SMTP.
+(d) TCP/IP8. SMTP stands for blank.
+(a) Simple mail transfer protocol.
+(b) Simple mail transfer process.
+(c) Super mail transfer protocol.
+(d) Super mail to process.
+9. Error messages are informed and controlled by using blank protocol.
+(a) FTP.
+(b) SMTP.
+(c) ICMP.
+(d) TCP/IP.
+10. The computer that distributes the resources is called blank.
+(a) Client.
+(b) Server.
+(c) Down-loader.
+(d) Up-loader.
+11. The process of retrieving information from the server computer to the client computer is blank.
+(a) uploading.
+(b) downloading.
+(c) managing.
+(d) printing.
+12. The process of providing information from the client computer to the server computer is blank.
+(a) uploading.
+(b) downloading.
+(c) managing.
+(d) printing.
+13. DNS server is used blank.
+(a) to manage printing services.
+(b) to manage electronic mails.
+(c) for storing of webpages.
+(d) for translating URL to IP addresses.
+C. State whether the following statements are True or False.
+1. Web server is used for storing of web pages and providing these to the client computers.
+2. DNS server is used to manage electronic mails.
+3. FTP means file transfer practice.
+4. Mozilla Firefox is a web browser.
+5. Sir Tim Berners Lee is considered as the father of world wide web.
+6. Safari is a text editing software. connected.
+7. Computers controlled remotely.
+8. Using remote access functionality, sometimes hackers can steal important data without the owner’s knowledge.
+9. Checking of examination result online is an example of file sharing.
+10. Any information on the Internet cannot be found using search engine.
+11. Google is an example of search engine.
+12. Unique identity of a website cannot be reflected by its domain name.13. By using electronic mail we can exchange our messages or files to two or more people.
+14. Cost of the use of Internet is very high.
+15. E-mail can be sent from one country to any other country in the world.
+D. Short answer questions.
+1. What is electronic mail? State its advantages.
+2. Give the steps for sending and receiving e-mail.
+3. What do you mean by search engine? Give the steps for obtaining useful information using search engine.
+4. Explain the role of DNS server.
+5. What is FTP? How is FTP used for sharing of files?
+6. Illustrate the concept of remote access in Internet.
+7. What is a web browser? State any four commonly used web browsers.
+8. What is a website? Give examples.
+9. Explain the role of the following servers— (i) web server (ii) mail server (iii) print server (iv) DNS server.
+10. What do you mean by uploading and downloading on Internet?
+11. Explain how Internet works.
+12. What is domain name? Explain the different domain name extensions and their meaning.
+13. Give the steps for connecting biometric attendance system to the Internet.
+14. Give the steps to check your computer's IP address.
+Session 3: Standards of Biometric Data.
+In recent years, biometric recognition has become essential for personal identity. It becomes necessary to develop biometric standards to ensure reliability, security, interoperability, usability and scalability. In the current age we are using various national and international
+documents, including electronic passports, ID cards and visas, which leads to develop international standards. Government authorities are not likely to accept proprietary or non-standardised documents. With the availabilityof international standards, it is possible to use the biometric system in a wide range of applications.
+Need and Importance of Developing Biometric Standards.
+Biometrics are used for national security purposes since September 11, 2001. National Institute of Standards and Technology (NIST) has proposed to form an international standards body to increase the deployment biometrics standards for a variety of applications. Biometric technologies are supposed to be highly secure identification and personal verification solutions. A comprehensive standards is necessary to ensure the systems and applications are interoperable, scalable, usable, reliable and secure. The development of industry standards make the biometric technology easier and more reliable to deploy and maintain. It ensures uniformity of certain processes to enable communication and data exchange between systems. The American National Standards Institute (ANSI) approves the creation of all national and international standards.
+Biometric Standards Developing Organisations.
+At the international level, ISO/IEU Joint Technical Committee 1 (JTC 1)/Subcommittee 37 (SC 37) was established in June 2002 for international biometric standards by INCITS M1 (International Committee for Information Technology Standards), M1 technical committee on biometrics. This body coordinates the development of biometric standards. International Telecommunication Union (ITU-T) and the International Civil Aviation Organization (ICAO) are the other international standard bodies. Specific work is also being carried out by specialised international groups including OASIS and the Open Group. There are several national and international bodies working in the development of biometric standards. To simplify the analysis, the standards developing groups are classified into three broad categories:
+1. Government appointed Standards Development
+organisations (SDO): are ISO/IEC, ITU-T, CEN, ANSI. They try to develop standards in accordancewith their respective government appointed mandates to achieve the overall economic benefit that results from standardisation or to fulfill specific legislative mandates. BioAPI.
+2. Industry.
+Consortium, Biometric Consortium and OASIS develop standards that support the objectives of their membership, intended to aligns and complement with the overall goal of enhancing standardisation.
+3. Other organisations: such as ICAO and ILO develop very specific standards related to particular applications within their domain.
+The several international standards organisations are mandated to work on IT standards are listed below.
+International Organisation for Standardisation (ISO).
+ISO is the world’s largest developer of standards. It is composed of government or industry representatives from the national standards bodies of 148 countries.
+International Electrotechnical Commission (IEC).
+The IEC was one of the first international standard bodies founded in 1906, mandated to prepare and publish international standards for all electrical, electronic and related technologies.
+ISO/IEC Joint Technical Committee 1 (JTC 1).
+In 1987, (ISO) and IEC formed the Joint Technical Committee 1 (JTC 1) on Information Technology (IT) to develop and promote IT standardisation and thereby meet the global demands of businesses and users. The ISO/IEC JTC 1 created a series of SubCommittees (SCs).
+SC 17 is focussed on the application of biometrics
+to smart cards and travel documents.
+SC 27 is focussed on security issues surrounding
+biometrics and the evaluation of the security implications of biometrics.SC 37 has the primary responsibility for
+international biometrics standards. SC 37 has several subordinate Work Groups (WGs) that address different aspects of biometric standards development. These include: WG 1 – Standards for Biometric Vocabulary WG 2 – Standards for Technical interfaces WG 3 – Standards for Data Exchange Formats WG 4 – Standards for Biometric Profiles WG 5 – Standards for Performance Testing and Reporting WG 6 – Standards for Cross jurisdictional and Societal Aspects.
+INCITS (International Committee for Information Technology Standards).
+INCITS is the US standardisation body in the field of information and communications technologies. It includes the storage, organisation, processing, display, management and retrieval of information. INCITS has a number of Technical Committees (TCs) that lead standards development efforts in various areas. The Technical Committee that focusses on the development of biometric standards is known as M1.
+INCITS Technical Committee M1 Biometrics.
+INCITS M1 is the US Technical Advisory Group (TAG) to ISO/IEC JTC 1 SC 37 – Biometrics. M1 was established to ensure a high priority, focussed and comprehensive approach for the rapid development and approval of national and international standards for biometric data interchange and interoperability.
+OASIS (Organization for the Advancement of Structured Information Standards).
+OASIS is a non-profit, international consortium that produces a large number of web standards in supporting areas for e-business, such as security and biometrics. The OASIS XML Common Biometric Format (XCBF) is a common set of secure XML encoding provides security to biometric data.The Open Group.
+The Open Group is an international consortium has been involved in biometric standardisation through its Security Forum, which participated in the development of the BioAPI, and encourages the development of secure methods of personal authentication.
+SC 37 WG 6, M1.6 SC 37 WG 1 SC 17 7816.11 Card Based SC 37 WG 2, M1.2 Bio API SC 37 WG 4, M1.4, ICAO, ILC Biometric Profiles Security Evaluation SC 37 WG 5, MG1.5 Performance Evaluation (Confidentiality Availability, Integrity) SC 37 WG 2, M1.2 CBEFF.
+Fig. 4.36: Structure of Biometric Standards.
+Structure of Biometric Standards.
+In order to understand how the different types of biometric standards fit together, it is useful to know the overall structure of biometric standards. The structure shown in Fig. 4.36 is commonly called ‘Onion Diagram’.
+Fig. 4.36 shows the biometric standards as a series of layers, starting with the heart of the onion and the inner three layers,
+all in blue. These standards are of direct relevance to biometric system developers and users. The next layer (gray), deals with the interfaces which link the biometric components to the rest of the application. Then there are the outer two layers (orange) which define how to deal with biometrics in terms of privacy, legal issues and even the language used to describe them. Finally, there are the thin shells that separate and surround each layer. These layers represent the conformance standards, which describe exactly how adherence to each of the other standards can be measured.
+Biometric Data Interchange Formats.
+At the inner core, the biometric data interchange format standards define the basic format of biometric images or templates. The biometric modality such as face, finger, iris, vein, and hand needs at least one of these standards to allow interoperability of data produced by different systems using that modality. InISO/IEC JTC 1 SC 37, the data interchange format standards being developed for finger image and for three types of processed biometric samples — finger minutiae, finger pattern spectral and finger pattern skeletal. This reflects the maturity of the fingerprint market with multiple technologies available to process the raw biometric data.
+Logical data structure.
+The logical data structure or exchange format framework is used to wrap the biometric data so that systems receiving a file know how to interpret the different data fields that might be associated with the biometric data. These could include demographic information or a digital signature to verify the data packet has not been tampered with. CBEFF (Common Biometric Exchange File Format) is currently the most important standard in this layer.
+Data security.
+It is necessary to protect the standard biometric data. There are numerous encryption schemes that can be used apart from digital signatures and secure transmission protocol HTTPS.
+System properties.
+The next layer involves the properties of the biometric system, such as performance, security and specification. The performance of the biometric system can be judged by the ability to enroll a sufficient percentage of the target population and its ability to correctly match biometric samples. One of the key purposes of biometric standards is to allow interoperability among components and systems involving biometrics. Security is one of the important aspect of any biometric system. It permits methodologies to be developed by which biometric systems can be evaluated so that their security level is well established. The next property of biometric system is the specification required for a particular application domain. There is a need to develop the number of biometric applications as per the growth ofbiometrics market.
+Interfaces.
+Biometric interfaces is the next layer of the onion (gray). These are interfaces between the core biometric systems, represented by the inner four layers of the onion and the outside world. BioAPI is the foremost among them.
+Vocabulary.
+The final two layers of the onion (orange) represent the outside world. A biometric vocabulary is used to interact in a biometric group to avoid miscommunication. The industry practice has accepted particular usages of certain terms.
+Societal and cross-jurisdictional issues.
+Societal and cross-jurisdictional issues involve the impact of biometrics on privacy, health and safety. It is a challenging task to develop international standards for measuring or managing these issues.
+Character Encoding Schemes.
+Biometric data captured by the biometric devices is processed further for comparison. The data is stored and processed by the computing machine. As we know that the data is stored and processed in computer in machine code consisting of 0s (zeros) and 1s (ones). The computer can express any numerical value as its binary translation, which is a simple mathematical operation. A set of standards was developed. There are two major translation codes that are used to represent the
+and special characters and symbols like $, %, and many mathematical characters. These standards are — ASCII and EBCDIC.
+ASCII (American Standard Code for Information Interchange).
+It is the coding system traditionally used with personal computers. ASCII is a 7-digit (7-bit) code, although there are several different 8-bit extended versions of ASCII that contain additional symbols not included inthe 7-bit ASCII code. Table 4.1 shows the ASCII Code.
+Character; Decimal Number; Binary Number; Character; Decimal Number; Binary Number. Blank space; 32/33; 00100000/00100001; ^; 94/95; 0101 1110.!; -; 0101 1111. ‘; ‘. #; a over b. $; 36/65; 00100100/01000001. A over B.
+0110 0001. 98/99; 0110 0010. 0110 0011. 100/101; 0110 0100. 0110 0101. 102/103; 0110 0110. 0110 0111. 0110 1000. 104/105; 0110 1001. 0110 1010. 106/107; 0110 1011. 0110 1100. 108/109; 0110 1101. 0110 1110. 110/111; 0110 1111. 0111 0000. 112/113; 0111 0001. 0111 0010. 114/115; 0111 0011. 0111 0100. 82/83; 01010010/01010011; 116/117; 0111 0101. S over T; 84/85; 01010100/01010101; u over v; 118/119; 0111 0110. U over V; w over x; 0111 0111. 120/121; 0111 1000. y; 0111 1001. 88/89; 01011000/01011001; {; 122/123; 0111 1010. |; 0111 1011. 90/91; 01011010/01011011; }; 124/125; 0111 1100. ~; 0111 1101. 126; 0111 1110.EBCDIC (Extended Binary-Coded Decimal Interchange Code).
+EBCDIC was developed by IBM, primarily for use with mainframes. EBCDIC represents each character as a unique combination of 8 bits. One group of 8 bits (1 byte) allows 256 (28) unique combinations. The 8-bit code can represent up to 256 characters. It is enough to include the characters used in English alphabet, some non-English characters, 10 decimal digits, other characters usually found on a keyboard, and many
+special characters. Table 4.2: EBCDIC Code. Character; EBCDIC Code; Character; EBCDIC Code. A; 1100 0001; a; 1000 0001. B; 1100 0010; b; 1000 0010. C; 1100 0011; c; 1000 0011. D; 1100 0100; d; 1000 0100. E; 1100 0101; e; 1000 0101. F; 1100 0110; f; 1000 0110. G; 1100 0111; g; 1000 0111. H; 1100 1001; h; 1000 1000. I; 1100 1010; i; 1000 1001. J; 1101 0001; j; 1001 0001. K; 1101 0010; k; 1001 0010. L; 1101 0011; l; 1001 0011. M; 1101 0100; m; 1001 0100. N; 1101 0101; n; 1001 0101. O; 1101 0110; o; 1001 0110. P; 1100 0111; p; 1001 0111. Q; 1100 1000; q; 1001 1000. R; 1100 1001; r; 1001 1001. S; 1100 0010; s; 1010 0010. T; 1100 0011; t; 1010 0011. U; 1100 0100; u; 1010 0100. V; 1100 0101; v. W; 1100 0110; w; 1010 0110.Unicode.
+Unlike ASCII and EBCDIC, which are limited to only the Latin alphabet used with the English language, Unicode is a universal international coding standard designed to represent text-based data written in any ancient or modern language. Unicode uniquely identifies each character using 0s and 1s, no matter which language, program, or computer platform is being used. Unicode is quickly replacing ASCII as the primary text-coding system. In fact, Unicode includes the ASCII character set so ASCII data can be converted easily to Unicode when needed. Unicode is used by most web browsers and is widely used for web pages and web applications. Google data, for instance, is stored exclusively in Unicode.
+Practical Activity 11.
+Use ASCII code to write words.
+1. Find the ASCII code for each letter in the word ‘Data’.
+2. Write the binary code of each letter as shown in the table below.
+Letter; Binary representation of the letter. D; 0; 1; 0; 0; 0; 1; 0; 0. a; 0; 1; 1; 0; 0; 0; 0; 1. t; 0; 1; 1; 1; 0; 1; 0; 0. a; 0; 1; 1; 0; 0; 0; 0; 1.3. Use ASCII code to write your first name or nickname in binary numbers beginning with an uppercase letter and continuing with lowercase letters. Put the letters of your name in the first column.
+4. On a separate sheet of paper, write a short message in ASCII. Exchange messages with a partner and decode each other’s message.
+Binary representation of the letter.
+5. Use the EBCDIC code to write your last name in binary numbers beginning with an uppercase letter and continuing with lowercase letters. Put the letters of your last name in the first column.
+National Standards of Biometric Data
+ensure interoperability of biometric devices and algorithms so as to avoid vendor lock-in and also ensure long-term storage of data with technology independence. The defined biometric standards are applicable to all e-Governance applications in India as per the government’s policy on open standards.
+Tailoring of fingerprint image standard.
+The UIDAI Fingerprint Image Standard will adopt ISO/ IEC 19794-4 Fingerprint Image Data Standard as Indian Standard and specify certain implementation values (tailoring).
+Image acquisition requirements.
+The duplicate check during the enrolment phase will use 1:N matching. 1:N matching for large gallery size and high enrolment rate will require substantial computing resources. The matching time and matching accuracy is directly related to the quality of the images. Therefore, it is essential that the highest quality of images be consistently captured. It is also required that all 10 fingers are captured whenever physically possible. Thegoal during authentication is to achieve fast overall response while permitting a wide variety of capture devices and associated software. It is sufficient to capture only one or two fingers for reliable 1:1 authentication. The image quality needed for authentication is not as stringent as in enrolment. For enrolment setting level 31 or higher as shown in Table 4.3.
+Table 4.3. Setting level 31; Scan resolution (ppcm) 197; Scan resolution (dpi) 500; Pixel depth (bits) 8; Dynamic range (gray levels) 200; EFTS/F. For authentication setting level 28 or higher as shown in Table 4.4. Table 4.4. Setting level 281; Scan resolution (ppcm) 118; Scan resolution (dpi) 300; Pixel depth (bits) 4; Dynamic range (gray levels) 12; UID (Unique. 30; 197; 500; 8; 80; None. Finger Image Record Format Enrollment Code 0 and 1 are strongly recommended. For legacy purposes only, lossless compression of code 2, 4 and 5 will be accepted. Authentication Code 4, compressed — JPEG 2000 is recommended. Code 0, 1, 2 and 5 are also acceptable. Code 3 must not be used. Maximum compression ratio is 15. Iris Image Specifications Iris image type The interchange format type of the Iris images that is defined in this standard is for rectilinear images only. If the image is collected by a camera that captures only one eye at a time and is stored using a rectilinear coordinate system no specific pre-processing is required. Cameras that capture images of both eyes.
+simultaneously may use the following processing steps to calculate the rotation angle of the Iris images.Pre-processing to calculate rotation angle before compression, the Iris image will have to be pre-processed to calculate rotation angle.
+Rectilinear Image Rotation Uncertainty.
+Number of eyes.
+For Enrollment – Two eyes.
+For Verification/Authentication: One/two eyes
+depending upon the sensitivity of application.
+Iris diameter.
+As per ISO 19794-6:2005(E) only medium and higher quality images are acceptable. Hence for this standard, minimum acceptable Iris diameters will be 150 pixels.
+Image Margin Segmentation.
+25% top and bottom of Iris diameter 50% left and right of Iris diameter.
+Colour and pixel depth.
+The iris images shall be captured and stored in grayscale with pixel depth 8bits/pixel.
+Illumination.
+The eye should be illuminated using near-infrared light with wavelength between 700 and 900 nanometres (nm) approximately.
+Image acquisition format.
+Lossless format (Raw/PNG/Lossless JPEG 2000).
+Storage specifications.
+Since there is no standard template available to store extracted Iris image data features, original Iris images would be stored in specified format from which features can be extracted and used for matching. The data format specifications for storage or archival should adhere to the Policy on Open Standards to ensure interoperability, long-term availability, vendor independence and optimal utilisation of storage space, without affecting the quality of image.Format for storage or archival.
+Iris image storage and archival shall be done in PNG format. Note: One additional value for bytes 22–23 to be used for Image format in Iris Record Header (refer table 2 of ISO/ IEC 19794-6:2005(E)) to incorporate PNG format with respect to this standard, which is as follows:
+IMAGE_FORMAT_MONO_PNG=18 (0X0012).
+Practical Exercise.
+List the organisations using biometric data.
+Material required.
+Procedure.
+1. Visit the organisations, such as Passport office, RTI office, colleges, private and government organisations which are using biometric attendance system for taking attendance of employees.
+2. Prepare the list of such organisations.
+Check Your Progress.
+A. Fill in the blanks.
+1. ASCII.
+2. ASCII is a blank bit code.
+3. The extended version of ASCII is blank bit code.
+4. ASCII code is used for binary representation of letters and blank.
+5. ASCII code is also called blank code.
+6. The ASCII code for the character A is blank.
+7. EBCDIC code means blank.
+8. EBCDIC code can represent blank characters.
+9. By using EBCDIC code blank can be represented in binary form.
+10. In ASCII code blank characters can be represented in binary form.
+11. Unicode means blank code.
+12. All characters in Indian languages, such as Hindi, Marathi and Tamil can be represented in binary form by using blank.13. IEC stands for blank. industry.
+14. The.
+Consortium, blank Biometric Consortium and blank.
+B. Multiple choice questions.
+1. The ASCII code for the character D is blank.
+2. National standards of biometric data are developed as per blank.
+(a) Government policy.
+(b) Government policy on open standards.
+(c) private sector policy.
+(d) standard organisations.
+3. UIDAI means blank.
+(a) Unique Identification Authority of India.
+(b) Universal Identification Authority of India.
+(c) Unique Identification Authority of Internet.
+(d) Unique Isolated Authority of India.
+4. The fingerprint image standard adopted in India is blank.
+(a) ISO/IEC.
+(b) ISO/IEC 19794.
+(c) ISO/IEC 19794-4.
+(d) None of these.
+5. In image acquisition the scan resolution standard is blank dpi.
+6. In image acquisition the number of bits to be used per pixel is blank.
+(d) 16 the.
+7. In fingerprint
+image blank is recommended.
+(a) jpeg 2000.
+(b) png 2000.
+(c) xml 2000.
+(d) wav 2000.
+8. In iris images, the iris diameter should be blank pixels.
+9. In iris images, the iris margin segmentation must be blank % left and right of the iris diameter10. Iris images shall be captured and stored in grayscale with pixel depth blank bits per pixel.
+11. The eye image should be eliminated by using light having a wavelength between blank and blank nanometers.
+12. CBEFF stands for blank.
+(a) Common Biometric Exchange Formula Framework.
+(b) Common Biometric Electronic Form Format.
+(c) Common Biometric Exchange Format Framework.
+(d) Common Based Electronic Format Framework.
+13. INCITS stands for blank.
+(a) International Council for Information Technology Standards.
+(b) International Committee for Information Technology Standards.
+(c) International Committee for Internet Technology Standards.
+(d) International Committee for Information Technology Solutions.
+14. Which of the following subcommittees focus on the security issues of biometrics?
+(d) None of these.
+15. Which of the following is not the organisation to develop biometric standards?
+(a) ISO.
+(b) ICAO.
+(c) ANSI.
+(d) ISO/IEU.
+C. State whether the following statements are True or False.
+1. As per CBEFF, biometric data block is used for rectilinear iris image.
+2. ISO 19794-6 do not describe CBEFF.
+3. Biometric data standards are used so that the quality of biometric data is maintained.
+4. While taking a picture of the eye it should be eliminated with a light having wavelength between 100 to 200 nanometers.
+5. The pixel depth used in iris image is 16 bits per pixel.
+6. Google data makes use of Unicode.
+7. EBCDIC code is a 16-bit code.
+8. ASCII code is an 8-bit code.9. In ASCII code control characters cannot be represented in binary form.
+10. All letters from A to Z, numbers from 0 to 9 and punctuation symbols can be represented in binary form by using ASCII code.
+D. Short answer questions.
+1. What do you mean by standards of data?
+2. State the advantages of using standards of data.
+3. What is ASCII code? State its features.
+4. What are image acquisition requirements as per the biometric standards?
+5. Give the image acquisition formats.
+6. Why are biometric standards important?
+7. What are the various e-Governance applications in India using Biometrics.
+8. How can the accuracy of a biometric system be measured?
+9. State colour, pixel depth and elimination requirement in capturing eye image.
+Session 4: IT Practices.
+Biometric systems capture and record human biological and behavioural characteristics. Biometric data is the unique way to identify the human, which brings it close to the technology. However, there are serious ethical issues in the use of biometric technology, such as personal privacy, protection and use of personal biometric data. The technology should deal with the ethical and legal aspects of usage and protection of personal biometric data. An important fundamental human right with regards to biometric data usage is the right to protection of personal data with regard to the processing. By considering this, law on information technology has introduced Information Technology Act, 2000. In this session, you will understand the best IT practices to protect the biometric data, concept of data audit, ethics in information technology, addiction to social networks, cyberspace and computers, addiction to online unethical sites, addiction to violent computer games and verbal attacks.Information Systems Ethics.
+Ethics is an important concern in information systems. The term ‘ethics’ is defined as ‘a set of moral principles’ or ‘the principles of conduct governing an individual or a group. Digital technologies have created new categories of ethical dilemmas. Ethics and moral play an important role where any law is not formulated. Moral includes values, such as respect, honesty, fairness accepted by the people on belief. Many organisations set up a code of ethics with some standards and it is expected to follow code of ethics by every member of the organisation. A code of ethics is a document that outlines a set of acceptable behaviours. The document details different actions that are considered appropriate and inappropriate. Some of the possible considerations of code of ethics for an organisation related to information technology can be:
+Do not use other users computer system,
+software, or data files without permission.
+Take appropriate approval or permission before
+using system resources, including communication ports, file space, other system peripherals and computer time.
+Organisations implementing the computer system
+must consider the personal and professional development, physical safety and human dignity of all workers. human-computer.
+Appropriate
+ergonomic standards should be considered in system design and in the workplace.
+Avoid sending mails from or borrowing other’s
+login ID and password.
+Hosting of personal pages on official compute
+and providing access for commercial purposes should not be allowed.
+Sending out unsolicited e-mail to a large group of
+people should be prohibited.
+Honour copyrights, patent and trademark.
+Violation of copyright, patents, trademark andterms of license agreement is prohibited by law. Even the pirated software should not be used. Also give the proper credit to others for intellectual property.
+Intellectual Property.
+Intellectual property is an idea, invention, or process that derives from the work of the mind or intellect. One must not take credit for other’s idea or work. It is difficult to protect an idea. Intellectual property laws are written to protect the tangible results of an idea. Protection of intellectual property is important because it gives people an incentive to be creative. While protecting intellectual property is important because of the incentives it provides, it is also necessary to limit the amount of benefit that can be received and allow the results of ideas to become part of the public domain. Three of the best-known intellectual property protections — copyright, patent and trademark.
+Copyright.
+Copyright is the protection given to the original creation, such as design, computer programs and books. The author or publisher can provide the terms of copyright, such as
+make copies of the work,
+make derivative works from the original work,
+perform the work publicly,
+display the work publicly and
+distribute the work, The publisher holds the copyright with the original
+author with some agreement. In return the publisher will market and distribute the work and then pay the royalty to the original author. In the case of a copyrighted work owned by a publisher or another third party, the protection lasts for 95 years from the original creation date. Fair use is a limitation on copyright law that allows for the use of protected works without prior authorisation in specific cases.Fair use is a well-known and respected concept and will only be challenged when copyright holders feel that the integrity or market value of their work is being threatened.
+Freeware, Shareware and Public Domain Software.
+In software development community the free and open-source software (FOSS) has few or no copyright restrictions. The software developers publish their code and make their software available for others to use and distribute for free. People can use, copy and modify the freeware in the manner they want. But still its copyright is held by the developer. Linux operating systems come under this category. Shareware is the software that can be shared with other users with owner’s permission, provided it should not be copied. Normally these types of software are made available with the magazines. The public domain software are waived copyright. Anybody can use them, copy or modify it in any manner they want without taking the permission. But due to this they are not trustworthy. There are various software available on Internet under public domain. For other materials, such as text, figures or any artistic work ‘creative commons’ is the solution to this problem.
+Creative commons.
+It is a nonprofit organisation that provides legal tools for artists and authors. Creative Commons licenses are indicated with the symbol (cc). Creative Commons and public domain are not the same. The matter in the public domain has absolutely no restrictions on its use or distribution. Creative Commons license is used by authors to control the use of their work. There are various licenses under creative commons.
+CC BY: is the least restrictive license. It allows
+others to distribute and modify the work, even commercially, provided credit should be given to the author for original work.CC BY-SA: allows others to freely distribute and
+modify the work while giving credit to the original author and share the modified work by using the same Creative Commons license.
+CC BY-NC: is same as CC-BY, however, here.
+NC refers to ‘non-commercial’ and adds the restriction that no one can make money with this work.
+CC BY-NC-ND: is the same as CC-BY-NC,
+however, here ND is the restriction to CC-BY-NC, which means that no derivative works may be made from the original.
+Patent.
+It is another important form of intellectual property protection. A patent creates protection for someone who invents a new product or process. The definition of invention is quite broad and covers many different fields. A patent holder has the right to exclude others from making, using, offering the product for sale. Patent protection is valid for a limited period of 20 years before the invention or process enters the public domain. A patent will only be granted if the invention or process being submitted is original, non-obvious and useful.
+Trademark.
+It is a word, phrase, logo, shape or sound that identifies a source of goods or services. For example, ‘f’ is the trademark of Facebook. The concept behind trademarks is to protect the consumer. There are two types of trademarks that exist — a common-law trademark and a registered trademark. A common-law trademark is designated by placing ‘TM’ next to the trademark. A registered trademark is one that has been examined, approved and registered with the trademark office. A registered trademark has the circle-R (®) placed next to the trademark.
+Protection of Intellectual Property in Biometric Systems.
+In biometric systems, it is important to protect the intellectual property. Privacy is the ability to controlinformation about oneself. In the digital age of information technology everybody is scared to maintain the privacy of their data. During the biometric enrollment process the information about a person that can be used to uniquely establish that person’s identity is called personally identifiable information (PII) and is collected by the organisation. The organisations that collect PII are responsible to protect it. The PII may consist of the following information of the employee:
+name
+date of birth
+father‘s name
+biometric records (fingerprint, face, etc.)
+medical records
+educational records
+financial information
+employment information.
+Protecting Information of Log Files.
+A centralised web server holds the biometric data of the users. Web servers are neurotic. They keep the record of each activity in a text file called log file. For example, every image download, error, page load gets stored in the log file. A log file is a file that records either events occurring in an operating system or application software running on that system, or messages between different users of communication software. Logging is the act of keeping a log written to a single log file as shown in Fig. 4.37. Biometric terminal consists of three main components — a low-cost computer, a commodity fingerprint reader, Iris reader, and a low-end mobile phone connected via USB. Messages sent from the terminal are received by an SMS server and made available over the Internet to administrative users, who can download the messages from any location and automatically.
+Fig. 4.37: sample of log data in fileimport them into a database for further analysis and visualisation.
+Practical Activity 13.
+Record useful information from log file.
+1. Find useful information regarding data access from the sample log shown in Fig. 4.37 and record the information as shown in the following table.
+IP Address; Date; Time; Method. 209.160.24.63; 03 March 2016; 18:22:16; GET. 209.160.24.63; 03 March 2016; 18:22:16; GET. 209.160.24.63; 03 March 2016; 18:22:17; GET. 209.160.24.63; 03 March 2016; 18:22:19; POST. 209.160.24.63; 03 March 2016; 18:22:20; GET. 209.160.24.63; 03 March 2016; 18:22:20; POST.
+2. Continue to find other useful information regarding data access from the sample log file data and record it as shown in the table above.
+Information Technology Act of India (IT Act 2000).
+Rapid development in Information Technology and increased use of Internet in every walk of life has resulted in sharing of personal information and making it available on a single click. The data is vulnerable to cyber-crime. Therefore, with the need to provide the legal framework, Parliament of India, passed the Information Technology Act in 2000. This first cyber law addressed various issues to discourage the misuse of digital medium and punishment for various offenses prescribed. IT Act, 2000 focusses on three main highlights:
+1. Providing legal recognition to the transactions which are carried out through electronic means or use of Internet.
+2. Allow the government departments to accept filing, creating and retention of official documents in the digital format.3. To amend outdated laws and provide ways to deal with cyber crimes.
+Objectives of IT Act 2000.
+The following are the objectives of IT Act 2000:
+(a) To give legal recognition to electronic transaction done by electronic way or use of internet.
+(b) To give legal recognition to digital signature for accepting any agreement.
+(c) To provide facility of online filling documents relating to school admission or registration in employment exchange.
+(d) According to IT Act 2000, any company can store their data in electronic storage.
+(e) To stop cyber crime and protect privacy of Internet users.
+(f) To give more power to IPO, RBI and Indian Evidence act for restricting electronic crime.
+(g) To give legal recognition for keeping books of accounts by bankers and other companies in electronic form.
+The IT act gives the legal recognition to electronic record and digital signature. The encrypted record will be considered as secure electronic record. The act allows punishment for computer related crimes. The punishment can be fine or fine with imprisonment. For example, the penalty for tampering source code is an imprisonment for three/two years and/or fine upto ₹ 2,00,000. On second count it gets doubled. To enforce the punishments, the government will appoint an Adjudicating officer having the powers of Civil Court. The Act constitutes the Cyber Regulation Appellate Tribunal with Presiding Officer. Tribunal will hear appeals from orders passed by the Adjudicating Officer. The various terms used in the IT Act are given below.
+Data means the facts and figures collected to
+process by the computer system. It may be in the form of print or non-print, handwritten or digitised, stored on the paper or secondary storage devices or stored internally in the computer memory.Digital signature: is the authentication on of
+any electronic record by electronic method in accordance with provisions of section 3.
+Electronic form: is any information generated,
+sent, received or stored in digital storage devices.
+Electronic Gazette: is the official Gazette
+published in electronic form.
+Electronic Record: is the digital data, such as
+text, image, sound, video stored in digital storage devices.
+Information: is the processed data, which
+may include text, image, sound, voice, codes, programs and software.
+Private key: is the key to create digital signature.
+Public key: is the key used to verify digital signature
+and listed in digital signature certificate.
+Importance of the IT Act 2000.
+In the perspective of e-commerce in India, the IT Act 2000 is an important milestone in the following aspects.
+The e-mail is now a valid and legal form of
+communication in our country that can be duly produced and approved in the court of law.
+Digital signatures have been given legal validity
+and sanction in the Act.
+Companies are now able to carry out electronic
+commerce using the legal infrastructure provided by the Act.
+The Act allows Government to issue notification
+on the web under e-governance.
+The Act enables the companies to file any form,
+application or any other document with any office, authority, body or agency owned or controlled by the appropriate Government in electronic form by means of such electronic form as may be prescribed by the appropriate Government.
+The IT Act also addresses the important issues
+of security, which are critical to the success of electronic transactions. The Act has given a legal definition to the concept of secure digital signatures that would be required to be passedthrough a system of a security procedure, as stipulated by the Government at a later date.
+Under the IT Act, 2000, it is possible for corporate
+to have a statutory remedy in case if anyone breaks into their computer systems or network and causes damages or copies data. The remedy provided by the Act is in the form of monetary damages, not exceeding ₹ 5 crore.
+Amendments to Information Technology Act.
+With the exponential growth of technology give rise to cybercrimes. To counter this growing cyber threats IT Act was amended in 2008. This amendment came into force on October 29, 2009. IT Act Amendment 2008 has broadly covered the following aspects.
+Liability of Body Corporate towards sensitive.
+Identity Theft.
+Spamming and Phishing.
+Introduction of virus, manipulating accounts,
+denial of services, etc., made punishable.
+Cheating and stealing of computer resource or.
+Cyber Terrorism.
+Child pornography.
+Intermediary’s liability.
+Surveillance, interception and monitoring.
+Cognizance of cases and investigation of offenses.
+Security procedures and practices.
+Check Your Progress.
+A. Fill in the blanks.
+1. A simple text file that records every activity, such as downloads, page loading and errors is called blank file.
+2. A log file records blank that occur in an operating system.
+3. Violation of copyright, patents, trademark and terms of license agreement is prohibited under blank.4. The information to uniquely establish a person’s identify is called blank.
+5. In creative common license CC BY-NC-ND, the ND stands for blank.
+6. In creative common license CC BY-NC, the NC stands for blank.
+7. The Information Technology services in India are regulated by using blank.
+8. The blank is the key to create digital signature and blank is the key to verify digital signature.
+9. IT Act 2009 gives legal recognition to blank transaction and blank signature.
+10. If a person intentionally destroys the computer source code then it is treated as blank under IT Act.
+B. Multiple choice questions.
+1. When did IT Act 2000 come into effect?
+(a) October 17, 2000.
+(b) November 11, 2000.
+(c) October 17, 2001.
+(d) November 11, 2001.
+2. What are the components of IT Act 2000?
+(a) Legal recognition to digital signature.
+(b) Regulation of certification authorities.
+(c) Digital Certificates.
+(d) All of the above.
+3. Computer crime includes blank.
+(a) creating viruses.
+(b) stealing a credit card number.
+(c) unauthorised use of a mainframe computer.
+(d) All of the above.
+4. A suite of guiding beliefs, standards, or ideals that pervades an individual, group, or community of people is blank.
+(a) ethics.
+(b) morals.
+(c) integrity.
+(d) laws.
+5. What are computer ethics?
+(a) Honest, moral code that should be followed when on the computer.
+(b) A computer program about honesty.
+(c) A computer that fits on or under a desk.
+(d) A list of commandments in the Bible.
+6. Creative commons licenses are indicated with the symbol blank.7. Which of the following creative commons licences is used for non-commercial distribution?
+8. Which of the following is not allowed as per IT Act 2000?
+(a) Electronic transaction.
+(b) Storing official documents in the digital format.
+(c) Do the cybercrimes.
+(d) Punishment for computer related crimes.
+C. State whether the following statements are True or False.
+1. As per code of ethics, you can use any computer system, software, or data files without the permission of owner is comes under the code of ethics.
+2. As per code of ethics, always send emails from your own e-mail ID.
+3. As per code of ethics, it is allowed to send unsolicited e-mail to a large group of people.
+4. Proper credit should be given to others for intellectual property. copy.
+5. Anybody
+can domain software.
+6. The e-mail is not a valid and legal form of communication.
+7. According to IT Act, electronic transactions are legal.
+8. A log file records the events that occur in operating system or application software.
+D. Short answer questions.
+1. What is log data file?
+2. Why was IT Act 2000 introduced?
+3. Which is the act that provides legal framework for e-Governance in India?
+4. What are the salient features of the IT Act?
+5. What are the basic ethics in information technology?
+6. What is code of ethics? What is one advantage and one disadvantage of a code of ethics?
+7. What does the term intellectual property mean? Give an example.
+8. What are the advantages of using Creative Commons License?
+9. What are freeware, shareware and public domain software? Give examples.
+10. What is fair use?
+11. What protections are provided by a patent?
+12. What does a trademark protect?

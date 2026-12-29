@@ -1,11 +1,100 @@
+Programmable Logic Controller.
+Introduction.
 Control engineering has evolved over time. In the past, humans were the resource for controlling a system manually. Nowadays, advanced technology is used for controlling the equipment and electricity is the resource for running most of the equipment. Fig. 9.1 shows a household electric heater, which uses relay. This relay makes the simple logical control decision. The development of low cost computer has brought the most recent revolution, the Programmable Logic Controller (PLC). The advent of PLC began in the 1970s, and has become the most common choice for manufacturing controls.
-PLCs have been an integral part of factory automation and industrial process control for decades. It performs many functions, such as providing analogand digital input/output interfaces, signal processing, data conversion, and various communication protocols. Fig. 9.2 shows some of the operations, which can be performed by using PLC.
+Fan Thermostat Heater element.
+Fig. 9.1: A household electric heater serves as a simple example of process control.
+PLCs have been an integral part of factory automation and industrial process control for decades. It performs many functions, such as providing analogand digital input/output interfaces, signal processing, data conversion, and various communication protocols.
+Fig. 9.2 shows some of the operations, which can be performed by using PLC.
+One km of wire
+Assembly line of car.
+Fig. 9.2: Longer-range factory communications.
+Programmable Logic Controller (PLC).
 Programmable means ‘able to provide coded instructions for the automatic performance of a task’. Logic means ‘a system or set of principles underlying the arrangements of elements in a computer or electronic device so as to perform a specified task’. Controller means ‘a thing that directs or regulates something’. Hence, PLC is a set of instructions in an electronic device that help perform the regulatory task. It is an industrial computer that contains hardware and software used to perform control functions. PLC is used for automation of industrial processes to control machinery placed on assembly lines of manufacturing units, and food processing. They can accept digital and analog inputs. A PLC consists of two basic sections, input/output (I/O) interface system, and central processing unit (CPU).
+Switches, Sensors, Smart, Devices.
+Fig. 9.3: Block diagram of PLC.
+Motor, starters, Lights, Valves, Smart, Devices.
 Input and Output System.
-Input and output are the physical interface between a processing unit and user. There are four basic steps in the operation of all PLCs: input scan, program scan, output scan, and housekeeping. These steps take place in a repeating loop.Input scan detects the state of all input devices that are connected to the PLC. Program scan executes the user created program logic. Output scan energises or de-energises all output devices that are connected to the PLC. Housekeeping includes communication with programming devices and performing internal diagnostics. It is easier to create and change a program in a PLC than to wire and rewire a circuit. End-users can modify the program in the field, for example, a PLC used for controlling speed of rotation, as shown in Figs 9.4 and 9.5.
+Input and output are the physical interface between a processing unit and user. There are four basic steps in the operation of all PLCs: input scan, program scan, output scan, and housekeeping. These steps take place in a repeating loop.Fig. 9.4: Operation of PLC in the cutter control.
+Input scan detects the state of all input devices that are connected to the PLC. Program scan executes the user created program logic. Output scan energises or de-energises all output devices that are connected to the PLC. Housekeeping includes communication with programming devices and performing internal diagnostics. It is easier to create and change a program in a PLC than to wire and rewire a circuit. End-users can modify the program in the field, for example, a PLC used for controlling speed of rotation, as shown in Figs 9.4 and 9.5.
+Counting the number of tea bags.
+Fig. 9.5: PLC counting the number of tea bags.
 Processor (CPU).
 Processor is the brain of the PLC. It consists of microprocessor for implementing logic and controlling communication among the modules, as shown in Fig. 9.6. The processor accepts input data from various sensing devices, executes stored user program and sends appropriate output commands to control devices.
-The structure of a PLC is based on the same principles as those employed in computer architecture.
-In programmable logic controller, electronic components are used. These electronic components work on digital signal. This digital code, such as ‘101101010’, is notunderstood by a human. In such a condition, there is a gap between the machine and the human. To cover this gap, human machine interface is used. Human machine interface is user interface that connects an operator to the controller for an industrial system.
-There are three basic types of HMIs, pushbutton replacer, data handler and overseer.
-To connect human machine interface and programmable logic controller, USB, RS232, RS-485 are used, as shown in Fig. 9.10. A wiring schematic from the production line to the PLC is highly recommended. Fig. 9.11 shows RS-485 connector.
+PLC Architecture.
+The structure of a PLC is based on the same
+principles computer architecture.
+Fig. 9.6: Central processing unit of PLC.
+Fig. 9.7: Architecture of PLC.
+Human Machine Interface.
+In programmable logic controller, electronic components are used. These electronic components work on digital signal. This digital code, such as ‘101101010’, is notunderstood by a human. In such a condition, there is a gap between the machine and the human. To cover this gap, human machine interface is used. Human machine interface is user interface that connects an operator to the controller for an industrial system. There are three basic types of HMIs, pushbutton replacer, data handler and overseer.
+HMI and PLC Wiring.
+To connect human machine interface and programmable logic controller, USB, RS- 232, RS-485 are used, as shown in Fig. 9.10. A wiring schematic from the production line to the PLC is highly recommended. Fig. 9.11 shows RS-485 connector.
+Fig. 9.8: Human machine interface.
+Fig. 9.9: Block diagram showing the interconnection of HMI, PLC, driver, motor.
+Fig. 9.11: RS-485.
+Fig. 9.10: RS-485 is used to connect human machine interface and programmable logic controller.
+Practical Exercise.
+Demonstrate the pin allotment of RS-232.
+Fig. 9.12: USB.
+1. Take a RS-232 connector. Observe the number of pins in it, as shown in Fig. a.
+Fig. a: RS-232 pin.
+Fig. 9.13: RS-2322. Observe Table 1 to understand the pins of RS-232.
+Table1: Serial Port Pin and Signal Assignments.
+(Pin) over 1; Label; Signal Name; Signal type. CD; Carrier Detect; Control. 2; RD; Received Data; Data. 3; TD; Transmitted Data; Data. 4; DTR; Data Terminal Ready. GND; Signal Ground; Ground. 5/6; DSR; Data Set Ready; Control. 7/8; RTS; Request to Send; Control. CTS; Clear to Send; Control. 9; RI; Ring Indicator; Control.
+Check Your Progress.
+A. Multiple choice questions.
+1. PLC stands for blank.
+(a) Programmable logic controlling.
+(b) Programmable logic contact.
+(c) Programmable logical control.
+(d) Programmable logic control.
+2. Which of these is not a human machine interface mechanism?
+(a) Push button replacer.
+(b) Data handler.
+(c) Overseer.
+(d) Circuit breaking.
+3. Which of the following is not a part of the PLC?
+(a) Input stage.
+(b) Output stage.
+(c) Processor.
+(d) Storage.
+4. PLC is used in which type of industries?
+(a) Mechanical industries.
+(b) Automation industries.
+(c) Electronic industries.
+(d) Chemical industries.
+5. PLC was invented in the year blank.6. Which of following is known as the brain of PLC?
+(a) Input.
+(b) Output.
+(c) Processor.
+(d) Memory.
+7. Which of the following device is used for taking input?
+(a) Sensor.
+(b) Keyboard.
+(c) Joystick.
+(d) Mouse.
+8. Which of the following connector is used for connecting HMI and PLC?
+(a) USB.
+(d) All of the above.
+9. Identify the name of the connector in the following figure.
+10. Identify the name of the connector in the following figure.
+B. Fill in the blanks.
+1. In programmable
+electronic components are used. This electronic component works on blank signal.
+2. In order to provide physical interface between the processing unit and the user blank and blank interfacing is used.
+3. A blank is the brain of the PLC.
+4. To connect human machine interface and programmable logic controller USB, blank, blank are used.
+5. The three basic types of HMIs are push-button replacer, blank, and blank.
+C. State whether the following statements are True or False.
+1. Input scan detects the state of all input devices that are connected to the PLC.
+2. Program scan do not executes the user created program logic.3. Output scan energises or de-energises all output devices that are connected to the PLC.
+4. PLC is also utilised to process digital signal.
+5. HMI stands for human machine interface.
+D. Short answer questions.
+1. What is PLC?
+2. Into how many sections can a PLC be divided?
+3. Discuss the architecture of PLC.
+4. What is the role of HMI?
+5. List out the areas where PLC is used for controlling the operation.
+6. In PLC, what is the role of a processor?
+7. List the connectors that are used for the connection of PLC and HMI.

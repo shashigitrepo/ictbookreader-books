@@ -1,55 +1,443 @@
-vThe whole of science is nothing more than a refinement.
-of everyday thinking.” — ALBERT EINSTEIN v.
+Chapter 5.
+CONTINUITY AND DIFFERENTIABILITY.
+The whole of science is nothing more than a refinement
+of everyday thinking.” — ALBERT EINSTEIN.
+5.1 Introduction.
 This chapter is essentially a continuation of our study of differentiation of functions in Class XI. We had learnt to differentiate certain functions like polynomial functions and trigonometric functions. In this chapter, we introduce the very important concepts of continuity, differentiability and relations between them. We will also learn differentiation of inverse trigonometric functions. Further, we introduce a new class of functions called exponential and logarithmic functions. These functions lead to powerful techniques of differentiation. We illustrate certain geometrically obvious conditions through differential calculus. In the process, we will learn some fundamental theorems in this area.
-We start the section with two informal examples to get a feel of continuity. Consider the function
-1, if 0 ( ) 2, if 0 This function is of course defined at every point of the real line. Graph of this function is given in the Fig 5.1. One can deduce from the graph that the value of the function at nearby points on x-axis remain close to each other except at x = 0. At the points near and to the left of 0, i.e., at points like – 0.1, – 0.01, – 0.001, the value of the function is 1. At the points near and to the right of 0, i.e., at points like 0.1, 0.01,0.001, the value of the function is 2. Using the language of left and right hand limits, we may say that the left (respectively right) hand limit of f at 0 is 1 (respectively 2). In particular the left and right hand limits do not coincide. We also observe that the value of the function at x = 0 concides with the left hand limit. Note that when we try to draw the graph, we cannot draw it in one stroke, i.e., without lifting pen from the plane of the paper, we can not draw the graph of this function. In fact, we need to lift the pen when we come to 0 from left. This is one instance of function being not continuous at x = 0.
-Now, consider the function defined as
-This function is also defined at every point. Left and the right hand limits at x = 0 are both equal to 1. But the value of the function at x = 0 equals 2 which does not coincide with the common value of the left and right hand limits. Again, we note that we cannot draw the graph of the function without lifting the pen. This is yet another instance of a function being not continuous at x = 0.
-Naively, we may say that a function is continuous at a fixed point if we can draw the graph of the function around that point without lifting the pen from the plane of the paper.
-Mathematically, it may be phrased precisely as follows: Definition 1 Suppose f is a real function on a subset of the real numbers and let  c be a point in the domain of f. Then f is continuous at c if
-lim ( ) ( )
-More elaborately, if the left hand limit, right hand limit and the value of the function at x = c exist and equal to each other, then f is said to be continuous at x = c. Recall that if the right hand and left hand limits at x = c coincide, then we say that the common value is the limit of the function at x = c. Hence we may also rephrase  the definition of
-x = c. If f is not continuous at c, we say f is discontinuous at c and c is called a pointExample 1 Check the continuity of the function f given by f(x) = 2x + 3 at x = 1. Solution First note that the function is defined at the given point x = 1 and its value is 5. Then find the limit of the function at x = 1. Clearly lim ( ) lim(2 3) 2(1) 3 5 lim ( ) 5 (1) Thus Hence, f is continuous at x = 1. Example 2 Examine whether the function f given by f(x) = x squared is continuous at x = 0. Solution First note that the function is defined at the given point x = 0 and its value is 0. Then find the limit of the function at x = 0. Clearly lim ( ) lim 0 0 lim ( ) 0 (0) Thus Hence, f is continuous at x = 0. Example 3 Discuss the continuity of the function f given by f(x) = | x | at x = 0. Solution By definition , if 0 f(x) = , if 0 Clearly the function is defined at 0 and f(0) = 0. Left hand limit of f at 0 is lim ( ) lim (– ) 0 Similarly, the right hand limit of f at 0 is lim ( ) lim 0 Thus, the left hand limit, right hand limit and the value of the function coincide at x = 0. Hence, f is continuous at x = 0. Example 4 Show that the function f given by 3, if 0 f(x) = 1, if 0 is not continuous at x = 0.Solution The function is defined at x = 0 and its value at x = 0 is 1. When x ≠ 0, the function is given by a polynomial. Hence, lim ( ) =
-lim ( 3) 0 3 3 Since the limit of f at x = 0 does not coincide with f(0), the function is not continuous at x = 0. It may be noted that x = 0 is the only point of discontinuity for this function. Example 5 Check the points where the constant function f(x) = k is continuous. Solution The function is defined at all real numbers and by definition, its value at any real number equals k. Let c be any real number. Then lim ( ) = lim
-Since f(c) = k = lim → f(x) for any real number c, the function f is continuous at every real number. Example 6 Prove that the identity function on real numbers given by f(x) = x is continuous at every real number. Solution The function is clearly defined at every point and f (c) = c for every real number c. Also, lim ( )
-= lim
-Thus, lim →f(x) = c = f(c) and hence the function is continuous at every real number. Having defined continuity of a function at a given point, now we make a natural extension of this definition to discuss continuity of a function. Definition 2 A real function f is said to be continuous if it is continuous at every point in the domain of f.
-This definition requires a bit of elaboration. Suppose f is a function defined on a closed interval [a, b], then for f to be continuous, it needs to be continuous at every point in [a, b] including the end points a and b. Continuity of f at a means lim ( ) = f (a) and continuity of f  at b means lim ( ) = f(b)
-( )
-( )Example 7 Is the function defined by f(x) = | x |, a continuous function? Solution We may rewrite f as , if 0 f (x) = , if 0 By Example 3, we know that f is continuous at x = 0. Let c be a real number such that c < 0. Then f(c) = – c. Also lim ( ) = lim ( ) – (Why?) Since lim ( ) ( )
-,  f  is continuous at all negative real numbers. Now, let c be a real number such that c > 0. Then f (c) = c. Also lim ( ) = lim
-=                 (Why?) Since lim ( ) ( ) , f is continuous at all positive real numbers. Hence, f is continuous at all points. Example 8 Discuss the continuity of the function f given by f (x) = x cubed + x squared – 1. Solution Clearly f is defined at every real number c and its value at c is c cubed + c squared – 1. We also know that lim ( 1) 1 lim ( ) = Thus lim ( ) ( )
-, and hence f is continuous at every real number. This means f is a continuous function. Example 9 Discuss the continuity of the function f defined by f (x) = 1 x , x ≠ 0. Solution Fix any non zero real number c, we have 1 1 lim ( ) lim
-1 Also, since for c ≠ 0, ( ) , we have lim ( ) ( )
-and hence, f is continuous at every point in the domain of f. Thus f is a continuous function.We take this opportunity to explain the concept of infinity. This we do by analysing the function f (x) = 1 x near x = 0. To carry out this analysis we follow the usual trick of finding the value of the function at real numbers close to 0. Essentially we are trying to find the right hand limit of f at 0. We tabulate this in the following (Table 5.1).
-1 0.3 0.2
-0.1 = 10–1 0.01 = 10–2 0.001 = 10–3 10–n 1 3.333... 5 10
-100 = 10 squared 1000 = 10 cubed 10 to the power n We observe that as x gets closer to 0 from the right, the value of f (x) shoots up higher. This may be rephrased as: the value of f (x) may be made larger than any given number by choosing a positive real number very close to 0. In symbols, we write lim ( )
-(to be read as: the right hand limit of f (x) at 0 is plus infinity). We wish to emphasise that + ∞ is NOT a real number and hence the right hand limit of f at 0 does not exist (as a real number).
-Similarly, the left hand limit of f  at 0 may be found. The following table is self explanatory.
-– 1 – 0.3 – 0.2
-– 10–1 – 10–2 – 10–3 – 10–n – 1 – 3.333... – 5 – 10
-– 10 squared – 10 cubed – 10 to the power n
-From the Table 5.2, we deduce that the value of f(x) may be made smaller than any given number by choosing a negative real number very close to 0. In symbols, we write lim ( )
-(to be read as: the left hand limit of f (x) at 0 is minus infinity). Again, we wish to emphasise that – ∞ is NOT a real number and hence the left hand limit of f at 0 does not exist (as a real number). The graph of the reciprocal function given in Fig 5.3 is a geometric representation of the above mentioned facts.Example 10 Discuss the continuity of the function f defined by 2, if 1 f (x) = 2, if 1 Solution The function f is defined at all points of the real line. Case 1 If c < 1, then f(c) = c + 2. Therefore, lim ( ) lim( 2) 2 Thus, f is continuous at all real numbers less than 1. Case 2 If c > 1, then f (c) = c – 2. Therefore, lim ( ) lim (x – 2) = c – 2 = f (c) Thus, f is continuous at all points x > 1. Case 3 If c = 1, then the left hand limit of f at x = 1 is lim ( ) lim ( 2) 1 2 3 The right hand limit of f at x = 1 is lim ( ) lim ( 2) 1 2 1 Since the left and right hand limits of f at x = 1 do not coincide, f  is not continuous at x = 1. Hence x = 1 is the only point of discontinuity of f. The graph of the function is given in Fig 5.4. Example 11 Find all the points of discontinuity of the function f defined by 2, if 1 0, if 1 f (x) = 2, if 1 Solution As in the previous example we find that f is continuous at all real numbers x ≠ 1. The left hand limit of f at x = 1 is lim ( ) lim ( 2) 1 2 3 The right hand limit of f at x = 1 is lim ( ) lim ( 2) 1 2 1 Since, the left and right hand limits of f at x = 1 do not coincide, f is not continuous at x = 1. Hence x = 1 is the only point of discontinuity of f. The graph of the function is given in the Fig 5.5.Example 12 Discuss the continuity of the function defined by
-2, if 0 f(x) = 2, if 0
-Solution Observe that the function is defined at all real numbers except at 0. Domain of definition of this function is D1 ∪ D2 where  D1 = {x ∈ R : x < 0} and D2 = {x ∈ R : x > 0} Case 1 If c ∈ D1, then lim ( ) lim
-(x + 2)
-= c + 2 = f (c) and hence f is continuous in D1. Case 2 If c ∈ D2, then lim ( ) lim
-(– x + 2)
-= – c + 2 = f (c) and hence f is continuous in D2. Since f is continuous at all points in the domain of f, we deduce that f is continuous. Graph of this function is given in the Fig 5.6. Note that to graph this function we need to lift the pen from the plane of the paper, but we need to do that only for those points where the function is not defined. Example 13 Discuss the continuity of the function f given by
-, if 0 f (x) = , if 0 Solution Clearly the function is defined at every real number. Graph of the function is given in Fig 5.7. By inspection, it seems prudent to partition the domain of definition of f into three disjoint subsets of the real line. Let
-D1 = {x ∈ R : x < 0}, D2 = {0} and D3 = {x ∈ R : x > 0}
-Case 1 At any point in D1, we have f(x) = x squared and it is easy to see that it is continuous there (see Example 2). Case 2 At any point in D3, we have f(x) = x and it is easy to see that it is continuous there (see Example 6).Case 3 Now we analyse the function at x = 0. The value of the function at 0 is f(0) = 0. The left hand limit of  f at 0 is lim ( ) lim 0 0 The right hand limit of f at 0 is lim ( ) lim 0 Thus = f(0) and hence f is continuous at 0. This means that f is lim ( ) 0 continuous at every point in its domain and hence, f is a continuous function. Example 14 Show that every polynomial function is continuous. Solution Recall that a function p is a polynomial function if it is defined by p(x) = a0 + a1 x + ... + an x to the power n for some natural number n, an ≠ 0 and ai ∈ R. Clearly this function is defined for every real number. For a fixed real number c, we have lim ( ) ( ) By definition, p is continuous at c. Since c is any real number, p is continuous at every real number and hence p is a continuous function. Example 15  Find all the points of discontinuity of the greatest integer function defined by f (x) = [x], where [x] denotes the greatest integer less than or equal to x. Solution First observe that f is defined for all real numbers. Graph of the function is given in Fig 5.8. From the graph it looks like that f is discontinuous at every integral point. Below we explore, if this is true.Case 1 Let c be a real number which is not equal to any integer. It is evident from the graph that for all real numbers close to c the value of the function is equal to [c]; i.e., lim ( ) lim [ ] [ ]
-. Also f(c) = [c] and hence the function is continuous at all real numbers not equal to integers. Case 2 Let c be an integer. Then we can find a sufficiently small real number r > 0 such that [c – r] = c – 1 whereas [c + r] = c. This, in terms of limits mean that f (x) = c – 1, lim lim f (x) = c Since these limits cannot be equal to each other for any c, the function is discontinuous at every integral point.
-In the previous class, after having understood the concept of limits, we learnt some algebra of limits. Analogously, now we will study some algebra of continuous functions. Since continuity of a function at a point is entirely dictated by the limit of the function at that point, it is reasonable to expect results analogous to the case of limits. Theorem 1 Suppose f and g be two real functions continuous at a real number c. Then (1) f + g is continuous at x = c. (2) f – g is continuous at x = c. (3) f . g is continuous at x = c.
-is continuous at x = c, (provided g(c) ≠ 0). (4)
-Proof We are investigating continuity of (f + g) at x = c. Clearly it is defined at x = c. We have lim( )( ) = lim[ ( ) ( )] (by definition of f + g)
-= lim ( ) lim ( ) (by the theorem on limits) = f (c) + g(c) (as f and g are continuous) = (f + g) (c) (by definition of f + g) Hence, f + g is continuous at x = c. Proofs for the remaining parts are similar and left as an exercise to the reader.Remarks.
-(i)
-As a special case of (3) above, if f is a constant function, i.e., f (x) = λ for some real number λ, then the function (λ . g) defined by (λ . g) (x) = λ . g(x) is also continuous. In particular if λ = – 1, the continuity of f implies continuity of – f. As a special case of (4) above, if f is the constant function f (x) = λ, then the (ii) λ defined by is also continuous wherever g(x) ≠ 0. In function g ( ) ( ) particular, the continuity of g implies continuity of 1
-The above theorem can be exploited to generate many continuous functions. They also aid in deciding if certain functions are continuous or not. The following examples illustrate this: Example 16 Prove that every rational function is continuous. Solution Recall that every rational function f is given by ( ) ( ) , ( ) 0 ( ) where p and q are polynomial functions. The domain of f is all real numbers except points at which q is zero. Since polynomial functions are continuous (Example 14), f is continuous by (4) of  Theorem 1. Example 17 Discuss the continuity of sine function. Solution To see this we use the following facts lim sin 0 We have not proved it, but is intuitively clear from the graph of sin x near 0. Now, observe that f (x) = sin x is defined for every real number. Let c be a real number. Put x = c + h. If x → c we know that h → 0. Therefore lim ( ) = lim sin
-lim sin( ) = lim [sin cos cos sin ] = lim [sin cos ] lim [cos sin ] = = sin c + 0 = sin c = f (c) Thus lim → f (x) = f(c) and hence f is a continuous function.Remark A similar proof may be given for the continuity of cosine function. Example 18 Prove that the function defined by f(x) = tan x is a continuous function.
-Solution The function f (x) = tan x = sin x . This is defined for all real numbers such cos π . We have just proved that both sine and cosine that cos x ≠ 0, i.e., x ≠ (2n +1) 2 functions are continuous. Thus tan x being a quotient of two continuous functions is continuous wherever it is defined.
-An interesting fact is the behaviour of continuous functions with respect to composition of functions. Recall that if f and g are two real functions, then (f o g) (x) = f(g (x)) is defined whenever the range of g is a subset of domain of f. The following theorem (stated without proof) captures the continuity of composite functions. Theorem 2 Suppose f and g are real valued functions such that (f o g) is defined at c. If g is continuous at c and if f is continuous at g(c), then (f o g) is continuous at c.
-The following examples illustrate this theorem. Example 19 Show that the function defined by f(x) = sin (x squared) is a continuous function. Solution Observe that the function is defined for every real number. The function f may be thought of as a composition g o h of the two functions g and h, where g (x) = sin x and h(x) = x squared. Since both g and h are continuous functions, by Theorem 2, it can be deduced that f is a continuous function. Example 20 Show that the function f defined by f (x) = |1 – x + | x||, where x is any real number, is a continuous function. Solution Define g by g(x) = 1 – x + |x| and  h by h(x) = |x| for all real x. Then (h o g) (x) = h (g (x)) = h (1– x + |x |) = |1– x + | x|| = f (x) In Example 7, we have seen that h is a continuous function. Hence g being a sum of a polynomial function and the modulus function is continuous. But then f  being a composite of two continuous functions is continuous.
+5.2 Continuity.
+We start the section with two informal examples to get a feel of continuity. Consider the function.
+1, if x is less than or equal to 0 2, if x > 0 This function is of course defined at every point of the real line. Graph of this function is given in the Fig 5.1. One can deduce from the graph that the value of the function at nearby points on x-axis remain close to each other except at x = 0. At the points near and to the left of 0, i.e., at points like – 0.1, – 0.01, – 0.001, the value of the function is 1. At the points near and to the right of 0, i.e., at points like 0.1, 0.01,0.001, the value of the function is 2. Using the language of left and right hand limits, we may say that the left (respectively right) hand limit of f at 0 is 1 (respectively 2). In particular the left and right hand limits do not coincide. We also observe that the value of the function at x = 0 concides with the left hand limit. Note that when we try to draw the graph, we cannot draw it in one stroke, i.e., without lifting pen from the plane of the paper, we can not draw the graph of this function. In fact, we need to lift the pen when we come to 0 from left. This is one instance of function being not continuous at x = 0. Now, consider the function defined as.
+This function is also defined at every point. Left and the right hand limits at x = 0 are both equal to 1. But the value of the function at x = 0 equals 2 which does not coincide with the common value of the left and right hand limits. Again, we note that we cannot draw the graph of the function without lifting the pen. This is yet another instance of a function being not continuous at x = 0. Naively, we may say that a function is continuous at a fixed point if we can draw the graph of the function around that point without lifting the pen from the plane of the paper.
+Mathematically, it may be phrased precisely as follows: Definition 1 Suppose f is a real function on a subset of the real numbers and let c be a point in the domain of f. Then f is continuous at c if
+limc f x() = f c More elaborately, if the left hand limit, right hand limit and the value of the function at x = c exist and equal to each other, then f is said to be continuous at x = c. Recall that if the right hand and left hand limits at x = c coincide, then we say that the common value is the limit of the function at x = c. Hence we may also rephrase the definition of continuity as follows: a function is continuous at x = c if the function is defined at x = c and if the value of the function at x = c equals the limit of the function at x = c. If f is not continuous at c, we say f is discontinuous at c and c is called a point of discontinuity of f.Example 1 Check the continuity of the function f given by f(x) = 2x + 3 at x = 1.
+Solution First note that the function is defined at the given point x = 1 and its value is 5. Then find the limit of the function at x = 1. Clearly.
+Hence, f is continuous at x = 1.
+Example 2 Examine whether the function f given by f(x) = x squared is continuous at x = 0.
+Solution First note that the function is defined at the given point x = 0 and its value is 0. Then find the limit of the function at x = 0. Clearly.
+Hence, f is continuous at x = 0.
+Example 3 Discuss the continuity of the function f given by f(x) = | x | at x = 0.
+x, if x is greater than or equal to 0 Clearly the function is defined at 0 and f(0) = 0. Left hand limit of f at 0 is
+Similarly, the right hand limit of f at 0 is.
+Thus, the left hand limit, right hand limit and the value of the function coincide at x = 0. Hence, f is continuous at x = 0.
+Example 4 Show that the function f given by
+is not continuous at x = 0.Solution The function is defined at x = 0 and its value at x = 0 is 1. When x is not equal to 0, the function is given by a polynomial. Hence,
+Since the limit of f at x = 0 does not coincide with f(0), the function is not continuous at x = 0. It may be noted that x = 0 is the only point of discontinuity for this function.
+Example 5 Check the points where the constant function f(x) = k is continuous.
+Solution The function is defined at all real numbers and by definition, its value at any real number equals k. Let c be any real number. Then.
+Since f(c) = k = lim every real number.
+to f(x) for any real number c, the function f is continuous at.
+Example 6 Prove that the identity function on real numbers given by f(x) = x is continuous at every real number.
+Solution The function is clearly defined at every point and f (c) = c for every real number c. Also,
+to f(x) = c = f(c) and hence the function is continuous at every real number. Having defined continuity of a function at a given point, now we make a natural extension of this definition to discuss continuity of a function. Definition 2 A real function f is said to be continuous if it is continuous at every point in the domain of f. This definition requires a bit of elaboration. Suppose f is a function defined on a closed interval [a, b], then for f to be continuous, it needs to be continuous at every point in [a, b] including the end points a and b. Continuity of f at a means
+and continuity of f at b means
+b f x of this definition, if f is defined only at one point, it is continuous there, i.e., if the domain of f is a singleton, f is a continuous function.
+() do not make sense. As a consequenceExample 7 Is the function defined by f(x) = | x |, a continuous function?
+Solution We may rewrite f as.
+By Example 3, we know that f is continuous at x = 0. Let c be a real number such that c < 0. Then f(c) = – c. Also
+limc f x Since limc f x() = f c(), f is continuous at all negative real numbers. Now, let c be a real number such that c > 0. Then f (c) = c. Also
+Since limc f x() = f c(), f is continuous at all positive real numbers. Hence, f is continuous at all points.
+Example 8 Discuss the continuity of the function f given by f (x) = x cubed + x squared – 1.
+Solution Clearly f is defined at every real number c and its value at c is c cubed + c squared – 1. We also know that.
+Thus limc f x() = f c(), and hence f is continuous at every real number. This means f is a continuous function.
+Example 9 Discuss the continuity of the function f defined by f (x) = 1 over x, x is not equal to 0. Solution Fix any non zero real number c, we have
+lim f x() = lim 1 over x = 1 over c.
+Also, since for c is not equal to 0, f c = 1 over c, we have limc f x() = f c() and hence, f is continuous at every point in the domain of f. Thus f is a continuous function.We take this opportunity to explain the concept of infinity. This we do by analysing the function f (x) = 1 over x near x = 0. To carry out this analysis we follow the usual trick of finding the value of the function at real numbers close to 0. Essentially we are trying to find the right hand limit of f at 0. We tabulate this in the following (Table 5.1).
+x; 1; 0.3; 0.2; 0.1 = 10 to the power minus 1; 0.01 = 10 to the power minus 2; 0.001 = 10 to the power minus 3; 10–n. f (x); 1; 3.333; 5; 10; 100 = 10 squared; 1000 = 10 cubed; 10 to the power n.
+We observe that as x gets closer to 0 from the right, the value of f (x) shoots up higher. This may be rephrased as: the value of f (x) may be made larger than any given number by choosing a positive real number very close to 0. In symbols, we write
+(to be read as: the right hand limit of f (x) at 0 is plus infinity). We wish to emphasise that + ∞ is NOT a real number and hence the right hand limit of f at 0 does not exist (as a real number). Similarly, the left hand limit of f at 0 may be found. The following table is self explanatory.
+x; – 1; – 0.3; – 0.2; – 10 to the power minus 1; – 10 to the power minus 2; – 10 to the power minus 3; – 10–n. f (x); – 1; – 3.333; – 5; – 10; – 10 squared; – 10 cubed; – 10 to the power n.
+From the Table 5.2, we deduce that the value of f(x) may be made smaller than any given number by choosing a negative real number very close to 0. In symbols, we write lim f x() = −∞.
+(to be read as: the left hand limit of f (x) at 0 is minus infinity). Again, we wish to emphasise that – ∞ is NOT a real number and hence the left hand limit of f at 0 does not exist (as a real number). The graph of the reciprocal function given in Fig 5.3 is a geometric representation of the above mentioned facts.Example 10 Discuss the continuity of the function f defined by.
+Solution The function f is defined at all points of the real line. Case 1 If c < 1, then f(c) = c + 2. Therefore, lim f x() = lim(x + 2) + 2 Thus, f is continuous at all real numbers less than 1. Case 2 If c > 1, then f (c) = c – 2. Therefore,
+Thus, f is continuous at all points x > 1. Case 3 If c = 1, then the left hand limit of f at x = 1 is.
+The right hand limit of f at x = 1 is lim f x() = lim (x − 2) 1
+Since the left and right hand limits of f at x = 1 do not coincide, f is not continuous at x = 1. Hence x = 1 is the only point of discontinuity of f. The graph of the function is given in Fig 5.4.
+Example 11 Find all the points of discontinuity of the function f defined by.
+Solution As in the previous example we find that f is continuous at all real numbers x is not equal to 1. The left hand limit of f at x = 1 is lim f x() = lim (x + 2) 1.
+The right hand limit of f at x = 1 is lim f x() = lim (x − 2) 1
+Since, the left and right hand limits of f at x = 1 do not coincide, f is not continuous at x = 1. Hence x = 1 is the only point of discontinuity of f. The graph of the function is given in the Fig 5.5.Example 12 Discuss the continuity of the function defined by.
+Solution Observe that the function is defined at all real numbers except at 0. Domain of definition of this function is.
+D1 ∪ D2 where D1 = {x ∈ R: x < 0} and D2 = {x ∈ R: x > 0} Case 1 If c ∈ D1, then lim f x() = lim (x + 2) = c + 2 = f (c) and hence f is continuous in D1. Case 2 If c ∈ D2, then lim f x() = lim (– x + 2) = – c + 2 = f (c) and hence f is continuous in D2. Since f is continuous at all points in the domain of f, we deduce that f is continuous. Graph of this function is given in the Fig 5.6. Note that to graph this function we need to lift the pen from the plane of the paper, but we need to do that only for those points where the function is not defined. Example 13 Discuss the continuity of the function f given by.
+Solution Clearly the function is defined at every real number. Graph of the function is given in Fig 5.7. By inspection, it seems prudent to partition the domain of definition of f into three disjoint subsets of the real line. D1 = {x ∈ R: x < 0}, D2 = {0} and D3 = {x ∈ R: x > 0} Case 1 At any point in D1, we have f(x) = x squared and it is easy to see that it is continuous there (see Example 2).
+Case 2 At any point in D3, we have f(x) = x and it is easy to see that it is continuous there (see Example 6).Case 3 Now we analyse the function at x = 0. The value of the function at 0 is f(0) = 0. The left hand limit of f at 0 is.
+The right hand limit of f at 0 is
+lim f x() = 0 = f(0) and hence f is continuous at 0. This means that f is
+continuous at every point in its domain and hence, f is a continuous function. Example 14 Show that every polynomial function is continuous.
+Solution Recall that a function p is a polynomial function if it is defined by p(x) = a0 + a1 x +... + an x to the power n for some natural number n, an is not equal to 0 and ai ∈ R. Clearly this function is defined for every real number. For a fixed real number c, we have limc p x() = p c By definition, p is continuous at c. Since c is any real number, p is continuous at every real number and hence p is a continuous function.
+Example 15 Find all the points of discontinuity of the greatest integer function defined by f (x) = [x], where [x] denotes the greatest integer less than or equal to x.
+Solution First observe that f is defined for all real numbers. Graph of the function is given in Fig 5.8. From the graph it looks like that f is discontinuous at every integral point. Below we explore, if this is true.Case 1 Let c be a real number which is not equal to any integer. It is evident from the graph that for all real numbers close to c the value of the function is equal to [c]; i.e., lim f x() = lim [ ]x = [ ]c. Also f(c) = [c] and hence the function is continuous at all real
+numbers not equal to integers. Case 2 Let c be an integer. Then we can find a sufficiently small real number r > 0 such that [c – r] = c – 1 whereas [c + r] = c. This, in terms of limits mean that.
+Since these limits cannot be equal to each other for any c, the function is discontinuous at every integral point.
+5.2.1 Algebra of continuous functions.
+In the previous class, after having understood the concept of limits, we learnt some algebra of limits. Analogously, now we will study some algebra of continuous functions. Since continuity of a function at a point is entirely dictated by the limit of the function at that point, it is reasonable to expect results analogous to the case of limits. Theorem 1 Suppose f and g be two real functions continuous at a real number c. Then (1) f + g is continuous at x = c.
+(2) f – g is continuous at x = c.
+(3) f. g is continuous at x = c.
+(4) f over g
+is continuous at x = c, (provided g(c) is not equal to 0).
+Proof We are investigating continuity of (f + g) at x = c. Clearly it is defined at x = c. We have.
+(by the theorem on limits).
+(as f and g are continuous) (by definition of f + g).
+Hence, f + g is continuous at x = c. Proofs for the remaining parts are similar and left as an exercise to the reader.Remarks.
+(i) As a special case of (3) above, if f is a constant function, i.e., f (x) = λ for some real number λ, then the function (λ. g) defined by (λ. g) (x) = λ. g(x) is also continuous. In particular if λ = – 1, the continuity of f implies continuity of – f.
+(ii) As a special case of (4) above, if f is the constant function f (x) = λ, then the is also continuous wherever g(x) is not equal to 0. In ()
+function g particular, the continuity of g implies continuity of 1 over g. The above theorem can be exploited to generate many continuous functions. They also aid in deciding if certain functions are continuous or not. The following examples illustrate this:
+Example 16 Prove that every rational function is continuous.
+Solution Recall that every rational function f is given by
+where p and q are polynomial functions. The domain of f is all real numbers except points at which q is zero. Since polynomial functions are continuous (Example 14), f is continuous by (4) of Theorem 1.
+Example 17 Discuss the continuity of sine function.
+Solution To see this we use the following facts lim sin x = 0
+We have not proved it, but is intuitively clear from the graph of sin x near 0. Now, observe that f (x) = sin x is defined for every real number. Let c be a real number. Put x = c + h. If x to c we know that h to 0. Therefore () = lim sin x.
+= lim sin(c + h) = lim [sin cos h + cos sin ] = lim [sin cos ]h + lim [cos sin ] = sin c + 0 = sin c = f (c) to f (x) = f(c) and hence f is a continuous function.Remark A similar proof may be given for the continuity of cosine function.
+Example 18 Prove that the function defined by f(x) = tan x is a continuous function.
+Solution The function f (x) = tan x = sin x
+cos x. This is defined for all real numbers such π. We have just proved that both sine and cosine
+that cos x is not equal to 0, i.e., x is not equal to (2n +1) 2 functions are continuous. Thus tan x being a quotient of two continuous functions is continuous wherever it is defined. An interesting fact is the behaviour of continuous functions with respect to composition of functions. Recall that if f and g are two real functions, then (f o g) (x) = f(g (x)) is defined whenever the range of g is a subset of domain of f. The following theorem (stated without proof) captures the continuity of composite functions. Theorem 2 Suppose f and g are real valued functions such that (f o g) is defined at c. If g is continuous at c and if f is continuous at g(c), then (f o g) is continuous at c. The following examples illustrate this theorem.
+Example 19 Show that the function defined by f(x) = sin (x squared) is a continuous function.
+Solution Observe that the function is defined for every real number. The function f may be thought of as a composition g o h of the two functions g and h, where g (x) = sin x and h(x) = x squared. Since both g and h are continuous functions, by Theorem 2, it can be deduced that f is a continuous function.
+Example 20 Show that the function f defined by
+where x is any real number, is a continuous function.
+Solution Define g by g(x) = 1 – x + |x| and h by h(x) = |x| for all real x. Then.
+In Example 7, we have seen that h is a continuous function. Hence g being a sum of a polynomial function and the modulus function is continuous. But then f being a composite of two continuous functions is continuous.1. Prove that the function f(x) = 5x – 3 is continuous at x = 0, at x = – 3 and at x = 5.
+2. Examine the continuity of the function f(x) = 2x squared – 1 at x = 3.
+3. Examine the following functions for continuity.
+4. Prove that the function f(x) = x to the power n is continuous at x = n, where n is a positive integer.
+5. Is the function f defined by
+continuous at x = 0? At x = 1? At x = 2? Find all points of discontinuity of f, where f is defined by.
+13. Is the function defined byDiscuss the continuity of the function f, where f is defined by.
+17. Find the relationship between a and b so that the function f defined by
+is continuous at x = 3.
+18. For what value of λ is the function defined by 4 x + 1,
+if x > 0 continuous at x = 0? What about continuity at x = 1?
+19. Show that the function defined by g (x) = x – [x] is discontinuous at all integral points. Here [x] denotes the greatest integer less than or equal to x.
+20. Is the function defined by f(x) = x squared – sin x + 5 continuous at x = π?
+21. Discuss the continuity of the following functions:
+(a) f(x) = sin x + cos x.
+(b) f(x) = sin x – cos x.
+(c) f(x) = sin x. cos x.
+22. Discuss the continuity of the cosine, cosecant, secant and cotangent functions.
+23. Find all points of discontinuity of f, where.
+24. Determine if f defined by
+is a continuous function?25. Examine the continuity of f, where f is defined by sin x − cos, if x is not equal to 0 if x = 0
+Find the values of k so that the function f is continuous at the indicated point in Exercises 26 to 29.
+30. Find the values of a and b such that the function defined by
+is a continuous function.
+31. Show that the function defined by f(x) = cos (x squared) is a continuous function.
+32. Show that the function defined by f(x) = |cos x | is a continuous function.
+33. Examine that sin |x| is a continuous function.
+34. Find all the points of discontinuity of f defined by f(x) = |x | – |x + 1 |.
+5.3. Differentiability.
+Recall the following facts from previous class. We had defined the derivative of a real function as follows: Suppose f is a real function and c is a point in its domain. The derivative of f at c is defined byprovided this limit exists. Derivative of f at c is denoted by f ′(c) or d over (dx) ( ()) |c. The
+wherever the limit exists is defined to be the derivative of f. The derivative of f is
+d over (dx) ( ()) or if y = f (x) by dy
+dx or y′. The process of finding derivative of a function is called differentiation. We also use the phrase differentiate f(x) with respect to x to mean find f ′(x). The following rules were established as a part of algebra of derivatives:
+(2) (uv)′ = u′v + uv′ (Leibnitz or product rule).
+(3) u over v = (u′v−uv′) over (v2).
+The following table gives a list of derivatives of certain standard functions:
+f (x); x to the power n; sin x; cos x; tan x. f ′(x); nxn – 1; cos x; – sin x; sec x.
+Whenever we defined derivative, we had put a caution provided the limit exists. Now the natural question is; what if it doesn’t? The question is quite pertinent and so is
+does not exist, we say that f is not differentiable at c.
+In other words, we say that a function f is differentiable at a point c in its domain if both
+are finite and equal. A function is said
+to be differentiable in an interval [a, b] if it is differentiable at every point of [a, b]. As in case of continuity, at the end points a and b, we take the right hand limit and left hand limit, which are nothing but left hand derivative and right hand derivative of the function at a and b respectively. Similarly, a function is said to be differentiable in an interval (a, b) if it is differentiable at every point of (a, b).Theorem 3 If a function f is differentiable at a point c, then it is also continuous at that point. Proof Since f is differentiable at c, we have.
+But for x is not equal to c, we have.
+Hence f is continuous at x = c. Corollary 1 Every differentiable function is continuous. We remark that the converse of the above statement is not true. Indeed we have seen that the function defined by f(x) = |x | is a continuous function. Consider the left hand limit.
+The right hand limit.
+Since the above left and right hand limits at 0 are not equal, lim
+does not exist and hence f is not differentiable at 0. Thus f is not a differentiable function.
+5.3.1 Derivatives of composite functions.
+To study derivative of composite functions, we start with an illustrative example. Say, we want to find the derivative of f, where f (x) = (2x + 1) cubedOne way is to expand (2x + 1) cubed using binomial theorem and find the derivative as a polynomial function as illustrated below.
+Now, observe that where g(x) = 2x + 1 and h(x) = x cubed. Put t = g(x) = 2x + 1. Then f(x) = h(t) = t cubed. Thus
+df The advantage with such observation is that it simplifies the calculation in finding the derivative of, say, (2x + 1)100. We may formalise this observation in the following theorem called the chain rule. Theorem 4 (Chain Rule) Let f be a real valued function which is a composite of two
+functions u and v; i.e., f = v o u. Suppose t = u(x) and if both dt
+dt exist, we have
+dv dt We skip the proof of this theorem. Chain rule may be extended as follows. Suppose f is a real valued function which is a composite of three functions u, v and w; i.e., f = (w o u) o v. If t = v (x) and s = u (t), then
+provided all the derivatives in the statement exist. Reader is invited to formulate chain rule for composite of more functions.
+Example 21 Find the derivative of the function given by f(x) = sin (x squared).
+Solution Observe that the given function is a composite of two functions. Indeed, if t = u(x) = x squared and v(t) = sin t, then f (x) = (v o u) (x) = v(u(x)) = v(x squared) = sin x squaredPut t = u(x) = x squared. Observe that dt = cost and dx = 2x exist. Hence, by chain rule ⋅
+df dx = dt It is normal practice to express the final result only in terms of x. Thus
+df dx = cost ⋅ 2x = 2 cos x
+Differentiate the functions with respect to x in Exercises 1 to 8.
+1. sin (x squared + 5).
+2. cos (sin x).
+3. sin (ax + b).
+4. sec (tan (.
+5. (sin(ax+b)) over (cos(cx+d)).
+6. cos x cubed. sin (x to the power 5).
+7. 2 cot x).
+8. cos(.
+9. Prove that the function f given by
+is not differentiable at x = 1.
+10. Prove that the greatest integer function defined by
+f (x) = [x], 0 < x < 3 is not differentiable at x = 1 and x = 2.
+5.3.2 Derivatives of implicit functions.
+Until now we have been differentiating various functions given in the form y = f(x). But it is not necessary that functions are always expressed in this form. For example, consider one of the following relationships between x and y:
+In the first case, we can solve for y and rewrite the relationship as y = x – π. In the second case, it does not seem that there is an easy way to solve for y. Nevertheless, there is no doubt about the dependence of y on x in either of the cases. When a relationship between x and y is expressed in a way that it is easy to solve for y and write y = f(x), we say that y is given as an explicit function of x. In the latter case itis implicit that y is a function of x and we say that the relationship of the second type, above, gives function implicitly. In this subsection, we learn to differentiate implicit functions.
+Example 22 Find dy
+dx if x – y = π. Solution One way is to solve for y and rewrite the above as
+dy dx = 1 Alternatively, directly differentiating the relationship w.r.t., x, we have
+d over (dx) (x − y) = (dπ) over (dx).
+Recall that (dπ) over (dx) everywhere w.r.t., x. Thus
+means to differentiate the constant function taking value π
+d over (dx) () − d over (dx) () = 0
+dx dx = dx =1 Example 23 Find dy, if y + sin y = cos x. dx.
+Solution We differentiate the relationship directly with respect to x, i.e.,
+dy which implies using chain rule
++ d over (dx) (sin) = d over (dx) (cos)5.3.3 Derivatives of inverse trigonometric functions.
+We remark that inverse trigonometric functions are continuous functions, but we will not prove this. Now we use chain rule to find derivatives of these functions.
+Example 24 Find the derivative of f given by f(x) = sin x assuming it exists.
+Solution Let y = sin x. Then, x = sin y. Differentiating both sides w.r.t. x, we get
+Observe that this is defined only for cos y is not equal to 0, i.e., sin x is not equal to −
+i.e., x ∈ (– 1, 1). To make this result a bit more attractive, we carry out the following manipulation. Recall that for x ∈ (– 1, 1), sin (sin x) = x and hence cos y = 1 – (sin y) squared = 1 – (sin (sinx)) squared = 1 – x squared.
+2 2, cos y is positive and hence cos y =dx in the following:
+1. 2x + 3y = sin x.
+2. 2x + 3y = sin y.
+3. ax + by squared = cos y.
+4. xy + y squared = tan x + y.
+7. siny + cos xy = κ.
+8. sinx + cos y = 1.
+9. y = sin.
+(2x) over (1+x2).
+10. y = tan.
+11. y = cos.
+12. y = sin.
+13. y = cos.
+(2x) over (1+x2).
+14. y = sin.
+15. y = sec.
+5.4 Exponential and Logarithmic Functions.
+Till now we have learnt some aspects of different classes of functions like polynomial functions, rational functions and trigonometric functions. In this section, we shall learn about a new class of (related) functions called exponential functions and logarithmic functions. It needs to be emphasized that many statements made in this section are motivational and precise proofs of these are well beyond the scope of this text. The Fig 5.9 gives a sketch of y = f1(x) = x, y = f2(x) = x squared, y = f3(x) = x cubed and y = f4(x) = x to the power 4. Observe that the curves get steeper as the power of x increases. Steeper the curve, faster is the rate of growth. What this means is that for a fixed increment in the value of x (> 1), the increment in the value of y = fn (x) increases as n increases for n = 1, 2, 3, 4. It is conceivable that such a statement is true for all positive values of n,where fn (x) = x to the power n. Essentially, this means that the graph of y = fn (x) leans more towards the y-axis as n increases. For example, consider f10(x) = x to the power 1 0 and f15(x) = x to the power 1 5. If x increases from 1 to 2, f10 increases from 1 to 2 to the power 1 0 whereas f15 increases from 1 to 2 to the power 1 5. Thus, for the same increment in x, f15 grow faster than f10. Upshot of the above discussion is that the growth of polynomial functions is dependent on the degree of the polynomial function – higher the degree, greater is the growth. The next natural question is: Is there a function which grows faster than any polynomial function. The answer is in affirmative and an example of such a function is y = f(x) = 10x. Our claim is that this function f grows faster than fn (x) = x to the power n for any positive integer n. For example, we can prove that 10x grows faster than f100 (x) = x100. For large values = 101000.
+of x like x = 10 cubed, note that f100 (x) = (10 cubed)100 = 10300 whereas f(10 cubed) = 10 Clearly f (x) is much greater than f100 (x). It is not difficult to prove that for all x > 10 cubed, f (x) > f100 (x). But we will not attempt to give a proof of this here. Similarly, by choosing large values of x, one can verify that f(x) grows faster than fn (x) for any positive integer n.
+Definition 3 The exponential function with positive base b > 1 is the function
+y = f (x) = bx The graph of y = 10x is given in the Fig 5.9. It is advised that the reader plots this graph for particular values of b like 2, 3 and 4. Following are some of the salient features of the exponential functions:
+(1) Domain of the exponential function is R, the set of all real numbers.
+(2) Range of the exponential function is the set of all positive real numbers.
+(3) The point (0, 1) is always on the graph of the exponential function (this is a restatement of the fact that b to the power 0 = 1 for any real b > 1).
+(4) Exponential function is ever increasing; i.e., as we move from left to right, the graph rises above.(5) For very large negative values of x, the exponential function is very close to 0. In other words, in the second quadrant, the graph approaches x-axis (but never meets it).
+Exponential function with base 10 is called the common exponential function. In the Appendix A.1.4 of Class XI, it was observed that the sum of the series
+is a number between 2 and 3 and is denoted by e. Using this e as the base we obtain an extremely important exponential function y = ex. This is called natural exponential function. It would be interesting to know if the inverse of the exponential function exists and has nice interpretation. This search motivates the following definition.
+Definition 4 Let b > 1 be a real number. Then we say logarithm of a to base b is x if bx = a. Logarithm of a to base b is denoted by logb a. Thus logb a = x if bx = a. Let us work with a few explicit examples to get a feel for this. We know 2 cubed = 8. In terms of logarithms, we may rewrite this as log2 8 = 3. Similarly, 10 to the power 4 = 10000 is equivalent to saying log10 10000 = 4. Also, 625 = 5 to the power 4 = 25 squared is equivalent to saying log5 625 = 4 or log25 625 = 2. On a slightly more mature note, fixing a base b > 1, we may look at logarithm as a function from positive real numbers to all real numbers. This function, called the logarithmic function, is defined by
+logb: R+ to R x to logb x = y if by = x As before if the base b = 10, we say it is common logarithms and if b = e, then we say it is natural logarithms. Often natural logarithm is denoted by ln. In this chapter, log x denotes the logarithm function to base e, i.e., ln x will be written as simply log x. The Fig 5.10 gives the plots of logarithm function to base 2, e and 10.
+Some of the important observations about the logarithm function to any base b > 1 are listed below:(1) We cannot make a meaningful definition of logarithm of non-positive numbers and hence the domain of log function is R+.
+(2) The range of log function is the set of all real numbers.
+(3) The point (1, 0) is always on the graph of the log function.
+(4) The log function is ever increasing, i.e., as we move from left to right the graph rises above.
+(5) For x very near to zero, the value of log x can be made lesser than any given real number. In other words in the fourth quadrant the graph approaches y-axis (but never meets it).
+(6) Fig 5.11 gives the plot of y = ex and y = ln x. It is of interest to observe that the two curves are the mirror images of each other reflected in the line y = x.
+Two properties of ‘log’ functions are proved below:
+(1) There is a standard change of base rule to obtain loga p in terms of logb p. Let loga p = α, logb p = β and logb a = γ. This means aα = p, bβ = p and bγ = a. Substituting the third equation in the first one, we have.
+(bγ)α = bγα = p Using this in the second equation, we get bβ = p = bγα.
+(2) Another interesting property of the log function is its effect on products. Let logb pq = α. Then bα = pq. If logb p = β and logb q = γ, then bβ = p and bγ = q. But then bα = pq = bβbγ = bβ + γ which implies α = β + γ, i.e.,
+logb pq = logb p + logb qA particularly interesting and important consequence of this is when p = q. In this case the above may be rewritten as
+logb p squared = logb p + logb p = 2 log p.
+An easy generalisation of this (left as an exercise!) is
+for any positive integer n. In fact this is true for any real number n, but we will not attempt to prove this. On the similar lines the reader is invited to verify
+Example 25 Is it true that x = elog x for all real x?
+Solution First, observe that the domain of log function is set of all positive real numbers. So the above equation is not true for non-positive real numbers. Now, let y = elog x. If y > 0, we may take logarithm which gives us log y = log (elog x) = log x. log e = log x. Thus y = x. Hence x = elog x is true only for positive values of x.
+One of the striking properties of the natural exponential function in differential calculus is that it doesn’t change during the process of differentiation. This is captured in the following theorem whose proof we skip.
+Theorem 5*.
+(1) The derivative of ex w.r.t., x is ex; i.e., d over (dx).
+(ex) = ex. (log x) = 1 over x.
+(2) The derivative of log x w.r.t., x is 1 over x; i.e., d over (dx) Example 26 Differentiate the following w.r.t. x:
+(ii) sin (log x), x > 0.
+(iii) cos (ex).
+(iv) ecos x.
+Solution.
+(i) Let y = e– x. Using chain rule, we have.
+(ii) Let y = sin (log x). Using chain rule, we have
+dx = cos (log) ⋅ d over (dx) (log) = cos (log).
+* Please see supplementary material on Page 222.(iii) Let y = cos (ex). Using chain rule, we have.
+(iv) Let y = ecos x. Using chain rule, we have.
+Differentiate the following w.r.t. x:
+4. sin (tan e–x).
+5. log (cos ex).
+8. log (log x), x > 1.
+9. cos, log x.
+10. cos (log x + ex), x > 0.
+5.5. Logarithmic Differentiation.
+In this section, we will learn to differentiate certain special class of functions given in the form y = f (x) = [u(x)]v (x) By taking logarithm (to base e) the above may be rewritten as
+log y = v(x) log [u(x)] Using chain rule we may differentiate this to get
+The main point to be noted in this method is that f(x) and u(x) must always be positive as otherwise their logarithms are not defined. This process of differentiation is known as logarithms differentiation and is illustrated by the following examples:Solution Let.
+Taking logarithm on both sides, we have
+log y = 1/2 [log (x – 3) + log (x squared + 4) – log (3x squared + 4x + 5)].
+Now, differentiating both sides w.r.t. x, we get.
+(2x) over (x2+4).
+(2x) over (x2+4).
+(2x) over (x2+4).
+Example 28 Differentiate ax w.r.t. x, where a is a positive constant.
+Solution Let y = ax. Then
+log y = x log a Differentiating both sides w.r.t. x, we have
+1 over y dy dx = log a
+dy dx = y log a
+d over (dx) (a) = ax log a.
+Alternatively.
+= ex log a. log a = ax log a.Example 29 Differentiate xsin x, x > 0 w.r.t. x.
+Solution Let y = xsin x. Taking logarithm on both sides, we have
+dx = sin x d over (dx) (log)x + log x d over (dx) (sin).
+1 over y dy dx = (sin) 1 over x + log x cos x sin x + cos x log x x.
+Example 30 Find dy
+dx, if yx + xy + xx = ab. Solution Given that yx + xy + xx = ab. Putting u = yx, v = xy and w = xx, we get u + v + w = ab
+du Now, u = yx. Taking logarithm on both sides, we have
+log u = x log y Differentiating both sides w.r.t. x, we have
+= x d over (dx) (log)y + log y d over (dx) ()Taking logarithm on both sides, we have
+log v = y log x Differentiating both sides w.r.t. x, we have
+= y d over (dx) (log) + log x.
+Again Taking logarithm on both sides, we have log w = x log x. Differentiating both sides w.r.t. x, we have
+= x d over (dx) (log)x + log x ⋅ d over (dx) ()
+dw dx = w (1 + log x) = xx (1 + log x)
+(x. yx – 1 + xy. log x) dy
+dx = – xx (1 + log x) – y. xy to the power minus 1 – yx log y.Differentiate the functions given in Exercises 1 to 11 w.r.t. x.
+1. cos x. cos 2x. cos 3x.
+3. (log x)cos x.
+6. x + 1 over x.
+7. (log x)x + xlog x.
+8. (sin x)x + sin.
+9. xsin x + (sin x)cos x.
+11. (x cos x)x +
+dx of the functions given in Exercises 12 to 15.
+14. (cos x)y = (cos y)x.
+16. Find the derivative of the function given by f(x) = (1 + x) (1 + x squared) (1 + x to the power 4) (1 + x to the power 8) and hence find f′(1).
+17. Differentiate (x squared – 5x + 8) (x cubed + 7x + 9) in three ways mentioned below:
+(i) by using product rule.
+(ii) by expanding the product to obtain a single polynomial.
+(iii) by logarithmic differentiation. Do they all give the same answer?
+18. If u, v and w are functions of x, then show that
+dx. w + u. v dw in two ways - first by repeated application of product rule, second by logarithmic differentiation.
+5.6 Derivatives of Functions in Parametric Forms.
+Sometimes the relation between two variables is neither explicit nor implicit, but some link of a third variable with each of the two variables, separately, establishes a relation between the first two variables. In such a situation, we say that the relation betweenthem is expressed via a third variable. The third variable is called the parameter. More precisely, a relation expressed between two variables x and y in the form x = f(t), y = g (t) is said to be parametric form with t as a parameter.
+In order to find derivative of function in such form, we have by chain rule.
+Example 31 Find dy
+dx, if x = a cos θ, y = a sin θ.
+x = a cos θ, y = a sin θ.
+(dx) over (dθ).
+= – a sin θ, (dy) over (dθ).
+(dy) over (dθ).
+(dx) over (dθ)
+a cos θ − a sin θ
+Example 32 Find dy, if x = at squared, y = 2at. Solution Given that x = at squared, y = 2at
+dt = 2at and dy.
+(2a) over (2at)Example 33 Find dy, if x = a (θ + sin θ), y = a (1 – cos θ).
+Solution We have (dx) over (dθ).
+= a(1 + cos θ), (dy) over (dθ).
+(dy) over (dθ).
+(dx) over (dθ)
+a sin θ a (1 + cos).
+Note It may be noted here that dy without directly involving the main variables x and y.
+dx is expressed in terms of parameter only
+dy Solution Let x = a cos θ, y = a sin θ. Then.
+Example 34 Find.
+= a (cos θ + (sin θ = a.
+Hence, x = a cosθ, y = a sinθ is parametric equation of.
+(dx) over (dθ).
+= – 3a cos2 θ sin θ and (dy) over (dθ) (dy) over (dθ) 3 sin a.
+(dx) over (dθ)If x and y are connected parametrically by the equations given in Exercises 1 to 10,
+without eliminating the parameter, Find dy.
+2. x = a cos θ, y = b cos θ.
+3. x = sin t, y = cos 2t.
+4. x = 4t, y = 4 over t.
+5. x = cos θ – cos 2θ, y = sin θ – sin 2θ.
+6. x = a (θ – sin θ), y = a (1 + cos θ)
+cos t + log tan t over 2 y = a sin t.
+9. x = a sec θ, y = b tan θ.
+10. x = a (cos θ + θ sin θ), y = a (sin θ – θ cos θ).
+5.7 Second Order Derivative
+dy dx = f ′(x) If f′(x) is differentiable, we may differentiate (1) again w.r.t. x. Then, the left hand
+side becomes d over (dx)
+dy dx which is called the second order derivative of y w.r.t. x and
+. The second order derivative of f(x) is denoted by f ″(x). It is also
+denoted by D squared y or y″ or y2 if y = f(x). We remark that higher order derivatives may be defined similarly.d y Solution Given that y = x cubed + tan x. Then.
+Example 35 Find.
+= 6x + 2 sec x. sec x tan x = 6x + 2 sec x tan x.
+Example 36 If y = A sin x + B cos x, then prove that.
+Solution We have
+dy dx = A cos x – B sin x
+(A cos x – B sin x) = – A sin x – B cos x = – y
+Example 37 If y = 3e squared x + 2e cubed x, prove that.
+Solution Given that y = 3e squared x + 2e cubed x. ThenExample 38 If y = sin x, show that (1 – x squared).
+Solution We have y = sinx. Then.
+(2x) over (21−x)
+dy − x dx = 0 Alternatively, Given that y = sinx, we have
+Find the second order derivatives of the functions given in Exercises 1 to 10.
+3. x. cos x.
+4. log x.
+5. x cubed log x.
+6. ex sin 5x.
+7. e to the power 6 x cos 3x.
+8. tanx.
+9. log (log x).
+10. sin (log x).
+11. If y = 5 cos x – 3 sin x, prove that12. If y = cos x, Find
+in terms of y alone.
+13. If y = 3 cos (log x) + 4 sin (log x), show that x squared y2 + xy1 + y = 0.
+14. If y = Aemx + Benx, show that.
+15. If y = 500e to the power 7 x + 600e–7x, show that.
+16. If ey (x + 1) = 1, show that.
+17. If y = (tan x) squared, show that (x squared + 1) squared y2 + 2x (x squared + 1) y1 = 2.
+Example 39 Differentiate w.r.t. x, the following function:
+(ii) log7 (log x).
+Solution.
+(i) Let y.
+Note that this function is defined at all real numbers x > − 2/3. Therefore.
+(2x) over 3.
+This is defined for all real numbers x > − 2/3.(ii) Let y = log7 (log x) = log (log) log7
+x (by change of base formula).
+The function is defined for all real numbers x > 1. Therefore.
+Example 40 Differentiate the following w.r.t. x.
+(i) cos –1 (sin x).
+(ii) tan.
+(iii) sin.
+(i) Let f (x) = cos –1 (sin x). Observe that this function is defined for all real numbers. We may rewrite this function as.
+(ii) Let f(x) = tan –1.
+. Observe that this function is defined for all real
+numbers, where cos x is not equal to – 1; i.e., at all odd multiplies of π. We may rewrite this function asObserve that we could cancel cos
+x over 2 in both numerator and denominator as it
+is not equal to zero. Thus f ′(x) = 1/2.
+(iii) Let f(x) = sin.
+. To find the domain of this function we need to find all
+is less than or equal to 1. Since the quantity in the middle is always positive,
+we need to find all x such that
+is less than or equal to 1, i.e., all x such that 2x + 1 is less than or equal to 1 + 4x. We
+may rewrite this as 2 is less than or equal to 1 over (2x).
++ 2x which is true for all x. Hence the function is defined at every real number. By putting 2x = tan θ, this function may be rewritten asExample 41 Find f ′(x) if f(x) = (sin x)sin x for all 0 < x < π. Solution The function y = (sin x)sin x is defined for all positive real numbers. Taking logarithms, we have
+log y = log (sin x)sin x = sin x log (sin x).
+= cos x log (sin x) + sin x.
+= cos x log (sin x) + cos x = (1 + log (sin x)) cos x
+dy dx = y((1 + log (sin x)) cos x) = (1 + log (sin x)) ( sin x)sin x cos x
+Example 42 For a positive constant a find dy.
+Solution Observe that both y and x are defined for all real t is not equal to 0. Clearly
+dy dt = d over (dt)
+dx dt = a t + 1 over t
+dx dt is not equal to 0 only if t is not equal to ± 1. Thus for t is not equal to ± 1,Example 43 Differentiate sin x w.r.t. e cos x.
+Solution Let u (x) = sin x and v (x) = e cos x. We want to find
+dx = 2 sin x cos x and dv
+dx = e cos x (– sin x) = – (sin x) e cos x.
+Miscellaneous Exercise on Chapter 5.
+Differentiate w.r.t. x the function in Exercises 1 to 11.
+2. sin x + cos x.
+4. sin(x.
+6. cot.
+7. (log x)log x, x > 1.
+8. cos (a cos x + b sin x), for some constant a and b. 4.
+9. (sin x – cos x) (sin x – cos x),
+10. xx + xa + ax + aa, for some fixed a > 0 and x > 012. Find dy, if y = 12 (1 – cos t), x = 10 (t – sin t), − dx.
+13. Find dy
+dx, if y = sin x + sin 1+ y + y.
+15. If (x – a) squared + (y – b) squared = c squared, for some c > 0, prove that
+dx is a constant independent of a and b.
+16. If cos y = x cos (a + y), with cos a is not equal to ± 1, prove that
+cos (a + y) sin a.
+17. If x = a (cos t + t sin t) and y = a (sin t – t cos t), find.
+18. If f(x) = | x |3, show that f ″(x) exists for all real x and find it.
+19. Using the fact that sin (A + B) = sin A cos B + cos A sin B and the differentiation, obtain the sum formula for cosines.
+20. Does there exist a function which is continuous everywhere but not differentiable at exactly two points? Justify your answer.A real valued function is continuous at a point in its domain if the limit of the
+function at that point equals the value of the function at that point. A function is continuous if it is continuous on the whole of its domain.
+Sum, difference, product and quotient of continuous functions are continuous.
+i.e., if f and g are continuous functions, then.
+(f ± g) (x) = f (x) ± g(x) is continuous.
+(f. g) (x) = f (x). g(x) is continuous.
+Every differentiable function is continuous, but the converse is not true.
+Chain rule is rule to differentiate composites of functions. If f = v o u, t = u (x)
+and if both dt.
+Following are some of the standard derivatives (in appropriate domains):
+d over (dx) (log x) = 1 over x.
+Logarithmic differentiation is a powerful technique to differentiate functions
+of the form f (x) = [u (x)]v (x). Here both f (x) and u(x) need to be positive for this technique to make sense.

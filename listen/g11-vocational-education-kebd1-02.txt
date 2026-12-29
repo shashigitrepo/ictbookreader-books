@@ -1,11 +1,841 @@
-Biometrics is a biological characteristic of a person. The biometric process involves automated methods of verifying the identity of an individual. A standard biometric device consists of components, such as sensor, storage, match algorithm, and decision process. It is important to know about the various biometric processes, such as enrolment, authentication, matching, verification and identification. There are various types of biometric devices used for capturing the various types of biometric data. The process of capturing the biometric data often refers to the biometric data entry. As each biometric data has distinguished features and devices, the necessary guidelines and precautions should be followed by the operator in biometric data entry. The devices should be connected properly to the computer system. Biometric system comprises biometric devices, computer hardware and software. These devices should interact with each other to function as a system. Biometric interface is the method by which biometric system component communicates with another.This unit covers the various biometric processes and terms associated with biometric technology. It also covers the biometric data entry for each kind of biometric data. The biometric data operator should also know the connectivity and interfacing of various biometric devices and the type of device required to capture the biometric data, which is covered in this unit.
+Procedures and Tools for Biometric Data.
+Introduction.
+Biometrics is a biological characteristic of a person. The biometric process involves automated methods of verifying the identity of an individual. A standard biometric device consists of components, such as sensor, storage, match algorithm, and decision process. It is important to know about the various biometric processes,
+authentication, matching, verification and identification. There are various types of biometric devices used for capturing the various types of biometric data. The process of capturing the biometric data often refers to the biometric data entry. As each biometric data has distinguished features and devices, the necessary guidelines and precautions should be followed by the operator in biometric data entry. The devices should be connected properly to the computer system. Biometric system comprises biometric devices, computer hardware and software. These devices should interact with each other to function as a system. Biometric interface is the method by which biometric system component communicates with another.This unit covers the various biometric processes and terms associated with biometric technology. It also covers the biometric data entry for each kind of biometric data. The biometric data operator should also know the connectivity and interfacing of various biometric devices and the type of device required to capture the biometric data, which is covered in this unit.
+Session 1: Biometric System and Devices.
 Suppose your teacher asks you to prepare a school ID card for all students of your class. To perform this job, you will require photographs, personal details and signature of every individual. For collecting all of these, you will need a camera, scanner and text processor. These devices are nothing but biometric devices. In this session you will understand the functioning of various biometric and input/output devices along with the biometric attendance machine.
 Biometric System.
-A standard biometric system comprises five main components—sensor, feature extractor, matcher, storage and decision module as shown in Fig. 2.1.
-Fig. 2.1 depicts that the sensor module is used to collect and digitise the biometric data. The sensor collects biometric data, such as fingerprint, palm or iris of the eye. The data collected is then converted into a digital format in preprocessing stage. The feature extractor checks the quality of the digitised image, extracts the feature set and generates the template. The database module is used to store the collected feature set stored in the template during the enrolment phase. A person’s biographical information is used to identify the individual, such as name, employee number, PIN, address is also stored in the database. A matching module comparesthe feature set with templates stored in the database. A matching algorithm is used to compare the scanned data to the stored templates. After authenticating the individual, the device can grant access to the system.
+A standard biometric system comprises five main components—sensor,
+extractor, storage and decision module as shown in Fig. 2.1.
+Fig. 2.1 depicts that the sensor module is used to collect and digitise the biometric data. The sensor collects biometric data, such as fingerprint, palm or iris of the eye. The data collected is then converted into a digital format in preprocessing stage. The feature extractor checks the quality of the digitised image, extracts the feature set and generates the template. The database module is used to store the collected feature
+the template during the enrolment phase. A person’s biographical information is used to identify the individual, such as name, employee number, PIN, address is also stored in the database. A matching module compares.
+Fig. 2.1: Block diagram of biometric systemthe feature set with templates stored in the database. A matching algorithm is used to compare the scanned data to the stored templates. After authenticating the individual, the device can grant access to the system.
 Biometric Processes.
 There are various processes involved in biometric system, such as enrolment, template and matching.
+Enrolment.
 Enrolment is the process of collecting biometric samples from a user. A biometric sample is biometric data acquired during submission. It is used to generate biometric templates. A biometric device is used to acquire biometric samples. These samples are then processed and stored for use in a biometric system. Enrolment is the first stage for biometric authentication because enrolment generates a template that will be used for matching. Normally, three samples of the same biometric are captured by the device and averages of them are produced as an enrolment template. Fig. 2.2 illustrates the enrolment process.
-The first step in enrolment is biometric presentation or submission of biometric data to biometric system. For example, placing a finger on the scanner for submission of fingerprint data or looking into the iris camera to present the iris image. The fingerprint pressed by the user is captured by the biometric device, the captured data is processed by the device to extract the feature, the extracted feature is converted to machine readable form and then stored in the database. Feature extraction is the process of extracting the key featuresof biometric sample to generate a template. Common physiological and behavioural characteristics used in feature extraction are given in Table 2.1.
-Enrolment should be done under the routine matching conditions. For example, for matching the voice biometric data in a noisy environment, the enrolment of voice may be done in the same environment so the captured voice can be matched with the template. Biometrics of a person change over a period of time. Many biometric systems update the changes by continuously averaging. The various acquisition devices and biometric sample associated with each biometric technology are given in Table 2.1.
-A biometric template is a digital reference of distinct characteristics extracted from a biometric sample. Templates are used during biometric authentication as the basis for comparison. Templates are only a record of distinguishing features, they are not an image or record of the actual fingerprint or voice. The information stored in the template is proprietary to biometric vendors. Biometric templates are not interoperable, means a template generated in vendor A’s finger-scan system cannot be compared to a template generated in vendor B’s finger-scan system.
+Fig. 2.2: Enrolment process.
+The first step in enrolment is biometric presentation or submission of biometric data to biometric system. For example, placing a finger on the scanner for submission of fingerprint data or looking into the iris camera to present the iris image. The fingerprint pressed by the user is captured by the biometric device, the captured data is processed by the device to extract the feature, the extracted feature is converted to machine readable form and then stored in the database. Feature extraction is the process of extracting the key featuresof biometric sample to generate a template. Common physiological and behavioural characteristics used in feature extraction are given in Table 2.1. Enrolment should be done under the routine matching conditions. For example, for matching the voice biometric data in a noisy environment, the enrolment of voice may be done in the same environment so the captured voice can be matched with the template. Biometrics of a person change over a period of time. Many biometric
+systems update the changes by continuously averaging. The various acquisition devices and biometric sample associated with each biometric technology are given in Table 2.1. Table 2.1: Biometric device, biometric sample and for various biometric technology. Biometric Technology; Biometric Device; Biometric Sample; Feature Extracted. Finger-scan; Fingerprint scanner, mouse, chip or reader embedded in keyboard; Fingerprint image; endings and bifurcations fingerprint; on. Voice-scan; Microphone, telephone; Voice recording; of vocal pattern. Facial-scan; Web camera, video camera; Facial image; nose, position of cheekbones. Iris-scan; Iris scanner; Iris image; Furrows and striations in iris. Retina-scan; Retina scanner; Retina image; Blood vessel patterns on retina. Hand-scan; Hand scanner; joints in hands and fingers. Templates A biometric template is a digital reference of distinct characteristics extracted from a biometric sample. Templates are used during biometric authentication as the basis for comparison. Templates are only a record of distinguishing features, they are not an image or record of the actual fingerprint or voice. The information stored in the template is proprietary to biometric vendors. Biometric templates are not interoperable, means a template generated in vendor A’s finger-scan system cannot be compared to a template generated in vendor.
+Location and direction of ridge.
+Frequency, cadence, and duration.
+Relative position and shape of.
+Hand image Height and width of bones and.
+B’s finger-scan system.Matching.
+Matching is the comparison of template produced at the time of enrolment with the captured data at the time of access. A match attempt results in a score which is compared against a threshold. If the score exceeds the threshold, the result is a match; if the score falls below the threshold, the result is a non-match. Threshold is a predefined number, which establishes the degree of correlation necessary for a comparison to match. If the score resulting from template comparison exceeds the threshold, the templates are a ‘match’. There are three ways a match can fail.
+Failure to enroll is the failure of the technology to extract distinguishing features appropriate to that technology and hence not able to enroll the enrollee.
+False match occurs when a sample is incorrectly matched to a template in the database.
+False non-match occurs when a sample is incorrectly not matched to a truly matching template in the database.
+False match and false non-match describe the matching process between a live sample and a biometric template.
+Biometric Authentication.
+Biometrics allow a person to be identified and authenticated based on the biometric data which is unique and specific. Biometric authentication works by comparing two sets of data, the data stored during the enrolment with the live captured data. If the two data are nearly identical, the biometric data is authenticated. The match between the two data sets has to be nearly identical. It is impossible for two biometric data to match 100 per cent.
+Verification and Identification.
+Biometric authentication is used in two ways—to prove who you are and to prove who you are not. It is important to understand the significant difference between verification and identification.Verification (1:1, matching, authentication).
+Verification is the one-to-one process to confirm an individual’s claimed identity by comparing a submitted biometric sample to a database of templates. It requires that an identity be claimed, after which the individual’s enrolment template is located and compared with the verification template. For example, a user with three enrolled finger-scan templates may be able to place any of the three fingers to verify, and the system performs 1:1 matches against the user’s enrolled templates until a match is found. The flowchart shown in Fig. 2.3 illustrates the verification process. In Aadhaar based biometric attendance system the user first enters his or her Aadhaar number to claim identity and then presents the finger on the sensor. The biometric system first checks whether the Aadhaar number entered by the user is correct or not by checking in the database. If the Aadhaar number does not exist in database then the user is not authenticated itself in the first step. If the Aadhaar number is correct and found in the database then the biometric data is presented to the system and further matching is done with the enrolled template. If the captured data matches with the enrolled template then the person is authenticated as authorised, otherwise if the captured data is not matched somehow then the person is not identified by the system.
+Does user exist in database.
+Fig. 2.3: Verification process.
+Identification (1:N, one-to-many).
+It is a one-to-many process of determining a person’s identity by performing matches against multiple biometric templates. If it matches with any of the templates then the identity of the enrollee is determined. In an identification application, the biometric device reads a sample and compares that sample against every template in the database. Identification applications require a highly robust and distinctive biometric, otherwise the error rates falsely matching and falsely non-matching users samples against templates cause security problems. There are two types of identification systems—positive and negative identification.Fig. 2.4 (a): Positive identification.
+(a) Positive identification systems:
+are designed to find a match for a user in a database. Positive identification system identify a person based on the match of presented biometric data with the biometric data present in the database. A flowchart for positive identification system is shown in Fig. 2.4 (a).
+Fig. 2.4 (b): Negative identification.
+(b) Negative identification systems:
+search databases by comparing one template against many. It ensures that a person is not present in a database. This prevents enrolling twice in a system. A flowchart for positive identification system is shown in Fig. 2.4 (b).
+Difference between Identification and Verification System.
+All biometric technologies are capable of verification. Identification systems are based on physiological biometrics finger-scan, facial-scan, iris-scan and retinascan. Identification requires more processing power than verification, as identification systems execute large numbers of matches. In identification systems more comparisons are made because multiple users have similar physiological characteristics. So there are chances of more number of false matches. Identification systems take a longer time to process a request, while verification can take place in seconds or fractions of seconds. It is easy to interact with an identification system since no user ID is required.
+Biometrics Technologies and Devices.
+Every biometric technology uses biometric devices and sensors. Devices and sensors are mechanical or electronic system used to enroll and capture raw biometric samples that can be digitised and converted toa biometric template. A biometric scanner is an essential part of the biometrics to measure the biological data, such as fingerprint, iris, retina and facial characteristics. The fingerprints biometric technology uses fingerprint sensors to capture the fingerprint, face recognition uses web cam or digital camera to capture the facial image, iris biometric uses iris cameras to capture the iris image, the voice recognition uses microphone to capture voice. Each biometric technology has certain advantages and limitations. A single biometric technology cannot meet the requirement of all the applications. Some of the commonly used technologies along with their devices are explained below.
+Fingerprint biometrics.
+A fingerprint is made of a number of ridges and valleys on the surface of finger that are unique to each human. The uniqueness of a fingerprint can be determined by the different patterns of ridges and furrows as well as the minutiae points. A fingerprint scanner digitises these images into unique digital templates, which can then be used to match against existing records. Fingerprint biometrics is used in different applications, such as cellphones, laptops and USB flash drives. It is also used in judicial systems record to verify the identity of a person.
+(a) Fingerprint Scanner capture an individual’s fingerprint images and translate the images into a digital code. It is made of hard optical sensor, which is resistant to scratches, impact, vibration and electrostatic shock. Fig. 2.5 shows a biometric fingerprint scanner.
+Fig. 2.5: Fingerprint scanner.
+(b) Slap Fingerprint Scanner is used to capture
+all ten fingerprint images including four fingerslaps and thumbs of both the hands. At the time of registration of the fingerprints 4 + 4 + 2 = all 10 fingers are fully scanned and stored against the identity of the user. But at the time of verification any one or more of the fingers can be used for verification. Fig. 2.6 shows a slap fingerprint scanner.
+Fig. 2.6: Slap fingerprint scannerThere are three types of fingerprint scanners—optical, capacitive and ultrasound, based on the sensor used in the device.
+(i) Optical scanner uses a prism, light source, and light sensor to capture images of fingerprints. It uses prism to measure the distance between the tiny ridges and valleys which form a fingerprint image. measuring.
+(ii) Capacitive electrical signals sent from the finger to the scanner. Print ridges directly touch the scanner, sending electrical current, while the valleys between print ridges create air gaps. A capacitive scanner maps out these contact points and air gaps and gives an absolutely unique pattern. These are used in smartphones and laptops.
+(iii) Ultrasonic scanner uses high frequency sound wave to read the pattern of fingerprints. Ultrasonic sound waves reflect from the fingertip surface are measured by the sensor and a unique fingerprint pattern image is produced.
+Face biometrics.
+The human face is the easiest characteristic used to identify a person in biometric system. Every individual around the globe has a distinctly unique face. Face recognition technology, is very popular and is used more widely because it does not require any extra hardware except camera and no physical contact is required between the user and device. Facial images are captured using webcam, mobile phone camera and digital SLRs. Digital facial images require resolution of about 60 pixels for one-to-one matching and 90 pixels for more accurate one-tomany matching. A person is identified by analysing the facial characteristics. These characteristics can be derived from either a still or video images. Every face has distinguishing landmarks, such as valleys and peaks. There are about 80 different nodal points on the face, which include distance between eyes, nose, mouths, ears, jaw, size of eyes, mouth, jawlinelength, distance between eyes, cheekbone shape, nose width and others expressions. When the nodal points are measured, a numerical code is created, which is known as a faceprint. The faceprint is used in the database to compare the face to other 2D images to accurately identify the person. Fig. 2.7 shows the example of face-scan.
+(a) Face Scanner identifies a person by taking measurements of a human face. For example, the distance between the person’s chin and pupillary of eyes, nose, ear and mouth. These types of scanners are secure, assuming they are smart enough to distinguish between a picture of a person and a real person. Fig. 2.8 shows a biometric face scanner.
+Fig. 2.7: Example of face recognition scan.
+Eye biometrics.
+The eye is one of the most reliable body parts for biometric authentication. Iris and retina are commonly used in eye biometrics. These are highly unique features that allow highly accurate biometric matching.
+(a) Iris Recognition is a method of biometric authentication that uses pattern recognition techniques based on high-resolution images of the irises of an individual’s eye. It focusses on the unique pattern of iris of the eye to uniquely identify a person. The human iris, as shown in Fig. 2.9, is a thin circular structure in the eyes, which is responsible for controlling the diameter and size of the pupils. There are several colours for iris, such as brown, green, blue, grey, violet, which decides eye colour of individual. The iris also has its own patterns, which differs from person to person and this makes it unique for each individual.
+Fig. 2.8: Face Scanner (webcam).
+Fig. 2.9: Human iris.
+(b) Iris Scanner is a biometric device used for a real-time identification process with higher performance and greater accuracy. The iris scanner captures images of one or both of human irises to compare and match it with the existing iris pattern of an individual saved in the database. It uses pattern recognitionFig. 2.10: Dual iris scanner
+techniques to identify and authenticate a person’s identity. The high resolution images taken by the iris scanners are passed through a biometrics system with software to match the iris to the person. Iris and biometric retina scans are different. Retina scanners use similar scanning camera technology. The iris is the coloured portion of the eye. Special camera techniques create images of the iris, converts them into mathematical representations so that an individual can easily be identified. Most scanners are of high quality and will not be affected by the use of contact or glasses. Fig. 2.10 shows a biometric iris scanner.
+(c) Retina Biometrics include only the retina of the eye. The human retina is a thin tissue composed of neural cells that is located within the posterior part of the eye as shown in.
+Fig. 2.11: Retina
+retina is so complicated that even identical twins have different comparable sample. Retina‑based
+primarily used for access control in high security environments.
+Fig. 2.12: Biometric retina scanner.
+(d) Retina Scanner is a biometrics security device that is designed to capture retina samples. Retinal scanners use infrared light to capture the retina’s blood vessels in the retinal tissue inside the eye and their unique pattern. The samples captured undergo various processes, including identification, authentication and verification. The unique patterns of the retina cannot be duplicated. The false acceptance and rejection rates are much lower than the fingerprint scanners. Retina scanners are different from iris scanners and are quite expensive. It is very difficult to replicate or forge retinal patterns. Fig. 2.12. shows a biometric retina scanner.Palm vein biometrics.
+Palm vein recognition is one of the recent and most secure biometric technology. Veins are blood vessels located inside the human body that carry blood to the heart. Vein recognition systems mainly focus on the veins of hands. The veins on human hand has own physical traits. The vein recognition system capture images of the vein patterns inside the fingers by applying light transmission to each finger. The method works by passing near-infrared light through fingers and a camera can record vein patterns. This pattern is recorded and stored in an encrypted format in a database, as a reference for future comparison. Vein recognition systems has higher level of accuracy and low cost on installation and equipment. It takes less time of about half second to verify each individual.
+(a) Palm vein scanner is a palm-vein based
+authentication system. Palm vein scanner captures the image of an individual's vein pattern. The biometric vein pattern obtained is then verified against a pre-registered pattern of a vein to verify an individual. Fig. 2.13 shows a biometric palm vein scanner.
+Fig. 2.13: Biometric palm vein scanner.
+Voice biometrics.
+Voice is one of the most commonly used biometrics today. Voice recognition systems validate an individual’s claimed identity by using certain characteristics extracted from voice. This technology focuses on unique vocal features—voice tract and accent. These characteristics create the voice biometric to verify each person’s identification using only their voice. Voice technologies measure a person’s vocal tract and/or speech patterns to create a digital signature, which is matched against known records. Voice biometrics is also dependent on capture environment as facial biometrics. The background noise can interfere with the capture and matching process. Voice recognition systems are easy to install and it requires a minimal amount of equipment. This equipment includes microphones, telephone and/ or even PC microphones. Fig. 2.14 shows biometric devices for voice recognition.
+Fig. 2.14: Biometric devices for voice recognitionPractical Activity 1.
+Face photos, writing material.
+1. Conventionally people recognise the faces by observing key features of the faces, such as size of the face, shape of the face, skin colour, eyes, nose, lips and hair on the face.
+2. You have been provided with four different faces as shown below. We can easily distinguish them based on the various features as given in the table. Turban on head Long beard, moustache.
+Dark complexion Wide nose.
+Cap on head, Long moustache, Dark complexion
+Little hair on head Long moustache
+No hair on head, Wearing spectacles, Clean shaven face, SmilingDigital Devices used in Biometrics.
+(a) Handheld Scanner is a small manual scanner, which is moved over a object to be scanned. It requires to keep your hand steady while scanning. Even a slight movement of hand can lead to distortion of the image. The barcode scanner is a common example of handheld scanner used in shopping stores. Handheld scanner is also called portable scanner as it can be easily carried one place to another. Fig. 2.15 shows a handheld scanner.
+Fig. 2.15: Handheld Scanner.
+(b) Digital Camera is used to capture facial photograph in a digital format. It is connected to a laptop or desktop computer through the USB (Universal Serial Bus) port. The digital camera consists of an auto-focus lens and the mounting base. The lens is able to focus the person’s face automatically. The mounting base helps to fix the camera on the laptop or desktop. It displays images immediately after capturing them. Fig. 2.16 shows different parts of a camera.
+Interchangeable lens, Hotshoe Inbuilt flash, Program dial.
+A digital camera has the following specifications:
+Resolution a photograph is made up of a large
+number of ‘dots’ or ‘pixels’. Resolution depends upon the number of ‘pixels’. Higher number of pixel means greater detail view and therefore better quality of photographs.
+Fig. 2.16: Digital Camera.
+Aperture is the size of the opening, which
+permits light to enter the camera and fall on the image sensor. The aperture size can be adjusted manually or automatically depending upon the type of camera. The adjustment will depend upon the amount of light falling on the person or the object being photographed.
+Shutter Speed determines the time duration
+for which the aperture is open.
+Focal Length is the distance between the lens
+and the surface of the image sensor. The focal length determines the magnification or ‘zoom’ of the image.(c) Webcam is an external device and it captures images up to 30 frames per second. Webcam is very popularly used in biometric data applications, such as preparation of Aadhaar card and preparation of identity card. Fig. 2.17 shows a webcam.
+Concept of Pixel and Resolution.
+Fig. 2.17: Webcam.
+Fig. 2.18: Pixels in an Image.
+The smallest unit of a digital image is called pixel. More number of pixels means higher resolution that creates a high quality image. The normal digital cameras available in the market have resolution around 20, 16 and 14.1 mega pixel, where 1 megapixel is equal to 1 million (1000000) pixels. Resolution is the number of pixels contained in an image. Resolution is expressed in terms of the number of pixels on horizontal axis and vertical axis. The sharpness of an image depends on the resolution. Fig. 2.18 shows pixels in an image.
+Practical Activity 2.
+Identify and name the various parts of a digital camera.
+Material required.
+Digital camera, writing material.
+Procedure.
+1. Carefully observe the various parts of digital camera, such as camera lens, mirror, power switch, power lamp, battery slot, card slot, main dial, shutter button, focal plane mark, lens release button, lens mount index, flash and red eye reduction lamp.
+2. Draw and label the various parts of a digital camera in your notebook as shown in Fig. a below.
+Infrared transceiver (IR Port).
+Fig. (a)Integrated Biometric Machine
+are stand-alone devices and they work when connected to the system. The integrated biometric machines, such as integrated fingerprint and iris machines are used for biometric attendance. These machines work on the tablet with Android operating system and provide a user-friendly environment to the customers. The integrated biometric machines used in various organisation are explained below.
+Punching machine or biometric attendance machine.
+Fingerprint attendance machine is a part of biometric revolution. A fingerprint attendance machine analyses several fingerprint patterns for matching purpose. Finger punching attendance machine has a sensor to capture digital reflection of fingerprint prototype. The captured reflection is called live scan. Finger punching attendance machine first captures the image of the fingers through the sensors and then matches the image with previously enrolled fingerprint templates. Biometric time and attendance systems are popular in the business world to track employees and their attendance. It is easy to use, install and track data regarding employees. The biggest advantage of these systems is that they prevent employees from clocking in for one another. During the punch, the machine displays the employee name, ID and verifies the correct punch and thanks the person for the punch.
+Fingerprint based biometric attendance device.
+This device is used to capture the fingerprints, authenticate and record the date and time of entry. These devices are used in office premises, industry, college and schools to monitor the attendance of human personnel (Fig. 2.19). Basically the scanner in this device consists of a master data of fingerprints of all the human personals working in the organisation. Whenever a person scans.
+Fig. 2.19: Android based biometric attendance systemhis or her fingers then that image is identified or verified among the images that are already stored on the devices. If the image is matched with any one of the images of master data then the corresponding ID is retrieved and displayed on the screen of the device. If it is not matched then the user is prompted to scan the image again. Also, accordingly the corresponding audio message is also generated by the device. There.
+(a) Fig. 2.20: Photographs of (a) matching and (b) non-matching Fig. 2.21: Biometric LAN based fingerprint device Fig. 2.22: Integrated fingerprint biometric machine; Parameters Display; Specification 7 inch TFT LCD. Processor; 1.3 GHz Quad Core, 64bit. RAM; 2GB RAM. Memory; 8GB with Expandable up to 32GB. OS.
+fingerprint devices also available that can be used for biometric identification. These devices are embedded devices that contain all related hardware and software like keyboard, scanner, motherboard, SMPS, and display. An image of such a device is given in
+network (LAN) connection to send the data. But most of the modern devices are wireless devices and they do not require any wired connection. These devices can operate on mobile operating systems, such as Android or iOS.
+Integrated fingerprint biometric device.
+In early days most of these devices needed local area network (LAN) connection to send the data. But most of the modern devices are wireless devices and they do not require any wired connection. These devices can operate on mobile operating systems, such as Android or iOS. The typical specifications of integrated fingerprint biometric device are as following:Display Resolution; 1024 × 600 Pixels. Audio Jack; Yes. Ports; Micro USB v2.0 Port - 1nos. (With OTG Support) or One Micro USB v2.0 Port and One Round Pin Charger Connector. Wi-Fi; 802.11 b/g/n 2.4GHz. Bluetooth; Bluetooth Classic. SIM Slot; Dual SIM Card. GPS; GPS/AGPS. Camera; 5MP Autofocus Rear Camera with LED. Baseband Version; MOLY.LR9.W1449.MD.LWTG.MP.V190, 2018/06/13. Battery; 3500 mAh. Certification; ISO Compatible Fingerprint Templates and Images ANSI Compatible Fingerprint Templates and Images 500 DPI STQC/Aadhaar Approved Fingerprint Sensor CE, IEC60950, RoHS Certified Fingerprint Sensor. Connectivity; GPRS/EDGE Enabled, 2G, 3G, 4G, GPS. Acceptance and Rejection Rate; Lower FRR and FAR.
+Fingerprint scanner.
+Fingerprint Sensor Optical (Scratch Free Sensor Surface).
+Image Resolution; 500 DPI / 256 Gray. Sensing Area; 15 × 17 mm.Integrated IRIS scanner.
+Fig. 2.23: Integrated iris scanner.
+Integrated Iris scanner working on tablet with Android Operating system provides a user-friendly iris recognition of users. It scans the iris and access card in one machine. Iris scanner is the safest identity recognition technique that scans the iris of an individual’s eye. Integrated iris sensor renders high-level security and greater customer experience. Fig. 2.23 shows the integrated iris machine. The specifications of integrated iris machine is given below.
+Processor; 1.2 GHz Quad Core. Display Memory; 7 inch or higher; 1024x600 resolution Internal memory 8 GB RAM 2 GB Wi-Fi 802.11 b/g/n Bluetooth v4.0 Single SIM with 4G support (Bands - LTE 850 (5), LTE 1800 (3), LTE 2100 (1), LTE 2300 (40)). Connectivity. Audio; Microphone with High Amplitude Speakers Rear Camera with auto focus and 5 MP resolution, LED flash GPS 6000 mAH. Camera. Location Technology Battery.
+Selection and Configuration of Biometric Devices.
+Before using any biometric device one needs to select an appropriate device.
+1. Number of users of the device.
+2. Wired or wireless connectivity.
+3. Number of transactions to be stored offline.
+4. Device type embedded or android Selection
+depends upon the number of users of the device. Many organisations may have less than 500 human resources. In such a case the device may be selected that can handle a data of 500 people. Generally, these machines comes with a user capacity of 500, 3000 and 5000. If there are more number of users then the memory capacity of the device must beenhanced. In a large organisation, the organisation needs to maintain more number of machines instead of a single machine with a large number of user capacity. While selecting the biometric device one needs to understand the availability of wired or wireless network connection. A wired connection means Internet connectivity. Wireless connection may include Wi-Fi Internet connection and GPRS (Global Packet Radio Service). Many times people prefer wireless connection over wired connection. The device selection is also based on whether the device is stand alone or cloud-based device. Stand alone devices are connected to the local server through LAN or through Wi-Fi of organisation. On the other hand the cloud-based devices are connected with the cloud server through LAN or Wi-Fi or GPRS. These devices essentially require Internet connectivity to communicate with cloud server. The device selection can also be based upon the number of transactions that can be stored in the device memory, when the device goes offline. For example, a typical device may store only about 52,000 attendance transactions. If the transactions cross this limit then it may not able to store further and the data may be lost. In modern android based devices this capacity can be up to 10 lakh attendance transactions and it can even be enhanced further by increasing the memory limit of memory card.
+Fig. 2.24: LAN ‑ based biometric device.
+Specification of LAN Based Biometric Device (BioSentry ETH 500/2000 User).
+The specifications of a LAN based biometric device and android-based biometric device are given in Table
+include sensor specifications, human interface and working environment specifications. It also includes enrolment data limitations. These specifications are useful for selection of devices.Table 2.2: Specifications of LAN‑based Biometric Device.
+Description; Specification. Fingerprint Sensor. Resolution; 500 DPI with 14 × 22 mm Sensor array Optical (Sagem CBM Sensor) 1:N <1.5 seconds. Scanner Matching Verification speed False Acceptance Rate (FAR) False Rejection Rate (FRR) Image Quality; 0.001%. Distortion Free Images Resistance to Various Contaminants like sweat, dirt, wet finger. Human Interface. Display; LCD Display, with Activity LEDs Beeper with 5Khz frequency 13 Touch Keys Connectivity over 10 base T Ethernet 10 MBPS 230 VAC 50 Hz Upto 500 / 2000 person with two fingers each. Upto 51,000 records (non Volatile Flash memory). Audio Keyboard Connectivity. AC Input Storage Enrolled Data. Transaction Data. Environment. Temperature range; 0°C to 60°C (Storage) 5°C to 47°C (Operating) Under 90%RH 150 mm x 200 mm × 80 mm 2.00 kg. Humidity Dimensions Weight.
+Specifications of Android-based Biometric Device.
+Description Processor; Specification 1.2 GHz Quad Core. Network Support; RJ 45 Ethernet 100/1000 MBPS. Display; 7 inch; 800×600 resolution, with capacitive touchpad 3.5mm ear jack. Sound. Memory; 4 GB with expandability up to 32GB.Connectivity; Wi-Fi 802.11 a/b/g/n (Optional) Micro USB v2.0 port – 1 Nos.(With OTG Support). Camera; Front – 5MP with Auto Focus Feature. Audio; Microphone with High Amplitude Speaker (OPTIONAL). Operating System; Android 4.2. xx above. Battery; 6-8 hours. Biometric Sensor; SagemMorpho CBM E2, STQC Certified, 500 DPI, High Quality Optical. 1 year (ex-factory). Warranty.
+Fingerprint Device Performance.
+Fingerprint device peformance can be judged by using various parameters, such as interface, operating systems, framework, fingerprint sensor and sensor technology. The values of these parameters are shown in the Table 2.3.
+Table 2.3: Parameters for Fingerprint Device Performance.
+Parameter; Values. Interface; USB 2.0 full speed. Operating Systems; Windows 7, Windows 10. Windows Biometric Framework (Windows 7 Plug and Play); Yes. Fingerprint Sensor; AES2550 AuthenTec slide sensor. Sensor Technology; Trueprint® Subsurface RF Technology. Image Resolution; 500 pixels per inch. Image Area; 9.75mm × 0.41mm/ 192 × 8 pixels. Surface Coating; Scratch Resistant Withstands more than 10 million rubs Advanced 6-H hardness durability coating.Practical Activity 3.
+Scan fingerprint using biometric device.
+Material required.
+Biometric device, writing material.
+Procedure.
+1. Acquire live sample from candidate using sensors.
+2. Extract prominent features from sample using processing unit.
+3. Compare live sample with samples stored in database using algorithms.
+4. Present the decision. Accept or reject the candidate.
+Practical Exercise.
+1. List different types of biometric devices and the corresponding data that can be collected by using them.
+2. Go to Aadhaar card centre and observe how biometric devices are used to capture biometric data.
+Check Your Progress.
+A. Fill in the blanks.
+1. A biometric device is a (an) blank device.
+2. Palm of the hand of a person is identified by using blank device.
+3. Iris of a person is identified by using blank device.
+4. BAT stands for blank.
+5. The electronic device to register the digital image of the fingerprint pattern is known as blank.
+6. Visible pattern is captured and then turned into electrical signal by using blank sensor.7. Optical sensor consists of array of blank.
+8. Modern fingerprint sensors makes use of blank or blank optical imagers.
+9. Photographic print images can be digitised by using blank device.
+10. In shopping stores, valuation of goods is normally performed by using blank device.
+11. A film scanner is used to scan blank.
+12. The coloured ring of the eye muscle is called blank.
+13. The smallest unit of the digital image is called blank.
+14. Resolution of camera is expressed in terms of blank on horizontal and vertical axis.
+15. The sharpness of the image is determined by its blank.
+16. Camera’s with a resolution of 10 megapixel have blank x blank pixels.
+17. Sensitivity of the digital camera is measured in terms of blank.
+B. Multiple choice questions.
+1. A fingerprint device’s performance is judged by using which of the following parameters?
+(a) Audio.
+(c) Sensor technology.
+(b) Display.
+(d) Temperature range.
+2. Android-based biometric device has blank connectivity.
+(a) USB port.
+(c) Both (a) and (b).
+(d) wired.
+3. A typical false acceptance rate of biometric attendance system is blank.
+4. Which of the following is not a part of digital camera?
+(a) Power button.
+(c) Shutter button.
+(b) Lens.
+(d) DSLR.
+5. On drones and bicycles the camera that can be attached is called blank.
+(a) action camera.
+(b) 360 camera.
+(c) film camera.
+(d) DSLR.
+6. Full circle panoramic photos and videos can be obtained by using which of the following cameras?
+(a) Action camera.
+(b) 360 camera.
+(c) Film camera.
+(d) DSLR.
+7. The image quality is highest in blank camera.
+(a) action.
+(c) film.
+(d) DSLR8. Red eye correction and white balanced feature is available in which of the following devices?
+(a) Fingerprint sensor.
+(b) Slap scanner.
+(c) Digital camera.
+(d) Printer.
+9. The close look of the subject when they are physically far away can be obtained by using blank feature.
+(a) red eye correction.
+(b) zoom.
+(c) image stabilisation.
+(d) noise reduction.
+10. The document can be fed in case of horizontal or vertical slot in blank scanner.
+(a) sheet feed.
+(b) hand held.
+(c) drum.
+(d) photo.
+C. State whether the following statements are True or False.
+1. Fingerprint scanning system is being used in India since 1897.
+2. A biometric device is a security identification and authentication device.
+3. Face scanner identifies a person without measuring the person’s face.
+4. In an iris scanner an iris code is generated.
+5. CCD detectors are not sensitive to low level of light.
+6. Sensors using capacitive sensors are large in size.
+7. DSLR means Digital Soft Lens Reflex.
+8. Most of the digital cameras are water resistant.
+9. Android-based biometric device makes use of an android operating system.
+10. The minimum size of an image in fingerprint device is 192×8 pixels.
+D. Short answer questions.
+1. Describe the process of fingerprint scanning.
+2. State the parameters to judge the performance of a fingerprint device.
+3. List any five specifications of biometric attendance device.
+4. List the commonly used biometric devices.
+5. What is a scanner? State their different types along with uses.
+6. Explain the concept of pixel and resolution.
+7. State any four features of a digital camera.
+8. How can iris and fingerprint of a person be used for authentication?Session 2: Setting up Biometric Devices.
+Suppose you are in a school computer lab. You will find many computer systems in a proper arrangement similarly biometric devices also need space as well as software for configuration. Biometric recognition devices need software and correct installation to run. This session will cover different types of biometric devices, such as iris scanner and fingerprint scanner.
+Setting Up Various Components of Biometric System.
+Various biometric devices need to be connected to the computer system. After connecting in appropriate slot we need to install them on computer system by using the appropriate device drivers. Steps for connecting and installing fingerprint scanner, web camera, iris scanner and GPS device have been illustrated below.
+Fig. 2.25: Plug-in cable of device into port.
+Connection of fingerprint scanner device.
+Step 1: Plug in the cable of the fingerprint device into the port as shown in Fig. 2.25 below. Step 2: Connect one end of the data cable to the fingerprint scanner device as shown in Figs. 2.26 and 2.27. Step 3: Observe that now this fingerprint scanner device is connected to the computer system as shown in Figs 2.28, 2.29 below. But it can be used only after its installation by using device driver.
+Fig. 2.26: Connecting data cable to scanner device.
+Fig. 2.27: Data cable of scanner device.
+Fig. 2.28: Connecting fingerprint scanner to computer through USB connector.
+Fig. 2.29: Fingerprint scanner connected
+and ready to capture biometric dataConnection of webcam to the computer system.
+Fig. 2.30: Connecting web camera to computer system through USB connector.
+Step 1: Plug-in the cable of the web camera device to the computer system through USB connector as shown in Fig. 2.30. Step 2: Observe that now this web camera is connected to the computer system as shown in Fig. 2.31 below. Note that the web camera is plug and play device. It can be directly used once it is connected to the system.
+Connection of iris scanner to the computer system.
+Fig. 2.31: Web cam connected to computer and is ready to capture your photo.
+Fig. 2.32: Connecting iris eye scanner to computer system through USB connector.
+Step 1: Plug in the cable of the iris scanner
+computer system into the USB port as shown in the Fig. 2.32. Step 2: Observe that now this iris scanner is connected to the computer system as shown in.
+Fig. 2.33: Iris scanner connected to the computer and is ready to capture iris.
+Fig. 2.34: GPS Device.
+Connection of Global Positioning System (GPS) device to computer system.
+Fig. 2.35: Connecting GPS device to computer system.
+Step 1: Plug in the cable of the GPS device to the computer system through USB connector as shown in Fig. 2.35. Step 2: Observe that now this GPS device is connected to the computer system as shown in Fig. 2.36. Note that the GPS device is plug and play device. Therefore, it can be directly used after connection.
+Installation of biometric devices.
+Fig. 2.36: GPS device connected to computer system and is ready to use.
+Installation of biometric devices consists of connecting the devices to the appropriate port and installation of their device driver software. Some devices are plug and play and they do not require installation of the device driver. In Aadhaar based biometric system,you have to install the software Aadhaar Enrolment Client (AEC) along with the various biometric devices, such as fingerprint scanner, iris scanner, webcam, and 36 GPS device. After installing the AEC software and connecting the biometric devices, the connected devices will appear on the taskbar as shown in the Fig. 2.37. Observe that the biometric devices indicted by a red mark are not attached to the computer system. The printer does not show a red mark since it is attached to the computer.
+Installation of device driver software.
+Fig. 2.37: Active and deactivate biometric devices.
+Since various companies are manufacturing the biometric devices, they supply
+respective device driver along with the device. Install the device driver software of the respective biometric device supplied by the vendor. The installation of device driver software of
+scanner illustrated below. Step 1: The device driver software is available on the company’s website or it can be supplied in the media, such as DVD or USB drive. To install the software insert the driver media and search for the executable file. This example you will find the file Manager v2.4.0.msi to install the iris scanner. Step 2: Run the executable file either by double-clicking on the file Manager v2.4.0.msi or by right clicking and selecting the install option as shown in Fig. 2.38.
+Fig. 2.38: Installing the device driver.
+Step 3. The.
+Device Manager Setup window will be displayed as shown in Fig. 2.39.
+Fig. 2.39: Setup installation wizardStep 4. Click on the Next button to proceed installation. The user information window will be displayed as shown in Fig. 2.40. Enter the user information, such as Name and organisation and click on the Next button. Step 5: Select the location to install the driver software. By default it gets installed in Program Files. Click on Browse button to change the location if required.
+Fig. 2.40: Entering user information.
+Fig. 2.41: Choosing destination folder.
+Step 6: Click on Next button to start the installation. The Ready to I nstall the Application window will be displayed as shown in Fig. 2.42. Step 7: The files of device driver starts copying as shown in Fig. 2.43.
+Fig. 2.42: Ready to install the application.
+Fig. 2.43: Copying files and updating systemStep 8: Click on ‘OK’ and click on ‘Finish’ button to complete the installation.
+Fig. 2.44: Attach device to the system.
+Fig. 2.45: Setup successful installation window.
+After installing the driver of these biometric devices, observe the taskbar of Aadhaar Enrolment Client (AEC) as shown in Fig. 2.46. Observe that the red mark will disappears for all those devices whose driver has been installed.
+Fig. 2.46: Active biometric devices.
+Configuration of Scanners.
+To install the scanner also you need to attach the scanner to the appropriate port of the computer system and install its device driver. The device driver of the scanner normally available with scanner device itself or it can be downloaded from the website of that company. The following steps along
+of installation as shown in Figs 2.47 to 2.49 will illustrate the process of installation of scanner under Windows operating system. Step 1: Click Start on the lower left corner of your computer screen as shown in Fig. 2.47. Step 2: Select Devices and Printers from the popup list. A new window will open as shown in Fig. 2.48.
+Fig. 2.47: Start windowStep 3: Right click on the scanner that you want to configure. A drop-down menu will appear. Step 4: Select Printer Properties from the drop-down menu. A dialog box- Printer Properties will open. This is where you can configure ports, update drivers and customise your hardware options. Step 5: Click the Ports tab from the list of tabs at the top of the box. Step 6: Click on the Configure Port button. Step 7: Configure the options according to your needs. Step 8: Click OK to save your configuration choices.
+Fig. 2.48: Select devices and printers.
+Fig. 2.49: Select printer properties.
+Installation of Biometric Attendance Device.
+There are various types of integrated devices for biometric attendance system. Here we will discuss basically two types of devices—one is LAN based and another is android based integrated biometric device. These devices are normally available in box packaging. Follow the steps given below, for proper installation of the device.
+Steps of installation.
+Step 1: Unboxing of the device and identification of various accessories of the devices. The following accessories are normally enclosed along with biometric device.LAN based biometric device.
+Biometric device.
+Wall mounting bracket.
+USB cable.
+USB dongle.
+Screw set.
+Device driver media.
+Android based biometric device.
+Biometric device.
+Wall mounting bracket.
+Power adaptor.
+Screw set.
+Step 2: Wall mounting of device 1. Fit the bracket at an appropriate height so that one can easily scan their finger on the scanner of the device.
+2. Also check the electrical connections and appropriate earthing as per the standards mentioned below.
+Input Voltage must be 220–240 V AC.
+Voltage between earth and neutral point
+should be less that 5 V AC.
+Voltage between live and earth point should be.
+3. If the voltages are not as per the standard, then get the earthing done appropriately before connecting the device, otherwise there are chances that the device may get damaged.
+4. In case at remote places there is no and input and AC power is not available then devices can be used with battery backup.
+5. Fix the bracket on the wall and attach and screw the device.
+6. Care should be taken about the location of the device so that it is not exposed to the rain, heat or sunlight. Normally these devices are placed at the entry gate.Step 3: Plugging and configuration of the device. Plug the device to the socket of the input power and press the power button ON. If the device is working then it will start and display date and time as shown in Figs 2.51 and 2.52.
+Fig. 2.51: Wall mounted biometric LAN based fingerprint device.
+(a) LAN based configuration.
+In case of LAN based device connect the LAN cable to LAN socket. Assign the network IP address, subnet mask and gateway address to the device by the prescribed process of the device as given in the user manual. The configuration of typical LAN based biometric device is illustrated below.
+1. After pressing CLR button you will get a massage on the device LCD to type password.
+2. Type password from the keyboard or refer to the user manual.
+Fig. 2.52: Wall mounted android based fingerprint device.
+3. After typing password press IN Button to get inside the device configuration.
+4. You will see option of SET IP Address. To set IP address you have to again press IN button.
+5. Now Type IP address as desired and to save press IN button. For example, the IP address can be.
+6. To exit the IP Address Setting Press OUT Button and simultaneously Press Clear Button.
+7. Now to Set Subnet Mask of device, Press OUT Key Simultaneously, press 2 key from numeric pad.
+8. Then, you will get an option of Set Subnet Mask, now to set subnet mask press IN button and enter the desired subnet mask. For example, the subnet mask to be entered can be 255.255.255.0.
+9. To save subnet mask press IN Button.
+10. To get out of Subnet Mask Setting press OUT Button and simultaneously press Clear Button.
+11. Now if you want to check what is Subnet Mask and IP address of device, you can go to displaysettings option by pressing OUT Key and scrolling by pressing simultaneously ‘2’ key from numeric pad. The above process of configuring the device can also be done by using configuration utility given by the company on computer connected to network. For the data flow upstream and downstream the recommended port must be open in the network. For example, the recommended UDP ports can be 2002, 2003 and 2005. Here the setting up of a typical LAN-based punching device has been explained. Similar steps need to be followed for devices of other brands.
+(b) Android based configuration.
+Follow the following steps to configure android based biometric device. Step 1. Go to the settings of the device and enable the Wi-Fi connectivity. In some cases for accessing the setting you need to follow a certain procedure. For this procedure refer to the user manual. Step 2. In case of Wi-Fi network is not available then insert the SIM inside the sim socket of the device. Enable the SIM network. Check for Internet connectivity from SIM. Step 3. There is no necessary of setting up network configuration as Internet connectivity is available from the network (Wi-Fi or SIM). Step 4. Android based biometric devices make use of cloud services. For such services we need to have some additional settings, such as ‘Cloud Server IP address’ and ‘Port number’. For
+address can be ‘115.124.109.34’ and TCP Port Number ‘2006’. Every cloud based biometric Android device has a specific serial number and it has to be registered with the cloud server. Normally the company providing such devices are taking care of these registrations.Identification and Verification of Biometric Data.
+Biometric devices are used for identification and verification of a person. This identification and verification can be done by using some biometric data of a person, such as fingerprint, iris, palm image or face image. In identification, the fingerprint of the person is matched against the selected stored fingerprint in the database. In verification the input fingerprint is verified among the all fingerprints stored in the database. If the database is very large then, in such a case verification is time consuming process and it may require several hours. But in identification the comparison is made only between input image and selected image. Therefore it requires very less time. For example, in case of Aadhaar the database is very huge containing the biometric data of more than 80 lakh people. Therefore, normally while using the Aadhaar database only identification is done entering Aadhaar number. Verification in Aadhaar may require more time.
+Practical Exercise.
+1. Set up and install a scanner and web cam on your computer.
+Check Your Progress.
+A. Fill in the blanks.
+1. Before using any biometric device one needs to blank device.
+2. A biometric device is a security identification and blank device.
+3. Fingerprint scanner device can be connected to the blank port of the computer system.
+4. Fingerprint scanner device needs blank for its installation.
+5. Face scanners identify a person by taking measurements of blank.
+(a) Face Domestic Biometric Data Operator–Class XI6. Web camera is a blank device.
+7. Plug and play devices automatically get blank.
+8. Iris scanner is connected to the blank port of the computer system.
+9. Biometric retina or iris scanner identifies a person by scanning the iris or retina of their blank.
+10. A fingerprint sensor is an electronic device used to register a digital image of the blank pattern.
+11. Configuration of the scanner can be done by using blank.
+12. Configuration of the biometric devices can be done by using blank provided by the vendor.
+13. While installing fingerprint scanner device blank must be appropriately adjusted.
+14. The voltage between earth and neutral point should be less than blank volts.
+15. In case AC power is not available then devices can be used by using blank.
+16. The typical IP address of the device contain blank numbers.
+17. The subnet mask of the device contain blank numbers.
+18. For the data flow upstream and downstream the recommended ports must be blank in the network.
+19. Android based devices require a blank network.
+B. Multiple choice questions.
+1. In case Wi-Fi network is not available then we should use blank network.
+(a) SIM.
+(b) data.
+(c) LAN.
+(d) Intranet.
+2. Android based biometric devices makes use of blank services.
+(a) LAN.
+(b) Cloud.
+(c) Intranet.
+(d) SIM network.
+3. In identification the input image is compared with blank.
+(a) online image.
+(b) stored image.
+(c) selected image.
+(d) offline image.
+4. In verification, the database input image is compared with blank.
+(a) online image.
+(b) stored image.
+(c) selected image.
+(d) offline image5. Which of the following is not a biometric technique?
+(a) Retina.
+(b) Badge.
+(c) Face.
+(d) Palm.
+6. What is the most common type of biometric device used in organisations?
+(a) Face recognition.
+(b) Fingerprint scanners.
+(c) Signature recognition.
+(d) Voice recognition.
+7. What makes biometrics the strongest authentication methods?
+(a) Fingerprints, voice patterns and faces are all unique.
+(b) It is difficult to copy or spoof biometric data.
+(c) Biometric data is analog and not digital.
+(d) Biometrics are typically used as part of a two-factor authentication system.
+8. The input voltage and live and earth point should be blank.
+9. The bracket of the fingerprint device must be fitted at blank height.
+(a) 6 feet and above.
+(b) 4 to 5 feet.
+(c) ground level.
+(d) the top.
+10. Setting up of biometric devices require connectivity and blank.
+(a) fixing.
+(b) wall mounting.
+(c) installation.
+(d) fitting.
+C. State whether the following statements are True or False.
+1. For identification of Aadhaar biometric data we need to enter Aadhaar card number.
+2. A typical IP address is written as 255.255.255.
+3. A typical subnet mask is normally expressed as 255.255.255.0.
+4. Plug and play devices get automatically installed on the computer system.
+5. The location of the biometric device must be exposed to the rain, heat or sunlight.
+6. Before connecting any biometric device, proper electricl earthing must be performed.
+7. Device drivers of the biometric devices can be obtained through Internet.
+8. GPS means Global Posting System.
+9. Active and deactivate devices are shown in the taskbar of operating System.
+10. Web camera cannot be connected to the USB port of the computer system.
+11. Iris scanner requires no device driver for its installation.D. Short answer questions.
+1. Write the steps for installation of fingerprint device.
+2. Write the steps for setting of web camera on your computer system.
+3. What is a GPS device? How can it be installed on the computer system?
+4. What do you mean by device driver? Explain how to obtain device driver for biometric devices.
+5. Write the steps for configuration of biometric device by using computer system installed on your computer.
+6. Write the steps for android-based fingerprint configuration.
+7. Write steps to set up android-based fingerprint scanner.
+8. Write steps for setting up iris scanner.
+9. What are guidelines for setting up a digital camera?
+10. Explain biometric data exceptions.
+11. Discuss errors and errors handling process.
+12. Differentiate between identification and verification of biometric data.
+Session 3: Biometric Data Entry.
+Once the biometric devices are connected and installed, they are ready to capture data. Capturing data by using biometric devices is called biometric data entry. In this session, you will understand how to collect data of fingerprints, palm images, iris images and facial images.
+Biometric Data Entry for Biometric Attendance System.
+Steps for collecting fingerprint data includes the (i) Registration of data.
+(ii) Enrolment of data.
+Registration and enrolment.
+After configuration of the biometric device, the device gets ready to accept the data. First of all the master data is created for an organisation. A typical format of the master data is shown in Fig. 2.53.Rishik Rai; On-Rolled Confirm; Team Leader; Food & Beverage; Hindu; M. 19610036/19610037; Ankush Kumar; On-Rolled Confirm; Team Leader; Food & Beverage; Hindu; M over M. Akash Jain; On-Rolled Confirm; Team Leader; Food & Beverage; Jain; 9/12/2015. 19610038; Priyanaka Singh; On-Rolled Confirm; Team Leader; Food & Beverage; Punjabi; F; 10/1/2018.
+Fig. 2.53: Master data.
+Email ID rishik_1998@gmail.com ankushk@gmail.com 30/05/1998 akashjain@gmail.com 17/10/1995 priya1999@gmail.com.
+Observe that the master data contains various fields as mentioned below.
+Company ID: is a unique number assigned to
+the organisation. This number can be a three-digit number.
+Employee ID: is a unique number assigned to
+each employee of the organisation. This can be a nine digit number in which the first three digits are for company ID and the rest upto six digits are assigned to the individual employee.
+Employee Name: is the name of individual
+employee and it is in the format of First Name and Last Name.
+Type: is the type of employee. It can be either
+confirmed, temporary, contractual or on probation.
+Designation: is the official designation of the
+employee. It can be Manager, General Manager, Head of the Department and Vice President.
+Religion: is the religion of the employee, such
+as Hindu, Muslim, Jain, Christian. Normally this field is used for holiday management.
+Nationality: indicates the nationality of the
+employee.
+Gender: is the gender of the employee, such as.
+Joining Date: is the date of joining of employee.
+It is necessary to maintain and calculate the length of service.
+Birth Date: is the date of bright of the employee.
+Blood Group: is the blood group of the employee.
+AlphaNumeric ID: is the alphanumeric ID. It is
+the combination of alphabets and number.
+Email ID: is the email ID of an employee.Visa Exp Date: is the date of visa expiry. It is
+required by the employee during a foreign tour for training.
+Passport Exp Date: is date of passport expiry. It
+is required by the employee during a foreign tour for training.
+Subdept: is necessary to define department with
+subtitles.
+Contractor Name: is the name of the contractor
+of employee.
+Grade: is the grade of the designation of employee,
+Mobile.
+Number: is the authenticated mobile number of employee used for various authentication purpose.
+Steps for master data creation.
+Step 1: As per the above format, fill the data in the Excel sheet by using your computer. Save the file on computer. Step 2: Login to the company account provided by biometric service provider.
+a typical login can be as shown below in Fig. 2.54. URL: attendanceportal.com Username: etam492 Password: @Etam123 Step 3: After login go to the desired path where the created master file in Excel can be uploaded. For example, a typical path can be as shown below. Select upload option. In upload.
+Employee Registration and then click to upload. Choose the file and upload it.
+Fig. 2.54: Typical login page.
+Fig. 2.55: Uploading master data fileFig. 2.56: Indication of successfully uploading records.
+Step 4: If all the records are filled correctly then a successful message will be displayed indicating that all the records are saved on server. some
+have certain issues then those records will not be saved and such message will be prompted to the user. In such a case user need to correct all the faulty records and file can be uploaded by using the above procedure.
+Enrolment.
+After successfully uploading the master data file one needs to enroll all of the employees of the company so that the fingerprint data of all the employees is made available for the purpose of comparison. Steps for enrolment are as given below. Step 1: First download the setup by using ‘Download Enrolment Setup’ option in the main menu. Another way to do the same is to execute a Setup DVD or CD provided by the vendor. Step 2: Install the program by using.
+Fig. 2.57: Screen after login.
+Step 3: After
+of Enrolment program appears on the desktop. Step 4: After clicking on the Enrolment icon the login name appears. Enter the appropriate login and password. Step 5: After successful login an screen appears as shown in.
+Fig. 2.57. Step 6: Now select the employee from the employee list and obtain their fingerprint image byusing fingerprint scanner. Note that your computer must be connected with fingerprint scanner as shown in Fig. 2.58. After obtaining fingerprint, click on the Save button to save the fingerprint data of the employee. It is recommended to obtain the thumb impression of both the hands. Normally, a software has a provision to obtain thumb impression multiple times. When the thumb impression is used for the purpose of identification, then the punching ratio gets improved and rejection ratio is minimum. Step 6: Go on repeating Step 5 until the fingerprint data of all employees is recorded. By using the same menu it is also possible to add a new record if the record is not available in the master file. The data will be saved at the cloud server. Step 7: Now one need to transfer the data to the biometric device. Biometric device can be selected by using the login as shown in Step 2 for master data creation. After login go to Administration option. Select.
+Select appropriate Biometric device. Note that this biometric device must be online during the data transfer process. Select the employee from the master file and then transfer the data to the device by clicking double forward (>>) button. Step 8: Once the data transfer has been completed the biometric device is ready for punching. An employee can punch into the biometric device for in and out.
+Fig. 2.58: Fingerprint scanner connected to the computer.
+Biometric Data Entry for Aadhaar Card.
+In case of Aadhaar card, we require the fingerprints of all the fingers of left hand and right hand of a person. The images of these fingerprints can be scanned through a platen. Platen is a transparent glass surface of the fingerprint scanning device on which the fingers are placed.steps explained below.
+Steps for Collection of Fingerprint Data.
+Fig. 2.59 (a): Capturing left hand fingerprint data.
+Fig. 2.59 (c): Digitised output of captured left hand fingerprint data.
+Fig. 2.60 (a): Capturing right hand fingerprint data.
+In preparation of Aadhaar card, the fingerprint of all the five fingers of left hand and five fingers of right hand, i.e., 10 fingers of two hands are required to be captured. There are certain procedures which need to be followed if the person has more or less than 10 fingers. The images of these fingerprints can be scanned through a platen. The steps for collection of such data is explained below. Step 1: First to capture the fingerprints left hand, put left hand fingers of enrollee, excluding thumb on scanner platen and apply light some pressure to have good contact with the surface as shown in the Fig. 2.59 (a). The fingers to be scanned are illustrated in Fig. 2.59 (b). The software interface captures these images and digitise it. The digitised output of captured fingerprint is shown in Fig. 2.59 (c). capture.
+Fig. 2.59 (b): Fingers to be scanned
+the fingerprints of the right hand, put
+of thumb on scanner platen and apply light pressure to have good contact with the surface as shown in Fig. 2.60 (a). The fingers to be scanned are illustrated in the.
+Fig. 2.60 (b): Fingers to be scanned.
+Fig. 2.60 (c): Digitised output of captured right hand fingerprint data.
+Fig. 2.60 (c). Step 3. Next to capture the thumbprints, put the thumbs of both the hands on the platen and apply light pressure to have good contact withthe surface as shown in.
+The software interface captures the thumb images and digitise it. The digitised output of captured thumb is shown in.
+Fig. 2.61 (a): Capturing thumb impression.
+Fig. 2.61 (b): Thumbs to be scanned
+fingerprint when the fingers are placed on the platen. It does not require any click of the mouse or pressing of any button. When the scanner indicates successful grab of the image, the application software captures the image of the fingerprint. Unless the scanner shows successful indication for each finger the image is not captured by the software. If the fingerprint does not get captured automatically then the software allows forced or manual capture by clicking Force Capture button. This is possible after at least one failed attempt during automatic capture. Finally, check the images of the fingerprints visually in the application software for quality and typical problems.
+Fig. 2.61 (c): Digitised output of captured thumb impression.
+Guidelines for fingerprint scanning.
+1. If the image of fingerprints is not proper in spite of repeated attempts, there may be a problem in putting the fingers on the platen or fingers are too dusty to capture the image. The solution for this is to wash the hands. The proper way of placing the fingers on the platen is shown in Fig. 2.62.
+Fig. 2.62: Correct way of placing fingers on the fingerprint scanner platen.
+2. Ensure that the fingers do not touch the edge of the platen. There should be space between the fingers to capture the fingerprint image properly. No portion of the fingers should touch the edge of the platen as shown Fig. 2.63.
+3. While giving the fingerprint impression, apply some pressure on the platen to increase the area of contact to obtain the requisite image quality.
+Fig. 2.63: Correct position of fingers on the platen4. In case of Henna on the hands, follow the normal procedure to capture the fingerprint image. In case of worn out ridges rub the hands to get the proper image of fingerprint.
+Fig. 2.64: Cleaning the fingerprint scanner.
+5. Place the fingers flat till the top joint of the finger is placed well on the scanner. There should be no direct
+light shining on the platen. Use the indicators on the fingerprint device for positioning of fingers. The fingers should be placed in right direction on the device.
+6. Periodically clean the platen by using a lint free cloth. The procedure for cleaning the device is illustrated in Fig. 2.64.
+7. Periodically check the devices for scratches on the platen. Also check for out of focus or partial images of fingerprints getting captured.
+8. Capture the fingerprints in standing position of enrollee as fingerprints are best captured in standing position. In case of additional finger(s), ignore the additional finger and capture the main five fingers of each hand during the time of fingerprint image capture.
+Steps for Collection of Iris Data.
+There are two types of iris capturing device viz., single and double iris capturing device which captures single iris image of single eye and two iris image of two eyes, respectively. Single iris scanner scans one eye at a time. This is mainly used in biometric attendance system. The iris capturing device is connected with laptop/desktop computer through USB port. They gets power from the laptop/desktop computer through USB port. No separate power supply is required to run this device.To capture iris images, hold the iris scanner in hand close to your eyes as shown in the Fig. 2.65 (a). The software interface captures the iris images and digitise it. The digitised output of captured iris is shown in Fig. 2.65 (b).
+Guidelines for Iris Scanning.
+In case of squint eyed, if the capture of both eyes at a time is not possible, then recapture for second eye. Eyes shold be opened widely to capture a good quality image of iris. Iris capture device uses auto focus and auto-capture functions and hence it does not require any focussing or capturing adjustment.
+Fig. 2.65 (a): Capturing eyes using iris.
+Steps for collection of facial data.
+Fig. 2.65 (b): Digitised output of captured eye.
+Photographs of the face are commonly used in various types of identification cards and are widely accepted as a biometric identifier. Face recognition systems are the least intrusive type of biometric sampling system, requiring no contact or even awareness of the subject. A face needs to be well lit, using controlled light sources, for automated face authentication systems to work well. Even a smile can alter the features sufficiently and affect the system. Hence, neutral facial expression is required for correct verification. Enrolment Operator has to ensure the proper position of an enrollee to capture the facial image using a digital camera or webcam. The typical position of an enrollee is shown in Fig. 2.66. Observe that an enrollee’s face is facing the webcam attached to the computer. Step 1: Sit in front of web camera in such as way that a complete face image is visible to the camera as shown in the Fig. 2.66. The background must be clear. Check the enrollee’s position such that the photograph should be taken with the resident directly facing the camera. No head rotation or tilt is acceptable. Step 2: Adjust the camera as per the enrollee’s position for the right distance and posture as shown in.
+Fig. 2.67. Step 3: Check the enrollee’s expression. Ensure that enrollee has a neutral expression. For example, the enrollee should not be smiling, mouth.
+Fig. 2.66: Position of the enrolment operator and enrollee.
+Fig. 2.67: Capturing facial expression using webcamshould be closed and both the eyes must be open, while taking the photograph. Step 4: Check the shadow or reflection such that there should be sufficient light to get a proper image of the face. Ensure that there is no shadow on the enrollee’s face and no reflection on eyes. Place the additional light source in front of the enrollee so that there are no shadows under the eye. Step 5: Check the visibility of iris and pupil through eyeglasses. If the enrollee is wearing glasses, the photograph must be taken with the glasses
+on. Ensure that the iris and the pupil are clearly visible and that enrollee is not wearing dark or coloured sunglasses.
+Step 6: The software interface of Aadhaar card captures the face image and the digitised output is shown on the screen as shown in.
+Fig. 2.68: Digitised output of facial expression.
+Guidelines for Capturing Facial Image.
+1. Set the digital camera with auto focus technology so that it does not require any focussing adjustment.
+2. Ensure that the output image is not blurred because of jerks or movements of the camera. The image should neither be too dark nor too bright.
+3. Ensure there is sufficient lighting in the room to capture the photograph.
+4. Do not use flashlight to capture a photograph.
+5. Place the background preferably white behind the resident against an opaque wall or partition.
+6. Ensure that the entire face of the resident is visible while taking the photograph. Adjust the position of the camera to get full coverage of residents face.
+7. Use of accessories that cover any region of the face is not permitted. However, accessories like eye patches due to medical conditions are allowed.8. Ensure that the lady volunteer should help a lady resident for preparing to capture the facial image.
+9. In case the child siting on its parent’s lap, ensure that the parent’s face is not captured along with the child’s face.
+10. The image should not contain any kind of radial distortion, i.e. distortion of a straight line.
+11. Ensure that the enrollee has a neutral expression, i.e. non-smiling, closed mouth and eyes open.
+12. Ensure that there is equally distributed lighting and that there are no shadows on the resident’s face and eyes.
+Scenario 1: Capturing the photograph of a person wearing a turban.
+13. The eyeglasses of resident be
+clear transparent that both the iris and the pupil are clearly wearing glasses the
+visible. tinted then and
+direct b a c k g r o u n d lighting sources should be tuned accordingly. Different situations may arise while taking the
+images of different types of persons. You need to find the solutions to deal with such situations. Following exemplar that
+illustrate taking the photographs of different persons.
+Fig. 2.69: Capturing the photograph of a person wearing a turbanScenario 2: Burkha clad lady - facial image capture.
+Fig. 2.70: Capturing the photograph of a lady wearing burkha.
+Scenario 3: Capturing the photograph of a 5-year-old.
+Fig. 2.71: Capturing the photograph of a childRegistration and Enrolment.
+After capturing the data we need to enroll the data by using Aadhaar enrolment client set up as given in the following steps. Step 1: Double Click on ‘Aadhaar Enrolment Client’ Setup as shown in Fig. 2.72. Step 2: Login with Authorised Operator’s Credentials as shown in Fig. 2.73. Step 3: Home Page of Aadhaar Enrolment Client will appear as shown in Fig. 2.74.
+Fig. 2.72: AEC Shortcut.
+Fig. 2.73: Aadhaar Enrolment Client login window.
+Fig. 2.74: Demographic data entry form in Aadhaar Enrolment Client.
+Step 4: Fill the enrollee’s details under Demographic Tab such as Name, Gender, Age/DoB as shown in Fig. 2.75.
+Fig. 2.75: Demographic filled data in Aadhaar Enrolment ClientFig. 2.76: General preview of biometric data exceptions.
+Step 5: After filling enrollee’s details, Accept ‘Declaration’ and Click on Biometric Exceptions button as shown in Fig. 2.76. Then click on Ok button. Step 6: Fill additional details of enrollee in ‘References Tab’, such as proof of date of birth, identity and address verification documents, relative details as shown in.
+Fig. 2.77: References tab of data entry form of Aadhaar Enrolment Client.
+Step 7: Fill ‘Bank Details’ of enrollee as shown in Fig. 2.78.
+Fig. 2.78: Bank details tab of data entry form of Aadhaar Enrolment Client.
+Step 8: To upload the data, click on ‘Processes’ and Select ‘Import Pre-Enrolment Data’.The preview will appear on the screen as shown in Fig. 2.79.
+Fig. 2.79: Preview of details entered in AEC.
+Step 9: To print the data click on ‘Processes’ and Select.
+Export Enrolment Data option. Select
+appropriate location on the disk for exporting the biometric data as shown in Fig. 2.80.
+Fig. 2.80: Export enrolment dataEnrolment forms for Aadhaar.
+Before enrolling the data in Aadhaar Enrolment Client.
+(AEC) application, one needs to fill the appropriate enrolment form as shown in Fig. 2.81. This form is used for new enrolment and it contains various fields, such as Name, Gender, Age, Date of Birth, Address and Pre-enrolment ID. This form can also be used for correction of Aadhaar data. For updation of existing Aadhaar data if any wrong information is entered in Aadhaar data then we need to use Aadhaar data update form as shown in Fig. 2.82.
+Fig. 2.81: Format of Aadhaar Enrolment Correction form.
+Fig. 2.82: Format of Aadhaar data update form.
+Data Validation.
+In biometric systems, the quality data should be enrolled so that it should be useful for processing. This process is called as data validation. Almost every enrolment software has a built-in data validation tool. For example, while capturing the fingerprint data ifthe fingers are not placed properly
+error messages will be displayed as shown in Fig. 2.83. If the fingers are not placed in the correct order then also an error message will occur. The correct order of placing the fingers for scanning is first left and then right. If the enrole first puts right hand fingers then an error encountered will be shown as in Fig. 2.84. While scanning the eyes using iris scanner, if scanned data
+below 50 per cent then an error gets encountered as shown in.
+Fig. 2.83: Error encountered in wrong placement of fingers.
+Errors and Error Handling—FAR, FRR and ERR.
+Errors and errors handling process in biometric matching is
+the placing of that threshold is critical. There may be chances
+system accepts the match against wrong reference or system rejects to accept the correct reference. False Acceptance Rates.
+(FAR) or false positive means a sample is matched against the wrong reference. FAR occurs
+system accepts a non‑enrolled user’s fingerprint.
+Fig. 2.84: Error encountered while placing the fingers in wrong order.
+Fig. 2.85: Error encountered while scanning the eyes where data accuracy is below 50 per centFalse Rejection Rates (FRR) or false negative is a failure to match a.
+Fig. 2.86: FAR, FRR, EER.
+Fig. 2.87: Missing data form.
+Fig. 2.88: Report deceased form
+a low FAR but a higher FRR. A low threshold means a low FRR but a higher FAR. The point where those are balanced is the Equal Error Rate (EER). This is not used to set how the thresholds should be applied but it provides a way of comparing between approaches. A higher EER means a less accurate overall performance. If data entry forms miss out certain information, then the missing error appears on the screen as shown in Fig. 2.87. There are two other error rates. Failure to Acquire (FTA) is where the image acquired by the device is, for whatever reason, not of sufficient quality to create a template. Failure to Enroll (FTE) is similar, but the failure is in creating an original reference. FTE is the probability that a given user will be unable to enroll the user in a biometric system due
+insufficiently biometric sample(s).
+Biometric Data Exceptions.
+Biometric data has exceptions because of the following reasons.
+1. Environment and usage can affect measurements.
+2. Systems are not 100% accurate.
+3. Require integration and/or additional hardware.
+4. Cannot be reset once compromisedBiometric exceptions occur when a user is unable to give complete set of biometrics as required by the system. For example, in preparation of Aadhaar card the UIDAI system requires to capture all kind of biometric data, such as fingerprint, thumb, palm, iris and face. The exception can of different types, such as missing finger (s), missing eye due to which the user is not able to give the complete biometric data to the system. The exceptions may occur because of injury, amputation of fingers, amputation of hands, problems with the eye. Also the fingerprint quality can be affected by henna or Rough fingers or calloused hands.
+Handling exceptions.
+Exceptions have to be handled with care. Special care has to be taken to make them comfortable throughout the entire process. Given below are the ways to handle exceptions.
+Capturing the Biometric Exceptions in the Enrolment Client.
+In the Aadhaar enrolment process, capture all exceptions at one go, by clicking the Biometric Exceptions Capture button.
+First, check the user’s fingers and eyes for
+fitness. If the user has an extra finger(s), ignore to capture the extra finger. The extra finger will not be captured as a biometric exception.
+While capturing the photograph of the exception,
+keep the palms facing to the camera, keep face and both the hands in the frame.
+Click on any part of the image to indicate non-availability of data for that part.
+Capture exceptions as photographs, on the
+photograph screen.
+Obtain supervisor verification for biometric
+exception.
+Handling Face Image Exceptions.
+There are various kinds of problems while capturing facial image, such as poor light conditions, inability tocrop the image because of turban or head scarf and the user is unable to keep the face or body still and vertical. Such problems should be handled carefully.
+To handle the poor light conditions, do not use
+flash. Improve the light in the surroundings or move to a location with better light. Use the generator backup to improve lighting, in case of insufficient lighting due to low voltage. Place the backdrop against an opaque wall or partition.
+If accessories are worn due to religious reasons,
+choose the manual capture option.
+If the user is unable to keep the face or body still
+and vertical, then guide and assist the user for that. In case of ladies provide assistance by a lady operator.
+Handling Fingerprint Exceptions.
+Let us now see how to handle the problems occurred while capturing fingerprints. The possible problems and solutions are given below.
+Missing fingers capture the biometric exception
+in the enrolment client. If the user has an extra finger(s), ignore the extra finger to capture as a biometric exception.
+Fingerprint captured is not of the right quality
+if fingerprint images captured are not of the standard then it is better to wash the hands with a wet sponge or towel. Also apply little pressure on the platen to capture the images of better quality.
+Inability to flatten the fingers if the user
+is unable to flatten the fingers then assist in capturing fingerprints.
+Worn out ridges of hands blackened through
+henna or some other substance if the user’s
+fingerprint ridges are worn then attempt a manual capture and capture fingerprints of fingers which are not blackened or without worn out ridges. Do not capture the fingerprints with henna on hands. The henna should be washed out before the fingerprint capture.Handling eye exceptions.
+Squint or Disoriented Eye If it is not possible
+to capture both eyes at a time, the single eye iris scan device may be used to capture one of the irises correctly by using dual eye device.
+Inability to open the eyes properly If the user
+is unable to open the eyes properly, guide and help the enrollee to open the eyes.
+Handling Generic Exceptions.
+The enrollee may not be able to keep herself or himself in the correct posture photograph due to old age or sickness. In such cases the arrange to capture biometric data by moving the equipment close to the enrollee.
+Check Your Progress.
+A. Fill in the blanks.
+1. Capturing data by using biometric devices is called blank.
+2. The initial creation of data for all employees of the organisation is known as blank.
+3. In biometric data the employee is identified by blank.
+4. The holiday management of the individual employee is based on blank data.
+5. Length of the service of the employee can be determined by using blank data.
+6. Master data file can be uploaded only by blank.
+7. When individual fingerprint data of all employees is created, then it is called blank.
+8. Uploading of master data file to the server is also known as blank.
+9. In Aadhaar card data enrolment first of all blank data is collected.
+10. For Aadhaar enrolment we require blank software.
+11. For Aadhaar enrolment one needs to fill blank form.
+12. Proper enrolment of the data is called blank.
+13. In Aadhaar enrolment if the fingers are not placed on the scanner in the right sequence then blank occurs.
+14. The iris data will not be accepted by Aadhaar system if its data accuracy is below blank.
+15. In biometric system FAR must be blank.B. Multiple choice questions.
+1. Data duplication in biometric data can be checked by blank method.
+(a) score based.
+(b) target based.
+(c) Both (a) and (b).
+(d) None of these.
+2. Biometric data has exceptions due to which of the following reasons?
+(a) Environment and usage can affect measurements.
+(b) Systems are not 100% accurate.
+(c) Require integration of additional hardware.
+(d) All of the above.
+3. When the biometric device is unable to capture the image because of any reason, then it is called blank.
+(a) failure to capture.
+(b) failure to acquire.
+(c) failure to enroll.
+(d) failure to register.
+4. FTE means blank.
+(a) failure to enroll.
+(c) fault to enroll.
+(b) false to enroll.
+(d) fault to exam.
+5. In biometric systems FAR stands for blank.
+(a) file allocate rate.
+(b) file accept rate.
+(c) false accept rate.
+(d) None of these.
+6. A false negative is a failure to match a sample against correct reference and it is called blank.
+(a) FAR.
+(b) FRR.
+(c) EER.
+(d) FTE.
+7. A high threshold means a low FAR, but FRR will be blank.
+(a) high.
+(b) low.
+(c) medium.
+(d) extremely low.
+8. A low means a low FRR, but FAR will be blank.
+(a) high.
+(b) low.
+(c) medium.
+(d) extremely low.
+9. The point where FAR and FRR are balanced is known as blank.
+(a) EER.
+(b) FTA.
+(c) FTE.
+(d) FRR.
+10. When FAR approaches to zero it may cause blank.
+(a) a very low FRR.
+(b) very high FRR.
+(c) FRR equal to zero.
+(d) None of these.
+11. For the access to the site of national security the threshold must be set to blank.
+(a) low.
+(b) extremely low.
+(c) medium.
+(d) high.
+12. Data validation is a process of ensuring blank data.
+(a) raw.
+(b) mismatch.
+(c) quality.
+(d) poorC. State whether the following statements are True or False.
+1. In Aadhaar enrolment the correct order of placing the fingers for scanning is first of the right hand then left.
+2. For new enrolment in Aadhaar we need to fill our information on Aadhaar enrolment form.
+3. The uploading of the data in Aadhaar enrolment is performed through export enrolment data.
+4. Bank details of resident can be entered in Aadhaar enrolment.
+5. Printing of the Aadhaar data can be performed through export enrolment data.
+6. Enrolment of the data of the resident is performed by using Aadhaar enrolment client.
+7. To capture the iris data the iris scanner should not be close to the eyes.
+8. To capture the face image the background must be clear.
+9. Head rotation or tilt is acceptable while capturing face data.
+10. Smiling is not allowed while capturing the face image of an enrollee.
+D. Short answer questions.
+1. Give the steps for registration and enrolment of biometric data in biometric attendance system.
+2. List various fields that are required while collecting the data of an employee. Mark them as sensitive, very sensitive and non-sensitive elements.
+3. State the reasons why some data elements should be marked as sensitive and very sensitive.
+4. What do you mean by master data?
+5. What do you understand by the term enrolment of data?
+6. Give the steps for data enrolment in Aadhaar card.
+7. Identify important documents to be attached with Aadhaar enrolment form.
+8. What is data validation? How is it performed in the data enrolment of Aadhaar card?
+9. Write the procedure for collecting biometric data.
+10. Write the steps to capture face biometric data.
+11. What are different types of errors that may occur in data enrolment?
+12. Define the terms FAR, FRR, ERR.
+13. Define the term FTA and FTE.
+14. How can the death of a resident can be reported in Aadhaar?
+15. What is biometric data exceptions? Give reasons for it.16. What is data duplication in biometric data?
+17. State the percentage of duplication in Aadhaar biometric data.
+Practical Exercise.
+1. Perform registration and enrolment for student attendance system of your class and measure FAR and FRR of your attendance system.
+Session 4: Interfacing of Biometric Devices.
+Biometric interface is the system by which one biometric system element communicates with another. These elements may be devices, software or entire system. The exchange of information—in general is that of biometric data. Interfaces are essential system
+biometric architecture and design that provide the basis for interoperability. Fig. 2.89 shows one such biometric interface. Observe that it
+biometric devices, networking with other devices, such as workstation, server and output devices as shown in Fig. 2.89. Biometric are.
+Fig. 2.89: Biometric systems
+composed subsystems and components, the configuration and
+the system architecture. For functioning of system, all components have to interact with each other across intra-system interfaces. The system itself may be a part of a larger ‘system of systems’ in which intersystem interfaces also exists. In a biometric or biometrically enabled system, the interface involves theexchange of biometric data or the invocation.
+Biometrics Human‑Machine Interface.
+It is the part of biometrics system which interacts with the end user and communicates with the host computer. The end user’s attitude to the BHMI is critical to his or her attitude to the whole biometrics system. Fig. 2.91 shows the diagram of Biometric Human-Machine interface (BHMI) and user are at the end of both sides. So a biometrics system is not reasonably a good one if it does not have a good humanmachine interface. To demonstrate the importance of the human-machine interface for a biometrics system, let's take a brief look at the history of the human-computer interfaces against that of the computer industry. In the early stage of the computer, the common human‑computer interfaces were tedious punched card files, dull command-line interfaces on a black and white screen and the users of the computer must be experts to know how to manipulate them. Nowadays, however, a dummy that is not trained much can easily use the computer to surf the Internet. Today's computers use windowing systems that have fancy elements, such as windows, menus, buttons, scrollbars, combo boxes and sophisticated input devices like mice, joysticks, trackballs, microphones and writing pads, etc. These rapid developments in the human-computer interface field contribute much to the popularity of the computer. Similarly, the development of a user-friendly human machine interface is important to the popularity and marketing of a successful biometrics product. On the other hand, the BHMI communicates with the host computer through some kind of communication protocols. The BHMI provided to the host computer.
+Fig. 2.90: Various devices used for preparation of Aadhaar cardmust meet the requirements set by the host computer or the designer. These requirements include the speed, the quality of the sample. Consequently, the two goals that the BHMI designers try to achieve are:
+(i) Producing a high-quality output for subsequent biometrics processing like verification and identification.
+humanmachine interface of an iris biometrics system must provide a high-resolution and sharp iris image for recognition procedure. easy-to-use.
+(ii) Providing operating interfaces for the end users while not making the end users feel uncomfortable. This goal is not so easy to achieve because people are easily sensitive about their organs. For example, intensive light will be intrusive to the end users during iris image capturing.
+BHMI structure.
+Fig. 2.91 shows a general structure of the humanmachine interface of a biometrics system. Generally, the end user presents his or her biometrics source, i.e., a finger in a fingerprint system, an eye in an iris system. Then the capturing device gets a sample of the biometrics characteristic. Usually, this sample will not be sent to the computer immediately because it is not suitable to be processed at the moment. For example, the initial image captured in an iris system will probably not have the iris located in the centre of the picture without the interaction of the end user. So the feedback device is needed in most of the biometrics systems. The end user can make corresponding adjustments aided by the feedback presented on the feedback device. This is just like the end user adjusts his or her eye’s location so as to make the.
+Fig. 2.91: Biometric Human Machine Interfacesiris image in the centre of the picture in an iris system. The sample is sent to the computer when it is good enough for processing. The system may sense this automatically or the end user decides this by pushing a button or other inputting methods. Biometric interfaces exist at a variety of levels— from low-level internal interfaces to high level interfaces.
+Practical Activity 6.
+Demonstration of Aadhaar Card Biometric System.
+Material required.
+Computer, web cam, scanner, iris scanner, fingerprint scanner.
+Procedure.
+1. Connect all biometric devices to the computer as shown in Fig. a.
+2. Start interface software on the computer system and check if all devices are working properly.
+3. Observe interfacing menes appearing on screen.
+4. Read and understand the error messages displayed on screen.
+Practical Activity 7.
+Installation of Aadhaar Enrolment Client Interface.
+Material required.
+Computer, Aadhaar Enrolment Client Software.
+Procedure.
+1. To install the Aadhaar Enrolment Client interface, we need to have its installation file. For example, in this case the name of executable installation file for Aadhaar Enrolment.
+Client_v2.2.0.0.exe.
+2. Follow the steps below to install the Aadhaar Enrolment Client.
+Double-click on the gSetup_Aadhaar_Enrolment_.
+Client_v2.2.0.0.exe file located directly under AadhaarEnrolmentClient folder.
+3. To install the Aadhaar Enrolment Client you should have administrator privilege.4. The Aadhaar Installer screen appears as shown in Figs a and b.
+5. Click on the Next button to start the installation. The License Agreement page appears as shown in the Figure above.
+6. Click the I Agree button. The Choose Installation Location screen appears.
+7. Click on the Next button to start the installation. The License Agreement page appears as shown in the Figure above.
+8. Click the I Agree button. The Choose Installation Location screen appears as shown in the Figs c and d.
+9. Select the installation location by clicking on the Browse button. By default the installation location is selected as C:\Program Files\. Click the Next button to start the installation. The installer installs all the components automatically, and prompts after successful installation.
+10. Click Finish to complete the installation.
+11. After successful installation, the Aadhaar Enrolment Client icon appears on the desktop as shown in thePractical Excerise.
+1. Draw interface connectivity diagram for biometric attendance system. Illustrate the procedure required for interfacing.
+2. Draw interface connectivity diagram for preparation of school ID card. Illustrate the procedure required for interfacing.
+Check Your Progress.
+A. Fill in the blanks.
+1. The system by which one biometric system element communicates with another is called blank. contains.
+2. Biometric
+interface blank of the system.
+3. By using biometric interface blank is exchanged between the devices.
+4. Biometric interface provides the basis for blank.
+5. Biometric interface is one of the blank interfaces.
+6. BHIM means blank.
+7. At both the end sides of interface there are blank.
+8. In early days the human computer interaction takes place through blank.
+B. Multiple choice questions.
+1. In case of disk operating system the human machine interaction was performed through blank.
+(a) punch cards.
+(b) command line interfaces.
+(c) window interfaces.
+(d) writing pads.
+2. In modern computers the human machine interface is performed through blank.
+(a) punch cards.
+(b) command line interfaces.
+(c) windows and menus interface.
+(d) None of the above.
+3. The popularity of the computer is increased because of blank.
+(a) rapid development in human computer interface.
+(b) advancement in hardware technology.
+(c) advancement in software technology.
+(d) reduction in the cost4. All the devices in the biometric interface communicate with each other by using blank.
+(a) wires.
+(b) network services.
+(c) communication protocol.
+(d) through air.
+5. The following goal must be achieved by biometric interface blank.
+(a) producing high quality output for verification.
+(b) consuming less electricity for operation.
+(c) using minimum software.
+(d) using minimum hardware resources.
+6. Providing user friendliness to the end user is difficult to achieve in biometric interfaces because blank.
+(a) people do not cooperate.
+(b) people are not ready to give their data.
+(c) hardware and software do not provide user friendliness.
+(d) people are sensitive about their organs.
+C. State whether the following statements are True or False.
+1. Usually the sample obtained by the capturing device cannot be stored in the computer immediately because it is not in suitable form.
+2. Most of the time the iris image is located at the centre of the picture.
+3. Feedback devices are not needed in biometric systems.
+4. Biometric interfaces exists only at one level.
+5. For enrolment of Aadhaar data we need Aadhaar enrolment client interface.
+6. In biometric system the biometric data is exchanged.
+D. Short answer questions.
+1. What is biometric interface?
+2. Explain the functioning of Biometrics Human‑Machine Interface.
+3. Give the steps for installation of Aadhaar enrolment client interface.
+4. Give the salient features of Aadhaar enrolment client interface.

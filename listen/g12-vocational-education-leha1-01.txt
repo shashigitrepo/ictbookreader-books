@@ -1,29 +1,308 @@
-One day Ram switched on the television set to watch the Swayam Prabha channel. Suddenly, smoke started to come out of the television. It appeared as if the television was burning. The situation terrified him. He immediately switched offthe power button. Luckily, the situation was brought under control. He shared this incident with his father. He asked him about a possible solution to this problem.
-After exploring the cause of this problem, he came to know that electrical circuit protection devices are used to protect heavy electrical machinery like electric motors. However, Ram wondered whether television sets have a circuit protection device. How do circuit breakers protect heavy machinery like electric motors? In this chapter, we will learn about circuit protection devices and different laws related to electrical systems and electric motors.When current flows in a conductor, it generates heat. The larger the amount of current flow, the hotter the conductor or metal of a wire gets. If there is excessive heat, it will damage the electrical and electronic components. For this reason, wires are rated according to their current carrying capacity. This current carrying capacity is called ampacity. Fig. 1.2 shows the different gauges of wires with their current carrying capacity.
-Overcurrent protection devices, such as circuit breakers and fuses are used to protect circuit elements from excessive current flow. These devices are designed to keep the flow of current in a circuit at a safe level. This prevents the circuit elements from overheating.
-Excess current is referred to as overcurrent. Overcurrent is when there is current more than the rated current of an equipment or the ampacity of a conductor. It may result from overload, short circuit or ground fault. Protection against excess current is termed as ‘overcurrent protection.’ Overcurrent is caused due to the following reasons:
-1.  Overload 2.  Short circuit 3.  Earthing fault
+Fundamentals of Electrical Appliances and Electronics.
+One day Ram switched on the television set to watch the Swayam Prabha channel. Suddenly, smoke started to come out of the television. It appeared as if the television was burning. The situation terrified him. He immediately switched off the power button. Luckily, the situation was brought under control. He shared this incident with his father. He asked him about a possible solution to this problem. After exploring the cause of this problem, he came to know that electrical circuit protection devices are used to protect heavy electrical machinery
+motors. However, Ram wondered whether television sets have a circuit protection device. How do circuit breakers protect heavy machinery like electric motors? In this chapter, we will learn about circuit protection devices and different laws related to electrical systems and electric motors.
+Fig. 1.1: Fire in the television set due to overcurrentNeed for Overcurrent Protection Devices.
+Fig. 1.2: Gauge of wire according to ampacity.
+When current flows in a conductor, it generates heat. The larger the amount of current flow, the hotter the conductor or metal of a wire gets. If there is excessive heat, it will damage the electrical and electronic components. For this reason, wires are rated according to their current carrying capacity. This current carrying capacity is called ampacity. Fig. 1.2 shows the different gauges of wires with their current carrying capacity. Overcurrent protection devices, such as circuit breakers and fuses are used to protect circuit elements from excessive current flow. These devices are designed to keep the flow of current in a circuit at a safe level. This prevents the circuit elements from overheating. Excess current is referred to as overcurrent. Overcurrent is when there is current more than the rated current of an equipment or the ampacity of a conductor. It may result from overload, short circuit or ground fault. Protection against excess current is termed as ‘overcurrent protection.’ Overcurrent is caused due to the following reasons:
+1. Overload.
+2. Short circuit.
+3. Earthing fault.
 Overload.
-An overload occurs when multiple devices are operated using a single power socket, or an electrical equipment is made to work harder than it is designed for. Forexample, when a motor rated for 10 amps draws 20, 30 or more amps, it is considered an overload. Fig. 1.4 shows the overload of the power socket. It can happen when various electronic equipment are connected to the same energy meter. Fig. 1.5 shows a washing machine, refrigerator, electric kettle, microwave oven and juicer connected to the same energy meter. This shows the overload condition in the energy meter.
+An overload occurs when multiple devices are operated using a single power socket, or an electrical equipment is made to work harder than it is designed for. For.
+Fig. 1.3: Different circuit breakers.
+Overload in the power socket.
+Fig. 1.4: Overload in the power socketexample, when a motor rated for 10 amps draws 20, 30 or more amps, it is considered an overload. Fig. 1.4 shows the overload of the power socket. It can happen when various electronic equipment are connected to the same energy meter. Fig.
+1.5 shows a washing machine, refrigerator, electric
+and juicer connected to the same energy meter. This shows the overload condition in the energy meter.
+Electric chimney Electric press.
+Fig. 1.5: Overload in energy meter.
 Short circuit.
-A short circuit occurs when there is a direct but unintended connection between line-to-line or line-toneutral conductors. Short circuits can generate very high current. This leads to rise in temperature above the defined ratings. Fig. 1.6 shows that the bulb has a live wire and neutral wire. Due to damage to the insulation, a short circuit occurs between the two wires.
-Due to cuts or damage in the wire, uninsulated portions of wires touch each other. This results in the formation of a least resistivity path or a short circuit path. Negligible resistance during a short circuit causes a large amount of current to flow from the source to the equipment. This may damage the wires due to excessive heat. In case of a short circuit, the bulb will not get any current.
+A short circuit occurs when there is a direct but unintended connection between line-to-line or line-toneutral conductors. Short circuits can generate very high current. This leads to rise in temperature above the defined ratings. Fig. 1.6 shows that the bulb has a live wire and neutral wire. Due to damage to the insulation, a short circuit occurs between the two wires. Due to cuts or damage in the wire, uninsulated portions of wires touch each other. This results in the formation of a least resistivity path or a short circuit path. Negligible resistance during a short circuit causes a large amount of current to flow from the source to the equipment. This may damage the wires due to excessive heat. In case of a short circuit, the bulb will not get any current.
 Earthing fault.
-An earthing fault occurs when an electric current flows from a conductor to the earth through a conducting path. In Fig. 1.9, a person is drilling a hole in the wall using an electric drill machine. In the process, a conducting path is formed between the electric drill machine and metal object laid on the earth's surface. As we know, the human body acts as a good conductor of electricity. Hence, it will form a conducting path, and all the charges will pass through the body of the person. This will result in an electric shock. It can be rectified by providing proper earthing in the power socket.Overload and short circuits are usual occurrences. So, it is necessary to install overcurrent protection devices to protect the circuit against overloads and short circuits. There are various types of overcurrent protection devices available in the market. The two most commonly used protection devices are Fuse and Miniature Circuit Breaker (MCB). The construction and working of Fuse and MCB are explained below. Their connection in the circuit is demonstrated through Practical Activity 1 and Practical Activity 2.
+Fig. 1.6: Short circuit in wires.
+Fig. 1.7: Short circuit in live and neutral wires.
+An earthing fault occurs when an electric current flows from a conductor to the earth through a conducting path. In Fig. 1.9, a person is drilling a hole in the wall using an electric drill machine. In the process, a conducting path is formed between the electric drill machine and metal object laid on the earth's surface. As we know, the human body acts as a good conductor of electricity. Hence, it will form a conducting path, and all the charges will pass through the body of the person. This will result in an electric shock. It can be rectified by providing proper earthing in the power socket.
+Fig. 1.8: Comparison between normal path and short circuit pathAssignments.
+Calculate the load at your home of electrical and electronic
+appliances.
+List out the devices in your home, which are earthed.
+Suppose you have an electric bulb with two wires—
+live wire and neutral wire. If the wires get shortened, what will happen to the bulb? Will it turn on or off? Find out the reason for the same.
+Overcurrent Protection Device.
+Fig. 1.9: Ground fault.
+Fig. 1.10 (a): Mini fuse.
+Overload and short circuits are usual occurrences. So, it is necessary to install overcurrent protection devices to protect the circuit against overloads and short circuits. There are various types of overcurrent protection devices available in the market. The two most commonly used protection devices are Fuse and Miniature Circuit Breaker (MCB). The construction and working of Fuse and MCB are explained below. Their connection in the circuit is demonstrated through Practical Activity 1 and Practical Activity 2.
 Fuse.
-A fuse is a single-use device. The heat produced by an overcurrent causes the current-carrying element to melt, thereby opening the circuit. In effect, it disconnects the load from the source voltage. It is used to protect the circuit from overcurrent or overload. It ensures the protection of an electric circuit. There are a variety of fuses available in the market, such as mini fuse, SMD fuse, cartridge fuse and axial fuse. Figures 1.10(a), 1.10(b), 1.10(c) and 1.10(d) show commonly used fuses.Parts of a motor.
-Motor is an electrical machine, which includes stationary and rotary parts. The various parts of electric motor are armature, stator and outer body. Each part has further internal circuitry with various parts. Fig. 1.23 shows the core of the armature. It is made of magnetic material. Armature winding is placed on the core to generate the magnetic field. The commutator provides the electric current to the armature winding. The shaft is the metal rod on which the armature assembly is mounted. The bearing helps in the rotation of the shaft. The cooling fan is used to radiate the heat generated in the armature winding.
-The stator is another part of an electric motor. The armature assembly resides inside the core of the a stator. The stator consists of a stator body, stator winding and insulation cap as shown in Fig. 1.24.
-The external body of the electric motor is shown in Fig. 1.25. The stator and armature are housed inside the cover of the motor body. A carbon brush is fixed on the body cover. It provides the electric current to the commutator. The adjustable nut fixed on the body is used to adjust the armature assembly.Types of motor.
+Fig. 1.10 (b): SMD fuse.
+A fuse is a single-use device. The heat produced by an overcurrent causes the current-carrying element to melt, thereby opening the circuit. In effect, it disconnects the load from the source voltage. It is used to protect the circuit from overcurrent or overload. It ensures the protection of an electric circuit. There are a variety of fuses available in the market, such as mini fuse, SMD fuse, cartridge fuse and axial fuse. Figures 1.10(a), 1.10(b), 1.10(c) and 1.10(d) show commonly used fuses.
+More to Know.
+Fig. 1.10 (c): Cartridge fuse.
+Electric fuse was invented by American scientist Thomas Alva Edison in 1890.
+Construction of fuse.
+Fig. 1.10 (d): Axial fuse.
+Generally, a fuse has two parts—a fuse element and a fuse body. A fuse element is made of a highly resistant material with a low melting point, whereas the fusebody is made of non-combustible material. The fuse element is fitted on the fuse body. It is connected to a circuit to protect against short circuits and overcurrent. Otherwise, the appliance may get damaged.
+Porcelain material Porcelain material.
+Fig. 1.11 shows the construction of the kitkat fuse. It consists of a fuse carrier and fuse element. The fuse carrier and base body are made up of ceramics, glass, plastic or moulded mica laminates. The fuse element is made up of tin, lead, copper, zinc and aluminium.
+Working principle of a fuse.
+Fig. 1.11: Construction of kitkat fuse.
+The working principle of a fuse is based on the ‘Heating effect of Current’—whenever a short circuit, overcurrent or mismatched load connection occurs, the thin wire inside the fuse melts because of the heat generated by the heavy current flowing through it. Therefore, it disconnects the power supply from the connected system. In normal operation of the circuit, a fuse wire is just one of the components with a low melting point that does not affect the normal operation of the system connected to the power supply.
+More to Know. Metal; Melting point in 0C. Silver; 980. Tin; 240. Zinc; 419. Lead; 328. Copper; 1090. Aluminium; 666.
+Types of fuses.
+There are different types of fuses available in the market and they can be categorised based on their purpose. The fuses are mainly classified into two types, depending on the input supply voltages:
+1. DC fuse.
+2. AC fuse.
+List out the materials used in the manufacturing of fuse
+element and fuse carrier.Practical Activities.
+Demonstrate how to connect kitkat fuse in a simple electric circuit.
+Material Required.
+Kitkat fuse, Fuse element, Combinational plier and Line tester.
+Procedure.
+1. Take a kitkat fuse, open it and observe its parts, such as fuse carrier, fuse element and fuse base as shown in.
+Fig. 1.12: Parts of kitkat fuse.
+2. Now, connect the kitkat fuse in the circuit. As soon as we connect the kitkat fuse in the circuit, it will turn on as shown in Fig. 1.13.
+Fig. 1.13: Closed electric circuit with kitkat fuse.
+3. Now, remove the kitkat fuse from the circuit and it will turn off. Fig. 1.14 demonstrates the kitkat fuse acting as a circuit breaker.
+Fig. 1.14: Open electric circuit having kitkat fuseMiniature Circuit Breaker (MCB).
+The word ‘miniature’ means ‘very small’, and ‘circuit breaker’ means a ‘protection device’ designed to open and close a circuit. Therefore, we can define it as a small device which is used for circuit protection. It is one of the types of circuit breaker. It automatically turns off the electric circuit in case of an overcurrent or fault in the electrical supply. The manufacturer prescribes the value of the current beyond which the circuit will be turned off. A typical MCB is shown in Fig. 1.15.
+Internal parts of MCB.
+Fig. 1.16 shows the internal parts of an MCB design. The internal parts of an MCB are—
+Fig. 1.15: Miniature circuit breaker.
+1. Incoming terminal: The incoming phase is
+connected at this terminal.
+2. Copper braid: It connects the moving element with the static element.
+3. Arc chute: It is a set of insulating barriers on a circuit breaker arranged to confine the arc and prevent it from causing damage. Arc chute extinguishes the arc, produced due to heavy current.
+4. Magnetic coil: Magnetic coil is a part of thermal tripping arrangement. In case of heavy short circuit current, a magnetic field is formed.
+Fig. 1.16: Internal parts of MCB.
+5. ON/OFF switch: It is the switch which can be manually operated by the user.
+6. Bimetallic strip: ‘Bi’ means two, ‘strip’ means metallic plate, meaning two metal plates are used in a bimetallic strip. For example, a bimetallic plate made up of steel and brass is shown in Fig. 1.17. Each metal has a different rate of thermal expansion. This concept can be beneficial for mechanical change. If we heat the bimetallic strip, it will bend up or down, depending.
+Fig. 1.17: Bend in bimetallic stripupon the two metal strips and the way they have been joined.
+7. Outgoing terminal: The phase that enters through the incoming terminal will leave the miniature circuit breaker through the outgoing terminal.
+Practical Activities.
+Demonstrate how to connect MCB in a simple electric circuit.
+Material Required.
+Miniature Circuit breaker (MCB), screwdriver and line tester.
+Procedure.
+1. Take a MCB and screwdriver. Place the MCB on a plain surface.
+2. Use a screwdriver to open the cover of MCB and observe its internal parts as shown in Fig. 1.18.
+Copper braid Magnetic coil OFF.
+Fig. 1.18: Internal parts of MCB.
+3. Now, connect the MCB in an electric circuit as per the circuit diagram as shown in Fig. 1.19.
+Fig. 1.19: MCB in the electric circuit4. Trip the MCB to understand its role in the electric circuit and observe the load.
+To demonstrate the bending of a bimetallic strip.
+Material Required.
+Two bimetallic strips, ice-cube and burner.
+Procedure.
+1. Take a bimetallic strip made up of steel and brass as shown in Fig. 1.20 (a). Material ‘A’ is made up of steel and material ‘B’ is made up of brass. Steel and brass have different rates of thermal expansion. A material with a higher coefficient of thermal expansion will respond more to temperature changes than a material with a lower coefficient of thermal expansion.
+(a) A bimetallic strip.
+(b) Chilling the strip.
+(c) Heating the strip.
+Fig. 1.20: Steps to show bending in a bimetallic strip.
+2. Cool the bimetallic strip using ice as shown in Fig. 1.20 (b). Observe that material ‘A’ shrinks less when cooled.
+3. Heat the bimetallic strip as shown in Fig. 1.20 (c). Observe that material ‘A’ expands when heated as compared to material ‘B’.
+4. As brass has a higher coefficient of thermal expansion than that of steel, the brass expands more when heated.
+5. This shows the nature of the bimetallic strip used in MCB.
+To demonstrate the tripping mechanism of MCB.
+Material Required.
+Miniature Circuit Breaker (MCB).
+Procedure.
+1. Take an MCB and identify if it’s on/off. Initially, the MCB is in an off state. Observe the internal components in MCB in off state as shown in Fig. 1.18.2. Now, switch on the MCB and observe its internal mechanism as shown in Fig. 1.21. Observe that in ON state, the movable contact touches the fixed contact.
+A solenoid is a coil of wire that generates a magnetic field
+electric current passes through it, effectively acting as an electromagnet. It converts electrical
+into linear motion, making it useful in devices like switches, actuators and relays.
+Fig. 1.21: MCB in ON state.
+3. In Fig. 1.21, observe that the path of the current is in the ON state.
+4. The live or phase wire is screwed at the input terminal.
+5. From the input terminal the current flows to the fixed contact which is touching the input terminal.
+6. The current then moves towards the moving contact.
+7. The moving contact is connected to the electromagnetic coil of the solenoid by means of a thick wire.
+8. The current from the moving contacts enters the electromagnetic coil.
+9. The current from the coil goes to the bimetallic strip by means of another thick wire.
+10. Finally, current reaches the output terminal, where it is collected by the neutral wire.
+What is the rating of commonly used MCB for single-phase supply used in house wiring?
+List the different types of MCB used for commercial
+purposes.
+Collect the specifications of single phase and three phase.
+MCB based on the rating of power supply.
+Motor.
+Fig. 1.22: Energy conversion in an electric motor.
+An electric motor is a rotating device that
+into mechanical energy. Electric motor is used as an important component in electric fans, refrigerators, mixers and washing machines. Mechanism of energy transformation in a motor is shown in Fig. 1.22.Parts of a motor.
+Motor is an electrical machine, which includes stationary and rotary parts. The various parts of electric motor are armature, stator and outer body. Each part has further internal circuitry with various parts. Fig. 1.23 shows the core of the armature. It is made of magnetic material. Armature winding is placed on the core to generate the magnetic field. The commutator provides the electric current to the armature winding. The shaft is the metal rod on which the armature assembly is mounted. The bearing helps in the rotation of the shaft. The cooling fan is used to radiate the heat generated in the armature winding. The stator is another part of an electric motor. The armature assembly resides inside the core of the a stator. The stator consists of a stator body, stator winding and insulation cap as shown in Fig. 1.24. The external body of the electric motor is shown in Fig. 1.25. The stator and armature are housed inside the cover of the motor body. A carbon brush is fixed on the body cover. It provides the electric current to the commutator. The adjustable nut fixed on the body is used to adjust the armature assembly.
+Core made of magnetic material.
+Fig. 1.23: Parts of armature.
+Copper winding for magnetic field.
+Fig. 1.24: Parts of stator.
+Nut to adjust armature.
+Fig. 1.25: External body parts of a motor.
+Disassemble the electric motor. Identify and list the
+different parts of electric motor.
+Read the specifications of electric motor mentioned on the
+body of the motor. Write the parameters mentioned on the plate of electric motor.
+An armature, sometimes called coil, is the movable coil of wire that rotates through the magnetic field of stator. Armature is the rotating part of motor or generator. Armature slots are made to wound the conductors in the slots. The axle on which the armature is formed is known as shaft. An armature may consist of many coils.Practical Activities.
+To identify the parts of an electric motor.
+Material Required.
+Electric motor, screwdriver, combination plier, spanner, line tester, hand gloves and rubber shoes.
+Procedure.
+1. Make sure that the motor is not connected to the power supply. Also, discharge the capacitor of the motor. In case of start or run type motor, it is necessary to discharge the capacitor to prevent the movement of charges in the motor.
+2. Dismantle the body of the motor using a screwdriver and combination plier or spanner.
+3. Open the body of the motor and observe the various parts.
+4. Identify and name the various parts inside the motor.
+Types of motor.
+Fig. 1.27: Brushed DC motor.
 A motor operates on the AC or DC power supply. Hence, the motor is classified based on the operating power supply, i.e., AC motor and DC motor. A special motor is designed to operate on both AC and DC power supply. Hence, based on the input power supply to electric motors, they are classified into DC motor, AC motor and special motor.
-DC motors require DC supply for their operation. They work on the principle—‘when a current carrying conductor is placed in a magnetic field, this current carrying conductor experiences a force.’ This rotating force is called torque. DC motors can be classified into Brushed DC motor and Brushless DC motor as shown in Fig. 1.27 and Fig. 1.28.AC motors require an AC supply for their operation. They work on the principle—that ‘when a currentcarrying conductor is placed in a magnetic field, this current-carrying conductor experiences a force.’ This rotating force is called torque. AC motors are classified into synchronous motors and asynchronous motors.
+DC Motor.
+Fig. 1.26: Types of motors.
+DC motor.
+Fig. 1.28: Brushless DC motor.
+DC motors require DC supply for their operation. They work on the principle—‘when a current carrying conductor is placed in a magnetic field, this current carrying conductor experiences a force.’ This rotating force is called torque. DC motors can be classified into Brushed DC motor and Brushless DC motor as shown in Fig. 1.27 and Fig. 1.28.AC motor.
+AC motors require an AC supply for their operation. They work on the principle—that ‘when a current-carrying conductor is placed in a magnetic field, this current-carrying conductor experiences a force.’ This rotating force is called torque. AC motors are classified into synchronous motors and asynchronous motors.
 Synchronous motor.
 A synchronous motor is a type of motor in which the rotating speed of the rotor is same as the rotating speed of magnetic field. Let’s suppose the a magnetic field is rotating at a speed of 1000 rotations per minute (RPM) and the rotor is rotating at a nearly equal speed of 998 rotations per minute (RPM). In this case, the motor is said to be synchronised. Fig. 1.29 shows the internal structure of synchronous motor.
+Fig. 1.29: Synchronous motor Fig. 1.30: Asynchronous motor.
 Asynchronous motor.
 An asynchronous motor is a type of motor in which the rotating speed of the rotor is less than the rotating speed of the magnetic field. Let’s suppose the magnetic field is rotating at a speed of 1000 rotations per minute (RPM) and the rotor is rotating at 800 rotations per minute (RPM), then the motor is said to be asynchronised. An asynchronous motor is also known as an induction motor. Fig. 1.30 shows the internal structure of the asynchronous motor.
-These motors are designed for specific tasks such as in the field of robotics. Some special motors can run on both AC and DC power supply. Some examples of special motors are universal motor, stepper motor, and servomotor.•  Universal Motor works on both AC and DC as shown in Fig. 1.31. It is used in a mixer grinder and hand drill machine. •  Stepper motor is used in robots and in cases where an angular rotation of the motor shaft is needed. Fig. 1.32 shows the internal parts of the stepper motor. •  A servomotor is used in robots and in cases where we require accurate rotation of a motor shaft. Fig. 1.33 shows a servomotor.
+Special motor.
+These motors are designed for specific tasks such as in the field of robotics. Some special motors can run on both AC and DC power supply. Some examples of special motors are universal motor, stepper motor, and servomotor.Universal Motor works on both AC and DC as
+shown in Fig. 1.31. It is used in a mixer grinder and hand drill machine.
+Stepper motor is used in robots and in cases
+where an angular rotation of the motor shaft is needed. Fig. 1.32 shows the internal parts of the stepper motor.
+Fig. 1.31: Universal motor.
+A servomotor is used in robots and in cases where
+we require accurate rotation of a motor shaft. Fig.
+1.33 shows a servomotor.
+Assignment.
+Identify and name the following electrical equipment.
+Stator winding in step form.
+Fig. 1.32: Stepper motor.
+IP65 PCB to motor connector.
+Fig. 1.34 Fig. 1.35 Fig. 1.36.
 Working principles of motor.
-Motor works on the principle of electromagnetic induction. Electromagnetic induction implies that when a current-carrying conductor is placed in a magnetic field such that the direction of current in a conductor is perpendicular to the magnetic field, then the conductor experiences a force. This force causes the conductor to move.
-A conceptual working mechanism of an electric motor is shown in Fig. 1.39. It consists of a rectangular coil ABCD of insulated copper wire and two magnets. The coil is placed in a magnetic field such that its arms AB and CD are perpendicular to the direction of the magnetic field. The ends of the coil are connected to the two halves P and Q of a split ring. The inner sides of these halves are insulated and attached to an axle. The external conducting edges of P and Q touch two conducting stationary brushes X and Y, respectively.The current in the coil ABCD enters from the source
+Motor works on the principle of electromagnetic induction. Electromagnetic induction implies that when a current-carrying conductor is placed in a magnetic field such that the direction of current in a conductor is perpendicular to the magnetic field, then the conductor experiences a force. This force causes the conductor to move. A conceptual working mechanism of an electric motor is shown in Fig. 1.39. It consists of a rectangular coil ABCD of insulated copper wire and two magnets. The coil is placed in a magnetic field such that its arms AB and CD are perpendicular to the direction of the magnetic field. The ends of the coil are connected to the two halves P and Q of a split ring. The inner sides of these halves are insulated and attached to an axle. The external conducting edges of P and Q touch two conducting stationary brushes X and Y, respectively.
+Fig. 1.33: Servomotor.
+Fig. 1.39: Working principle of motorThe current in the coil ABCD enters from the source battery through conducting brush X and flows back to the battery through brush Y. Notice that the current in the arm AB of the coil flows from A to B and the current in the arm CD flows from C to D, which is opposite to the direction of current flowing through the arm AB. On applying Fleming's left-hand rule in our set-up, we can find the direction of force on a current-carrying conductor in a magnetic field, i.e., ABCD. We find that the force acting on the arm AB pushes it downwards, while the force acting on the arm CD pushes it upwards. Thus, the coil and the axle O are free to turn about an axis, rotating anti-clockwise. After completing half rotation, Q makes contact with brush X and P with brush Y. Therefore, the current in the coil gets reversed and flows along the path DCBA. A device that reverses the direction of flow of current through a circuit is called a commutator. In electric motors, the split ring acts as a commutator. The reversal of current also reverses the direction of force acting on the two arms AB and CD. Thus, the arm AB of the coil that was earlier pushed down is now pushed up and the arm CD which was previously pushed up is now pushed down. Therefore, the coil and the axle rotate half a turn more in the same direction. The reversing of the current is repeated after each half-rotation, giving rise to a continuous rotation of the coil and axle.
+More to Know Fleming's left hand rule.
+If we stretch our left hand in such a way that the
+middle finger and thumb are perpendicular other.
+Fig. 1.40, forefinger represents the magnetic field, middle finger
+the direction of current and the
+represents the direction of force.
+Fig. 1.40: Fleming’s left hand rule.
+Differentiate between AC, DC and special motors?
+Which type of motor is used in electric locomotives?
+Which type of motor is used in lift and escalator?
+Which type of motor is used in Indian robot Mitra?
 Rotation per Minute (RPM) of motor.
-Rotation per Minute (RPM) of a motor defines the rotating speed of an electric motor. It is a speed-measuring unit for all the rotating machines. In the case of a motor, it is used to measure the speed of the rotor or armature. RPM is the number of times a rotor or an armature rotates in one minute. Tachometer is a device, which is used to measure the speed of a rotor or an armature in an electric motor.
+Rotation per Minute (RPM) of a motor defines the rotating speed of an electric motor. It is a speed-measuring unit for all the rotating machines. In the case of a motor, it is used to measure the speed of the rotor or armature. RPM is the number of times a rotor or an armature rotates in one minute. Tachometer is a device, which is used to measure the speed of a rotor or an armature in an electric motor.Practical Activities.
+To measure the rotating speed of a motor using a tachometer.
+Material Required.
+Optical tachometer, contact tachometer and a reflecting tape.
+Procedure Measuring the speed using an optical tachometer.
+1. First, unplug the electric motor, and stick the reflector tape on the shaft of the electric motor as shown in.
+Electric motor Motor shaft.
+Fig. 1.41: Reflecting tape on motor shaft Fig. 1.42: Optical tachometer.
+2. Turn ON the power supply of an electric motor and press the test button of the optical tachometer as shown in.
+3. When we press the test button, an optical ray will come out from the end of the tachometer as shown in Fig. 1.43.
+Fig. 1.43: Tachometer light on motor shaft.
+Fig. 1.44: Reading on tachometer’s display.
+Fig. 1.45: Connecting the motor shaft and tachometer’s knob.
+4. Focus the light ray on the reflector tape. Observe the rotating speed of the shaft on the display of the tachometer as shown in Fig. 1.44. Take the reading after it gets stabilised.
+5. Take three to four readings for accuracy.
+Measuring the speed a using contact tachometer.
+1. Turn on the power supply of an electric motor. Touch the contact of the tachometer to the shaft of an electric motor as shown in Fig. 1.45.
+Caution: Do not apply too much pressure on the tachometer contact, which is touching the shaft of the electric motor.2. Press the test button of the tachometer. Observe the rotating speed of shaft on display of tachometer. Take the reading after it gets stabilised.
+3. Take three to four readings for accuracy.
+To demonstrate the working principle of an electric DC motor.
+Material Required.
+Small magnet (fridge magnet), wood glue, copper wire, knife, stapler and a battery. Note: Commutator and brushes are not needed in this model.
+Procedure.
+1. The assembly of a motor starts from winding the coil of copper wire. The coil should have 10–16 turns. For winding the wire you can use a battery cell, as shown in.
+Fig. 1.46: Copper wire winding Fig. 1.47: Tie the coil.
+Fig. 1.48: Removing insulation.
+2. Tie the coil ends carefully and leave them outwards, as shown in Fig. 1.47.
+3. Now, remove the insulation from the tip of the copper wire as shown in Fig. 1.48. Remember to remove the insulation coating from half of the total diameter of a copper wire.
+4. Now, fix safety pins and a magnet using rubber bands, as shown in Fig. 1.49. Insert two ends of the prepared coil into holes of safety pins to showcase the principle of motor.
+Fig. 1.49: Place coil between the loops and see the rotation of the coil5. If you hold one more magnet on the top of the rotating coil as shown in Fig. 1.50, it will control the rotating speed of coil.
+Fig. 1.50: Hold one more magnet on the top of the coil and see speed changes.
+CHECK YOUR PROGRESS.
+A. Choose the Correct Option in the Following Questions.
+1. Which motor works on AC as well as DC power supply?
+(a) Stepper motor.
+(b) Universal motor.
+(c) Servomotor.
+(d) Induction motor.
+2. Which motor is used in robots?
+(a) Stepper motor.
+(b) Universal motor.
+(c) Servomotor.
+(d) Induction motor.
+3. Which motor provides accurate rotation of shaft?
+(a) Stepper motor.
+(b) Universal motor.
+(c) Servomotor.
+(d) Induction motor.
+4. Which of the following motor is used in a mixer?
+(a) Stepper motor.
+(b) Universal motor.
+(c) Servomotor.
+(d) Induction motor.
+5. What is the full form of MCB?
+(a) Miniature Circuit Breaker.
+(b) Miniature Circuit Break.
+(c) Motor Circuit Break.
+(d) Motor Control Break6. Which of the following is not a type of fuse?
+(a) Mini fuse.
+(b) SMD fuse.
+(c) Cartridge fuse.
+(d) Paper fuse.
+7. Which of the following motors work on asynchronous speed?
+(a) Stepper motor.
+(b) Universal motor.
+(c) Servomotor.
+(d) Induction motor.
+8. Which of the following is not a part of electric motor?
+(a) Armature.
+(b) Brush.
+(c) Stator.
+(d) Fuse.
+9. Which of the following is not the part of MCB?
+(a) Bimetallic strip.
+(b) Trip.
+(c) Solenoid.
+(d) Arc-chutes holder.
+10. Which of the following is not a circuit protection device?
+(a) Relay.
+(b) Fuse.
+(c) Miniature circuit breaker.
+(d) Switch.
+B. Fill in the Blanks.
+1. In blank, universal motor is used for mixing.
+2. In robotic arm designing, blank motor is commonly used.
+3. Types of AC motors are blank and blank.
+4. Fleming’s blank rule is used for electric motors.
+5. Motors works on the principle of blank.
+6. Motors convert the blank energy into blank energy.
+7. Kitkat fuse is made up of blank.
+8. Rotating part of a motor is blank.
+9. Static part of a motor is blank.
+10. Path of an electric circuit having least resistance is said to be blank.C. State whether True or False.
+1. Synchronous motor is also known as induction motor.
+2. Bimetallic strip in MCB is made up of two different metals.
+3. Universal motor works only on DC power.
+4. In a circuit, rise in temperature can occur due to short circuit.
+5. Mixer, grinder, and juicer use stepper motor for mixing.
+6. RPM stands for ‘rotation per minute’.
+7. Tachometer is a handheld device used to measure the electric field of the electric motor.
+8. Fleming's left hand rule is used for electric motor.
+9. Bimetallic strip is an important part of kitkat fuse.
+10. MCB stands for Miniature Current Breaker.
+D. Answer in Brief.
+1. What is the role of brush in an electric motor?
+2. State Fleming’s left-hand rule.
+3. What is the principle of an electric motor?
+4. What is the role of the split ring in an electric motor?
+5. List the different parts of a motor.
+6. Define the term rotation per minute in motor.
+7. List the special type of motor.
+8. What are the types of fuse?
+9. How does a Miniature Circuit Breaker trip the circuit?
+10. What is the role of a bimetallic strip in MCB?

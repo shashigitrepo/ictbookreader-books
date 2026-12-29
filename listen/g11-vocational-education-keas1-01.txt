@@ -1,62 +1,444 @@
-‘Construction’ in geometry means to draw shapes, angles or lines accurately, using only compass, straightedge (i.e., ruler) and a pencil. It helps students in developing skills to handle drawing tools and promotes logical thinking.
-Engineering drawing is a representation of graphical language, hence, involves geometrical constructions. It provides all the information about an item or product to the user and helps the mechanist or technician to develop the required product.
+Engineering Drawing.
+Session 1: Basic Geometric Constructions.
+‘Construction’ in geometry means to draw shapes, angles or lines accurately, using only compass, straightedge (i.e., ruler) and a pencil. It helps students in developing skills to handle drawing tools and promotes logical thinking. Engineering drawing is a representation of graphical language, hence, involves geometrical constructions. It provides all the information about an item or product to the user and helps the mechanist or technician to develop the required product.
 Tools for Making Geometrical Constructions.
 Some basic tools are required for making geometrical constructions. These are as given below.
-1. Drawing board and stand 2. Tee-square 3. Mini drafter 4. Set square 5. Protractor 6. Instrument box 7. French curves or irregular curves8. Pencil 9. Eraser and erasing shield 10. Blade, pocket knife, or pencil sharpener 11. Drawing pins, adhesive tape, or clips 12. Drawing paper or drawing sheet, tracing 13. paper, and tracing cloth 14. Cloth or brush for dusting 15. Sand paper 16. Scales (engineering scales) 17. Sketchbook You must have used some of the above instruments in Class IX and X, but the important ones are shown in Fig.1.1. 1. Large-sized compass (150 mm long) with interchangeable legs for pen or pencil 2. Large size divider (150 mm long) 3. Small bow compass (95 mm long) 4. Small ink bow compass (95 mm long) 5. Small bow divider (95 mm long) 6. Lengthening bar7. Pin point 8. Ink point 9. Ruling pen or liner 10. Holder crow quill (for lines) 11. Lead case (for storing lead)
-Methods for Making Geometrical.
-Constructions.
-Geometric constructions can be used to solve mathematical problems when you do not have numbers. With just two tools you can bisect lines and angles as well as draw circumscribed and inscribed circles.
-Draw the perpendicular bisector of a given line segment AB
-1. Using a scale draw a line AB of given length. 2. Set a compass more than half the length of AB, and using A as the centre draw arcs as shown in Fig. 1.6. 3. Draw arcs using B as the centre with the compass set as above. 4. Connect the intersection (C and D) by a line. 5. The connecting line CD bisects AB at point M.Bisect a given angle
-1. Draw any acute angle. 2. To obtain points A and B on the lines, draw an arc with S as the centre as shown in Fig. 1.7. 3. Using A and B as the centre draw arcs, which intersect at point C. 4. The connecting line CS bisects the acute angle SAB.
-Construct an angle of 60°
-1. Using a scale draw a straight line and mark point A on it as shown in Fig. 1.8. 2. Open compass to a suitable length, place needle of the compass on point A and draw an arc, thus intersecting the line at point B. 3. Keeping the compass opening same, place the compass needle on point B and draw an arc intersecting the same arc at point C. 4. Join AC. Angle BAC is the required angle of 60°.
-Constructing an angle of 30°
-1. Using a scale draw a straight line and mark point A on it. 2. Open a compass; draw an arc by placing the compass needle at point C. Similarly, draw an arc by placing the needle at point B thus intersecting the arc at point D. 3. Join AD. Angle DAB is of 30°(Fig. 1.9).
-Constructing an angle of 90°
-1. Using a scale, draw a straight line. Mark a point A on it. 2. Open compass to a suitable length, place the compass needle at point A and draw an arcintersecting the line at point B. Do not change the opening of compass for the next steps. 3. By placing the needle at point B intersect the arc at point C. 4. Similarly, place the compass needle at point C and intersect the arc at point D. 5. Taking C and D as centres draw arcs intersecting at point E. Join AE. 6. Angle EAB is of 90°(Fig. 1.10).
-Constructing an angle of 45°
-1. Construct an angle EAB of 90°. 2. Open a compass and taking B and F as centres, draw arcs intersecting at point G. 3. Join AG. Angle GAB is of 45° (Fig. 1.11). 4. Line AG is the bisector of 90° angle.
+1. Drawing board and stand.
+2. Tee-square.
+3. Mini drafter.
+4. Set square.
+5. Protractor.
+6. Instrument box.
+7. French curves or irregular curves8. Pencil.
+9. Eraser and erasing shield.
+10. Blade, pocket knife, or pencil sharpener.
+11. Drawing pins, adhesive tape, or clips.
+12. Drawing paper or drawing sheet, tracing.
+13. paper, and tracing cloth.
+14. Cloth or brush for dusting.
+15. Sand paper.
+Fig. 1.1: Instruments used for geometric constructions.
+16. Scales (engineering scales).
+17. Sketchbook You must have used some of
+the above instruments in Class IX and X, but the important ones are shown in Fig.1.1.
+1. Large-sized compass (150 mm long) with interchangeable legs for pen or pencil.
+Fig. 1.2: Template.
+2. Large size divider (150 mm long).
+3. Small bow compass (95 mm long).
+4. Small ink bow compass (95 mm long).
+5. Small bow divider (95 mm long).
+6. Lengthening bar.
+Screw for clamping clamp.
+Double parallelogram of bars.
+Fig. 1.3: Mini drafter.
+Fig. 1.4: Tee-squareFig. 1.5: Set squares, scale, protractor and set of French curves.
+7. Pin point.
+8. Ink point.
+9. Ruling pen or liner.
+10. Holder crow quill (for lines).
+11. Lead case (for storing lead).
+Methods for Making Geometrical Constructions
+solve mathematical problems when you do not have numbers. With just two tools you can bisect lines and angles as well as draw circumscribed and inscribed circles.
+Example 1.
+Draw the perpendicular bisector of a given line segment AB.
+Solution.
+1. Using a scale draw a line AB of given length.
+2. Set a compass more than half the length of AB, and using A as the centre draw arcs as shown in Fig. 1.6.
+3. Draw arcs using B as the centre with the compass set as above.
+4. Connect the intersection (C and D) by a line.
+5. The connecting line CD bisects AB at point M.
+Fig. 1.6: Bisecting a lineBisect a given angle.
+1. Draw any acute angle.
+2. To obtain points A and B on the lines, draw an arc with S as the centre as shown in Fig. 1.7.
+Fig. 1.7: Bisecting an angle.
+3. Using A and B as the centre draw arcs, which intersect at point C.
+4. The connecting line CS bisects the acute angle SAB.
+Construct an angle of 60°.
+1. Using a scale draw a straight line and mark point A on it as shown in Fig. 1.8.
+Fig. 1.8: Constructing an angle of 60°.
+2. Open compass to a suitable length, place needle of the compass on point A and draw an arc, thus intersecting the line at point B.
+3. Keeping the compass opening same, place the compass needle on point B and draw an arc intersecting the same arc at point C.
+4. Join AC. Angle BAC is the required angle of 60°.
+Constructing an angle of 30°.
+Fig. 1.9: Constructing an angle of 30°.
+1. Using a scale draw a straight line and mark point A on it.
+2. Open a compass; draw an arc by placing the compass needle at point C. Similarly, draw an arc by placing the needle at point B thus intersecting the arc at point D.
+3. Join AD. Angle DAB is of 30°(Fig. 1.9).
+Constructing an angle of 90°.
+1. Using a scale, draw a straight line. Mark a point A on it.
+Fig. 1.10: Constructing an angle of 90°.
+2. Open compass to a suitable length, place the compass needle at point A and draw an arcintersecting the line at point B. Do not change the opening of compass for the next steps.
+3. By placing the needle at point B intersect the arc at point C.
+4. Similarly, place the compass needle at point C and intersect the arc at point D.
+5. Taking C and D as centres draw arcs intersecting at point E. Join AE.
+6. Angle EAB is of 90°(Fig. 1.10).
+Example 6.
+Constructing an angle of 45°.
+Solution.
+1. Construct an angle EAB of 90°.
+2. Open a compass and taking B and F as centres, draw arcs intersecting at point G.
+3. Join AG. Angle GAB is of 45° (Fig. 1.11).
+4. Line AG is the bisector of 90° angle.
+Example 7.
 Draw a perpendicular line to the line AB at point A.
-1. Using a scale draw a line AB. The perpendicular to this line is to be drawn at point A. 2. Set the compass to any radius and do not change it in further steps. 3. Draw an arc with A as centre, thus obtaining a point C on the line AB. 4. Draw an arc with C as centre, thus obtaining point D. 5. Draw an arc with D as centre, thus obtaining point E and it should also touch the line at point A. 6. Draw an arc with E as centre, thus obtaining point F. 7. The connecting line AF is the perpendicular line to line AB (Fig. 1.12).
-Divide a given line into five equal parts
-1. Using a scale draw a line AB. This line is to be divided into equal parts.2. From point A of this line draw a second line at any convenient angle. 3. Open a compass to suitable length and divide the second line into 5 equal parts (points C−G) without altering the compass opening. 4. Connect G to B. 5. Using set squares draw parallel lines to GB from all the points (points F-C) as shown in Fig. 1.13. 6. Thus, the line AB gets divided into 5 equal parts.
-Drawing parallel lines with a compass
-1. Using a scale draw a straight line AB and extend it to both sides. 2. Open the compass to a desirable length, place the compass needle at point A on the line and draw an arc as shown in the figure. 3. Do not alter the compass opening and draw a similar arc from point B on the line. 4. Mark the highest points on the arcs as C and D. 5. By using a scale, join points C and D and extend the line to both sides. The line CD thus obtained by joining the points is parallel to the line AB. 6. In case the parallel line is to be drawn, which passes through the point C, then draw a perpendicular from point C to the line meeting at A. Set the compass opening equal to the length of the perpendicular CA, draw an arc from the point B and mark highest point or point of tangency on the arc D and join CD. Alternatively, a perpendicular can be drawn from point B and cut this perpendicular at the same length as CA to obtain point D (Fig 1.14).
+Fig. 1.11: Constructing an angle of 45°.
+Solution.
+1. Using a scale draw a line AB. The perpendicular to this line is to be drawn at point A.
+2. Set the compass to any radius and do not change it in further steps.
+3. Draw an arc with A as centre, thus obtaining a point C on the line AB.
+4. Draw an arc with C as centre, thus obtaining point D.
+5. Draw an arc with D as centre, thus obtaining point E and it should also touch the line at point A.
+Fig. 1.12: Drawing a perpendicular to a given line.
+6. Draw an arc with E as centre, thus obtaining point F.
+7. The connecting line AF is the perpendicular line to line AB (Fig. 1.12).
+Example 8.
+Divide a given line into five equal parts.
+Solution.
+1. Using a scale draw a line AB. This line is to be divided into equal parts.
+Fig. 1.13: Dividing a given line in equal parts2. From point A of this line draw a second line at any convenient angle.
+3. Open a compass to suitable length and divide the second line into 5 equal parts (points C−G) without altering the compass opening.
+4. Connect G to B.
+5. Using set squares draw parallel lines to GB from all the points (points F-C) as shown in Fig. 1.13.
+6. Thus, the line AB gets divided into 5 equal parts.
+Example 9.
+Drawing parallel lines with a compass.
+Solution.
+Fig. 1.14: Drawing parallel lines.
+1. Using a scale draw a straight line AB and extend it to both sides.
+2. Open the compass to a desirable length, place the compass needle at point A on the line and draw an arc as shown in the figure.
+3. Do not alter the compass opening and draw a similar arc from point B on the line.
+4. Mark the highest points on the arcs as C and D.
+5. By using a scale, join points C and D and extend the line to both sides. The line CD thus obtained by joining the points is parallel to the line AB.
+6. In case the parallel line is to be drawn, which passes through the point C, then draw a perpendicular from point C to the line meeting at A. Set the compass opening equal to the length of the perpendicular CA, draw an arc from the point B and mark highest point or point of tangency on the arc D and join CD. Alternatively, a perpendicular can be drawn from point B and cut this perpendicular at the same length as CA to obtain point D (Fig 1.14).
+Triangle.
 A plane figure surrounded by three straight sides forms a triangle. A scalene triangle is formed by three unequal sides and three unequal angles. An isosceles triangle is a made by two equal sides, and hence two equal angles. An equilateral triangle is formed by all equal sides and equal angles. A right-angled triangle has only one rightangle in a triangle. The side opposite to the right angle is known as the ‘hypotenuse’.
-Construct an equilateral triangle, if one of the sides is given.
-1. Using a scale, draw a line AB equal to the given length of the side. 2. Place a compass needle at point A and open it to the radius equal to the length of side AB and draw an arc as shown in the Fig. 1.15. 3. Similarly, place the compass needle point on B, and without changing the radius, draw another arc to cut the first arc at point C. 4. Join AC and BC. Triangle ABC is an equilateral triangle in which AB–BC=CA.
-Construct an isosceles triangle
-1. Using a scale draw a line AB to a given length. 2. Open a compass more than the length of AB, place the compass needle at point A and draw an arc as shown in Fig. 1.16. 3. Keeping the same compass opening, again place the compass needle at point B and draw an arc, and intersect the previous arc at point C. 4. Join AC and BC. 5. ABC is the isosceles triangle in which AC=BC.
-Construct a scalene triangle with side lengths as 6cm, 5cm and 4cm, respectively
-1. Using a scale draw a 6cm line. Mark one of the ends as ‘A’ and the other end ‘B’ as shown in the Fig. 1.17. 2. Set the compass to a radius of 5cm, which will be equal to the second side of the triangle.3. Place the compass needle at point A and draw an arc above the line. 4. Set the compass to a radius of 4cm, which will be equal to the third side of the triangle. 5. Place the compass needle at point B and draw an arc above it so as to intersect the previous arc at point C. 6. Join AC and BC to form a scalene triangle ABC.
-A figure bounded by four straight sides is called quadrilateral. The various types of quadrilaterals are as given below. •  A quadrilateral which has four sides of equal length and all the four angles as right angle is called square. •  A quadrilateral which has opposite sides of equal length and all the four angles as right angle is called rectangle. •  A quadrilateral which has opposite sides of equal length that are parallel is called parallelogram. •  A quadrilateral in which all four sides are equal is called rhombus. •  A quadrilateral with one pair of opposite sides as parallel is called trapezium. •  A quadrilateral in which all four sides and angles are unequal is called trapezoid.
-Construct a square, when the length of the side is given
-1. Using a scale draw the side BA equal to the given length. 2. Make an angle of 90° or erect a perpendicular from point B. 3. Mark the point C on the perpendicular line so that line BC is equal to the line BA in length. 4. Open the compass equal to the length of the side of the square, with needle point at A and C, draw arcs to intersect at point D.5. Join CD and AD. Thus, the quadrilateral ABCD formed is the required square having all the sides equal and all the angles as right angles.
+Example 10.
+Construct an equilateral triangle, if one of the sides is given.
+Solution.
+1. Using a scale, draw a line AB equal to the given length of the side.
+2. Place a compass needle at point A and open it to the radius equal to the length of side AB and draw an arc as shown in the Fig. 1.15.
+Fig. 1.15: Drawing an equilateral triangle.
+3. Similarly, place the compass needle point on B, and without changing the radius, draw another arc to cut the first arc at point C.
+4. Join AC and BC. Triangle ABC is an equilateral triangle in which AB–BC=CA.
+Example 11.
+Construct an isosceles triangle.
+Solution.
+1. Using a scale draw a line AB to a given length.
+2. Open a compass more than the length of AB, place the compass needle at point A and draw an arc as shown in Fig. 1.16.
+3. Keeping the same compass opening, again place the compass needle at point B and draw an arc, and intersect the previous arc at point C.
+Fig. 1.16: Drawing an isosceles triangle.
+4. Join AC and BC.
+5. ABC is the isosceles triangle in which AC=BC.
+Example 12.
+Construct a scalene triangle with side lengths as 6cm, 5cm and 4cm, respectively.
+Solution.
+1. Using a scale draw a 6cm line. Mark one of the ends as ‘A’ and the other end ‘B’ as shown in the Fig. 1.17.
+2. Set the compass to a radius of 5cm, which will be equal to the second side of the triangle.
+Fig. 1.17: Drawing a scalene triangle3. Place the compass needle at point A and draw an arc above the line.
+4. Set the compass to a radius of 4cm, which will be equal to the third side of the triangle.
+5. Place the compass needle at point B and draw an arc above it so as to intersect the previous arc at point C.
+6. Join AC and BC to form a scalene triangle ABC.
+Quadrilateral.
+A figure bounded by four straight sides is called quadrilateral. The various types of quadrilaterals are as given below.
+A quadrilateral which has four sides of equal
+length and all the four angles as right angle is called square.
+A quadrilateral which has opposite sides of equal
+length and all the four angles as right angle is called rectangle.
+A quadrilateral which has opposite sides of equal
+length that are parallel is called parallelogram.
+A quadrilateral in which all four sides are equal is
+called rhombus.
+A quadrilateral with one pair of opposite sides as
+parallel is called trapezium.
+A quadrilateral in which all four sides and angles
+are unequal is called trapezoid.
+Example 13.
+Construct a square, when the length of the side is given.
+Solution.
+1. Using a scale draw the side BA equal to the given length.
+Fig. 1.18: Drawing a square.
+2. Make an angle of 90° or erect a perpendicular from point B.
+3. Mark the point C on the perpendicular line so that line BC is equal to the line BA in length.
+4. Open the compass equal to the length of the side of the square, with needle point at A and C, draw arcs to intersect at point D.5. Join CD and AD. Thus, the quadrilateral ABCD formed is the required square having all the sides equal and all the angles as right angles.
+Example 14.
 Construct a square; the length of the diagonal given.
-1. Using a scale draw a diagonal AC equal to a given length. 2. Bisect AC so that O is the midpoint of the diagonal. Extend the bisecting line. 3. Set the compass to radius OA (OC) and with the needle pointing at the centre O, draw a circle so as to cut the bisecting line at point B and D, respectively, as shown in Fig. 1.19. 4. With the help of a scale join the points on the circle and form the quadrilateral ABCD. Thus, the quadrilateral ABCD is the required square.
+Solution.
+1. Using a scale draw a diagonal AC equal to a given length.
+2. Bisect AC so that O is the midpoint of the diagonal. Extend the bisecting line.
+3. Set the compass to radius OA (OC) and with the needle pointing at the centre O, draw a circle so as to cut the bisecting line at point B and D, respectively, as shown in Fig. 1.19.
+Fig. 1.19: Drawing a square.
+4. With the help of a scale join the points on the circle and form the quadrilateral ABCD. Thus, the quadrilateral ABCD is the required square.
+Example 15.
 Construct a parallelogram; length of two sides and an angle are given.
-1. Using a scale draw AD equal to the length of one of the given sides. 2. With the help of a protractor construct the known angle at point A and extend the angle line. 3. Using compass or scale, mark off AB equal in length to the other given side. 4. Open the compass equal in radius to AD and with compass needle at point B draw an arc. 5. Open the compass equal in radius to AB and with compass needle at D, draw an arc equal in radius to AB, which intersects the previous arc at point C. 6. Join point B with C and point C with D. Thus, ABCD is the required parallelogram.
-Construct a trapezium, with given lengths of the parallel sides, the perpendicular distance between parallel and one angle.1. Using a scale draw AB equal to the length of one of the parallel sides. 2. Open the compass equal to the given perpendicular distance, construct the parallel line by drawing arcs from point B and A, respectively. 3. From point B construct the given angle so as to intersect the parallel line in point C. 4. From point C mark offthe other given length of parallel side equal to CD. Join DA. 5. Thus, ABCD is the required trapezium.
+Solution.
+1. Using a scale draw AD equal to the length of one of the given sides.
+Fig. 1.20: Drawing a parallelogram.
+2. With the help of a protractor construct the known angle at point A and extend the angle line.
+3. Using compass or scale, mark off AB equal in length to the other given side.
+4. Open the compass equal in radius to AD and with compass needle at point B draw an arc.
+5. Open the compass equal in radius to AB and with compass needle at D, draw an arc equal in radius to AB, which intersects the previous arc at point C.
+6. Join point B with C and point C with D. Thus, ABCD is the required parallelogram.
+Example 16.
+Construct a trapezium, with given lengths of the parallel sides, the perpendicular distance between parallel and one angle.Solution.
+1. Using a scale draw AB equal to the length of one of the parallel sides.
+Fig. 1.21: Drawing a trapezium.
+2. Open the compass equal to the given perpendicular distance, construct the parallel line by drawing arcs from point B and A, respectively.
+3. From point B construct the given angle so as to intersect the parallel line in point C.
+4. From point C mark off the other given length of parallel side equal to CD. Join DA.
+5. Thus, ABCD is the required trapezium.
+Example 17.
 Construct a rhombus; the length of the diagonal and the sides are given.
-1. Using a scale draw the line AC equal to the diagonal. 2. Open compass equal in length to the sides and from points A and C draw intersecting arcs, which intersect at points B and D, respectively. 3. Join AB, BC, CD, and DA. 4. Thus, ABCD is the desired trapezium.
-A plane figure bounded by more than four straight sides is called a polygon. If all sides of polygon are equal it is called a regular polygon. Therefore, all its exterior and interior angles of a regular polygon are equal.
-The various types of polygons are as given below. •  A plane figure bounded by five sides is called pentagon. •  A plane figure bounded by six sides is called hexagon. •  A plane figure bounded by seven sides is called heptagon. •  A plane figure bounded by eight sides is called octagon. •  A plane figure bounded by nine sides is called nonagon. •  A plane figure bounded by ten sides is called decagon.Construct a regular hexagon; the length of the sides is given.
-1. Open the compass to a radius equal to the length of the side and draw a circle. 2. Do not change the opening of the compass, take any point on the circumference of the circle and mark the radius around the circle six times. You will finish exactly at the same point on the circumference where you started, if the construction is accurate. 3. Using a scale join the six points to form a regular hexagon as shown in Fig.1.23.
-Construct any regular polygon; the length of a side is given.
-1. Using a scale draw a line AB equal in length to one of the given sides. Extend the line AB to a point P. 2. The exterior angle of the polygon is calculated dividing 360° by the number of sides of the polygon. In this case the regular polygon is to heptagon, therefore, the exterior angle is 360°/7. 3. At point B draw the exterior angle PBC. Mark off BC equal to AB. 4. Bisect the lines AB and BC. The bisectors intersect at point O as shown in Fig.1.24. 5. Open the compass equal to radius OA (OB = OC) and with centre O draw a circle. 6. Mark offthe sides of the figure with compass opening equal to the side of the polygon from C to D, D to E, E to F, and F to G. 7. Join the points on the circumference and ABCDEFG is the required heptagon.
-1. Using a scale draw a line AB equal in length to one of the given sides. Extend the line from the point A.2. Open the compass equal to radius AB, with needle point at A draw a semi-circle so as to meet the extended line BA at point P. 3. Divide the semi-circle into equal parts. The number of parts should be equal to the number of sides of polygon. This may be done by calculation (180°/7 for each arc) since in the example the regular polygon is heptagon. 4. Using a scale draw a line from point A to point 2 (for all polygons). This line thus forms a second side of the polygon. 5. Using a compass, bisect the lines AB and A2 to intersect at point O as shown in Fig.1.25 6. Open the compass equal to radius OB (OA=O2) and with centre O draw a circle. 7. Mark offthe sides of the figure with compass opening equal to the side of the polygon from B to C, C to D, D to E, E to F and F to G. 8. Join the points on the circumference and you have ABCDEFG  as the required heptagon.
-1. Using a scale draw a line AB equal to the given length of polygon. 2. At point B of the line, draw a perpendicular BP and mark it offequal to AB, the length of the side of polygon. 3. Join point A with point P to form straight line AP. 4. Open the compass equal to radius AB and with B as centre draw an arc AP. 5. Draw the perpendicular bisector on the line AB and extend it so as to meet the straight line AP and arc AP in points 4 and 6, respectively. 6. Using a compass bisect the distance between point 4 and 6 in order to get to point 5. 7. Adjust the compass to radii as 4B, 5B and 6B and draw circles with centres as point 4, 5 and 6 and inscribe a square, pentagon and hexagon in the respective circles. 8. For inscribing heptagon and octagon, and their respective circles, mark centre point 7, 8, with 6-7, 7-8 equal to the distance 4-5 as shown in Fig.1.26.Isometric projection.
-In isometric projection, all dimensions with the three axes are drawn to true size. Isometric projection is made when the three views of the object are seen for accurate presentation of the object.
-The main advantage of isometric drawing is that it is easy to understand and the disadvantage includes the distortion in shape and angles as shown in Fig.1.29.Orthographic projection.
-In this projection, an object is presented in a unique way where more views are required. It is a parallel projection technique in which the parallel lines of sight are drawn perpendicular to the projection plane as shown in Fig.1.31. The number of views needed should be sufficient to represent the object completely and conveniently, but it should be kept to the minimum. For all purposes, three views are completely sufficient. •  Engineering drawing usually prefer orthographic view rather than pictorial view. •  Orthographic view helps record the shape of an item accurately and completely. •  Orthographic view is a two-dimensional (2-D) drawing. It shows only one side of an object and two of its overall dimensions. •  A minimum of two orthographic views are required to show the three dimensions of any object and therefore to describe its shape completely.
+Solution.
+1. Using a scale draw the line AC equal to the diagonal.
+Fig. 1.22: Drawing a rhombus.
+2. Open compass equal in length to the sides and from points A and C draw intersecting arcs, which intersect at points B and D, respectively.
+3. Join AB, BC, CD, and DA.
+4. Thus, ABCD is the desired trapezium.
+Polygons.
+A plane figure bounded by more than four straight sides is called a polygon. If all sides of polygon are equal it is called a regular polygon. Therefore, all its exterior and interior angles of a regular polygon are equal. The various types of polygons are as given below.
+A plane figure bounded by five sides is called
+pentagon.
+A plane figure bounded by six sides is called
+hexagon.
+A plane figure bounded by seven sides is called
+heptagon.
+A plane figure bounded by eight sides is called
+octagon.
+A plane figure bounded by nine sides is called
+nonagon.
+A plane figure bounded by ten sides is called
+decagon.Example 18.
+Construct a regular hexagon; the length of the sides is given.
+Solution.
+1. Open the compass to a radius equal to the length of the side and draw a circle.
+2. Do not change the opening of the compass, take any point on the circumference of the circle and mark the radius around the circle six times. You will finish exactly at the same point on the circumference where you started, if the construction is accurate.
+Fig. 1.23: Drawing a hexagon.
+3. Using a scale join the six points to form a regular hexagon as shown in Fig.1.23.
+Example 19.
+Construct any regular polygon; the length of a side is given.
+Solution: Method 1.
+1. Using a scale draw a line AB equal in length to one of the given sides. Extend the line AB to a point P.
+2. The exterior angle of the polygon is calculated dividing 360° by the number of sides of the polygon. In this case the regular polygon is to heptagon, therefore, the exterior angle is 360°/7.
+Fig. 1.24: Drawing a polygon.
+3. At point B draw the exterior angle PBC. Mark off BC equal to AB.
+4. Bisect the lines AB and BC. The bisectors intersect at point O as shown in Fig.1.24.
+5. Open the compass equal to radius OA (OB = OC) and with centre O draw a circle.
+6. Mark off the sides of the figure with compass opening equal to the side of the polygon from C to D, D to E, E to F, and F to G.
+7. Join the points on the circumference and ABCDEFG is the required heptagon.
+Solution: Method 2.
+1. Using a scale draw a line AB equal in length to one of the given sides. Extend the line from the point A.2. Open the compass equal to radius AB, with needle point at A draw a semi-circle so as to meet the extended line BA at point P.
+3. Divide the semi-circle into equal parts. The number of parts should be equal to the number of sides of polygon. This may be done by calculation (180°/7 for each arc) since in the example the regular polygon is heptagon.
+Fig. 1.25: Drawing a polygon.
+4. Using a scale draw a line from point A to point 2 (for all polygons). This line thus forms a second side of the polygon.
+5. Using a compass, bisect the lines AB and A2 to intersect at point O as shown in Fig.1.25.
+6. Open the compass equal to radius OB (OA=O2) and with centre O draw a circle.
+7. Mark off the sides of the figure with compass opening equal to the side of the polygon from B to C, C to D, D to E, E to F and F to G.
+8. Join the points on the circumference and you have ABCDEFG as the required heptagon.
+1. Using a scale draw a line AB equal to the given length of polygon.
+2. At point B of the line, draw a perpendicular BP and mark it off equal to AB, the length of the side of polygon.
+3. Join point A with point P to form straight line AP.
+4. Open the compass equal to radius AB and with B as centre draw an arc AP.
+5. Draw the perpendicular bisector on the line AB and extend it so as to meet the straight line AP and arc AP in points 4 and 6, respectively.
+6. Using a compass bisect the distance between point 4 and 6 in order to get to point 5.
+7. Adjust the compass to radii as 4B, 5B and 6B and draw circles with centres as point 4, 5 and 6 and inscribe a square, pentagon and hexagon in the respective circles.
+Fig. 1.26: Drawing a polygon.
+8. For inscribing heptagon and octagon, and their respective circles, mark centre point 7, 8, with 6-7, 7-8 equal to the distance 4-5 as shown in Fig.1.26.Practical Exercise.
+1. List four drawing instruments used for geometric constructions.
+2. Draw any two drawing instruments (freehand sketches).
+Check Your Progress.
+A. Fill in the blanks.
+1. The understanding of plane geometry is pre-requisite for the proper use of blank.
+2. A plane figure surrounded by blank forms a triangle.
+3. A scalene triangle is formed by three blank sides and three blank.
+4. A figure bounded by blank sides is called quadrilateral.
+5. A quadrilateral with blank sides is called rhombus.
+6. A plane figure bounded by more than blank sides is called a polygon.
+7. A plane figure bounded by blank sides is called a heptagon.
+8. A plane figure bounded by blank sides is called a decagon.B. State whether the following statements are true or false.
+1. Bisecting the line means dividing the line into two equal parts.
+2. If one line is perpendicular to another line, they intersect each other at 45°.
+3. A triangle having all the three sides equal is called an equilateral triangle.
+4. A plane figure with more than five sides is called a quadrilateral.
+5. A quadrilateral with all four equal sides is called a rhombus.
+6. A quadrilateral with one pair of opposite side parallel is called a trapezium.
+7. A plane figure bounded by eight sides is called a heptagon.
+8. A plane figure bounded by nine sides is called a nonagon.
+C. Multiple choice questions.
+1. Which method is used for drawing various geometric shapes?
+(a) Geometric construction.
+(b) Polygon method.
+(c) Contour method.
+(d) None of the above.
+2. An isosceles triangle has blank.
+(a) two equal sides and angles.
+(b) two equal sides and angles.
+(c) three equal sides and angles.
+(d) None of the above.
+3. An equilateral triangle is formed by blank.
+(a) equal sides and equal angles.
+(b) only equal sides.
+(c) only angles.
+(d) No equal side or angle.
+4. What is the sum of all three interior angles of a triangle equal to?
+(a) 180 degree.
+(b) 90 degree.
+(c) 360 degree.
+(d) 60 degree5. A figure bounded by four straight sides is called a blank.
+(a) quadrilateral.
+(b) square.
+(c) triangle.
+(d) equilateral triangle.
+D. Answer the following questions.
+1. Why are geometric constructions important in making drawing?
+2. What are the steps required for dividing a straight line into seven equal parts?
+3. Differentiate between triangle and quadrilateral.
+4. Differentiate between and quadrilateral and polygon.
+5. List the steps for making polygon having 10 equal sides.
+6. Draw tangents from a given point lying on the diameter of circle to the circle.
+Session 2: Tools of Engineering Drawing.
+Engineering Drawing.
+A drawing is a graphical representation of a real object. An engineer expresses his ideas on a paper through the medium of drawing. The use of a drawing is to explain the shape and size of a particular object by means of lines. It also explains about the object, which cannot be expressed by lines given alongside the drawing in a concise manner. A good drawing gives detailed information about the object in a precise way. For better understanding of a drawing, a person should know the standard conventions, basic symbols and rules used in the different types of drawings.
+Drawing Scale.
+It is difficult to draw on paper the actual size of real-life objects, such as the real size of a car, an airplane, etc., we need scale drawings to represent the size like the one you see in Fig.1.27. In real-life, the length of this van may measure 6000
+mm. It is suggested that, the length of print paper that one may use to draw this van should be a little bit less than 300 mm.
+Fig. 1.27: Drawing scaleSince 6000/300 = 20, you will need about 20 sheets of copy paper to draw the length of the actual size of the
+van. In order to use just one sheet, you may use 1 mm on your drawing to represent 20 mm on the real-life object. We can write this situation as 1:20 or 1/20 or 1 to 20. It may be noted that the first number always refers to the length of the drawing on paper, and the second number refers to the length of the actual object. The drawing scale is also called representative fraction (RF). It shows instantly the ratio of the size of the line on the drawing and the actual size. It can be said that the ratio of the numerator to denominator of the fraction is the ratio of drawn size to natural size of an object. RF of 1/20 means that the actual size of the object is 20 times that of the size of the drawing of the same object. The scale of 1:1 (read as one-to-one) shows that the object has been drawn to true size. A scale of say 2:1 (read as two-to-one) informs that the object has been enlarged twice its true size in the drawing. A scale of 1:2 (read as one-to-two) shows that the object has been reduced to its half size, etc.
+Dimensions of Drawing Sheets.
+The common paper sizes for technical drawings are known as A-Formats. In the A-Format series, the largest size is A0. The size of an A1 paper is half the size of A0 while A2 is half the size of A1 and so forth. Higher order paper size (which is always smaller in size) is obtained by simply halving the preceding size along its longer side. Size of A4 is found to be the smallest paper size in technical drawings. The A format paper sizes are given below.
+Designation; Dimensions in mm. A0; 841 × 1189. A1; 594 × 841. A2; 420 × 594. A3; 297 × 420. A4; 210 × 297.Basic Line Types.
+The basis of any drawing is a line. The use of a right type of line helps make a correct drawing. The table given below shows some basic types and thickness of lines used for various purposes (for more lines refer to Bureau of Indian Standards). Each line represents a definite aim and it should not represent anything else.
+Types of lines; Appearance; application. Continuous thick line; Visible line. Continuous thin line; Dimension line Extension line Leader line. Dash thick; Hidden line. Chain thin line; Centre line. Continuous thin wavy line; Short break lines or irregular boundary lines — drawn freehand. Continuous thin line with zig-zag; Long break lines. Short dashes gap 1, length 3 mm; Invisible or interior surfaces lines. Long chain, thick at end and thin elsewhere; Cutting plane lines. Phantom line Hidden line Centre line Object line Leader R75 Break line Section line Cutting plane Extension line Dimension line Fig. 1.28: Line conventions in engineering drawing Meaning of lines.
+Visible or object lines represent features that can be seen in the current view.Hidden lines explain the features which are not seen in the current view. Center line explains symmetry, axis of symmetrical parts, centres of circles and path of motion.
+Dimension, leader and extension lines show the sizes
+and location of items on a drawing. Cutting plane lines explain the place of an unreal cut which has been done, so that the interior of the item can be seen. Phantom lines indicate or show imaginary features, such as a moving position of a part. Break lines explain imaginary cut where the interior of the object can be viewed.
+Projections.
+A projection is view considered to be drawn onto a plane, called the plane of projection. Orthographic or multiview projection is made from an object developed by projectors from the object perpendicular to the planes of projection. The concept of projection is used to display 3-D objects on 2-D media (paper, computer) graphically. The projection theory is based on line of sight and plane of projection.
+Line of Sight.
+It is an imaginary line of light between an observer’s eye and an object. There are two types of lines of sight: parallel and converge.
+Isometric projection.
+In isometric projection, all dimensions with the three axes are drawn to true size. Isometric projection is made when the three views of the object are seen for accurate presentation of the object. The main advantage of isometric drawing is that it is easy to understand and the disadvantage includes the distortion in shape and angles as shown in Fig.1.29.Circular hole becomes ellipse.
+Fig. 1.29: Isometric projection.
+Right angle becomes obtuse angle.
+Orthographic projection.
+In this projection, an object is presented in a unique way where more views are required. It is a parallel projection technique in which the parallel lines of sight are drawn perpendicular to the projection plane as shown in Fig.1.31. The number of views needed should be sufficient to represent the object completely and conveniently, but it should be kept to the minimum. For all purposes, three views are completely sufficient.
+Fig. 1.30: Shape and angle distortion in isometric drawing.
+Engineering drawing usually prefer orthographic
+view rather than pictorial view.
+Orthographic view helps record the shape of an
+item accurately and completely.
+Orthographic view is a two-dimensional (2-D)
+drawing. It shows only one side of an object and two of its overall dimensions.
+A minimum of two orthographic views are required
+to show the three dimensions of any object and therefore to describe its shape completely.
+Object views from top.
+Parallel projectors perpendicular to frontal plane.
+Fig. 1.31: Orthographic projection.
 Some features of the object that do not directly appear on viewing the object from any specific direction(known as hidden details) are shown on the drawing as dotted lines.
 Standard orthographic projections.
 Two standards are commonly in use in orthographic projection of drawings; the first angle projection and the third angle projection. It should be noted that corresponding views are identical in both methods of projection except for their relative positions on the drawing paper.
 First Angle Projection.
-Here, the front view is the basis (reference) and the other views are drawn as ‘shadows’ of that view. That is, the left hand side view for instance is drawn on the right side of the front view. Similarly, the top view (plan)
+Projection; Symbol. First angle. Third angle.
+Fig. 1.32: Symbols used for first angle and third angle projections used in engineering drawing.
+Here, the front view is the basis (reference) and the other views are drawn as ‘shadows’ of that view. That is, the left hand side view for instance is drawn on the right side of the front view. Similarly, the top view (plan) is drawn at the bottom of the front view, etc.
 Third Angle Projection.
-Here, the front view is the basis (just as before) but the other views are drawn as ‘reflections’ of that view. The left hand side view is drawn on the left hand side of the front view. Similarly, the top view (plan) is drawn at the top of the front view. The symbols for first and third angle projections are shown in Fig.1.32. Example: First angle projection In first angle projection, the item or object is kept in front of the image planes, and the views are created by projecting to the image plane situated at the back.Example: Third angle projection In third angle projection, the image planes are kept in between the object and the observer. The views are created by projecting the image plane in front of the object.
+Here, the front view is the basis (just as before) but the other views are drawn as ‘reflections’ of that view. The left hand side view is drawn on the left hand side of the front view. Similarly, the top view (plan) is drawn at the top of the front view. The symbols for first and third angle projections are shown in Fig.1.32. Example: First angle projection In first angle projection, the item or object is kept in front of the image planes, and the views are created by projecting to the image plane situated at the back.
+Fig. 1.33: First angle projectionExample: Third angle projection In third angle projection, the image planes are kept in between the object and the observer. The views are created by projecting the image plane in front of the object.
+Symbol for third angle.
+Fig. 1.34: Third angle projection.
 Dimensioning.
-For making of machine parts or components, all the relevant dimensions should be shown on the drawing. The practice is that any dimension is shown only once in that view in which it appears more explicitly. For this reason all the main dimensions are kept in the front view. Repetitions are avoided if not necessary. To keep the drawing clean, it is advised to put all the dimensions outside the drawing, except where and when this is unavoidable.
-The dimensioning of the object of the isometric drawing is shown in Fig.1.35. As a thumb rule for dimensioning, make an object and dimension in the proper useful way. Dimensions should be drawn completely as per the needs of the draftsman or technician.
+For making of machine parts or components, all the relevant dimensions should be shown on the drawing. The practice is that any dimension is shown only once in that view in which it appears more explicitly. For this reason all the main dimensions are kept in the front view. Repetitions are avoided if not necessary. To keep the drawing clean, it is advised to put all the dimensions outside the drawing, except where and when this is unavoidable. The dimensioning of the object of the isometric drawing is shown in Fig.1.35. As a thumb rule for dimensioning, make an object and dimension in the proper useful
+way. Dimensions should be drawn completely as per the needs of the draftsman or technician.
+Fig. 1.35: Dimensioning of an objectRepeatedly measuring from one point to another point may lead to inaccuracies. It is always appropriate to measure dimensions from one end to other end. It is useful to choose the placement of the dimension in order so that mechanist would develop the part of product easily.
+General Hints on Dimensioning.
+Use common sense as per need and depend on.
+All linear dimensions are considered to be in
+millimetre in metric system.
+Show full size dimensions regardless of the scale
+used in the drawing.
+Dimension in a manner that makes it unnecessary
+to calculate any required size information. Fig: 1.36 shows dimensioning of a 2-dimensional drawing.
+Fig. 1.36: Dimensioning of a 2-dimensional drawing.
+Drawing Sheet Layout.
+Standard layouts of drawing sheets are specified by various standard organisations. Fig.1.37 shows the layout of a specific drawing sheet, showing the drawing frame with a title block, parts list and space for orthographic projections.Parts List. 5 mm min. Front view Right side view Title Block Frame Fig. 1.37: Layout of a drawing sheet Title Block In an engineering drawing the Title Block is shown at the bottom right-hand corner. The title block is written in a simple way for better understanding. The following information should be added in this box: Name of the firm/school/college Name of the object (work piece) Number of the drawing Format of the paper used (paper size) Scale used Dimensioning unit [usually millimetres (mm)] The format of a title block may vary. A typical title block is shown below. Projection:; Scale: 1:10; Drawn: Kashiv; Remarks:. Dimension:; Group: Eng. & Tech. Date:; Checked: Saurabh. PSSCIVE Bhopal; Name of Object: Knuckle Joint; Drg. No; Format. Parts List It is an essential component in any assembly drawing. It is generally drawn above the title block. Width of parts.
+list is the same as the title block, i.e. 180-mm.The height depends on the number of items to be included. The following information is usually included in the Parts List: A — Part reference number B — Name of the part C — Number of parts required in an assembly D — Material used to manufacture the part E — Indication of standard or dimension.
+F — Drawing number. A; B; C; D; E; F. Ref. No; Name of part; No. Reqd; Material; Standard/Dimension; Drg. No.
+Spacing of views.
+Spacing of views on the drawing sheet is extremely important. All the views should be placed systematically. Spacing of views on the drawing sheet should be done in such a way that the spaces between the views and the limits of the drawing space are roughly equal (horizontally and vertically). Steps 1. Decide on the views to be drawn (i.e., front view, left-hand side view and top view).
+2. Determine the maximum dimensions of the various views to be drawn.
+Fig. 1.38: Spacing of views3. Determine the required space, based on the scale to be used, both along the horizontal and vertical directions.
+4. Divide the ‘free space’ into three equal portions, both horizontally and vertically. This determines X and Y as shown in the Fig. 1.38.
+Horizontal Free Space = (Horizontal Drawing Space).
+– (Occupied Space) = d – (c + b) Horizontal spacing (X) = (Horizontal Free Space)/
+(Number of Spaces) = {d – (c + b)}/3 Vertical Free Space = (Vertical Drawing Space) – (Occupied Space) = e – (a + b) Vertical spacing (Y) = (Vertical Free Space)/ (Number of Spaces) = {e – (a + b)}/3.
+Reading Drawings.
+Technical drawings are used to visualise the product or component to be manufactured, built or assembled. A technical drawing explains shapes, dimensions, and material of construction and final shape of the material being created. For reading and understanding a drawing, it is important to understand how engineers or draughtsmen use dimensions, lines and notes to communicate the ideas on a sheet. Drawings should be seen as a form of communication. They are imagined or drawn to help one understand all the necessary information required to make and assemble an object regardless of the complexity. It is important that a person is able to read the drawings.
+1. Firstly, ensure the right drawing is being read, check the name and part number of the drawing.
+2. Look at the Title Block on the drawing, which is given on the lower right hand side of the drawing. The Title Block contains the information about the name of the person who has drawn it, checked it, name of the firm or institute, drawing number, part number, projection angle and the scale of the drawing. This will help you to know the component’s information.
+3. Fig.1.28 (refer to line section) shows the different types of lines that are used in drawings. Each line has a specific meaning and it must be understood to interpret a drawing correctly.4. Look at Fig.1.39. It shows a pictorial drawing. These drawings are frequently used to show how an object should appear after it is manufactured. Pictorial drawings are used for simple objects.
+Fig. 1.39: Pictorial view.
+5. For a more critical object, as shown in Fig.1.42, it becomes difficult to give the complete description in a pictorial drawing. In this case, it is a common practice
+drawings. These drawings are prepared to describe the object completely.
+6. Orthographic drawings are made by parallel projections and include 2-dimensional multiview drawings of the object. These consist of a front view, top view and side view. Usually three views are sufficient to describe the project. However, any complex product may require as many as six views (top, front, left side, right side, back, and bottom).
+Fig. 1.40: Orthographic views.
+7. Check the places of the views shown in Fig.1.40. As per practice, the top view is placed above the front view and the right side view is placed to the right of the front view. If additional views are needed, the left side is always drawn to the left of the front view and the bottom is drawn below the
+front view. Placement of the back view is flexible; it is usually drawn to the left of the left side view. When understanding the different orthographic views, a pictorial sketch should be prepared.
+8. In the drawing of dimensions the width and height of the object can be seen in the front view. The drawing of the top shows width and depth, and the side shows height and width.
+9. Section views show the hidden features of an object so that a workshop technician can completely understand the inside and outside details.
+10. The dimensions provided in and around the projection views indicate measurements andthe complete size. Usually there are two types of lines — projection and dimension.
+11. Projections lines are made or drawn in alignment with edges of the object. Projection lines are used to show the width of the indicated section.
+12. Dimension lines are drawn from one projection line to another, with arrowheads touching each projection line. Measurements are written on dimension lines to describe the size.
+13. Look at symbols on the drawing. Identify the ones that are important when learning about measurement.
+14. Special precaution should be taken while handling the drawings. When drawings are not being used, store them in a place assigned for storage. Drawings are important items and are difficult to replace if lost or damaged.
+Practical Exercise.
+1. Make a list of drawing instruments used for geometric constructions.
+2. Draw the layout of a drawing sheet.
+3. Draw and label the six orthographic views of an object.Check Your Progress.
+A. Fill in the blanks.
+1. A drawing is a blank representation of a real object.
+2. Engineering drawings do not portray the objects the way they blank to the eye.
+3. The scale of 1:1 implies the object has been drawn to blank size.
+4. Hidden lines represent features that cannot be seen in the blank view.
+5. In an isometric projection, all dimensions along all the blank are drawn to blank size.
+B. State whether the following statement are true or false.
+1. A4 paper size has dimensions of 297 × 420 mm.
+2. Break lines are used to represent an imaginary cut, so that the interior of the object can be viewed.
+3. A scale of say 2:1 implies that the object has been enlarged twice its true size.
+4. In diametric projection, all dimensions with two axes are drawn to true size.
+5. In an isometric projection, all dimensions along all the three axes are not drawn to true size.
+6. Orthographic views help to record the shapes of objects accurately and completely.
+7. A nonagon is a plane figure bounded by nine sides.
+8. In the First Angle Projection the front view is the basis (reference) and the other views are drawn as ‘shadows’ of that view.
+9. In every engineering drawing, a Title Block is included at the bottom right-hand corner.
+10. Spacing of views on the drawing paper is not important.
+C. Multiple choice questions.
+1. A drawing is a graphical representation of a blank.
+(a) real object.
+(b) mirror object.
+(c) projection.
+(d) None of the above2. The drawing scale is also called blank.
+(a) representative fraction (RF).
+(b) projection factor.
+(c) geometric fraction.
+(d) None of the above.
+3. The common paper sizes for technical drawings are known as blank.
+(a) A-Formats.
+(b) B-Formats.
+(c) A0-Formats.
+(d) A2-Formats.
+4. Which lines show imaginary features, such as a moving position of a part?
+(a) Phantom lines.
+(b) Break lines.
+(c) Hidden lines.
+(d) Centre line.
+5. Which line explains symmetry, axis of symmetrical parts, centres of circles and path of motion?
+(a) Center line.
+(b) Break lines.
+(c) Hidden lines.
+(d) Hidden lines.
+D. Answer the following questions.
+1. Why are engineering drawings important in manufacturing and assembly?
+2. What are the steps required for making an engineering drawing?
+3. What is the importance of scale in making an engineering drawing?
+4. List the differences between diametric and isometric projection.
+5. Give the different formats of paper sizes used in making engineering drawing.
+6. Write down the steps for reading engineering drawing.

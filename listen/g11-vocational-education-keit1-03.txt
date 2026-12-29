@@ -1,26 +1,898 @@
-Computer hardware refers to the physical components of a computer. Computer consists of various internal components, such as, motherboard, CPU, memory, disk drives, and SMPS. For proper functioning of a computer system, each and every component must be installed and configured properly. For installation, one should have the relevant knowledge of that component as well as the installation process. The motherboard is the main circuit board inside a computer. The important system components like CPU, RAM modules are connected directly to the motherboard via slots or sockets. All the ports to interface with both inside and outside of the computer are fixed on the motherboard. Internal integrated ports are directly wired to the motherboard. External ports are grouped together and connected to the motherboard directly (integrated) or by circuit boards that are inserted into slots on the motherboard. CPU is the main component of a computer system. It is necessary to understand the working principle and architecture of the CPU. In this Unit, we will understand the basic working principle and installation of internal components of computer system. The installation process of these components is demonstrated.Installation of Motherboard.
+Installation of Computer Hardware.
+Introduction.
+Computer hardware refers to the physical components of a computer. Computer consists of various internal components, such as, motherboard, CPU, memory, disk drives, and SMPS. For proper functioning of a computer system, each and every component must be installed and configured properly. For installation, one should have the relevant knowledge of that component as well as the installation process. The motherboard is the main circuit board inside a computer. The important system components like CPU, RAM modules are connected directly to the motherboard via slots or sockets. All the ports to interface with both inside and outside of the computer are fixed on the motherboard. Internal integrated ports are directly wired to the motherboard. External ports are grouped together and connected to the motherboard directly (integrated) or by circuit boards that are inserted into slots on the motherboard. CPU is the main component of a computer system. It is necessary to understand the working principle and architecture of the.
+CPU. In this Unit, we will understand the basic working principle and installation of internal components of computer system. The installation process of these components is demonstrated.Installation of Motherboard
 and BIOS.
+Introduction.
 The motherboard is the main circuit board inside a computer. The important system components like the central processing unit (CPU) and random access memory (RAM) modules are connected directly to the motherboard via slots or sockets designed specifically for those components. The motherboard will also provide a number of expansion slots designed to accommodate add-on cards such as video graphics adapter (VGA) cards and network interface cards (NICs). In this Chapter, we will understand the main features of the motherboard, types of motherboard, motherboard form factors, and various components of motherboard.
+Introduction to Motherboard.
 The motherboard is also known as main board or system board. The motherboard connects the components of a computer and provides power to the systems that need low power. The motherboard contains a socket in which one or more processors are attached. In addition it has slots that allow connecting peripheral cards such as video cards, sound cards, and networking cards. The internal structure of a motherboard is shown in the Figure 7.1.
 Types of Motherboard.
 Motherboards are classified as either integrated or nonintegrated.
-This has several components integrated into the board itself. These may include the video card, sound card, and various controller cards. The maintenance is of a specific nature as the repairing of the whole board is a complex task.expansion cards. In non‑integrated motherboard, if any component fails, it is possible to replace that component instead of changing the entire motherboard. For example, you can remove the old video card and install a new one. Non‑integrated motherboards typically have several PCI Expansion slots as well.
+Integrated motherboard.
+This has several components integrated into the board itself. These may include the video card, sound card, and various controller cards. The maintenance is of a specific nature as the repairing of the whole board is a complex task.Connectors for integrated peripherals CD- ROM drive or an internal zip drive are in contrast to external peripheral devices such as a keyboard, mouse, or printer.
+Integrated graphics processor (with heat sink).
+24 pin ATX power connector.
+CPU Fan and heatsink mount
+24 - pin ATX power connector IDE connector (x2)
+BIOS flash chip in Plcc socket.
+Fig. 7.1: Internal structure of motherboard.
+BIOS flash chip in PLCC socket
+Integrated graphics processor (with heatsink).
+Integrated audio codec chip.
+Integrated gigabit Ethernet Chip.
+Connectors for integrated peripherals (PS/2 keyboard and mouse, serial port parallel port, VGA, Fireframe/IEEE 1394a, USB (x4), Ethernet, audio (x6)).
+Fig. 7.2: Integrated motherboardNon‑integrated motherboard.
+This motherboard uses installable components and expansion cards. In non‑integrated motherboard, if any component fails, it is possible to replace that component instead of changing the entire motherboard. For example, you can remove the old video card and install a new one. Non‑integrated motherboards typically have several PCI Expansion slots as well.
 Basic Components of Motherboard.
-The modern motherboard has the following components — •  sockets (or slots) to install one or more microprocessors. •  slots to install main memory RAM. •  a chipset which forms an interface between the CPU’s frontside bus, main memory, and peripheral buses. •  non‑volatile memory chips usually flash ROM in modern motherboards, containing the system’s firmware or BIOS.•  a clock generator which produces the system clock signal to synchronise the various components. •  slots for expansion cards. These interface to the system via the buses supported by the chipset. •  power connectors, which receive electrical power from the computer power supply and distribute it to the CPU, chipset, main memory, and expansion cards.
+The modern motherboard has the following components —
+sockets (or slots) to install one or more
+microprocessors.
+slots to install main memory RAM.
+a chipset which forms an interface between the.
+CPU’s frontside bus, main memory, and peripheral buses.
+non‑volatile memory chips usually flash ROM in
+modern motherboards, containing the system’s firmware or BIOS.
+IDE connector (x2) Dram memory slot (x2).
+20 pin ATX power connector
+CPU fan and heatsink mounting points.
+Connectors for integrated peripherals (PS/2 keyboard and mouse, serial port parallel port, USB (x4), ethernet, audio (x3).
+Fig. 7.3: Motherboard componentsa clock generator which produces the system clock
+signal to synchronise the various components.
+slots for expansion cards. These interface to the
+system via the buses supported by the chipset.
+power connectors, which receive electrical power
+from the computer power supply and distribute it to the CPU, chipset, main memory, and expansion cards.
 Motherboard Form Factors.
 Motherboards are classified by form factors. The form factor of motherboard refers to its overall dimensions and layout. Form factors essentially define the layout of the actual motherboard including the dimensions, component positioning, mounting holes, number of expansion slots, and so on. There are several different types of form factors as explained below.
-AT (Advanced Technology) form factor first introduced by IBM in 1984, and used till 1997, in processors like P2 to P5 generation. Its size was 350 mm x 305 mm (13.8" x 12"). It works on the six pin plugs and sockets which are  used to work as power connectors. The processor, memory, and expansion slots were all arranged in a straight line as shown in Figure 7.4.
-The smaller version of the AT form factor is known as  Baby AT, introduced in 1989 and still found in computers today. The Baby AT has dimensions of 330 mm x 216 mm (13" x 8.5"). It is also cheaper.The (ATX) Advanced Technology eXtended form factor, introduced by Intel in 1995, was designed to overcome issues with the Baby AT. In ATX, the processor and memory are arranged at a right angle to the expansion slots, allowing room for the use of full length expansion cards. In the newer computers, the combined height of the processor, heat sink, and cooling fan make it possible to insert full length cards in any other form factor, and most new computers, including servers, are built around the ATX form factor.
-ATX motherboards also offer advanced power management features that make them ever more attractive to computer manufacturers. For example, ATX motherboards offer a soft shutdown option, allowing the operating system to completely power down the computer without the user having to press the power switch.
-A full size ATX board is 12" wide and 9.6" deep. There is also a smaller version referred to as the Mini-ATX board that is 11.2" wide and 8.2" deep.
+AT (Advanced Technology) form factor first introduced by IBM in 1984, and used till 1997, in processors like P2 to P5 generation. Its size was 350 mm x 305 mm (13.8" x 12"). It works on the six pin plugs and sockets which are used to work as power connectors. The
+memory, and expansion slots were all arranged in a straight line as shown in Figure 7.4.
+Baby AT.
+The smaller version of the AT form factor is known as Baby AT, introduced in 1989 and still found in computers today. The Baby AT has dimensions of 330 mm x 216 mm (13" x 8.5"). It is also cheaper.
+Fig. 7.4: AT original IBM form factor designATX Motherboard.
+The (ATX) Advanced Technology eXtended form factor, introduced by Intel in 1995, was designed to overcome issues with the Baby AT. In ATX, the processor and memory are arranged at a right angle to the expansion slots, allowing room for the use of full length expansion cards. In the newer computers, the combined height of the processor, heat sink, and cooling fan make it possible to insert full length cards in any other form factor, and most new computers, including servers, are built around the ATX form factor. ATX motherboards also offer advanced power management features that make them ever more attractive to computer manufacturers. For example, ATX motherboards offer a soft shutdown option, allowing the operating system to completely power down the computer without the user having to press the power switch. A full size ATX board is 12" wide and 9.6" deep. There is also a smaller version referred to as the Mini-ATX board that is 11.2" wide and 8.2" deep.
+Fig. 7.5: MicroATX.
+MicroATX.
 This was introduced by Intel in 1997 and is a compatible variation to the ATX board outlined above. As the name would imply, the microATX is smaller than the standard ATX board because of the reduced number of I/O slots on the board. Due to the fact that it is smaller than the standard ATX board, the microATX form factor reduces the cost of computers and is used in lower cost systems.
+Fig. 7.6: FlexATX.
+FlexATX.
 A further variant of the ATX form factor called FlexATX was released by Intel in 1999, reducing the size of the motherboard to 229mm x 191mm (9" x 7.5") and limiting the number of expansion slots to two. This further reduces the overall cost of the system andallows an even more compact system design, while maintaining backward compatibility with other ATX formats. The FlexATX uses the same mounting holes as its predecessors, avoiding the need to retool an existing chassis.
-In an attempt to reduce the space requirements of computer systems, Western Digital introduced their proprietary Low Profile eXtension (LPX) form factor in the early 1990s. The LPX form factor is a non-standard proprietary one sometimes found in desktop computer models. This form factor is characterised by an expansion board that runs parallel to the motherboard. A riser card arrangement is used for expansion cards thereby allowing for smaller cases. The disadvantage is that this limits the number of expansion cards available. LPX motherboards are typically integrated and most have the video and sound components builtin. However, due in part to the fact that the form factor is non-standardised, the ATX form factor is more popular.
-The number of expansion slots was limited in LPX, the system was difficult to upgrade or repair due to its proprietary format and the low availability of compatible parts and poor airflow inside the chassis could lead to cooling problems. The format was revised by Intel and standardised in the shape of the New Low-Profile eXtended (NLX) form factor in 1997. NLX motherboards are easily distinguished by the riser card to which the expansion cards connects. The riser cards allow  two to four expansion cards to be plugged in. These expansion cards sit parallel to the motherboard.Servers with this form factor offer power that is similar to the larger traditional servers but in the size of a VCR. The obvious benefit of the NLX form factor is that the bulk of a traditional server is reduced to a space saving smaller server. Additionally, servers assembled in a rack mount case can be secured to a rack which can itself be secured to the floor, providing better equipment safety.
-The Balanced Technology eXtended (BTX) form factor was released by Intel in 2004 as the successor to the popular ATX format. It has a number of new features including changes to the layout of the board designed to improve component placement, enhancing airflow inside the case, and reducing the number of cooling fans needed.
-The BTX form factor allows for more integrated onboard components because it is larger than ATX. The airflow path is optimised by moving the memory slots and expansion slots. This allows the main system board components to use the same airflow thereby requiring fewer fans and reducing noise.
-The three motherboards included in the BTX form factor are outlined below:
-1.  PicoBTX: This is the smallest BTX motherboard form factor. It uses four mounting holes and one expansion slot. 2. MicroBTX: This form factor is slightly smaller than the regular BTX but larger than the PicoBTX. It uses seven mounting holes and four expansion slots. 3. BTX: Also referred to as regular BTX, it is the largest BTX form factor. It uses up to ten mounting holes and supports a maximum of seven expansion slots.Install Motherboard.
-After preparing the motherboard, you can install  the computer case, as shown in Figure 7.9. Plastic and metal standoffs are used to mount the motherboard and to prevent it from touching the metal portions of the case. To install the motherboard, follow these steps: •  lay the motherboard over the standoffs to mount it on the holes. •  align the screw holes of the motherboard with the standoffs. •  then screw the board using a standard screwdriver. •  tighten all the motherboard screws. •  connect the 4pin ATX power connector from the power supply to the motherboard.
+LPX.
+In an attempt to reduce the space requirements of computer systems, Western Digital introduced their proprietary Low Profile eXtension (LPX) form factor in the early 1990s. The LPX form factor is a non-standard proprietary one sometimes found in desktop computer models. This form factor is characterised by an expansion board that runs parallel to the motherboard. A riser card arrangement is used for expansion cards thereby allowing for smaller cases. The is
+that this limits the number available. LPX
+motherboards are typically integrated and most have the video and sound components built.
+Fig. 7.7: LPX form factor
+in. However, due in part to the fact that the form factor is non-standardised, the ATX form factor is more popular.
+NLX.
+The number of expansion slots was limited in LPX, the system was difficult to upgrade or repair due to its proprietary format and the low availability of compatible parts and poor airflow inside the chassis could lead to cooling problems. The format was revised by Intel and standardised in the shape of the New Low-Profile eXtended (NLX) form factor in 1997. NLX motherboards are easily distinguished by the riser card to which the expansion cards connects. The riser cards allow two to four expansion cards to be plugged in. These expansion cards sit parallel to the motherboard.Servers with this form factor offer power that is similar to the larger traditional servers but in the size of a VCR. The obvious benefit of the NLX form factor is that the bulk of a traditional server is reduced to a space saving smaller server. Additionally, servers assembled in a rack mount case can be secured to a rack which can itself be secured to the floor, providing better equipment safety.
+BTX.
+The Balanced Technology eXtended.
+(BTX) form factor was released by Intel in 2004 as the successor to the popular ATX format. It has a number of new features including changes to the layout of the board designed to improve component placement, enhancing airflow inside the case, and reducing the number of cooling fans needed. The BTX form factor allows for more integrated onboard components because it is larger than ATX. The airflow path is optimised by moving the memory slots and expansion slots. This allows the main system board components to use the same airflow thereby requiring fewer fans and reducing noise. The three motherboards included in the BTX form factor are outlined below:
+Fig. 7.8: BTX form factor.
+1. PicoBTX: This is the smallest BTX motherboard form factor. It uses four mounting holes and one expansion slot.
+2. MicroBTX: This form factor is slightly smaller than the regular BTX but larger than the PicoBTX. It uses seven mounting holes and four expansion slots.
+3. BTX: Also referred to as regular BTX, it is the largest BTX form factor. It uses up to ten mounting holes and supports a maximum of seven expansion slots.Table 7.1: Form factors of motherboard.
+Form Factor; Description. ATX; This form factor is commonly used in tower and desktop systems. It supports a maximum of seven expansion slots. MicroATX; This form factor is a smaller version of ATX. It supports a maximum of four expansion slots. FlexATX; This form factor is the smallest version of ATX. It supports a maximum of three expansion slots. NLX; This form factor can be found in smaller desktop and mini towers. The number of expansion slots supported, varies. BTX; This form factor is commonly found in newer tower and desktop systems. It supports a maximum of seven expansion slots. PicoBTX; This form factor is the smallest version of BTX. It is commonly used in smaller low‑end systems and supports a maximum of one expansion slot. MicroBTX; This form factor is slightly smaller than the regular BTX. It is commonly found in newer mid range systems and supports a maximum of four expansion slots. NLX; This form factor can be found in smaller desktop and mini towers. The number of expansion slots supported varies.
+Practical Activity.
+Step 1: Open the case.
+First step in assembling the computer is to open the computer
+case. There are different methods for opening cases.
+Fig. 1: Unscrew case.
+Fig. 2: Remove the side panel.
+The computer comes with various types of cabinets. The
+methods of opening the case are different based on the manufacturer.
+To open the case, first remove the screws of the left side
+cover and slide the side cover.
+Pull the latch to release the side panel. Then lift the side
+cover out from the chassis.Install Motherboard.
+After preparing the motherboard, you can install the computer case, as shown in Figure 7.9. Plastic and metal standoffs are used to mount the motherboard and to prevent it from touching the metal portions of the case. To install the motherboard, follow these steps:
+lay the motherboard over the
+standoffs to mount it on the holes.
+align the screw holes of the
+motherboard with the standoffs.
+then screw the board using a
+standard screwdriver.
+tighten all the motherboard.
+Fig. 7.9: Motherboard over the standoffs holes
+screws.
+connect the 4pin ATX power connector from the
+power supply to the motherboard.
+Processor support.
 Every motherboard supports either an AMD or an Intel processor. They are not interchangeable. If a motherboard requires an AMD processor, it cannot use an Intel and vice-versa. You don’t have to figure out which CPU matches a particular board, you are always told the type of CPU that a motherboard uses.
-It is a collection of microcontroller chips integrated into the motherboard. It provides a high speed communication interface between the main system components. The chipset is designed for a particular processor or range of processors to maximise performance. The latest chipset includes integrated graphics, sound cards, Ethernet, and wireless network adapters. A new chipset has to be developed for a new processor to accommodate its technology. The two main manufacturers are NVIDIA and Intel.The two most important chips on the motherboard are known as the northbridge and the southbridge. These two chips have  most of the important communications and control functions provided by the motherboard. The northbridge also known as the memory controller hub is connected directly to the processor via the front‑side bus to system memory via the memory bus, and to the southbridge via an internal bus. It is also connected to a high speed graphics card slot via either an Accelerated Graphics Port (AGP) bus or a PCI Express (PCI-E) bus, depending on the type of slot provided. The communication handled via the northbridge that is between the CPU, memory, and video card requires the use of highspeed buses. The CPU gains fast access to memory via a memory controller built-in to the northbridge. The northbridge basically controls the processor, RAM slots, PCI Express and southbridge. The southbridge also known as the I/O controller hub connects to the processor indirectly via the northbridge and controls slower devices such as the hard drive, USB, audio, video, LAN, PCI, I/O controller, and integrated device hardware, such as, sound card, video card, USB, PCI, Ethernet, IDE, ISA, Bios. If there is one chip, then everything is controlled by that chip. The PCI bus connects the southbridge to the northbridge.
+The chipset.
+It is a collection of microcontroller chips integrated into the motherboard. It provides a high speed communication interface between the main system components. The chipset is designed for a particular processor or range of processors to maximise performance. The latest chipset includes integrated graphics, sound cards, Ethernet, and wireless network adapters. A new chipset has to be developed for a new processor to accommodate its technology. The two main manufacturers are NVIDIA and Intel.The two most important chips on the motherboard are known as the northbridge and the southbridge. These two chips have most of the important
+and control functions provided by the motherboard. The northbridge also known as the memory controller hub is connected directly to the processor via the front‑side bus to system memory via the memory bus, and to the southbridge via an internal bus. It is also connected to a high speed graphics card slot via either an Accelerated Graphics Port (AGP) bus or a PCI Express (PCI-E) bus, depending on the type of slot provided.
+High‑speed graphic bus (AGP or PCI express).
+(I/O controller hub), IDE, SATA, USB, Ethernet, Audio codec, CMOS memory.
+Cables and ports leading off‑board
+communication handled via the northbridge that is between the CPU, memory, and video card requires the use of highspeed buses. The CPU gains fast access to memory via a memory controller built-in to the northbridge. The northbridge basically controls the processor, RAM slots, PCI Express and southbridge. The southbridge also known as the I/O controller hub connects to the processor indirectly via the northbridge and controls slower devices such as the hard drive, USB, audio, video, LAN, PCI, I/O controller, and integrated device hardware, such as, sound card, video card, USB, PCI, Ethernet, IDE, ISA, Bios. If there is one chip, then everything is controlled by that chip. The PCI bus connects the southbridge to the northbridge.
+Serial Port, Parallel Port, Floppy Disk, Keyboard, Mouse.
+Fig. 7.10: Chipset north and southbridgeBus and bus speed.
+In computers, there has to be a communication between the CPU and other parts. On current Intel computers not using the Core i7 processor, the frontside bus is still used as the data path that connects the processor to the northbridge and other components. The motherboard mentiones the speed as 1333 Mhz it is the front side bus speed. It is the speed of data travel between the CPU and memory and is measured in megahertz (MHz). This speed is obtained by using a quartz crystal on the motherboard. When an electrical current passes through it, it vibrates. These vibrations or pulses occur millions of times per second. This is known as the clock speed. So if the bus speed is 1500 MHz (1.5 GHz), it means there are 1500 million rising and falling edges every second. Bus speed is one of the primary factors that has an impact on a computer’s performance.
+BIOS chip.
+Every motherboard has a BIOS (basic input output system). BIOS memory is a small memory on motherboards that is used to store BIOS settings. This chip contains a small amount of code that is responsible for booting the computer system. It reads the CMOS settings, performs the POST (power‑on self‑test), checks for devices, and then reads the master boot record on the hard drive so that the operating system can load. In modern motherboard, the BIOS chip is integrated as a part of the southbridge chipset.
+CMOS battery.
+All personal computers require a small battery on the system board that provides power to the complementary metal oxide semiconductor (CMOS) chip even while the computer is turned off. This chip contains information about the system configuration for example hard disk type, floppy drive types, date and time, and the order in which the computer will look for bootable disks. The CMOS battery allows theCMOS to preserve these settings. The battery is small, round, flat, and fits into a socket as shown in Figure 7.11.
+Expansion slots
+onboard sound, wired networking, and video card. Expansion slots are specific slots on a PC motherboard that are used to plug the expansion cards. Plugging in a dedicated expansion card, instead of the motherboard’s built-in hardware increases the functionality of computer. Expansion cards can also provide new functionality, such as allowing your computer to capture TV signals or access to a wireless network. They are located at the back of the computer, and allow more ports to be added to the computer for example, USB 2.0/USB 3.0.
+Fig. 7.11: Lithium battery and its socket.
+PCI.
+PCI (Peripheral Component Interconnect) motherboard expansion slots is an older standard of 1993, which provides less bandwidth for expansion cards.
+AGP slots.
+The AGP (Accelerated Graphics Port) expansion slot standard was introduced when video cards needed more bandwidth for performance than was provided by.
+Fig. 7.12: AGP slots.
+PCI. These slots have been popular for many years now but they have slowly been phased out in favor of PCI express slots, which offer faster bandwidth and greater compatibility with other kinds of cards as well.
+PCI Express.
+Fig. 7.13: PCI Express.
+Peripheral Component Interconnect (PCI) Express (or PCIe) is the newest standard for expansion cards on personal computers. PCI Express is replaced by the previous standards like PCI and AGP. PCIe provides more bandwidth for higher performance of video cards and network cards. PCI Express slots have different versions and a numbers of lanes.ISA slots.
+ISA (Industry Standard Architecture) concept was introduced by IBM in 1984. These are obsolete now because of their large size and slow bandwidth slots.
+VESA slots.
+VESA (Video Electronics Standards Association) are also obsolete now because of their limited compatibility with a large number of expansion cards. The bandwidth speeds were much higher than the ISA slots.
+Fig. 7.14: (PCI) bus slots.
+PCMCIA slots.
+These slots are present in laptops because of their unique feature that they can be used even when the laptop is switched on and is running. Commonly, PC cards and express cards are used in such slots. It allows the laptop to get the flexibility and the features of a desktop.
+Fig. 7.15: Different types of (PCI) bus slots.
+Expansion cards.
+The purpose of an expansion card is to provide or expand the features not offered by the in-built features of the motherboard. An expansion card is an electronic board or card added into the expansion slot of a desktop computer for better functionality. Types of expansion cards in a computer:
+Fig. 7.16: ISA (Industry Standard Architecture).
+Fig. 7.17: PCMCIA slots.
+Interface card (ATA, Bluetooth, EIDE, FireWire,
+IDE, Parallel, RAID, SCSI, Serial, and USB).
+Modem.
+MPEG decoder.
+Network card.
+Sound card.
+Video card.
+Fig. 7.18: Network card.
+Memory slots.
+These allow the insertion of memory (RAM) modules into the computer. There are usually two to four memory slots depending on the motherboard.
+Fig. 7.19: Memory slotsJumpers.
+Fig. 7.20: Jumpers in motherboard.
+Motherboards have a variety of different pins that can be connected with jumpers for different purposes. Jumper is a small connector made from conductive metal with plastic coating, which makes it easy to handle and also will not affect the live circuit when touched. There are certain common motherboard jumper settings. In modern motherboard, there are two jumper switches that are the flash BIOS jumper and the clear CMOS jumper. It is possible to change the setting of the flash BIOS jumper with new BIOS software. The clear CMOS jumper can be used to reset the BIOS. If you forget the BIOS password, you can clear it with jumper. The following figure shows the connections to clear the password. By default the jumper is connected to pins 2 and 3. To clear the password, connect the jumper to pins 1 and 2. The removed jumper is lying to the left of the pins.
+Front panel connectors.
+A computer case has buttons on the front panel. Motherboards have a front panel connector as shown in Figure 7.21. Wires are plugged into these connectors while the other ends go to the connections on the front panel. Some of the common connections are briefly explained below.
+Fig. 7.21: Front panel connectors.
+Power light.
+This indicates when the system is turned on from the front panel power button. In the Figure 7.21, it is labelled as PWR LED for power light emitting diode (LED).
+Power button.
+This turns the power on for the computer and is labelled as PWR BTN in the Figure 7.21. This is different from a power switch on the back of the computer. If there is a power switch on the back of the computer, it turns on the power supply but not the computer.
+Drive lights.
+When the disk drive is actively reading or writing data, the LED will blink.Reset button.
+Many systems include a reset button that will force the computer to restart. Whenever possible, it is better to logically shut down and restart a computer, but if the computer is not responsive to either the keyboard or mouse commands, you can force a restart by pressing the reset button.
+USB.
+On the rear panel, motherboards commonly include USB connections that are connected directly to the motherboard. However, USB devices are very popular with users and users often want access to the USB ports on the front panel. Wires run from the USB ports on the front panel to connectors on the motherboard.
+Audio.
+Many systems include one or more audio outputs on the front panel that are connected with the motherboard. A headphone or speaker jack is usually lime green coloured and has a headphone icon. Some systems also have a microphone jack usually pink in color, with a microphone icon.
+Input Output Ports and System Resources.
+Desktop computers require a grounded (three prong) power outlet for proper operation.
+The parallel port, also known as a DB-25 port, is primarily for printers and scanners and is often referred to as the ‘printer port’. The parallel port is currently being phased out with most printers interface using an USB port. The serial port, also known as a DB-9 port is an older port, that was used in the 1980s for a variety of peripheral device. In the 1990s, it was used primarily to connect mouse, joysticks, and modems. The serial port has almost completely phased out. Some desktop computers have serial ports since they share motherboard components in common with the parallel port.
+The PS/2 port was developed by IBM to connect keyboards and mouse. Computers will usually have two of these ports, one purple (for the keyboard) and one green (for the mouse). PS/2 was the standard for about 15 years, but is now being replaced by the USB port.USB.
+The universal serial bus (USB) port is the most versatile interface used on modern computers. USB port scan be used to connect mouse, keyboards, printers, scanners, cameras, external hard drives, network switches, and more. There are three speed specifications for USB ports — USB 1.0, 2.0, and 3.0. USB ports come in six different forms — USBA, USBB, Mini-A, Mini-B, Micro-A, and Micro-B.
+USB Type-C.
+USB Type-C is a new port designed to use a reversible connector. Its usage is not common yet and only a handful of devices have been built to use this port. One such device is the 2015 Apple MacBook.
+Network/Ethernet (RJ-45).
+The port used for networking on most modern computers is typically referred to as an Ethernet port but may also be called a RJ-45 jack, network port, or cats port. The variety of names comes from the fact that most modern computers connect to Ethernet networks using category-5 twisted pair cables, which plug into RJ-45 jacks.
+Sound.
+Sound ports in computers can be used for headphones, speakers, or microphones. These ports are often colour coded and marked with icons that represent its use.
+VGA.
+The videographics array (VGA) port is used exclusively for video and has been the main PC-video interface for over 15 years. This port is being replaced by Digital Video Interface (DVI) ports and DVl-VGA adapters are available.
+DVI.
+The DVI port is used for video on newer monitors. There are multiple versions of DVI that have a slightly different form or pin layout.HDMI.
+The HDMI is a higher end video port. Alienware and the MAC mini were some of the first computers to come standard with these ports. This port can also handle audio input.
+Display Port.
+This is an alternative to the HOMI port and appears on select laptops and other devices. In addition to being able to carry video, it can also carry audio and USB data. It is backward compatible with VGA and DVI through the use of adapters. An adapter can be used to allow HDMI cables to be used as well.
+Mini DisplayPort and Thunderbolt 2.
+The Mini DisplayPort and the Thunderbolt port have the exact same shape and size but it is important to keep in mind that a Mini DisplayPort will not work with a Thunderbolt connected device. These ports are used by Apple computers to accomplish a wide range of data transmissions including video signals, audio signals, and high speed data transfer. Apple has built a number of adapters that can be connected to this port, including Gigabit Ethernet, VGA, DVI, and USB.
+Firewire (IEEE 1394).
+Firewire, also known as IEEE 1394, was developed by Apple computers in 1995. Firewire is a trademarked term and other companies use the same technology under different names. It is used for many devices and was much faster than its contemporary, USB 1.0, but had similar speeds to USB 2.0. Firewire never reached the popularity level of USB, and has since been dropped by Apple on iPods (but not on their computers yet).
+Modem (RJ-11).
+The modem was the primary way to access (dial‑up) networks in the 80s and 90s. With broadband (cable and DSL) networks replacing dial‑up, many modern computers no longer come with modems.Performance factor of motherboard.
+The bus architecture and type of components
+integrated in the motherboard.
+Clocking ability, amount, and type of memory
+it can use, power supply, CPU type and speed, voltage limits.
+A motherboard is described in the table below. Find out the cost.
+Brand and Model Number; Features; Cost. Intel Motherboard: Z390 Aorus Pro Wifi; Form Factor: ATX Socket: LGA-1151 (8th and 9th-gen only) Chipset: Intel Z390 Memory support: 4 x DIMM sockets (up to 64GB) Multi-GPU support: Nvidia 2- and 4-way GPU SLI, AMD 2-, 3- and 4-way CrossFire Features: 2 x PCIe M.2 (Key M), reinforced PCIe.
+Accessing BIOS/CMOS setting.
+Introduction to BIOS and CMOS.
+(complementary metal-oxide-semiconductor) both are essential parts of every computer’s motherboard. Let us have a look at BIOS and CMOS for their different tasks. BIOS This is an important piece of software which is stored in a ROM (read‑only memory) chip inside the computer motherboard. It is the first program that runs every time when we turn on our computer. It stores all instructions related to controlling the keyboard, serial/parallel ports, hard disk drive, and other various storage drives. The BIOS is also responsible for storing all the specifications.
+Fig. 7.22: BIOS memoryof the system in the battery backed RAM (which is also known as CMOS RAM) and provides a special setup program to change this information. The BIOS performs the POST (power‑on self-test), which initialises and tests the computer’s hardware. After that, it searches the boot loader and executes
+it. After that, the operating system gets loaded on the computer memory. BIOS creates an environment for configuring our computer hardware. You can see a message like ‘Press F2 for setup’ as you start your computer. It enables to see the BIOS interface or change its setting accordingly. CMOS As you modify the setting in BIOS configuration, the changes you have made are not stored in the chip of the BIOS. Basically these changes are stored in another special chip memory known as CMOS. Almost all chips like RAM and others (whichever store the BIOS setting) are manufactured in the same way as CMOS chips are manufactured. They can store data of a small size like 256 bytes. They store the information like disk drives installed, date and time of system, and booting sequence of our system. They may be present in a few motherboards. There is a separate chip for CMOS. The BIOS chip memory is non-volatile. It is capable of storing data even if powered off from computer. This is due to a separate power source of CMOS known as CMOS battery. CMOS Battery: This is a dedicated power source via a Lithium-ion whose size is equal to a coin. The life of a CMOS battery is approximately 10 years before it requires replacement. As soon as the battery gets expired, your CMOS setting will reset. If your CMOS battery dies, your computer BIOS settings will also reset to their default as soon as you shut down your PC. BIOS/CMOS setting You can open BIOS Setup in many ways. Every motherboard make and model has a different way to open it.
+Fig. 7.23: CMOS battery1. Press [Enter any key] to enter setup. (See Figure 7.24).
+2. Setup: [Delete].
+3. Enter BIOS by pressing [F2 or Delete].
+4. Press [F10] to enter BIOS setup.
+5. Press [F10 and holding F10 key] to access BIOS.
+6. Press [Window] to access system configuration.
+Fig. 7.24: Entering setup.
+Depending on the motherboard manufacturers, BIOS setup utility may have different types of options to set in different ways.
+1. This BIOS screen will be different as per new settings and technology which get updated regularly (see Fig. 7.25). Exit save configuration.
+Fig. 7.25: BIOS setup utility for advance configuration.
+Fig. 7.26: BIOS setup utility for chipset configurationFig. 7.27: BIOS setup for boot order setting.
+Fig. 7.28: Save configuration changes
+changes and exit confirmation as shown in Figure 7.28.
+2. To set the boot sequence of any bootable media on first priority like CD or DVD or HDD or USB over any drive, move it to the first position.
+3. There could be different keys in different motherboards for changing the values of boot sequence. You can see these keys on the screen on the downside or right hand side.
+4. After making necessary changes, save the setting by pressing F10 Key (or any other key as shown in your BIOS setup) and exit the BIOS setup utility.
+5. Your computer will then restart with the new settings.
+BIOS utility BIOS hardware configuration has a lot of setting options. You can change these settings as per your need and requirement. After modification and saving, the computer will restart with the respected changes. These changes instruct the hardware to function as per the new settings. There are a few common things which you can do in almost all BIOS systems:
+change the boot sequence/order (To install
+default BIOS setup loading.set a new BIOS password or remove it.
+adjust the date and time.
+change HDD, FDD, CD/DVD settings.
+display or hide the computer logo.
+activate or deactivate the quick power-on
+enable or disable the CPU internal cache.
+change CPU settings.
+change memory settings.
+enable or disable onboard USB, IEEE1394, audio.
+change power-on settings.
+1. Start your computer and note down the key by which you can enter the setup.
+2. Change the date and time of your computer using BIOS setup utility.
+3. Change the boot order sequence to DVD and USB flash drive for Windows installation.
+Check Your Progress.
+A. Multiple choice questions.
+1. blank is one way to connect your computer with other computers.
+(a) Motherboard.
+(b) NIC card.
+(c) CD card.
+(d) ROM card.
+2. The power supply provides power for blank.
+(a) only components in the computer.
+(b) only the PC peripherals.
+(c) both the components in the computer and many peripherals.
+(d) many of the PC peripherals.
+3. The main circuit board in the computer is called blank.
+(a) RAM.
+(b) the motherboard.
+(c) the bus.
+(d) the CPU.
+4. The part of the computer used for calculations is blank.
+(a) RAM.
+(b) the CPU.
+(c) the bus.
+(d) the motherboard.
+5. The contents of blank are erased when the computer is turned off.
+(a) the motherboard (b) the hard drive (d) RAM.
+(c) floppy disks6. Instructions needed when starting the computer are stored in blank.
+(a) the motherboard (b) cache (d) RAM.
+(c) ROM.
+7. Which of the following are in the ATX family of motherboards?
+(a) ATX.
+(b) Mini-ATX.
+(c) FlexATX.
+(d) None of these.
+8. Incorrect settings in the CMOS setup may prevent you from doing what?
+(a) Loading OS.
+(b) Running an application.
+(c) Using a specific hardware component.
+(d) None of these.
+9. Which chip contains the system BIOS and can hold data permanently, even without electricity?
+(a) Flash ROM.
+(b) NVRAM.
+(c) RAM.
+(d) ROM.
+B. Fill in the blanks.
+1. blank form factor is commonly used in tower and desktop systems.
+2. blank form factor can be found in smaller desktop and mini towers.
+3. Processor technologies are classified into blank categories.
+4. A blank is a collection of transistors.
+5. CMOS is power driven by a blank battery.
+6. BIOS chip memory is blank. PCs,
+7. In modern blank.
+C. State whether the statements given below are True or False.
+1. Regular BTX is the biggest BTX motherboard form factor.
+2. The Mini DisplayPort and the Thunderbolt port have the exact same shape and size.
+3. The modem was the primary way to access (dial‑up) networks.
+4. The smaller version of the AT form factor is called the Baby AT.
+5. The serial port are also known as a DB-19.
+6. The parallel port are also known as a DB-25 port.
+7. The PS/2 port was developed by Microsoft to connect keyboards and mouse.
+8. The data stored in BIOS remains the same even if power is off.9. BIOS settings will reset to their defaults when the computer is restarted.
+10. For loading operating system, BIOS is necessary.
+D. Short answer questions.
+1. What is a computer motherboard?
+2. What does a common modern motherboard contain?
+3. Explain what are motherboard components.
+4. Explain primary functions of the motherboard.
+5. Which process is controlled by the motherboard?
+6. List out the different types of motherboards.
+7. Explain the difference between CMOS and BIOS.
+8. What is booting?
+9. List the various types of operating systems.
+11. Define real time operating systems with an example?
+12. What is the difference between BIOS and CMOS?
+13. What is the sequence of things done by the BIOS when you turn on your computer?Installation of CPU and Heat Sink.
+Introduction.
+The processor is commonly known as central processing unit or CPU. It is an electronic circuit which executes computer programs containing a processing unit and a control. A central processing unit (CPU) processes the instructions by performing the basic arithmetical, logical, and input/output operations of the system. Although the form and design of CPUs is changing with generation but its main working principle remains the same.
+CPU Basics.
+In 1971, the first microprocessor Intel 4004 was invented. It was a 4 bit calculation device with a speed of 108 kHz. A microprocessor is also known as a central processing unit in which a numbers of peripherals are fabricated on a single chip.
+Architecture of Microprocessor.
+A microprocessor is a single integrated circuit (IC) chip. A number of useful functions are integrated and fabricated on a single silicon semiconductor chip. The system bus consists of data bus, address bus, and control bus for transfer of data and instructions in a proper manner. The central processing unit consists of arithmetic logic unit (ALU), registers, and control unit. Based on the registers, the generations.
+CPU (ALU registers and control).
+Input and output (I/O).
+Fig. 8.1: Architecture of CPU.
+Data bus Address bus Controlof microprocessors can be classified. A microprocessor consists of general purpose registers and special types of registers to execute instructions and to store the address or data while running the program. The ALU computes all arithmetic as well as logic operations on data and specifies the size of microprocessor like 16 bit or 32 bit. The memory unit holds the program as well as data and is divided into processor, primary, and secondary memory. The input and output unit interfaces the I/O peripheral devices to microprocessor for accepting and sending information.
+Generations of Microprocessors.
+1st generation: This was the period during 1971 to 1973 of microprocessor’s history. In 1971, INTEL created the first microprocessor 4004 to run at a clock speed of 108 KHz. 2nd generation: During the period from 1973 to 1978 very efficient 8-bit microprocessors were implemented like Motorola 6800 and 6801, INTEL-8085, and Zilogs- Z80 which were of this generation. 3rd generation: During the period from 1979 to 1980, 16 bit processors were designed using HMOS technology. INTEL 8086/80186/80286 and Motorola 68000 and 68010 were developed. Speeds of these processors was four times better than the 2nd generation processors. From 1981 to 1995, 32 bit
+microprocessors were developed by using HCMOS fabrication. INTEL-80386 and Motorola’s 68020/68030 were the processors of this generation. high-performance
+and high-speed processors that make use of 64-bit processors were designed. Such processors include Pentium, Celeron, dual and quad core processors. Some of the fifth generation of processors with their specifications, are briefly explained below:
+Intel Celeron.
+Fig. 8.2: Intel Celeron processor.
+This was introduced in April 1998. It refers to a range of Intel’s X86 CPUs for value personal computers. It isbased on Pentium 2 and can run on all IA-32 computer programs.
+Pentium.
+This was introduced on March 2 in 1993 after Intel 486, the 4 here in 486 indicates the fourth generation. Pentium refers to Intel’s single core x86 microprocessor which is based on the fifth generation micro-architecture. This processor’s name was derived from the Greek word ‘penta’ meaning ‘five’. The Pentium MMX with a data bus of 64 bits was developed in 1996. More improved versions of pentium processors were designed from the year 2000.
+Fig. 8.3: Pentium processor.
+Xeon.
+This is a 400 MHz Pentium processor from Intel for use in workstations and enterprise servers. This processor is designed for multimedia applications, engineering graphics, internet, and large data base servers.
+Functions of a CPU.
+Fig. 8.4: Xeon processor.
+A CPU or processor carries out certain instructions and manipulates data. The main function of a CPU is to execute a sequence of stored instructions called a program. It can execute only machine code and fetches the machine coded instructions from memory and executes them. CPU processes instructions in four steps — fetch, decode, execute, and write back. Fetch: The CPU reads data and instruction from memory. Decode: The data and instructions are decoded to determine what action is required. Execute: The instructions are executed by performing arithmetic or logical operation on data. Write: The result of an execution is written to memory or an I/O module.
+Concept of program execution.
+The instructions to be executed by a computer are loaded in sequential locations in its main memory. To execute instructions, the CPU fetches one instruction at a timeand performs the functions specified. Instructions are fetched from successive memory locations until the execution of a branch or a jump instruction. The CPU keeps track of the address of the memory location where the next instruction is located through the use of a dedicated CPU register, referred to as the program counter (PC). After fetching an instruction, the contents of the PC are updated to point at the next instruction in sequence. For simplicity, let us assume that each instruction occupies one memory word. Therefore, execution of one instruction requires the following three steps to be performed by the CPU:
+1. fetch the contents of the memory location pointed out by the PC (program counter). The instructions are stored in the instruction register (IR).
+2. increment the contents of the PC by 1.
+3. carry out the actions specified by the instruction stored in the IR.
+The first two steps are the fetch phase and step three is the execution phase. Fetch cycle involves reading of the next instruction from the memory into the CPU and updating the contents of the program counter. In the phase,
+it interprets the opcode and performs the indicated operation. The instruction fetch
+execution phase together are known as the instruction cycle. The instruction cycle is shown in the Figure 8.5. In cases where an instruction occupies more than one word, step one and step two can be repeated as many times as necessary to fetch the complete instruction. In these cases, the execution of an instruction may involve one or more operands in memory, each of which requires a memory access. Further, if indirect addressing is used, then additional memory accesses are required.
+Fig. 8.5: Basic instruction cycleMajor components of the CPU.
+The three major components of the CPU are — arithmetic and logic unit (ALU), control unit (CU), and registers.
+Arithmetic and logic unit (ALU).
+This performs arithmetic and logical operations. For example, it can add together two binary numbers either from memory or from some of the CPU registers.
+Control unit.
+This controls the action of the other computer components so that instructions are executed in the correct sequence.
+Registers.
+These are temporary storage inside the CPU. It is internal memory of CPU which can read and write at a high speed. It is used to hold data and instructions temporarily while processing. It also holds the location of the last instruction. With this it can find the location of the next executable instruction.
+Central processing unit (CPU).
+Arithmetic logical unit (ALU).
+Fig. 8.6: Major components of the CPURegister organisation.
+There are a variety of CPU registers to control the operation of the CPU. The four most commonly used registers, essential for instruction execution are listed below.
+Program counter (PC).
+It contains the address of an instruction to be fetched. The program counter is updated by the CPU after each instruction fetched so that it always points to the next instruction to be executed. A branch or skip instruction will also modify the contents of the PC.
+Instruction register (IR).
+It contains the instruction most recently fetched. The fetched instructions are loaded into an IR, where the opcode and operand specifiers are analysed.
+Central processing unit (CPU).
+Arithmetic logic unit (ALU).
+Fig. 8.7: Organisation of registerMemory address register (MAR).
+It contains the address of a location of main memory from where information has to be fetched or stored. Contents of MAR are directly connected to the address bus.
+Memory buffer register (MBR).
+It contains a word of data to be written to memory or the word most recently read. Contents of MBR are directly connected to the data bus. It is also known as memory data register (MDR). Apart from these specific registers, we may have some temporary registers which are not visible to the user. As such, there may be temporary buffering registers at the boundary to the ALU; these registers serve as input and output registers for the ALU and exchange data with the MBR and user visible registers.
+System bus.
+The CPU is connected to the rest of the system through system bus. Through system bus, data, or information gets transferred between the CPU and the other components of the system. The system bus may have three components:
+Data bus.
+This is bidirectional, used to transfer the data between main memory and CPU. It determines the size of the data transferred between the processor and memory or I/O device. It refers to the size of the data bus in bits.
+Address bus.
+This is unidirectional and used to access a particular memory location by putting the address of the memory location. It determines the size of the memory addressable by the processor.
+Control bus.
+This is used to provide different control signals generated by the CPU to the different parts of the system.It indicates the type of action taking place on the system bus. For example, memory read is a signal generated by the CPU to indicate that a memory read operation has to be performed. Through the control bus, this signal is transferred to the memory module to indicate the required operation. The following Figure 8.8 shows the internal organisation of the.
+CPU.
+CPU Features.
+There are many features that influence the performance of a processor:
+Processor speed/clock rate.
+Arithmetic and boolean logic.
+Fig. 8.8: Internal organisation of CPU.
+The clock speed of a processor is the number of instructions it can process in one second. It is the speed of the clock that drives the processor. The first processor 8088 was released at 4.77 MHz. Modern processors run at speeds of 2 GHz or greater. A CPU with a clock speed of 3.0 GHz can process three billion instructions per second. A faster CPU uses more energy and
+generates more heat.
+CPU cores.
+A CPU can contain one or more processing units. Each unit is called a core. Modern PC processors are multicore. CPUs with multiple cores have more power to run multiple programs at the same time. Each core is fully functional, meaning each core contains an ALU, control unit, and registers. A dual core has two cores, quad core has four cores.For example, Intel Core i7 chips perform better than i5 chips which perform better than i3 chips. Intel Core i3 processors are dual core processors, while i5 and i7 chips are quad core processors.
+Cache.
+This is a small memory of CPU closer to the CPU than.
+RAM. It is used to temporarily hold instructions and data that the CPU is likely to reuse. The CPU control unit automatically checks cache for instructions before requesting data from RAM. This saves fetching the instructions and data repeatedly from RAM. RAM is a relatively slow memory than cache. Cache memory is fast and takes less time to transfer data and instructions to the CPU. More cache can hold more data to make the processing in the CPU faster. There are three types of cache memory — Level 1 (L1), Level 2 (L2), and Level 3 (L3). Level 1 (L1) is the part of the CPU chip itself. It is the smallest and the fastest to access. Its size is often restricted to between 8 KB and 64 KB. Level 2 (L2) and Level 3 (L3) caches are bigger than L1. They are extra caches built between the CPU and the RAM. Sometimes L2 is built into the CPU with L1. L2 and L3 caches take slightly longer to access than L1. A computer with more L2 and L3 cache memory can run faster. Modern CPUs have 512 KB L1 cache built in and 1024 KB or 2048 Kb(2 Mb) of L2 cache memory. Cache is more expensive than RAM. It is allocated less physical space than RAM which is usually larger and less expensive. Each CPU core has its own L1 cache, but may share L2 and L3 caches.
+Bandwidth of data bus.
+The data bus connects the CPU to memory as well as all the storage, input/output, and communication devices. The processor uses data bus to transfer data between itself and the system memory (RAM and ROM) and the secondary devices. The size in bits determines how many characters are needed to transfer at a time. They are usually 8, 16, or 32-bits wide. An 8 bit databus transfers one character at a time, a 16 bit data bus transfers two characters at a time, and a 32 bit data bus transfers four characters at a time. Thus, performance of a CPU also depends on the size of the data bus.
+Memory.
+This is the area where the computer stores data and instructions. It provides the CPU with instructions. There are different types of memory and each one plays an important role in the running of a computer system. It is sometimes called primary memory or main memory or RAM. More amount of RAM can run the computer faster and also can handle the large programs. It is the main place for storing instructions and data when a program is being executed. Program data is copied into RAM before the CPU can run the program.
+Word size.
+The word size of the machine is how many bits the CPU can manipulate in one go. Each unique memory location in RAM holds one word of information. Every memory location has an unique address. RAM also has a word size measured in bits to indicate the size of the memory location.
+Types of CPU.
+CPU can be categorised on the basis of its processing power as 32 bit or 64 bit and can also be classified on the basis of brands (Intel and AMD).
+32 bit and 64 bit CPU.
+CPUs are identified as either 32 bit or 64 bit. The amount of data that a CPU can manipulate with one machine code instruction or transfer over a bus is measured in bits. The CPU specification is 32 bit, 64 bit, or 128 bit. A CPU with a 64 bit word size can process 64 bits using one single machine code instruction. This is twice as many bits as a 32 bitCPU. Increase in the word size means more data can be manipulated at a greater speed. It also means that the CPU can keep track of a larger range of memory locations. A 32 bit CPU supports a 32 bit address bus and can address 232 memory locations or 4 GB of RAM. A 64 bit CPU supports a 64 bit address bus and can address 264 memory locations. Operating systems and applications that are 64 bit specific cannot run on a 32 bit processor. The 64 bit operating systems can run only on 64 bit CPUs. If you want to directly address more than 4 GB of RAM, you need both a 64 bit CPU and a 64 bit operating system.
+Intel and AMD Processors.
+There are two primary manufacturers of computers: Intel and Advanced Micro Devices (AMD).
+Intel.
+It is the largest seller of CPUs, selling about 80 percent to 85 percent of all CPUs. It manufactures other products as well, including chipsets, motherboards, memory, and SSDs.
+AMD.
+It is the only significant competition to Intel for CPUs and it sells about 10 percent to 15 percent of all CPUs. It also manufactures other products including graphics processors, chipsets, and motherboards. Processor technologies These might be used by AMD only, by Intel only, or by both vendors. These technologies are used to help distinguish different processors from each other in terms of performance or features. When we talk about processor technologies, we can classify them into: Overclocking: For most motherboards and processors, you can override the default frequencies by changinga setting in BIOS setup. Running a motherboard or processor at a higher speed than the manufacturer suggests,
+not recommended because the speed is not guaranteed to be stable. Also, know that running a processor at a higher than recommended speed can result in overheating, which can damage the processor. Dealing with overheating is a major concern when overclocking a system. VRM: A CPU is a collection of transistors. These transistors work at a specific voltage level. If excessive voltage is supplied to the transistor, it will burn off. Hence, the motherboard manufacturers have to take special care of the CPU voltages. Throttling: Most motherboards and processors offer some protection against overheating so that if the system overheats, it will throttle down or shut down to prevent the processor from being affected. Hyper‑threading (HT Technology): It is a technology developed by Intel for processing two execution threads within a single processor. Essentially when HT Technology is enabled in the system, BIOS and the processor is running a multi-threaded application and the processor is emulating two physical processors. Processor difference Although Intel and AMD processors share two common architectures— x86 (used for 32 bit processors and for 64 bit processors, running in 32 bit mode) and x64 (an extension of x86 that enables larger files, larger memory sizes, and more complex programs), these processor’s family differ in many ways from each other, including:
+1. different processor sockets.
+2. different types of microcode.
+3. differences in dual-core and multi-core designs.
+4. cache sizes.
+5. performance versus clock speedThe various activities that a microprocessor performs, such as storing data, doing arithmetic calculations (addition, subtraction, multiplication, division, etc.), are the result of instructions given to the CPU in the form of sequences of 0s and 1s. Microprocessors are designed to carry out a large number of instructions and all the instructions may be represented by different sequences of 0s and 1s. Each instruction is represented by a unique set of 0s and 1s. The internal structure of a typical CPU consists of circuits which form a number of registers (the typical number is 16), an arithmetic unit for carrying out arithmetic operations, a logic unit, and a control unit.
+Practical Activity.
+Installation of CPU.
+The CPU and motherboard are sensitive to electrostatic discharge. So place them on a grounded anti‑static mat and wear an anti‑static wrist strap while handling the CPU. When handling a CPU, do not touch the CPU contacts at any time. The CPU is secured to the socket on the motherboard with a locking assembly. Thermal compound which is used to conduct heat away from the CPU is applied on top of the CPU. In case of an old CPU, first clean the top of the CPU and then apply the thermal compound. Clean the top of the CPU and the base of the heat sink with isopropyl alcohol and a lint free cloth. This removes the old thermal compound. Then apply a new layer of thermal compound.
+Fig. 1: Installing CPU on the motherboard.
+Fig. 2: Applying thermal compound on CPUCPU heat sink.
+This is an important component in the modern computer. It is an attachment for a chip that prevents the chip from overheating. The components that generate the most heat in your computer are the CPU (central processing unit) and the power supply. These components need to be kept within a specified temperature range to prevent overheating, instability, malfunction, and damage leading to a shortened component lifespan. They always have some cooling usually in the form of a fan. A heat sink is a device that incorporates either a fan or some other means, to keep a hot component such as a processor, cool. It is made from metal, which serves as the thermal conductor that carries heat away from the.
+CPU. It uses either copper, aluminum, or a combination of the two in order to move heat from the base of the cooler through heat pipes to the heat sink. A fan then blows air through the heat sink to move the heat into the air, and then out of the system, effectively keeping the CPU within safe operating temperatures. A liquid cooling system essentially applies the same idea but replaces the copper heat pipes with tubes filled with a thermally conductive liquid that is pumped to a radiator. Copper is a very good thermal conductor with a thermal conductivity of 400 W/mK. Aluminum has a thermal conductivity of 235 watts per Kelvin per meter (W/mK), but is lighter than copper. A heat sink is attached to the motherboard, its weight puts stress on.
+Fig. 8.9: Heat sink with cable and connectorthe motherboard. The light weight of an aluminum heat sink puts a little weight and stress on the motherboard. A heat sink is designed to increase the surface area in contact with the cooling fluid surrounding it, such as the air, thus allowing it to remove more heat per unit time. Other factors which improve the thermal performance of a heat sink are the approach air velocity, choice of material, usually an aluminum alloy due to its high thermal conductivity values (229 W/mºK), fin (or other protrusion) design, and surface treatment. The heat conducted from the processor goes out through the heat sink. A fan inside the computer moves air across the heat sink and out the computer. Most computers also have an additional fan installed directly above the heat sink to help properly cool the processor. Heat sinks with these additional fans are called active heatsinks, while those with the single fan are called passive heat sinks. The most common fan is the case fan, which draws cool air from outside the computer and blows it through the computer, expelling the hot air out of the rear.
+Practical Activity.
+Installation of heat sink Heat sink and fan assembly.
+Heat sink is a cooling device. The heat sink draws heat away from the CPU. The fan moves the heat away from the heat sink. The assembly has a 3-pin power connector. Figure 1 shows the cable and the motherboard connector for the heat sink.
+Fig. 1: Screwing the heat sinkTo install a CPU fan and heat sink, follow these steps:
+align the heat sink and fan assembly with the holes on
+screw in the heat sink.
+Check Your Progress.
+A. Multiple choice questions.
+1. Which was the first microprocessor?
+(a) Intel 4004.
+(b) Intel 8088.
+(c) Intel 8086.
+(d) Intel.
+2. Which of the following is not a system bus?
+(a) Address bus.
+(b) Data bus.
+(c) Control bus.
+(d) Memory bus.
+3. Which of the following is not a part of a CPU?
+(a) Arithmetic logic unit.
+(b) Memory.
+(c) Control unit.
+(d) Registers.
+4. Which of the following register points to the next instruction to be executed?
+(a) Program counter.
+(b) Instruction register.
+(c) Memory address register (d) Memory buffer register.
+5. The clock speed of recent processor is measured in blank.
+(a) MHz.
+(b) KHz.
+(c) GHz.
+6. The memory data bus width in Pentium processor is blank.
+(a) 16 bit.
+(b) 32 bit.
+(c) 64 bit.
+(d) 8 bit.
+7. Copper and aluminum is used to prepare heat sink because of blank.
+(a) low thermal conductivity and heavyweight.
+(b) high thermal conductivity and lightweight.
+(c) low thermal conductivity and lightweight.
+(d) high thermal conductivity and heavyweight.
+B. Fill in the blanks.
+1. A 32-bit CPU can address blank memory locations.
+2. A 64-bit CPU can address blank memory locations. technology.
+3. Hyper
+processing blank execution threads within a single processor. of.
+4. Contents.
+5. Contents6. Copper has a thermal conductivity of blank.
+7. A heat sink is attached on the blank.
+8. Heat sinks with additional fans are called blank.
+9. Heat sinks with a single fan are called blank.
+C. Short question answers.
+1. What are the major components of a CPU?
+2. What is the overall function of a processor’s control unit?
+3. What are the basic tasks performed by a CPU?
+4. Why registers are used in a CPU?
+5. Name the four registers in a CPU.
+6. Explain the use of the four registers—program counter, instruction register, memory address register, and memory buffer register.
+7. Give and explain the instruction cycle state diagram.
+8. Explain the system bus briefly.
+9. What is a heat sink?
+10. Why are copper and aluminum used to prepare a heat sink?
+11. What is the thermal conductivity of aluminum?Installation of RAM Modules.
+Introduction.
+The basic purpose of memory is to remember the information for a period of time. Humans have their memory in their brains, which is a part of the human body. Computers also have memory as a part of the computer system. Computer memory is the storage space in the computer, to store data and instructions. The memory is divided into a large number of small parts called cells. Computer has internal as well as external storage. The internal storage is known as primary or main memory while external storage is known as secondary storage. There are different types of memory and each one plays an important role in the running the computer system. In this Chapter, we will mainly understand the primary memory, RAM and its types. Installation of RAM modules in the computer is also demonstrated in this Chapter.
+Importance of memory in computers.
+Memory is one of the most essential components of a computer. The CPU is constantly using memory right from the startup to shut down of the computer. When you turn on the computer, the computer loads data from read-only memory (ROM) and performs a power-on self-test (POST) to make sure that all the major components are functioning properly. Memory controller checks all the memory addresses with a quick read/ write operation to ensure that there are no errors in the memory chips. Read/write means that data is written to a bit and then read from that bit. The computer loads the Basic Input/Output System (BIOS) from ROM. The BIOS provides the most basic information about storage devices, boot sequence, security, plug and play capability, and a few other items. The computer loads the operating system (OS) from the hard drive into the system’s RAM. Generally, the critical parts of the operating system are maintained in the RAM as long as the computer is on. This allows the CPU immediate access to the operating system,which enhances the performance and functionality of the overall system. When you open an application, it is loaded into RAM. After loading an application, any files that are open for use in that application, are loaded into RAM. When you save a file and close the application, the file is written to the specified storage device and then the file and applications are removed from the RAM. In the above process, RAM is used as a temporary storage so that the CPU can access that information more easily. The CPU requests the data from RAM, processes it, and sends the output back to RAM in a continuous cycle. In computers, this shuffling of data between the CPU and RAM happens millions of times per second. The outputs are saved permanently on the storage device. If the output is not saved to a permanent storage device, the data is lost.
+Classification of memory.
+Computer memory is classified as either internal or external memory:
+Internal memory.
+It is also called as main or primary memory. It refers to memory that stores small amount of data, that can be accessed quickly while the computer is running.
+External memory.
+It is also called secondary memory. It refers to a storage device that can retain or store data persistently. There are internal or removable storage devices. Examples include hard disk or solid state drives, USB flash drives, and compact discs (CD). There are basically two kinds of internal memory — ROM and RAM.
+ROM.
+It is read‑only memory. It is non-volatile, which means it can retain data even without power. It is used mainly to start or boot up a computer. The data in ROM can only be read by CPU but it cannot be modified. The CPU cannot directly access the ROM memory, the data has tobe first transferred to the RAM and then the CPU can access that data from the RAM.
+Solid State Media Devices
+Hard Disk Drive, Magnetic Tape
+SSD, USB, Pen Drive, Memory Card.
+Fig. 9.1: Different types of memory.
+ROM stores the instructions requires during a process of booting up of the computer (bootstrapping). The content in ROM cannot be modified and the data inside the ROM is retained even after the CPU is switched off. The capacity of ROM is comparatively smaller than that of RAM, it is slower and cheaper than RAM. There are many types of ROM as given below:
+PROM (Programmable read‑only memory): It can be
+programmed by an user. Once programmed, the data and instructions in it cannot be changed.
+EPROM (Erasable Programmable read‑only memory):
+It can be reprogrammed. To reprogram it, one has to erase all the previous data. Data can be erased by exposing it to ultraviolet lightEEPROM (Electrically Erasable Programmable read
+only memory): Only portions of this chip can be erased by applying an electric field.
+RAM.
+It is random access memory, it means the CPU can directly access any address location of RAM memory. It is quickly accessible memory of the computer and its speed is measured in nanoseconds (billionths of a second). It is a read-write memory of the computer. The processor can read the instructions from RAM and write the result to the RAM. It is fast and volatile which means it stores the data temporarily till the power is switched ON while the CPU is executing other tasks. It is therefore important to save data to the storage device before the system is turned
+off. Modern computers have RAM ranging from 2 GB to 16 GB. There are two main types of RAM—Dynamic RAM (DRAM) and Static RAM (SRAM). Dynamic random access memory (DRAM) It is widely used as a computer’s main memory. Each DRAM memory cell is made up of a transistor and a capacitor within an integrated circuit. It uses one capacitor and one transistor to store each bit (binary digit) of information. The capacitor needs to be regularly refreshed to hold the charge. This configuration uses very few components per bit, keeping the cost low but the constant refresh reduces the speed. Static random access memory (SRAM) It does not need to be periodically refreshed. It uses switching circuitry instead of capacitors and can hold the charge without constant refresh. It requires more components to store data per bit, so it is more expensive. It is faster, has lower density, and uses less power than DRAM. Due to its speed, SRAM is commonly used for CPU cache but not as the primary RAM due to its higher cost. It is widely used in portable gadgets such as cell phones, where minimum power consumption is important.Common types of DRAM 1. Synchronised dynamic random access memory (SDRAM): It was the first type of memory to run in sync with the processor bus, the connection between the processor and other components on the motherboard. It is synchronised with a clock for faster speed. Typical SDRAM transfers data at speeds up to 133 Mhz. Almost all primary DRAM used in computers today is SDRAM. Most 168 pin DIMM modules use SDRAM memory. To determine whether a DIMM module contains SDRAM memory, check its speed markings. SDRAM memory is rated by bus speed. PC66 equals 66 MHz bus speed, PC100 equals 100 MHz bus speed, and PC133 equals 133 MHz bus speed. memory.
+2. Rambus
+random (RDRAM): It takes its name after the company that made it, Rambus. It was popular in the early 2000s and was mainly used for video game devices and graphics cards, with transfer speeds up to 1 Ghz.
+3. Double data rated synchronous dynamic random access memory (DDR SDRAM): It is a type of synchronous memory that nearly doubles the bandwidth of a single data rate. DDR SDRAM performs two transfers per clock cycle. 184 pin DIMM memory modules use DDR SDRAM chips. It is rated in Mhz and by throughput (MBps). The speeds for DDR SDRAM are.
+(266MHz/2100Mbps) PC2700 (333MHz/2700 Mbps), and PC3200 (400MHz/ 3200Mbps).
+Fig. 9.2: DDR1 SDRAM.
+(a) DDR1 SDRAM: It has been succeeded by DDR2, DDR3, and most recently, DDR4 SDRAM. Although operating on the same principles, the modules are not compatible with the earlier modules of RAM. Each generation delivers higher transfer rates and faster performance. The latest DDR4 modules feature fast transfer rates at 2133/2400/2666 and even 3200 MT/s.(b) DDR2 SDRAM: It runs its external data bus at twice the speed of DDR SDRAM and features a four-bit pre-fetch buffer, enabling faster performance. DDR2 SDRAM memory has greater latency than DDR SDRAM memory. Latency is a measure of how long it takes to receive information from memory— the higher the number, the greater the latency. 240 pin memory modules use DDR2 SDRAM. Common speeds for DDR2 SDRAM modules includes PC2-3200 (DDR2-400; 3200Mbps throughput); PC2-5300 (DDR2-667); PC2- 6400 (DDR2-800); and PC2-8500 (DDR2- 1066).
+Fig. 9.3: DDR2 SDRAM.
+(c) DDR3 SDRAM: It runs on lower voltages, has twice the internal banks and most versions run at faster speeds than DDR2. It also has an 8 bit prefetch bus with greater latency than DDR2. Although DDR3 modules also use 240 pins, their layout and keying are different than DDR2, and they cannot be interchanged. The common speeds for DDR3 SDRAM modules include PC3-8500 (DDR3-1066; 8500MBps throughput); PC3-12800 (DDR3-1600); and PC3-17000 (DDR3-2133).
+Fig. 9.4: DDR3 SDRAM.
+(d) DDR4 SDRAM: It was introduced alongside Intel’s X99 chipset for Core i-series processors in August 2014 and is the fourth generation of DDR memory. It runs on lower voltage (1.2V) and supports density up to 16 Gb per chip (twice the density of DDR3), twice the memory banks and uses bank groups to speed up access to memory, but uses the same eight‑bit prefetch as DDR3. Data rates range from 1600 Mbps to 3200 Mbps, compared to 800 Mbps to 2133 Mbps for DDR3.
+Fig. 9.5: DDR4 SDRAM.
+Types of DRAM packages (i) Single in-line memory module (SIMM): These modules were widely used from the late 1980s to 1990s, and are now obsolete. They typically had32 bit data bus and were available in two physical types — 30 and 72 pin.
+(ii) Dual in-line memory module (DIMM): Current memory modules come in DIMMs. ‘Dual in-line’ refers to pins on both sides of the modules. These moduless originally had a 168 pin connector supporting a 64 bit data bus, which is twice the data width of SIMMs. The wider bus means that more data can pass through a DIMM, translating to faster overall performance. Latest.
+Single inline memory module.
+Dual inline memory module.
+Fig. 9.6: SIMM and DIMM Modules
+fourth generation double data rate (DDR4). SDRAM have 288 pin connectors for increased data throughput.
+Fig. 9.7: SODIMM.
+(iii) DIMM and SODIMM: RAM comes on cards plugged into the slots in the motherboard. They are smaller than expansion cards and technicians commonly call them memory cards, sticks. The two most common types of memory sticks are DIMM and SODIMM.
+Dual in-line memory module (DIMM) is the circuit board that holds the memory chips. They are long and are used in desktop computers. DIMM have 168, 184, or 240 pins all supporting 64 bit data transfer. Small outline dual in-line memory module (SODIMM) chips are smaller and are used in smaller devices such as laptop computers and printers. SODIMM have 72, 100, 144, or 200 pins. The 100 pin package supports 32 bit data transfer, while the 144 and 200 pin packages support 64 bit data transfer. RAM configurations Almost all systems can be used with a variety of memory sizes. However, systems that are designed to access two or more identical modules as a single logical unit (multichannel) provide faster performance than systems that access each module as a unit. Single and multichannel memory modes: Many motherboards and CPUs support single-channel, dual-channel, and triple-channel memory architectures. Each single channel represents a separate 64-bit line of communication that can be accessed independently. With dual channel, the system can access 128 bits at a time; triple channel gives access to 192 bits at a time. Using dual and triple channels provides an additional performance enhancement to DDR, DDR2, and DDR3 in addition to double pumping and other enhancements provided by the DDR versions. If you use a dual-channel motherboard with DDR3, it doubles the throughput of DDR3, providing 16 times more data throughput than SDRAM. If you are upgrading a computer’s memory, it is important to understand these channels. You can purchase DIMMs in matched pairs. Where you install each DIMM, determines how many channels your system will use and can affect the performance of RAM.
+(i) Single-channel (asymmetric) mode: Originally, all systems that used SDRAM were single-channel systems. Each 64-bit DIMM or SODIMM module was addressed individually. This mode provides single-channel bandwidth operations and is used when only one DIMM is installed or when the memory capacities of more than one DIMM are unequal. When using different speed DIMMs between channels, the slowest memory timing is also used.
+(ii) Dual-channel mode: The DDR memory technology supports dual-channel operation. When two identical (same size, speed, and latency) modules are installed in the proper sockets, the memory controller accesses them in interleaved mode for faster access. Dual-channel motherboards are very common. This mode offers higher memory throughput and is enabled when the memory capacities of both DIMM channels are equal. When using different speed DIMMs, the slowest memory timing is used. If you look at a dual-channel motherboard, you see that it has four memory slots, two slots of onecolour and two slots of another colour. Figure 9.8 shows a diagram of four memory slots labelled for a motherboard using an Intel based CPU. Slots 1 and 3 are of one color and slots 2 and 4 are of another color.
+(i) Slots: Each slot can accept one DIMM.
+(ii) Banks: A bank is composed of two slots. Bank 0 includes slots 1 and 3 and these two slots are normally blue. Bank 1 includes slots 2 and 4 and these slots are normally black. This is standard for Intel CPU based another boards.
+(iii) Channels: Each channel represents a separate 64-bit communication path. Slots 1 and 2 make up one channel, and slots 3 and 4 make up the second channel.
+You can install a single DIMM in slot 2 as shown in Figure 9.8 and the system will have a single-channel RAM. You can purchase DIMMs in matched pairs and it is important to know in which slots to install them. For the best performance, you should install matching DIMMs in the same bank. Install the matched pair of DIMMs in slots 2 and 4 (Bank 1) as shown in Figure 9.9 leaving slots 1 and 3. The system will take advantage of the dual-channel architecture by using two separate 64-bit channels. To achieve dual-channel mode, the following conditions must be met:
+Fig. 9.8: Single-channel with one DIMM.
+Fig. 9.9: Dual-channel with two DIMMs
+same memory size: 1 GB, 2 GB, 4 GB
+matched DIMM configuration in each channel.
+matched in symmetrical memory slots.
+The motherboard uses the same colour for each bank. For Intel-based motherboards, Bank 0 includes slots 1 and 3 with the same colour (black). Bank 1 includes slots 2 and 4 with different colour (blue). In AMD motherboards, slots 1 and 2 make up Bank 0 and slots 3 and 4 make up Bank 1. Channel 1 includesslots 1 and 3 and channel 2 includes slots 2 and 4. AMD motherboards also use one color for Bank 0 (slot 1 and 2), and another colour for Bank 1 (slot 3 and 4).
+(iii) Triple-channel mode: On some motherboards, there are six DIMM slots instead of four. This indicates the system supports triple-channel memory
+interleaving reduces overall memory latency by accessing the DIMM memory sequentially. Data is spread through the memory modules in an alternating pattern. Triplechannel mode is enabled when identical
+memory modules are installed in each of the three blue memory slots.
+Fig. 9.10: Triple-channel mode.
+(iv) Quad-channel mode: This mode is enabled when four (or a multiple of four) DIMMs are identical in capacity and speed, and are put in quad-channel slots. When two memory modules are installed, the system operates in dual-channel mode. When three memory modules are installed, the system operates in triple-channel mode.
+Fig. 9.11: Quad-channel with four DIMMs.
+Fig. 9.12: Quad-channel with eight DIMMsRAM speed RAM is accessed by the CPU via the front-side bus (FSB) and the memory bus. The high quality RAM is likely to operate with close to 100% reliability, significantly above the bus speed for which it is rated. The following table shows some comparisons of peak memory performance.
+PC rating; RAM speed in (MHz) over 100. Type of RAM; throughput in MB/sec. SDRAM; PC100; 800. SDRAM; PC133; 133; 1100. RIMM; PC800; 400; 1600. RIMM; PC1066; 533; 2100. DDR; PC1600; 200; 1600. DDR; PC2100; 266; 2100. DDR; PC2700; 366; 2700. DDR; PC3200; 400; 3200. Dual Channel RIMM; PC800; 400; 3200. Dual Channel RIMM; PC1066; 533; 4200. Dual Channel DDR2; PC2-3200; 400; 6400. Dual Channel DDR2; PC2-4200; 533; 8400. Dual Channel DDR2; PC2-5300; 667; 10600. Dual Channel DDR2; PC2-6400; 800; 12800.
+Practical Activity.
+First, open the computer cabinet. To open the case, remove
+the screws of the left side cover and slide the side cover. Pull the latch to release the side panel. Then lift the side cover out from the chassis.
+To install the RAM, first ensure its compatibility with the
+motherboard. If DDR3 is mentioned on the motherboard, then DDR3 RAM may be fixed in the memory slot.Press down the side locks of the memory slot. Align the
+notches on the RAM module to the keys in the slot and press down on the both ends of RAM module until the side lock gets locked.
+Fig. 1: Press down the memory in slot.
+Make sure that the side tabs have locked the RAM module.
+Repeat the above steps to install additional RAM modules.
+Fig. 2: Lock the RAM module.
+Check Your Progress.
+A. Multiple choice questions.
+1. Which of the following loses its contents when you shut down the computer?
+(a) Hard disk drive.
+(b) USB flash drive.
+(c) RAM.
+(d) ROM.
+2. Component most likely used for computer static RAM technology is blank.
+(a) primary memory.
+(b) secondary storage.
+(c) cache memory.
+(d) CPU registers.
+3. Which of the following statements is correct about RAM?
+(a) It retains data when PC is turned off.
+(b) It is a type of read and write memory.
+(c) It contains start up instructions.
+(d) It is peripheral.
+4. RAM is volatile memory because blank.
+(a) it can be used for both read and write.
+(b) any location can be accessed directly into it.
+(c) continuous power supply is required for it to retain data.
+(d) it does not require continuous power supply5. Which of the following is the second largest measurement of RAM?
+(a) Terabyte.
+(b) Megabyte.
+(c) Byte.
+(d) Gigabyte.
+6. blank consists of volatile chips that temporarily store data or instructions.
+(a) CPU.
+(b) ROM.
+(c) RMA.
+(d) RAM.
+7. What is the meaning of RAM, and what is its primary role?
+(a) Readily available memory; it is the first level of memory used by the computer in all of its operations.
+(b) Random access memory; it is memory that can be reached by any sub-system within a computer, and at any time.
+(c) Random access memory; it is the memory used for short-term temporary data storage within the computer.
+(d) Resettable automatic memory; it is memory that can be used and then automatically reset, or cleared, after being read from or written to.
+8. Which of the following is volatile storage?
+(a) ROM.
+(b) RAM.
+(c) Secondary storage.
+(d) Hard disk.
+9. Which is the fastest data storage in a computer?
+(a) Registers.
+(b) RAM.
+(c) HDD.
+(d) ROM.
+B. Fill in the blanks.
+1. RAM is used as a temporary storage area so that the blank can access that information more easily.
+2. The data in ROM can only be read by blank.
+3. Dynamic random access memory (DRAM) is widely used as a computer’s blank.
+4. Static random access memory (SRAM) does not need to be periodically blank.
+5. DDR3 SDRAM runs at lower blank.
+6. To install the RAM first ensure its compatibility with blank.
+7. In dual channel, the system can access blank bits at a time.
+8. The DDR memory technology supports blank channel operation.
+9. Each channel represents a separate blank bit communication path.
+10. The RAM is accessed by the blank.C. State whether the statements are True or False.
+1. Static memory will maintain storage even if power is removed.
+2. RAM is non‑volatile.
+3. RAM has a slow access time relative to other storage devices.
+4. RAM can be static or dynamic.
+5. RAM holds the BIOS.
+6. RAM is part of the hard disk.
+7. ROM is volatile.
+8. RAM stores programs/data used by the CPU.
+9. ROM contains the operating system.
+10. RAM stands for readily accessible memory.
+D. Short answer questions.
+1. Why is memory important in a computer?
+2. What is RAM?
+3. Why are different types of RAM used?
+4. What are the different types of RAM?
+5. What are the common types of DRAM?
+6. Describe different types of DRAM packages.
+7. Describe DIMM and SODIMM.
+8. What are the differences between single and multichannel memory modes?Installation of Disk Drives.
+Introduction.
+The storage device is the most important component in the computer system. A storage device uses magnetic or solid state media. Disks, tapes, and diskettes use magnetic media. CD-ROM and DVD use optical media, and removable flash memory card is an example of solid state media. Hard disk drive (HDD) is the most popular storage medium used in modern computers for storing and accessing data. HDD has a large storage capacity and is cheaper. It can be attached internally inside the cabinet as well as can be connected externally to the computer. It supports rapid access to random data locations, meaning that data can be written or retrieved quickly for a large number of simultaneous users or applications.
+Overview of Hard Disk Drive (HDD).
+It is the primary long-term storage device used in personal computers. A hard disk drive fits inside a computer case and is firmly attached with the use of braces and screws to prevent it from being jarred as it spins. Typically it spins at 5,400 to 15,000 RPM. The disk moves at an accelerated rate, allowing data to be accessed immediately. Most hard drives operate on high speed interfaces using serial attached technology (SATA). When the platters rotate, an arm with a read/write head extends across the platters. The arm writes new data to the platters and reads data from them. Most hard drives use Enhanced Integrated Drive Electronics (EIDE) including cables and connectors to the motherboard. All data is stored magnetically, allowing information to be saved when power is shut off. A hard drive is divided into one or more partitions, which can be further divided into logical drives or volumes. Usually a Master Boot Record (MBR) found at the beginning of the hard drive, which contains a table of partition information. Each logical drive contains a boot record, a File Allocation Table (FAT) and a rootdirectory for FAT file system or any other file system. The HDD can be internal (fixed) or external.
+Internal or Fixed HDD.
+Almost every computer has a fixed HDD. A fixed HDD is built into the case of a computer. It is the main backing storage device of computers since it provides instant and random access to data with high access speed.
+External or Portable HDD.
+A portable HDD can be attached to the computer externally through USB. It is used to store very large amount of data and easy to use in computer just by plugging it in the USB port of computer.
+Fig. 10.1: Hard disk drive.
+Physical Components of HDD.
+A hard disk drive uses a rapidly moving arm to read and write data across a flat platter coated with magnetic particles. Data is transferred from the magnetic platter through the read/write (R/W) head to computer. Several platters are assembled together with the R/W head and controller. Data can be recorded and erased on a magnetic disk any number of times. Key components of a disk drive are platter, spindle, read/write head, actuator arm assembly, and controller (Figure 10.2).
+Platter, Motor, Read/write, Head, Actuator
+Close-up of laptop hard disk.
+Hard disk mounted inside a laptop.
+Hard disk mounted inside a desktop
+Close up of desktop hard disk.
+Fig. 10.2: Disk drive componentPlatters.
+A HDD consists of multiple flat circular disks called platters. The data is recorded on these platters in binary codes (0s and 1s). The set of rotating platters is sealed in a case, called a head disk assembly (HDA). A platter is a rigid, round disk coated with magnetic material on top and bottom surfaces. Data can be written to or read from both surfaces of the platter. The number of platters and the storage capacity of each platter determines the total capacity of the drive.
+Spindle.
+Fig.10.3: Spindle and platter.
+It connects all the platters, and is connected to a motor as shown in Figure 10.3. The motor of the spindle rotates with a constant speed. The disk platter spins at a speed of several thousands of revolutions per minute (rpm). Disk drives have spindle speeds of 7,200 rpm, 10,000 rpm, or 15,000 rpm. Disks used on current storage systems have a platter diameter of 3.5” (90 mm). When the platter spins at 15,000 rpm, the outer edge is moving at around 25 percent of the speed of sound. The speed of the platter is increasing with improvements in technology, although the extent to which it can be improved is limited.
+Read/write head.
+Read/write (R/W) heads, read and write data from or to a platter. Drives have two R/W heads per platter, one for each surface of the platter. The R/W head changes the magnetic polarisation on the surface of the platter when writing data. While reading data, this head detects magnetic polarisation on the surface of the platter. During read and write, the R/W head senses the magnetic polarisation and never touches the surface of the platter. When the spindle is rotating, there is a microscopic air gap between the R/W heads and the platters, known as the head flying height. This air gap is removed when the spindle stops rotating and the R/W head rests on a special area on the platter near the spindle. This area is called the landing zone. The landing zone is coated with a lubricant to reduce frictionbetween the head and the platter. The logic on the disk drive ensures that heads are moved to the landing zone before they touch the surface. If the drive malfunctions and the R/W head accidentally touches the surface of the platter outside the landing zone, a head crash occurs. In a head crash, the magnetic coating on the platter is scratched and may cause damage to the R/W head. A head crash generally results in data loss.
+Actuator arm assembly.
+The R/W heads are mounted on the actuator arm assembly, which positions the R/W head at the location on the platter where the data needs to be written or read. The R/W heads for all platters on a drive are attached to one actuator arm assembly and move across the platters simultaneously. There are two R/W heads per platter one for each surface.
+Controller.
+The controller is a printed circuit board, mounted at the bottom of a disk drive. It consists of a microprocessor, internal memory, circuitry, and firmware. The firmware controls power of spindle and speed of motor. It also manages communication between the drive and the host. In addition, it controls the R/W operations by moving the actuator arm and switching between different R/W heads and performs the optimisation of data access.
+Logical Components of HDD.
+Tracks.
+Each platter of the hard disk is logically divided into many concentric circles known as tracks. The data gets stored on these tracks. On a 3.5 inch hard disk, there are thousands of tracks. The tracks are numbered, starting from zero, from the outer edge of the platter. The outermost track is 0 and the innermost track has the highest number. When the head is positioned over a track, it can read or write data on the track as the platter spins.Cylinders.
+A cylinder is the set of identical tracks on both surfaces of each drive platter. The location of drive heads is referred to by a cylinder number, not by track number. In a hard disk, the data is stored in a cylinder by cylinder method. If the disk holds 1024 cylinders then the second last cylinder consists of all the tracks at the innermost edge of each side. The tracks near the outer portion of the disk are less densely populated than the tracks located near the center of the disk.
+Sectors.
+Fig. 10.4: Disk structure: sector, tracks, and cylinders.
+Fig. 10.5: Tracks and sectors.
+Each track is logically divided into sections known as sectors. A sector is the smallest physical storage unit on the disk. It has a data size of power two and usually has 512 bytes storage capacity. Every track has the same number of sectors. In addition to user data, a sector also stores other information, such as sector number, head number or platter number, and track number. This information helps the controller to locate the data on the drive, but storing this information consumes space on the disk. Hence, there is a difference between the capacity of formatted and unformatted disk. A disk of 500 GB capacity will hold 465.7GB of user data and the remaining 34.3GB is used for metadata. Clusters This is a group of multiple sectors. The file system allocates the number of clusters to store file data. Suppose, if each cluster is 512 bytes and file capacity is 800 bytes, then the file system allocates two clusters for the file. Files These are written to clusters. If the file is bigger than a single cluster, the file is written to multiple contiguous clusters. However, if other data is already written on an adjoining cluster, the file is fragmented and written to another available cluster.Working of Hard Disk.
+How a hard disk works.
+The data on the hard disk is stored in the magnetic domains on the magnetic.
+The circuit board controls the movement of the head actuator and a small motor.
+A small motor spins the platters while the computer is running.
+performs the recording function through its concentric circles or tracks. When you initiate a command to store some data on the disk, the data flows into a cache. From there, the data is encoded using mathematically derived formulae. This is done to detect and correct the possible errors from the data. Further, free sectors on the disk are selected. Then the actuator moves the heads over those free sectors. These processes are followed just before the writing function. When.
+When software request disk access, the read/ write heads determine the current or new location of the data.
+The head actuator positions the read/write head arms over the correct location on the platter to read or write data.
+time arrives, a pattern of electrical pulses pass through the writing element coil. This process produces a related pattern of magnetic fields. The fields alter the magnetic orientations of bits and as a result, the bits represent the data. The reading process continues in a reverse direction. After consulting the locations of the stored data, the actuator moves the head over those tracks, wherein the chosen data is located. When the sectors receive the correct sensors, the magnetic fields from the bits induce resistivity changes. The changes locate the reading elements. The elements are further connected to electronic circuits. When the current flows from the electronic circuits, it helps in decoding the data stored in the disk.
+Fig. 10.6: Working of hard disk.
+Disk Drive Performance.
+A disk drive is an electromechanical device that governs the overall performance of the storage system environment. The various factors that affect the performance of disk drives are seek time, rotational latency, and data transfer rate.Seek time.
+The seek time, also called access time, describes the time taken to position the R/W heads across the platter with a radial movement moving along the radius of the platter. It is time taken to find and send the first byte of the file to CPU. The average seek time on a modern disk is typically in the range of 3 to 15 milliseconds. It has more impact on the read operation of random tracks rather than adjacent tracks. To minimise the seek time, data can be written to only a subset of the available cylinders. This results in lower usable capacity than the actual capacity of the drive. For example, a 500 GB disk drive is set up to use only the first 40 per cent of the cylinders and is effectively treated as a 200 GB drive. This is known as short-stroking the drive.
+Rotational latency.
+To access data, the actuator arm moves the R/W head over the platter to a particular track while the platter spins to position the requested sector under the R/W head. The time taken by the platter to rotate and position the data under the R/W head is called rotational latency. This latency depends on the rotation speed of the spindle and is measured in milliseconds. The average rotational latency is one-half of the time taken for a full rotation. Similar to the seek time, rotational latency has more impact on the reading/writing of random sectors on the disk than on the same operations on adjacent sectors. Average rotational latency is around 5.5 ms for a 5,400-rpm drive, and 2.0 ms for a 15,000-rpm drive.
+Data transfer rate.
+The data rate is the number of bytes per second that the drive can deliver to the CPU. Rates between 5 and 40 megabytes per second are common. To understand the data transfer rate, you need to first understand the process of read and write operations. In a read operation, the data first moves from disk platters to R/W heads, and then it moves to the drive’s internal buffer. In a write operation, the data moves from internal buffer to the R/W heads. Finally, it moves from the R/W heads to the platters.rates during the R/W operations are measured in terms of internal and external transfer rates, as shown in Figure 10.7.
+External transfer rate measured here
+Internal transfer rate measured here.
+Types of HDD.
+The various types HDD such as, IDE or PATA drives, SATA, SCSI drives are explained below.
+Fig. 10.7: Data transfer rate; Generation; Bit speed; Byte Speed; Names. SATA1; 1.5 Gbits/s; 150 MBps; SATA 1.5G, SATA 1.5Gb/s, SATA 1.5Gbits/s, SATA 1.50. SATA2; 3.0 Gbits/s; 300 MBps; SATA 3G, SATA 3Gb/s, SATA 3 Gbit/s, SATA 300. SATA3; 6.0 Gbits/s; 600 MBps; SATA 6G, SATA 6Gb/s, SATA 6Gbit/s, SATA 600.
+IDE drives.
+The IDE drives or PATA drives is an old technology. It used 40 or 80 pin wide ribbon cables to transfer multiple bits of data. It’s data transfer rate was 133 MB/sec. PATA cables were used to connect these drives.
+SATA drives.
+SATA (serial advance technology attachment) are new and currently used drives. These drives have generally seven pins made available with 1 meter data cable. our of seven, four pins are used for sending and receiving data and other three are grounded. It starts with the data transfer rate from 1.5 Gbits/sec. Currently, the fastest drive offers 16 Gbits/sec. SATA cables are used to connect SATA drives. Only one drive can be connected with single data cable. These drives operate with 250
+mV. Three generations of SATA are currently in use. The table below outlines the different versions and their speeds.SCSI drives.
+The small computer system interfaces (SCSI) are among the fastest drives. These drives can be installed both internally and externally. The SCSI drives usually carry 5068 pins. Currently it offers data transfer rate of 3 Gbits/sec. SCSI cables are used to connect these drives.
+SCSI-1 (also called narrow SCSI).
+Uses a 50-pin cable with a maximum transfer rate of 5 Mbps. Narrow SCSI uses an 8-bit bus and supports a maximum of 8 devices.
+SCSI-2.
+Uses a 25-pin, 50-pin, or 68-pin cable. This was first called fast SCSI because it could transfer data at 10 MBps, twice as fast as SCSI-1. It originally used an 8-bit bus. Fast-wide SCSI is an update that uses a 16-bit bus and supports 16 devices with transfer rates of 20 MBps.
+Single connector attachment (SCA)/SCSI-3.
+SCSI-3 is also called Ultra SCSI and includes several different versions.
+SAS drives.
+Serial attached SCSI (SA) drive is an evolution of parallel SCSI into a point-to-point serial peripheral interface in which controllers are linked directly to disk drives. These drives rotate much faster than SATA drives. Generally, they work twice as fast as the SATA drives. SAS is a performance improvement over traditional SCSI because SAS enables multiple devices (up to 128) of different sizes and types, to be connected simultaneously with thinner and longer cables; its full-duplex signal transmission supports.
+3.0 Gbits/sec.
+Hard Drive Characteristics.
+As you know that the HDD comes in various sizes, storage capacity, and different types of connectivity. This factor forms the characteristics of HDD. The following are some of the important characteristics of HDD:Storage capacity.
+The physical size of the HDD is either 2.5 inch or.
+3.5 inch. The storage capacity of the HDD is listed as GB or TB. The storage capacity of present HDDs is 500 GB or 1 TB.
+Hard drive speeds.
+The hard drive’s speed is measured in terms of its rotation per minute (rpm). Most commonly, the HDDs are available in 5,400, 7,200, 10,000, and 15,000 rpm. Drives with 7,200 rpm are used in standard desktop computers. Other factors also contribute to the speed. For example, seek time refers to the average amount of time it takes to move the read/write head from one track to another track, and lower seek times are better. If you find two drives of the same size with the same rpm speed but one is significantly cheaper, it might be due to a higher seek time, resulting in overall slower performance. The interface can also limit the speed. Imagine a drive spinning at 15,000 rpm with a low seek time. It can read and write data to and from the hard drive, but it is limited as to how much data can actually be transferred between the hard drive and other computer components. The following sections describe common interfaces.
+Interface.
+The interface is how HDD is connected to the system. There are internal HDD and external or portable HDD. The internal HDD is connected by using SATA cable. One end of the connector is connected to the HDD and other end to the power supply unit. The external HDD are connected to the computer system by using USB port, FireWire port, eSATAp port, and RJ-45 Ethernet port. SCSI cables and connectors come in several different versions. Some are ribbon cables similar to the cables used with PATA drives, and other cables are round. Some examples of SCSI connectors are:
+(i) 25-pin: This is a very old SCSI connector, also known as a DB25. It has one row of 13 pins and a second row of 12 pins.(ii) 50-pin: Several types of 50-pin SCSI connectors have been used. Some have two rows, and some have three rows. A Centronics 50-pin connector has connectors lined up in slots.
+(iii) 68-pin: This includes two rows of pins close together and is referred to as high-density. It is sometimes used for external SCSI connections.
+(iv) 80-pin: This is known as a single connector attachment (SCA) connection, and it is used as an alternative to 68-pin connections. It includes pins for both data and power and supports hotswapping.
+Practical Activity.
+Connect external HDD in different ways to the computer.
+Fig. 2: Fire wire connector with external HDD.
+Fig. 1: USB connection HDD.
+Fig. 3: eSATA Port to connect HDD.
+Fig. 4: RJ-45 Ethernet port to connect HDD.
+Fig. 5: eSATAP port to connect HDDInstallation of Internal HDD.
+The process of installing an internal hard drive involves mounting it and connecting a couple of cables.
+Drive cages, bays, and mounting options.
+Internal 3.5-inch hard disk drives are mounted in a drive cage or drive bay. Placement and orientation of the cages or bays will vary from case to case. Drive cages/bays will most often be mounted perpendicular to the bottom of the chassis, while drives mounted in the cages usually sit parallel to the bottom of the case. The drive connectors are on the rear side of the hard disk drive.
+Practical Activity.
+Installation of internal HDD in a computer.
+Fig. 1: Hard drive with tool less brackets.
+Fig. 2: Screwing the hard disk drive.
+Step 1: Fit hard disk into a bay. To fit a hard disk, identify a spare 3.5 inch drive bay. Four screws are required to secure the drive to a cage on the sides or bottom of the drive. Some drives have screw less fittings. Such hard drive come with tool-less brackets that make mounting hard drives easy. Slide the hard disk into a spare drive bay until the screw holes in the side of the drive line up with the holes in the drive bay. Then secure the disk with four screws, two on either side. Use magnet-tipped screw drivers. The screws are provided with the hard disk or case. Screw them tightly to prevent the drive. When mounting drives in a system, try to leave as much space between them as possible to maximise airflow over the tops and bottoms. Positioning the drives directly in front of an intake fan also helps. Step 2: Connect the hard drives with SATA. Once the drive is mounted, connect it to system. The SATA interface hard drive uses SATA cables. One end of SATA cable is connected to the hard drive and other end to motherboard connector.the hard disk’s power in here.
+one of the data cable in here and the other end into a SATA port on the motherboard.
+Fig. 3: SATA data and power cable port on hard drive.
+SATA Ports: These are for hard disks, newer DVD writers and Blu-ray drives, SATA3 ports, if available, are for hard disks and SSDs.
+Fig. 4: SATA port on motherboard.
+Step 3: Plug in SATA power. Locate the correct connector from power supply unit (PSU) and plug it into the back of the hard disk. Be careful when plugging it in, as downward pressure can break the clip surrounding the power connector. Step 4: Plug in SATA data cable. Unlike IDE, SATA uses a simple and thin connector to carry data. The motherboard has several SATA cables. Take one of these and plug it gently into the rear of the hard disk. Be careful to plug it in, as downward pressure can break the connector and prevent the SATA cable plugging in. SATA motherboard. Next,
+Step 5. Plug
+on motherboard. These are usually located at the bottom-right of the board and are numbered. The lowest number has the higher boot order in case of multiple disk. So plug the SATA cable into the lowestnumbered port.
+Fig. 5: Connecting SATA-data cable.
+Fig. 6: Plugging SATA data cable into the motherboard.
+Practical Activity.
+Installing HDD in a laptop.
+Different laptops have different methods for accessing the storage drive.
+Material required.
+Laptop, mini screwdriver, anti-static wrist strap, magnifying glass.Procedure.
+There are several types of small screws that are used throughout the laptop. Place these in small envelopes and write the component name on the envelope. Be organised and keep track of all the screws. We have to figure out how to remove the back panel. Step 1: Start the disassembly process by removing the battery. Turn the notebook upside down and remove all screws securing the bottom case. There are two screws (green circles) hidden under bottom.
+Fig. 1: Remove battery and optical drive.
+Fig. 2: Back panel of laptop.
+Step 2: Remove three screws fixing the hard drive bracket to the case. Disconnect the hard drive cable from the motherboard.
+Fig. 3: Open connector and release hard drive cable.
+Fig. 4: Remove old hard drive assembly.
+Step 3: Remove the old hard drive from the notebook and replace with new hard disk.
+Solid State Drives.
+These do not have any moving components. They use only electronics to store and retrieve data. You can think of a SSD as a huge bank of random access memory (RAM). Most SSDs are non-volatile, meaning that they will not lose data when power is removed. The most common type of memory used with SSDs is flashbased RAM, the same type of non-volatile RAM used inUSB flash drives. SSD drives are lightning-fast when compared with mechanical hard drives. Additionally, they don’t require motors to spin the platters and move the actuator, so they are lighter and draw less power. Mobile devices such as tablets, commonly use SSDs, and many hobbyists replace laptop hard drives with SSDs. With the price of memory continuing to fall, SSD drives have become very affordable. For example, you can purchase a 128 GB SSD drive for about the same price as a 2 TB mechanical drive. Some people use a SSD drive for the operating system and applications, and use a mechanical drive for data. Most SSD drives use SATA and will install just like any other SATA drive. In addition to SSD drives and USB flash drives, several types of flash memory are used in digital cameras and recorders, including the following:
+Compact flash (CF).
+Fig. 10.8: Compact flash.
+These are manufactured by SanDisk and are very popular. The outer dimensions are 43 x 36 mm. Type I CF devices are 3.3 mm thick, and Type II devices (known as CF2) are 5 mm thick. They can hold up to 128 GB of data.
+SD (Secure digital).
+This is developed by the SD Card Association and is used with many types of portable devices as shown in Figure 10.9. It supersedes Multi Media Card (MMC) which is the same size. The dimensions of SD are 24 x 32.
+Fig. 10.9: SD Card
+mm. They can hold up to 2 GB of data. Newer versions include SD high capacity (SDHC) and extended capacity (SDXC). SDHC can hold up to 32 GB, and SDXC can hold up to 2 TB of data.
+Mini-SD.
+This is a smaller version of the SD card. The dimensions of mini-SD devices are 21.5 x 20 mm.
+Micro-SD.
+This is the smallest of the three SD sizes. The dimensions of micro-SO devices are 15 x 11 mm.The xD Picture card is an older flash memory card used in some digital cameras. It was developed by Olympus and Fujifilm, but Olympus cameras are now using SD cards.
+Optical Discs and Drives.
+The modern PC comes with a DVD writer drive. The common types of discs which can be used in these drives include Blu-ray discs, different types of DVDs, and compact discs. An optical disc drive uses either electromagnetic waves or laser beams very close to the visible spectrum of light to write or read the data on optical discs. Apart from the general and exclusive applications in a computer, the optical disc drives are used as DVD players, CD players, and DVD recorders. They are most extensively used in computers for various purposes like archiving of data, reading software, recording discs, and to distribute the consumer media for exchange purpose.
+Types; Capacity; Comments. CD-ROM; 700 MB; The standard size is 12 cm (4.7 inch). Mini CD-ROM; 194 MB; The size is 6 to 8 cm. DVD-ROM; 4.7 GB; Dual sided DVD-ROM holds 4.7 GB on each side. Dual layer DVD-ROM; 8.5 GB; Dual sided dual-layer DVD-ROM holds 8.5 GB on each side. Blu-ray single layer; 25 GB; Blu‑ray disk uses a blue laser, and CD and DVDs use a red laser. Blu-ray double layer; 50 GB; This is the common size used for movies. Triple layer holds 100 GB, and quad layer holds 128 GB.
+Functioning of Optical Drive.
+The main components of an optical disc drive consist of an optical path, usually mounted on a pick up head and containing a semiconductor laser, the laser beam guiding lens, and the photodiodes which detect the reflection of light from the surface of the disc.With the advent of more recent versions of optical discs, the wavelengths of the laser beams used in the process is changed from 780nm to 405nm in the Blu-ray disc. The main aspects to be noted for the proper functioning of the CD drive are that, between the disc and the lens, a correct distance has to be maintained. Secondly, the beam should be focused on the laser spots of the disc. The data stored in spiral path will be accessed by moving the head all the way through the radius of the disc and keeping laser beam focused. The mechanism by which the recorded encode the data on a disc is that by heating selectively the different parts of the dye layer by using the laser beam. The reflectivity of the dye will be changed during this process leading to the creation of marks, represented by lands and pits on discs. The writer laser is more powerful than the reading laser. With a higher speed in writing, less time will be taken by the laser to heat an area. The normal power is around 200 MW for the writing beam. In rewritable discs, instead of dye layer, the crystalline metal complex used to cover the disc is melted with the laser beam. The lands and pits on metal alloy layer differ based on the extent to which the beam is exposed and can cause greater reflectivity. In dual layered media, a polycarbonate layer separates the first semi-reflective layer and the second layer. The writing starts in the inner edge for the first layer and from the outer edge for the second layer.
+Installing Optical Drives.
+Optical drive comes in different SATA versions such as SATA 1.0, 2.0, 3.0. Ensure that the SATA port is enabled in BIOS. SATA optical drive uses a SATA power connector.
+Removing Discs without Power.
+There might be a time when you need to remove a disc from a drive but don’t have any power. It could be thatthe drive has failed and won’t power up, or it could be you are disposing of an old computer and want to ensure that there isn’t a disc left in the system. You can open the drive with a paper clip. All disc drives have a small pinhole in the front. Unbend a paper clip and poke it into the hole to manually open the drive.
+Practical Activity.
+Installation of optical drive Material required.
+Computer system, optical drive, screw driver.
+To install an optical drive, first check the position of
+the optical drive so that it aligns with the 5.25 inch drive bay.
+Insert the optical drive into the drive bay so that the
+optical drive screw holes align with the screw holes in the case (Figure 1).
+Fig. 1: Insert optical drive.
+Secure the optical drive to the case using the proper
+screws (Figure 2).
+Connect the power cable coming from the SMPS to
+the power socket of optical drive (Figure 4).
+Connect SATA data cable from optical drive socket to
+the motherboard socket.
+Connect the SATA data cable to the optical drive as
+shown in Figure 4.
+Connect the other end of the SATA data cable to the
+motherboard as shown in Figure 3.
+Fig. 2: Tighten screws of optical drive.
+Fig. 3: Connect the SATA data cable.
+Fig. 4: Connect SATA data cable to the to optical drive motherboardDisk Drive Interfaces.
+IDE/EIDE/PATA drives.
+Hard drive interfaces have gone through several changes and improvements over the years. Even though you will not see many of the older versions, if you understand a little about them, it makes it easier to understand current versions. The different disk drives are briefly explained below.
+Integrated Drive Electronics (IDE).
+These appeared in the 1980s and included drive controller electronics on the drive.
+Advanced Technology Attachment (ATA).
+IDE was standardised as ATA and later became known as ATA-1. The maximum drive size was 137GB. In earlier drives, the maximum was 2.1GB.
+Extended IDE (El DE) and ATA-2.
+Modifications and enhancements of the original IDE were marketed as EIDE and later standardised as ATA-2.
+ATA Packet Interface (ATAPI).
+Originally IDE and ATA were designed only for hard drives. ATAPI provided standards so that EIDE and ATA versions could be used for other drives, such as CD- ROM and DVD-ROM drives.
+Parallel ATA (PATA).
+ATA was upgraded regularly to ATA-7, which also introduced Serial ATA (SATA). EIDE versions were renamed to PATA to differentiate it from SATA. PATA drives use direct memory access (DMA) transfers. DMA allows a device to directly access without the central processing unit (CPU), freeing up the CPU for other tasks. Ultra DMA (UDMA) appeared in ATA version 4 (ATA-4) and supported data transfers as high as 44 megabytes per second (MBps). ATA and UDMA were updated several times, and table below identifies the speeds and names for the different versions.Type; Maximum Speed; Comments. ATA4; 33MBps; Also called UDMA/33 and Ultra ATA/33. ATA5; 66MBps; Also called UDMA/66 and UltraATA/66. ATA6; 100MBps; Also called UDMA/100 and Ultra ATA/100. Maximum drive size increased to 144 PB.
+Also called UDMA/133 and ultra ATA/133.
+PATA.
+It’s drives use ribbon cables similar to the one shown in Figure 10.10. Each ribbon cable includes three connectors, one for the motherboard IDE connection and two for the drives. In the Figure, the two IDE connectors (IDE 1 and IDE 2) are on the left, and the cable is lying on top of the motherboard. A typical PATA-based system would have two ribbon cables connecting a maximum of four drives. Early versions of PATA cables used 40 wires, but this was switched over to 80 wire cables with ATA-4. These extra wires provided signal grounds within the cable and supported the higher UDMA speeds. Even though the number of wires in the cables doubled, the connectors still have 40 pins. The maximum length of an IDE cable is 18 inches. PATA Connectors and Cables All PATA connectors are 40-pin rectangular connectors, and they are the same on both the hard drive and the motherboard. Motherboards that support PATA typically have two connectors named IDE1 and IDE 2 as shown in Figure 10.11. Master and Slave Configuration Each IDE connection supports two drives and these are commonly identified as master and slave drives. The system will try to boot to the master drive, but it does not automatically know which drive to select. Instead, you have to manipulate jumpers on the drive to let the system know which drive is the master and which is the slave. Figure 10.12 shows the back of an EIDE.
+Fig. 10.10: PATA cables.
+Fig. 10.11: PATA connector cableFig. 10.12: Back of EIDE drive.
+Fig. 10.13: Master and slave cable select
+drive. You can see that it has a 40-pin connector for the ribbon cable and a Molex connector for power. It also has a set of jumpers used to identify whether the drive is the master or the slave. If one is replacing or adding a drive, it is important to understand these jumpers. You will find a chart on the back of the drive, similar to the chart as shown in the Figure that identifies exactly how the jumper should be configured for each drive. Cable Select Cable select allows the system to identify the drive based on which connector is used. You can see that the end connector of the ribbon cable is labelled ‘Master’ and the middle connector is labelled ‘Slave’. If you configure the jumpers for both drives to use ‘Cable Select’, they are identified based on which connector is used. If the drives are jumpered for ‘Master’ and ‘Slave’, the connector does not identify the drive.
+Serial advanced technology attachment (SATA).
+Early data transmissions sent data between components one bit at a time, or serially. Engineers later improved this by sending multiple bits at a time to improve the speed. Therefore, data could be sent using multiple wires so that bits were next to each other or in parallel. The trade-off was that the cable needed more wires to send all the data at the same time. For example, a 40 pin EIDE ribbon cable includes 16 bits for data. If you send 16 bits at a time, you can send as much as 16 times more data than if you send just one bit at a time at the same speed. The idea that parallel is faster than serial held for many years, until a breakthrough with low voltage differential (LVD) signaling occurred. LVD signaling is a standard that transmits data as the difference in voltages between two wires in a pair. These differences can be rather small and engineers discovered they could send data serially along an WO cable quicker than they could with parallel. Many technologies use LVD signaling, including SATA drives, hyper transport used by AMD processors, and FireWire.SATA generations Three generations of SATA are currently in use. It is important to know the capabilities of each and also to recognise the different names that have been used. Table 4 below outlines the different versions and their speeds.
+Generation. SATA 1; 1.5 Gbits/s; 150 MBps; SATA 1.5G, SATA 1.5Gb/s, SATA 1.5Gbit/s, SATA 150. SATA 3; 3.0 Gbits/s; 300 MBps; SATA 3G, SATA 3Gb/s, SATA 3Gbit/s, SATA 300. SATA 3; 6.0 Gbits/s; 600 MBps; SATA 6G, SATA 6Gb/s, SATA 6Gbit/s, SATA 600.
+PATA versions are commonly described using speeds rated in bytes per second (Bps), and SATA versions often use bits per second (bps). For example, SATA.
+1.0 can transfer data at 150 MBps, but it is commonly listed as 1.5 Gbit/s. One of the things that has confused people about SATA is the similarity of the names SATA 3.x and SATA 3G. Some products are marketed as SATA 3G, and customers think they are getting a thirdgeneration SATA product. SATA 3G refers to a transfer rate of 3 Gbits/s provided by the second generation of SATA. SATA and SSD (Solid State Drive) Before SATA, hard drives were typically capable of sending data faster than the motherboard could accept
+it. The interface was the bottleneck. Even though each newer ATA version allowed faster data transfers, the drives were still faster than the interface. It is different with SATA 6G. You will not be able to find a mechanical hard drive that can transfer as much as 6 Gbits/second (or 600 MBps). Some extremely fast and extremely expensive hard drives can transfer data as quickly as 157 MBps. That is, these drives benefit from usingSATA 3G but they never exceed 300 MBps, so they do not benefit from SATA 6G. You just will not see any performance difference in these hard drives if you plug them into a SATA 3G or SATA 6G port. With this in mind, you might be wondering, why would you want SATA 6G? The answer is, for solid state drives (SSDs). They are discussed later in this chapter, but in short, they don’t have any moving parts and are much faster. Such are available that can read and transfer data as fast as 500 MB/s. SATA data connectors and cables SATA cables are much smaller than the 80 wire ribbon cables used with PATA. They include only seven wires, and cables can be as long as one meter (about 3.3 feet). A distinctive characteristic of SATA cables is that they have an L-shaped connector, which works as a key. Each drive is connected to a single SATA connector on the motherboard, so you don’t have to worry about Master/Slave jumpers on SATA drives. Figure 10.14 shows part of a motherboard with five SATA ports. SATA 5 is on the left as a single unoccupied port. Ports 1 and 2 are stacked and ports 3 and 4 are stacked, allowing more ports in the same amount of space. The colour coding for the wires is as follows:
+Fig. 10.14: SATA port in motherboard.
+(i) orange 3.3V to pins 1, 2, and 3,
+(ii) black to pins 4, 5, and 6,
+(iii) red 5V to pins 7, 8, and 9,
+(iv) black for pins 10, 11 and 12, (pin 11 can be used to delay the startup of the drive or to indicate drive activity),
+(v) 17 yellow 12V to pins 13, 14, and 15. Figure 10.15 shows the back of a SATA drive, along.
+Fig. 10.15: Back of SATA HDD
+with the power cable from the power supply. The SATA data connection is on the right, and you can see that both have the distinctive L shaped key, although the power connector is larger. Also, the power connector has a square tip on one side.Hot-swappable All versions of SATA drives are hot-swappable, which means that you can plug in or remove the drive while the system is powered on. Several ground pins on the power cable are longer than the pins carrying voltage so that the ground pins connect first. This prevents any damage when they are plugged in. In contrast, you must power down a system before replacing a PATA drive. You are not likely to replace an internal SATA drive while the system is powered on. However, some systems have drive bays that allow you to plug in or remove a drive from the front panel or that are in an external enclosure. If a drive fails, you can swap it out without powering down the system.
+Check Your Progress.
+A. Multiple choice questions.
+1. The concentric circles on the platter of hard disk are known as blank.
+(a) tracks.
+(b) circles.
+(c) sectors.
+(d) None.
+2. blank is used for writing/reading of data to/from a magnetic ribbon.
+(a) Magnetic disk.
+(b) Magnetic tape.
+(c) Magnetic frames (d) Magnetic ribbon.
+3. The disk’s surface is divided into a number of invisible concentric circles called blank.
+(a) drives.
+(b) tracks.
+(c) slits.
+(d) references.
+4. Which of the following is not a part of disk address?
+(a) Sector size.
+(b) Sector number.
+(c) Track number.
+(d) Surface number.
+5. Hard disk are organised as blank.
+(a) cylinders.
+(b) tracks.
+(c) cylinders and tracks.
+(d) master boot record.
+6. Hard disk can have blank heads.
+(a) one.
+(b) two.
+(c) more than two.
+(d) only one7. Hard disk drives are considered blank storage.
+(a) flash.
+(b) non‑volatile.
+(c) temporary.
+(d) non permanent.
+8. Which of the following can hold data of at least one GB?
+(a) Hard disk.
+(b) CD-ROM.
+(c) Floppy disk.
+(d) None of these.
+9. The hard disks record information by blank.
+(a) centrifugation.
+(b) propagation.
+(c) gravitation.
+(d) magnetisation.
+10. Reading data is performed in magnetic disk by blank.
+(a) read/write leads (b) sectors (d) lower surface.
+(c) track.
+B. Fill in the blanks.
+1. The hard disk drive (HDD) is the blank long-term storage device used in personal computers.
+2. A hard drive is divided into one or blank partitions.
+3. A portable HDD can be attached to the computer externally through a blank.
+4. Data is transferred from the blank platter through the read/write (R/W) head to the computer.
+5. A HDD consists of multiple flat circular disks called blank.
+6. The controller is a printed circuit board, mounted at the bottom of a blank.
+7. Each platter of the hard disk is logically divided into many concentric circles known as blank.
+8. A cylinder is the set of identical tracks on both surfaces of each drive blank.
+9. Each track is logically divided into sections known as blank.
+10. The data on hard disk is stored in the magnetic domains on the blank material.
+11. The data rate is the number of bytes per second that the drive can deliver to the blank.
+C. State whether the statements are True or False.
+1. Magnetic disk is a sequential access device.
+2. A hard disk drive fits outside a computer case.
+3. During the life of a disk, is it true that defragmentation of the file system can significantly improve performance.
+4. Serial data access is faster than direct data access.
+5. Storage devices are hardware that reads data and programs from storage media.
+6. Capacity of a storage device is usually measured in terms of meter.7. Flash memory cards are credit card sized solid-state storage devices, which are widely used in notebook.
+8. Writing is the process of saving information to the secondary storage device.
+9. Optical disc storage devices have no moving parts.
+10. Capacity of a storage device is usually measured in terms of bytes.
+D. Short answer questions.
+1. What do you understand by a hard disk drive?
+2. What are the physical components of a HDD?
+3. What are the logical components of a HDD?
+4. Explain the working of a hard disk.
+5. What are the parameters to measure of disk drive performance?
+6. List down the different types of HDD.
+7. What are the different versions and the speeds of SATA drive?
+8. Describe hard drive characteristics.

@@ -1,23 +1,335 @@
+Chapter.
+Installation of Optical Fibre Cable.
 Installation of optical fibre cable (OFC) is the most critical task. Splicer and team members execute the plan of commissioning. They complete the task of laying the OFC network. In the previous chapters, you have learned about optical fibre communication, tools, equipment, site visits, route inspection, drum handling techniques, and splicing. In this chapter, you will understand the installation and splicing of an OFC. It includes sequential steps for the installation of OFC.
-The specification of OFC plays a major role in installation. Cable is specifically designed and manufactured as per the field in which it is going to be used. If these cables are used in a field other than the one specified by the manufacturer, then in that case, the cable will not work officially. Following are some of the guidelines for specification and installation of OFC.
-In this digital era, fast, efficient, and quality communication is the foremost priority for users. Communication medium is the backbone of communication. It is the path through which data and information are going to be transferred from one place to another. Specifications ensure that you purchase and install the right product for every job. Considering an example, OFC is the medium, that provides the fastest means of transferring data or information at the speed of light. Before performing the installation of OFC, youshould know about the specifications of OFC. These specifications are classified into subgroups: 1. Cable specification 2. Environmental specification
-Cable specification contains the physical and technical information. It defines the information of a cable. This will help the user to know in which application the cable is to be used. Some of the cable specifications are discussed below: (a)  Bend Radius (b)  Tensile Strength (c)  Diameter of Cable (d)  Impact Resistance (e)  Crush Resistance (a)  Bend Radius: It defines the bend in the cable. It is the minimum radius of a cable or wire at which it can be safely bent. The higher the radius, the greater will be the flexibility of the material. The cable does not perform the transmission of light as we bend the cable beyond the specified bend radius of the cable. In this case, light will be absorbed by the core and cladding. Figure 6.1 shows the cable with a bend radius. Example: Find the minimum bend radius of a 5 mm diameter cable. If a cable 5mm in diameter is running outside of a building under a tensile load, what is the minimum bend radius? Ans: The minimum bend radius for cables running outside a building is 20 times the cable's outside diameter if the cable is under a tensile load. 5 mm × 20 = 100 mm Result: The minimum bend radius unless specified by the manufacturer is 100 mm. (b)  Tensile Strength: At the time of installing the cable, there is a need to pull the cable for proper underground laying. At that time, OFC bears high tensile force on its surface. This may damage the outer layer of the cable. For this the reason, the(ii)	 Stationary Reel Method: This method contains.
-three steps namely cable roll set-up, pulling setup, and cable block placement. (a)  Cable Rolls Set-Up: The cable roll should be positioned in-line with the pole. A cable rollmust be kept at some distance from the pole. This distance will be twice the height of the pole as shown in Figure 6.24. Place protective barriers and cones as needed to protect pedestrians. (b)  Pulling Set-Up: Attach the correct-sized cable grip. Then attach a swivel and pull the OFC. Give attention to the tension that occurred in OFC.
-(c)	 Cable Block Placement: Cable blocks are.
+Optical Fibre Cable Installation Specifications.
+The specification of OFC plays a major role in installation. Cable is specifically designed and manufactured as per the field in which it is going to be used. If these cables are used in a field other than the one specified by the manufacturer, then in that case, the cable will not work officially. Following are some of the guidelines for specification and installation of OFC. In this digital era, fast, efficient, and quality communication is the foremost priority for users. Communication
+of communication. It is the path through which data and information are going to be transferred from one place to another. Specifications ensure that you purchase and install the right product for every job. Considering an example, OFC is the medium, that provides the fastest means of transferring data or information at the speed of light. Before performing the installation of OFC, youshould know about the specifications of OFC. These specifications are classified into subgroups:
+1. Cable specification.
+2. Environmental specification.
+1. Cable Specification.
+Cable specification contains the physical and technical information. It defines the information of a cable. This will help the user to know in which application the cable is to be used. Some of the cable specifications are discussed below:
+(a) Bend Radius.
+(b) Tensile Strength.
+(c) Diameter of Cable.
+(d) Impact Resistance.
+(e) Crush Resistance.
+(a) Bend Radius: It defines the bend in the cable. It is the minimum radius of a cable or wire at which it can be safely bent. The higher the radius, the greater will be the flexibility of the material. The cable does not perform the transmission of light as we bend the cable beyond the specified bend radius of the cable. In this case, light will be absorbed by the core and cladding. Figure 6.1 shows the cable with a bend radius.
+Example: Find the minimum bend radius of a 5 mm diameter cable. If a cable 5mm in diameter is running outside of a building under a tensile load, what is the minimum bend radius? Ans: The minimum bend radius for cables running outside a building is 20 times the cable's outside diameter if the cable is under a tensile load. 5 mm × 20 = 100 mm Result: The minimum bend radius unless specified by the manufacturer is 100 mm.
+(b) Tensile Strength: At the time of installing the cable, there is a need to pull the cable for proper underground laying. At that time, OFC bears high tensile force on its surface. This may damage the outer layer of the cable. For this the reason, themanufacturer specifies the maximum tensile strength of the cable. Thus, tensile strength can be defined as “the maximum tension which a cable can bear, without getting damaged”.
+Know More….
+Strength, toughness, and elasticity all are mechanical properties. What does it really means? Take a thick solid piece of plastic in your hand. Hold it by two ends, and try to pull it. If nothing happens, it is strong. But term that describes the kind of strength is tensile strength. Tensile strength is important for a material that is going to be stretched or under tension, like rope. Here are some kinds of strength, starting with tensile strength. Each one depends on what one is trying to do with the sample.
+Different kinds of strength; Technique. Tensile strength; Try to pull. Compressional strength; Try to compress. Flexural strength; Try to bend. Torsional strength; Try to twist. Impact strength; Try to hit sharply and suddenly like with the use of a hammer.
+(c) Diameter of Cable: It defines the thickness of the cable. In other words, it is the cross-section of a cable. The diameter of OFC is so small that it cannot be measured without using appropriate measuring instruments.
+(d) Impact Resistance: The action of one object coming forcibly into contact with cables is defined as impact on cable. The cable should be manufactured enough to bear this impact safely.
+(e) Crush Resistance: It defines the compression strength of the cable. It includes deformation, fracture, and collapse of optical fibre cables.
+2. Environmental Specification.
+Environmental specifications must be met to ensure the successful operation of the cable in its environment. Environmental factors include soil,water, climate, natural vegetation and land forms. General environmental specifications are as follows:
+(a) Temperature range of operation.
+(b) Flame resistance.
+(c) UV resistance.
+(d) Resistance to damage from species.
+(e) Resistance to damage from water.
+(f) Crush loads.
+(g) High flexibility.
+(h) Resistance to solvents, petrochemicals, and other chemicals.
+(i) Airtight sealed fibre.
+(j) Radiation resistance.
+(a) Temperature Range of Operation: In the
+different area where fibre cable is going to be installed, have different temperatures and climatic conditions. To ensure the proper internal working of OFC in these climatic conditions, the manufacturer provides a range of operating temperatures of fibre cable. Exceeding these limits of operating temperature may disturb the internal performance of the cable. Installers should go through the information sheet, which is prepared by the cable manufacturer. The typical working temperature range of various applications is shown in Table 6.1.
+Temperature Range; Application (°C). Indoor Outdoor Military Aircraft; –10 to +60, –10 to +50 –20 to +60, –40 to +50, –40 to +70 –55 to +85 –62 to +125.
+(b) Flame-Resistance: It specifies that the cables be constructed of flame-resistant materials. Many commonly used materials are either flame-resistant in their most commonly used formulations, or can be made flame-resistant through the use of additives.(c) UV Stability or UV Resistance: Mostly cables are
+to be placed or installed in the open environment. Then, the cable must be ultraviolet radiation protected. Otherwise, the cable jacket will get cracked and lose flexibility under exposure to sunlight. Black polyethylene jacketing materials are used for UV protection. This material has built-in UV absorbing features.
+(d) Resistance to Damage from Species: There are
+varieties of species in our environment. These species may damage the outer jacket of the OFC. Animals may bite the OFC. So, it may be protected by modifying the construction. Now-a-days, advanced OFCs have amour in their outermost layer, protecting the cable from these damages.
+(e) Resistance to Damage from Water: In a
+pathway of cable installation water reservoir or river may come. In such a case, the cable will be getting immersed in water, either permanently or for extended periods. This will damage the.
+OFC. Every cable must be protected from water or moisture. Moisture-resistant jacket, usually polyethylene, and a filling of water-blocking gel is used to protect it from water and moisture.
+(f) Crush Loads: It is the compressive force that acts on the cable. This force is applied perpendicular to the cable. Crush loads can be divided on the basis of time duration for which it is applied, i.e., short-term and long-term loads. Short-term crush load is for the duration of installation. The long-term crush load is for the entire life of the cable.
+(g) High Flexibility: As flexibility is the quality of bending easily without breaking, similarly high flexibility shows a high quality of bending. In some places, there is a need for repetitive bending of OFC. For example, in military field, elevators, the flexibility requirements must be met by both cable materials and fibres.
+(h) Resistance to Solvents, Petrochemicals, and.
+Other Chemicals: In some situations, you need the OFC to be resistant to worse from of exposureto certain chemicals. Examples of the chemicals to which cables are occasionally exposed are gasoline, aircraft fuel, fuel oil, grease, and crude oil.
+(i) Airtight Sealed Fibre: In applications requiring
+exposure of the cable to very high water pressure or high temperature, the fibre must be airtightly sealed to retain its mechanical strength and/or its low attenuation. Airtight sealing is required because
+other chemicals) results in a significant reduction in the strength of the fibre, and absorption of hydrogen from water results in a significant increase in attenuation.
+(j) Radiation Resistance: When OFC is used in
+an environment subjected to ionising radiation, such as in the core of a nuclear power plant, outer space, or an X-ray chamber, specify that both the cable materials and the fibre be radiation resistant. The cable material must be radiation resistant
+mechanical properties. Since, these properties tend to be degraded by exposure to ionising radiation.
+Installation Method.
+Installation methods of OFC can be categorised into two ways: (a) Underground Installation, and (b) Aerial Installation.
+Underground Installation.
+It is also known as trenching method. It is a planned process, as a number of factors have to be considered, while performing the installation. The following are the stages involved in underground installation method:
+1. Trenching: It is a process for making narrow excavation. Trenching is performed for short distances as well as long distances. It is a process to make an underground way for cable placement. Figure 6.2 shows a trench offer performing the trenching. Trenches can be formed using two methods namely manually using hand tools as shown in Figure 6.3 (a) or by using excavation machinery as.
+Fig. 6.2: Trenchshown in Figure 6.3 (b). The excavation for longer distances using machinery known as ploughing.
+Fig.6.3: (a) Trenching using hand tools (b) Trenching using machinery.
+Fig.6.4: Men making the trench in urban area.
+After digging, it should be inspected and verified. There should not be any rock, or sharp objects in the trench, which will damage the OFC. This process needs more manpower and time. But, it is the most effective installation method for short distances. Trenches are done where the excavation will be hard because more obstacles are present and normally at urban and sub-urban areas for laying OFC as shown in Figure 6.4.
+Points to Remember.
+Hazardous climatic conditions can also harm the
+worker. A deficiency of oxygen taking place at some critical workplaces may create a breathing issue.
+Gases as such methane, carbon monoxide, and carbondioxide can cause poisoning, suffocation or death.
+Material and objects can fall into the excavated
+portion, which can cause serious injuries, it may strike a worker working in the trench.
+Materials, such as dirt, rock, and stones, including
+objects, such as tools, pipes, and other equipment must be kept 2 ft from the place of excavation to avoid any accident.
+Water accumulates in the excavation during the
+rainy season or leakage in the water pipe. This will weaken the excavation wall making it them unstable. This will cause hazards to the worker.
+Water must be kept away or pumped out of the trench.
+Workers must not stand in the water-logged trench.Damaged underground utilities can expose work
+to the hazard and can cause an electric shock if an underground electric cable is struck, or may cause an explosion, if a gas pipeline is struck, or water logging if a water pipeline is struck.
+Prior to digging it is required to make contact with
+the local utility owner. Mark the area of gas pipeline, water pipeline, and underground electric cable. This will make it on easy to make the trench.
+The trench route should be selected by considering
+the future development planning in the area of installation. For example, road widening should not disturb the installed fibre cable.
+At the time of completing the trenching at maximum
+speed, trenching width and depth will not go over the requirement.
+Practical Exercises.
+Demonstrate the way of making the trench.
+Material Required.
+Trenching machine, labour, shield, and excavation equipment.
+Procedure.
+1. In initial stage of making the trench, team members must inspect the soil of trench. Figure 6.5 shows that a technician is testing the type of soil.
+Fig.6.5: Testing the type of soil.
+2. Test will determine the soil type, refer the Table 6.2.
+Table 6.2: Type of soil and their stabilisation level.
+Type of soil; Level of stabilisation. Type A; The most stable type of soil for making trench. Type B; Next stable type of soil for making trench. Type C; The least stable type of soil for making trench.
+3. After determining the soil type, safe depth level of the trench will get decided.4. Generally, trench will form up to the depth of 4ft.
+5. Start making a trench using slope, bench, and shield to avoid the collapsing of the sidewall as shown in Figures 6.6, 6.7, 6.8.
+Fig. 6.6: Slope in the trench.
+Fig.6.7: Bench in the trench.
+Fig. 6.8: Shielding of trench.
+6. These practices will avoid the collapsing of the sidewall.
+Fig. 6.9: A duct made up of concrete is placed to pull the optical fibre cable.
+2. Duct Placement: It is the placement of hollow tubes in the trench. Duct helps in pulling off OFC and at the same time, they protect the OFC from environmental effects. After completion of trenching, ducts are placed in the trenches. There are various types of ducts available in the market and duct selection depends on the characteristic of soil where installation is being done. They are made up of different materials, such as concrete, plastic, and metals. A duct made up of concrete is shown in Figure 6.9.
+Fig. 6.10: Placing the cable in the trench.
+3. Cable Placement: At the time of installation of OFC, cable tension is a considerable part while pulling it through the duct. If the cable tension exceeds the limit, then it may damage the cable. To maintain the pulling tension in OFC, the extra cable is pulled out first from the cable drum, and then that cable is kept on the floor in the pattern of eight. This prevents the twisting of the cable. Figure 6.10 shows placing the cable in the trench. Figure 6.11 shows the wrong way to place the cable. Figure 6.12 shows the correct way to place the cable in the pattern of eight.
+Fig. 6.11: Wrong way to put the optical fibre cable on the floor
+Fig.6.12: Right way to put the optical fibre cable on the floorFollowing steps may be performed to place the OFC in the Figure 8 pattern: y.
+To create Figure 8 of OFC, draw two adjacent circular
+patterns of diameter 1.5–2 metres.
+Pull the OFC from the drum or payoff trailer. Place it
+over the circumference of the circle.
+Place the cable in the shape of the numeric digit 8.
+To create Figure 8 pattern loop for heavy OFC, three
+persons are required, one to stand at the joining point of the circles and one each will stand beside both circles.
+Practical Exercises.
+Demonstrate the cable placement in the pattern of Figure 8.
+Material Required.
+OFC of length 100 feet, hand gloves.
+Procedure.
+1. Arrange for an open and flat surface area.
+2. Wear hand gloves for protection from OFC.
+3. Now, place a cable drum on the cable stand as shown in Figure 6.13.
+Fig. 6.13: Placing a cable drum on the cable stand.
+4. Start pulling the optical fibre cable as shown in Figure 6.14.
+Fig. 6.14: Pulling the optical fibre cable.
+5. First keep the cable to be pulled from the drum on the ground surface in a circular pattern.
+6. If you pull the cable in this circular pattern, it will be entangled.
+7. Repeat the step 4. Place the optical fibre cable in the pattern of eight as shown in Figure 6.15. If you pull the cable it will not be entangled.Fig. 6.15: Placing the optical fibre cable in the pattern of eight.
+8. This specifies that importance of placing the cable in the pattern of eight.
+4. Cable Pulling and Blowing: In the installation of.
+Fig. 6.16: Cable puller machine and pulling rope.
+Fig. 6.17: Pulling machine pulling the optical fibre cable
+optical fibre cable, safely placing fibre in the duct is a critical process. To execute this task precise techniques are used as per the requirement. Commonly, used techniques for cable placement in the duct are cable pulling and cable blowing.
+(a) Cable Pulling: In some situations, hand-pulling the method can be used to place the optical fibre cable for a short straight path in short straight path. To do so, the cable strengthen member is tied to the pulling rope. Then, slowly optical fibre cable will be pulled through the duct. The cable puller machine and pulling rope are shown in Figure 6.16. In this operation, a pulling machine can also be used. This pulling method is generally preferred where underground ducts are not continuous for more than 200 to 300 metres. Figure 6.17 shows the pulling machine and pulling of the OFC. Under this condition, there will be manholes to pull the cables. At each manhole, an extra bunch of optical fibre cables is left. Figure 6.18 shows a bunch of optical fibre cables in the manhole. Hence, optical fibre cables installation into a duct using a pulling method is suitable to apply for short distances. Pulling OFC using a rope is shown in Figure 6.19.
+Fig. 6.18: Optical fibre cable kept in a manhole in the form of coil.
+Fig. 6.19: Pulling the optical fibre cable using a rope(b) Cable Blowing: In this type of installation method, an OFC is fed into the duct along with high speed compressed air. High speed compressed air reduces the friction inside the duct, which will help in feeding the OFC into a duct. Standard OFC can be installed by using this method. This method applicable and applies to continuous lengths of more than 1000 metres. Figure 6.20 shows the concept of air blowing method.
+Fig. 6.20: Air blowing method.
+5. Cable Termination and Splicing: This is the last
+stage of the underground cable laying process. Termination refers to an end. Therefore, cable termination is the point, where the optical fibre network ends. At the terminating point of the cable, cap is placed to protect the core and cladding from damage. Route markers and warning tape are used to protect the underground cables from future excavation. The underground cable will be buried under a standard depth to avoid accidental damages.
+Fig. 6.21: Route marker and warning tape on the ground surface.
+If there is a requirement to expand the optical network, technicians perform the splicing to spread the optical network. Let us understand, in more details using practical activity 3.Practical Exercises.
+Demonstrate to prepare optical fibre cable for splicing.
+Material Required.
+Optical fibre cable, scissors, cable stripper, isopropyl wipes.
+Procedure.
+1. Take an optical fibre cable, remove the optical fibre cable's protective jackets and buffers to allow access to the optical fibre. Make sure the cutting members are not damaging the buffer tubes.
+2. The Kevlar can be trimmed using scissors or Kevlar cutters.
+3. Clean the jelly on buffer tubes with isopropyl wipes.
+4. The cable should be fixed in the enclosure according to the recommendations of the manufacturer of the splice enclosure.
+5. The buffer tubes, like the outer jackets, can be removed by stripping tools. Care must be taken to avoid damage to internal coated fibres.
+At last, the optical fibre splicer performs the testing of the installed OFC. Check for continuity of optical signal. If there is any fault or problem occurred, it will be resolved. Put some identification marks on the optical cables that will help with future maintenance and troubleshooting.
+Aerial Installation.
+The word aerial defines operating in the air, or we can say that operating above the ground. This optical fibre installation method is common now-a-days. An aerial method is also known as pole-to-pole installation. To adjust to the harsh outdoor environment and prevent fibre theft, the aerial OFC is made up of different materials. This material is different from that used for a typical underground OFC. Aerial cable is a type of OFC used to install the cable on poles. Because of its installation environment, the design of aerial OFC may be considered to protect it from the destruction of nature and man-made damage or theft. The aerial cable laying method is not hard to implement as it can utilise the existing overhead pole line to install. This will save the constructional cost and installation time.Hangers or Lashing to messenger wire
+Aerial fibre optic cable.
+Fig. 6.22: Aerial cabling method
+natural disasters, such as storms, snowfall, floods and many more. In addition to this sunlight weakens the cable. Therefore, the failure rate of aerial optical fibre cables is higher than that of underground optical fibre cables (Figure 6.22). There are two common methods for aerial installation of OFC:
+(i) Moving Reel Method.
+(ii) Stationary Reel Method.
+(i) Moving Reel Method: It is the simplest way to install aerial OFC. Whenever there is installation of new lines, it is the primarily used cable placement method. At the time of installation of the cable, how to move the installation vehicle must be clear. Figure 6.23 shows a typical moving reel method.
+attach self-support cable to the pole, ground the armour and leave enough cable for a splice
+pole mount block supports cable
+reel pays off over the top
+cable is lifted into place on the block.
+Fig. 6.23: Moving reel method of aerial cabling.
+(ii) Stationary Reel Method: This method contains
+three steps namely cable roll set-up, pulling setup, and cable block placement.
+(a) Cable Rolls Set-Up: The cable roll should be positioned in-line with the pole. A cable rollreel pays off over the top 2×.
+Fig. 6.24: Cable rolls set-up
+must be kept at some distance from the pole. This distance will be twice the height of the pole as shown in Figure 6.24. Place protective barriers and cones as needed to protect pedestrians.
+(b) Pulling Set-Up: Attach the correct-sized cable grip. Then attach a swivel and pull the OFC. Give attention to the tension that occurred in OFC.
+Fig. 6.25: Swivel for cable pulling.
+(c) Cable Block Placement: Cable blocks are
 fixed on the poles by the manufacturer. First, pull the cable and then, lift it upward to place it in the cable blocks. This can be done using a cable lifter or by hand from a bucket truck as shown in Figure 6.26. Typical, cable blocks are shown in Figure 6.27.
+pole mount block support cable
+reel pays off over the top
+cable is lifted into place on the block
+cable is pulled by hand a vehicle may be used only with a breakaway swivel pulley.
+Fig. 6.26: Cable block placement.
+Fig. 6.27: Cable blocks.
 Cable Termination and Splicing.
 Refer the termination and splicing of underground installation of cable laying.
 Splice Trays.
-They are used to hold and protect individual fusion or mechanical spliced optical fibre cables. The splice tray should be matched to the type of splice used. For example, a splice tray designed to house mechanical splice fibres will not hold fusion splice fibres. Splice trays normally hold up to 12 splices fibres, and severaltrays are used together to splice a large number of fibre cable. A typical tray is shown in Figure 6.28.Splice Enclosures.
-Splice trays require placement inside a splice closure or a patch panel box for premises applications. These enclosures are used to protect stripped optical fibre cable and optical fibre splices from the environment, and they are available for indoor as well as outdoor mounting. The outdoor type should be weatherproof, with a watertight seal. A typical splice enclosure is shown in Figure 6.35.Optical Fibre Splice Enclosure: Splice.
-enclosures are of two types: Horizontal Splice Enclosure and Vertical Splice Enclosure.
-Splice.
-Enclosure.
+Fig. 6.28: Splice tray.
+They are used to hold and protect individual fusion or mechanical
+optical fibre cables. The splice tray should be matched to the type of splice used. For example, a splice tray designed to house mechanical splice fibres will not hold fusion splice fibres. Splice trays normally hold up to 12 splices fibres, and severaltrays are used together to splice a large number of fibre cable. A typical tray is shown in Figure 6.28.
+Note: Care should be taken for the individual fibre-bending radius should be kept as large as possible, greater than the minimum fibre bending radius.
+Practical Exercises.
+Demonstrate the installation of the optical fibre cable in a splice tray.
+Material Required.
+Spice tray, optical fibre cables, tools of fusion splicing.
+Procedure.
+1. Take a splice tray as shown in the Figure 6.28.
+2. Consider loose buffers inside a cable of different colours, say orange and blue. Place them in a tray as shown in Figure 6.29 and 6.30.
+Placing the cable of different in the splice tray and ties are applied.
+Fig. 6.29: Placing the cables of different colours in splice tray.
+Placing the cable in splice tray and ties are applied.
+Fig. 6.30: Placing the cable in splice tray and ties are applied.
+3. Route fibres into splice tray as shown in Figure 6.31.
+Routing of the fibre cables.
+Spliced individual fibre of different colours.
+Fig. 6.31: Routing of fibre in splice tray4. Spliced the fibres and put the protection sleeve over it, as shown in Figure 6.32.
+Fig. 6.32: Spliced fibre.
+5. Place spliced fibre into the sleeve holders arranged by colour code as shown in Figure 6.33.
+Spliced fibres arranged in the cable tray.
+Fig. 6.33: Spliced fibre arranged in the cable tray.
+6. In this way, following the steps from 1 to 6 arrange the spliced cables in the tray and tied together shown in the Figure 6.34.
+Fig. 6.34: Multiple spliced tray arranged and tied together in enclosure.
+Splice Enclosures.
+Fig. 6.35: Optical fibre splice inside an enclosure.
+Splice trays require placement inside a splice closure or a patch panel box for premises applications. These enclosures are used to protect stripped optical fibre cable and optical fibre splices from the environment, and they are available for indoor as well as outdoor mounting. The outdoor type should be weatherproof, with a watertight seal. A typical splice enclosure is shown in Figure 6.35.Optical Fibre Splice Enclosure: Splice
+enclosures are of two types: Horizontal Splice Enclosure.
+1. Horizontal.
 Horizontal type enclosure looks like a flat or cylindrical case as shown in Figure 6.36. They provide space and protection for OFC splicing and joint. They can be used for aerially, buried, or for underground applications.
+Fig. 6.36: Horizontal type splice enclosure.
+2. Vertical Splice Enclosure: Vertical type enclosures
 look like a dome, hence, they are also called dome type enclosures. They are similar to the horizontal type enclosure. A typical vertical type splice enclosure is shown in Figure 6.37. Once, the fibre tray is placed in the enclosure with the necessary sealing. It will be considered to be ready for placing in the pit.
+Fig. 6.37: Vertical splice enclosure.
 Fibre Distribution Frame (FDF).
-It is a frame used to provide cable interconnections between communication facilities, which can integrate fibre splicing, fibre termination, optical fibre adapters and connectors, and cable connections in a single unit. It can also work as a protective device to protect optical fibre connections from damage. A typical FDF is shown in Figure 6.38.
-According to the structure, FDFs can mainly be divided into three types, namely wall mount FDF, floor mount FDF, and rack mount FDF. 1. Wall mount FDF usually uses a design like a small box, which can be installed on the wall and is suitable for fibre distribution with small counts. A typical wall mount optical distribution frame is shown in Figure 6.39.2. Floor mount FDF consists of the box and distribution board. It is designed with a firm structure to mount on the floor. Side holders make it possible to mount the FDF on the floor. A typical floor mount optical distribution frame is shown in Figure 6.40. 3. Rack mount FDF is usually modularity in design with a firm structure. It can be installed on the rack with more flexibility according to the OFC counts and specifications. A typical rack mount distribution frame is shown in Figure 6.41.
+It is a frame used to provide cable interconnections between communication facilities,
+fibre splicing, fibre termination, optical fibre adapters and connectors, and cable connections in a single unit. It can also work as a protective device to protect optical fibre connections from damage. A typical FDF is shown in Figure 6.38.
+Fig. 6.38: Optical Fibre Distribution Frame (FDF).
+Types of Fibre Distribution Frame.
+According to the structure, FDFs can mainly be divided into three types, namely wall mount FDF, floor mount FDF, and rack mount FDF.
+1. Wall mount FDF usually uses a design like a small box, which can be installed on the wall and is suitable for fibre distribution with small counts. A typical wall mount optical distribution frame is shown in Figure 6.39.
+Fig. 6.39: Wall mount optical distribution frameFig. 6.40: Floor mount optical distribution frame.
+2. Floor mount FDF consists of the box and distribution board. It is designed with a firm structure to mount on the floor. Side holders make it possible to mount the FDF on the floor. A typical floor mount optical distribution frame is shown in Figure 6.40.
+3. Rack mount FDF is usually modularity in design with a firm structure. It can be installed on the rack with more flexibility according to the OFC counts and specifications. A typical rack mount distribution frame is shown in Figure 6.41.
 Reporting and Documentation.
-It is necessary for future reference and troubleshooting. Therefore, one must ensure proper reporting and documentation.
-The installed optical fibre network of a premise or area has to be mapped on paper for future upgradation and maintenance. It helps in, y The cable laying process will be faster, including y cable pulling and installation. y Tracing links and finding faults. y y Speed up the pulling process if the routing and y terminations are already documented. y The test data should be documented with the previous y information to get the acceptance from the end user. y After the installation, if there is any repositioning of y equipment the documentation will help to re-routing to the exact end points. Information record about the cable, splice, fibre, paths is necessary and should be noted as follows: y Cable: Manufacturer, type, ID, length and drum number. y The distance at which the splices and termination y point are done. y Optical fibre type and size, splice and connectors y position, losses. y Route of cable placement. y y OFC route, loss and test results on cable should be y noted. y All these data should be kept with the documents of y component, connection, and test results. y OTDR test results will be stored separately for y maintenance purposes in the future. It can be printouts or in digital format. The digital data file
+Fig. 6.41: Rack mount distribution frame.
+It is necessary for future reference and troubleshooting. Therefore, one must ensure proper reporting and documentation. The installed optical fibre network of a premise or area has to be mapped on paper for future upgradation and maintenance. It helps in, y.
+The cable laying process will be faster, including
+cable pulling and installation.
+Tracing links and finding faults.
+Speed up the pulling process if the routing and
+terminations are already documented.
+The test data should be documented with the previous
+information to get the acceptance from the end user.
+After the installation, if there is any repositioning of
+equipment the documentation will help to re-routing to the exact end points. Information record about the cable, splice, fibre, paths is necessary and should be noted as follows: y.
+Cable: Manufacturer, type, ID, length and drum
+number.
+The distance at which the splices and termination
+point are done.
+Optical fibre type and size, splice and connectors
+position, losses.
+Route of cable placement.
+OFC route, loss and test results on cable should be
+noted.
+All these data should be kept with the documents of
+component, connection, and test results.
+OTDR test results will be stored separately for
+maintenance purposes in the future. It can be printouts or in digital format. The digital data fileshould be stored in a database in an arranged manner to make maintenance easy. All the cable drums should be marked with type, installation method to be followed, that total number of fibres in the wrapped cable, and the total length of the cable. Special requirements should be specified as type of application and installation requirements to estimate the total manpower and cost required. y.
+Record test data on each fibre run.
+It will reduce the complexity of troubleshooting.
+Documentation will let one know about things that are required for a cable installation, like where the cable goes, the distance between access points, the areas in which installation takes more time and many more. Testing information gives a way to find out the degradation overtime. Merely, recording is not enough, its storage is also essential. The following points may be considered to maintain the data record: y.
+Documentation of data in plant location is very
+essential.
+The database has to be stored in different data formats,
+paper printouts or digital files, should have multiple copies stored in several locations and make sure that the data is accessible for every team to review.
+y The following reports should be filled regularly: y.
+Ensure it is available to all the authorities for review.
+Report on the status update.
+Pending issues.
+Challenges.
+Faults and serviceability.
+NOC for cable installation.
+Final closure of the job.
+CHECK YOUR PROGRESS.
+A. Multiple Choice Questions.
+1. Splice enclosure used for (a) Whenever a fibre has been spliced.
+(b) When a splice must be placed underground.
+(c) When a splice must be placed underwater.
+(d) When a splice must be placed above ground2. FDF stands for (a) Fibre Distribution Frame.
+(b) Fibre Digital Frame.
+(c) Frame Display Fibre.
+(d) Frame Distribution Fibre.
+3. Which of the following is not the type of FDF?
+(a) Rack mount FDF.
+(b) Side mount FDF.
+(c) Wall mount FDF.
+(d) Floor mount FDF.
+4. Which of the following is used to hold and protect the spliced fibre cable?
+(a) FDF.
+(b) Ducts.
+(c) Plastic cover.
+(d) Splice tray.
+5. In air blowing installation of optical fibre blank is used.
+(a) Compressed air.
+(b) Uncompressed air.
+(c) Mixed air.
+(d) Air at atmospheric pressure.
+6. Which of the following is not the cable specification?
+(a) Tensile strength.
+(b) Impact resistance.
+(c) Diameter.
+(d) Temperature range of operation.
+7. Bend radius defines (a) Attenuation in cable.
+(b) Bending in the cable.
+(c) Transfer of light.
+(d) UV radiation detection.
+8. The range of temperature for military operations is (a) –55 to + 85.
+9. Polyethylene is used to protect the cable from (a) Fire.
+(b) Tensile load.
+(c) Water.
+(d) UV radiation.
+10. Which of the following defines the compression strength of cable?
+(a) Crush resistance.
+(b) Impact resistance.
+(c) Tensile strength.
+(d) Bending radius.
+B. Fill in the Blanks.
+1. Cable installation into a pre-installed underground duct by manual pulling or by puller machine is referred as blank.
+2. Duct is like a blank.3. Cable blocks are built up by the manufacturer in the blank.
+4. Aerial OFC installation procedure includes blank and blank.
+5. Trenching can be performed using blank.
+6. The jacket of OFC can be damaged because of blank ray.
+7. Cable installation by using high speed air flow combined with additional mechanical pushing force is called as blank.
+8. At the time of maintenance of the OFC network blank and blank is necessary.
+9. Compressed air in the cable blowing method reduces the blank.
+10. Trenching using a machine is called as blank.
+C. Short Answer Questions.
+1. Explain the cable pulling method.
+2. Explain the cable blowing method.
+3. What is trenching?
+4. How the duct is prepared for installation using an air blowing method?
+5. Explain the aerial OFC installation procedures.
+6. How the conduct is done using figure 8?
+7. How the trimming of the buffer tube is done?
+8. Write the steps for the OFC preparations.
+9. What is the purpose of OFC pull boxes?
+10. Define the following terms in respect of OFC (a) Crush Load.
+(b) Impact Resistance.
+(c) Flexibility.
+(d) UV Stability.
+(e) Bend Radius.
+(f) Tensile Strength

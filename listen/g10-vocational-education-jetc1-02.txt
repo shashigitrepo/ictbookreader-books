@@ -1,9 +1,113 @@
-Optical Fibre Cable (OFC) is the fastest transmission medium used in communication. In general, for any communication there is a requirement of transmitter, transmission medium, and receiver. In optical communication, we use OFC. For long distances, you need a long OFC. So, there is a felt need of joining the OFCs. In an electrical network, the wires are joined by soldering. Connecting OFCs is analogous to joining electrical wires. Splicing is the process of joining two OFCs. In splicing, the broken fibre ends are joined permanently. It is the noble name of ‘soldering’. In this chapter, you will learn to understand the process of splicing and the equipment required for splicing.
+Splicing of Optical Fibre Cable.
+Chapter.
+Optical Fibre Cable (OFC) is the fastest transmission medium used in communication. In general, for any communication there is a requirement of transmitter, transmission
+optical communication, we use OFC. For long distances, you need a long OFC. So, there is a felt need of joining the OFCs. In an electrical network, the wires are joined by soldering. Connecting OFCs is analogous to joining electrical wires. Splicing is the process of joining two OFCs. In splicing, the broken fibre ends are joined permanently. It is the noble name of ‘soldering’. In this chapter, you will learn to understand the process of splicing and the equipment required for splicing.
+medium,
+and
+receiver.
+Splicing.
 Optical Fibre Cables are widely used in communication networks. They act as veins of a communication system. An OFC is made up of glass. If these cables are broken or damaged, it is required to join them. The specialised technique used to join the damaged OFCs is called splicing. Various steps of splicing are shown in Figure 2.1.
+Fig. 2.1: Steps for performing splicing.
 Factors Affecting the Optical Fibre Cables.
-In the communication network, OFCs are mostly installed underground. Several factors can damage the underground OFCs. To repair these damaged OFCs splicing has to be performed. Some of the factors affecting the OFCs are namely water, rodents, lightning, infrastructural construction, ice crush, and many more.Water: It is very harmful for the OFC. Water slowly reduces the strength of coatings on the OFC. Water may enter into the OFC through splice joints.  This may damage the OFCs as shown in Figure 2.3. Rodents: They are often responsible for extensive damage to the OFCs. Even metal armoured cables can be cut by them as shown in Figure 2.4. Lightning: When lightning strikes the ground, it will look for the least resistive path. Due to moisture in the soil, these high amounts of charges bypass the OFCs and are sunk into the ground. This action will cause major damage to the outer coating of the OFCs as shown in Figure 2.5.
-Infrastructural Construction: It is the biggest cause of.
+In the communication network, OFCs are mostly installed underground. Several factors can damage the underground OFCs. To repair these damaged OFCs splicing has to be performed. Some of the factors affecting the OFCs are namely water, rodents, lightning, infrastructural construction, ice crush, and many more.
+Fig. 2.2: Damaged optical fibre cablesFig. 2.3: Damage in the splice enclosure due to water.
+Fig. 2.4: Damage in the fibre cable due to rodents.
+Fig. 2.5: Damage in fibre cable due to lightning.
+Water: It is very harmful for the OFC. Water slowly reduces the strength of coatings on the OFC. Water may enter into the OFC through splice joints. This may damage the OFCs as shown in Figure 2.3. Rodents: They are often responsible for extensive damage to the OFCs. Even metal armoured cables can be cut by them as shown in Figure 2.4. Lightning: When lightning strikes the ground, it will look for the least resistive path. Due to moisture in the soil, these high amounts of charges bypass the OFCs and are sunk into the ground. This action will cause major damage to the outer coating of the OFCs as shown in Figure 2.5.
+Infrastructural Construction: It is the biggest cause of
 damage to the underground cables. As you know, OFCs are installed beneath the earth's surface. Therefore, at the time of digging, caution has to be taken on-site. Figure 2.6 shows the damage of OFCs while digging. Ice Crush: In a cold place, water that enters a splice joint converts into ice as shown in Figure 2.7. It damages the internal structure of OFCs.
 Type of Splicing.
-Splicing can be performed in two ways: (i) Fusion splicing and (ii) Mechanical splicing If splicing is done mechanically, it is called mechanical splicing, and if it is done electrically, then it is called fusion splicing. Fusion splicing is most commonly used. It is done by heating the ends of the fibre using an electric arc. It is useful to join the fibre ends permanently. This method has a lower attenuation loss of 0.1dB/km. In mechanical splicing, the joint is temporary and has a loss between 0.2–0.72dB/km, which is more than that of the fusion splicing.
+Splicing can be performed in two ways:
+(i) Fusion splicing and.
+Fig. 2.6: Damage of the fibre cable due to construction.
+(ii) Mechanical splicing If splicing is done mechanically, it is called mechanical
+splicing, and if it is done electrically, then it is called fusion splicing. Fusion splicing is most commonly used. It is done by heating the ends of the fibre using an electric
+arc. It is useful to join the fibre ends permanently. This method has a lower attenuation loss of 0.1dB/km. In mechanical splicing, the joint is temporary and has a loss between 0.2–0.72dB/km, which is more than that of the fusion splicing.
 Assignment 1.
+Fig. 2.7: Damage of the fibre cable due to ice crush.
+1. Suppose, you have a broken OFC of 1 metre length. To join it, perform the stripping of OFC and then, perform precise cleaving. State the advantage of precise cleaving over cutting the fibre ends using blades of the knife.2. Label each part of the splicing machine along with its use in fusion splicing.
+3. Perform the fusion splicing of the cleaved fibre ends. Also, place the protection sleeve above it and fix it on the joined fibre ends. Note the time required to join the fibre ends and check its performance for any loss of light by passing the light into the spliced OFC.
+Losses in Splicing.
+When joining the two OFCs, their cores must be properly aligned. The OFC splice loss occurs mostly due to the following points: Poor Connectivity: It is a joined optical fibre that causes a splice loss. For example, if the light source wavelength is 1,310 nm, misalignment by 1µm results in approximately 0.2 dB of loss, as shown in Figure 2.8.
+Fig. 2.8: Splice loss due to poor connectivity.
+Bending of Optical Cable: Due to excessive bending of OFC, light in the OFC may be diverted, which will cause a loss of light. Avoid the increasing bending angle of OFC as shown in Figure 2.9.
+Fig. 2.9: Splice loss due to axial run-out.
+Gap: An end gap between optical fibres causes a splice loss as shown in Figure 2.10.
+Fig. 2.10: Splice loss due to gap.
+Reflection: At the terminal of OFC, due to a change in the refractive index there is a loss of light. This loss is in the form of reflection because some of the light is again returned to the OFC.
+Splice Problem Troubleshooting: Table 2.1 gives some
+common symptoms, causes, and remedies to rectify the problems.Table 2.1: Common symptoms, causes, and remedies.
+Symptoms; Causes; Remedies. Dust on the V-groove of the fusion splice machine or fibre clamp; Clean V-groove and fibre clamp. Core angle; a. Dust on the V-groove of the fusion splice machine or fibre clamp. b. Bad fibre ends face quality. Fig. 2.12; properly. Dust on the V-groove of fusion splice machine or fibre clamp; Clean V-groove of fusion splice machine and fibre clamp. a. Bad fibre ends face quality. b. The pre-fuse power is too low or the pre-fuse time is too short; properly. fuse time. a. Bad fibre-end and face quality. b. Pre-fuse power is too low or pre-fuse time is too short; properly. fuse time. a. Bad fibre end and face quality. b. The presence of dust is still there after cleaning fibre or cleaning arc; properly. b. Cleaning the fibre cleaning arc time. Fig. 2.17; If electrodes are contaminated. Electrodes and the fusion current are very high; fuse time. Auto feed too fast, incorrect current; fuse time.
+a. Clean V-groove of fusion splice machine and fibre clamp.
+b. Check if fibre cleaving is done
+a. Check if fibre cleaving is done
+b. Increase pre-fuse power and prea. Check if fibre cleaving is done
+b. Increase pre-fuse power and prea. Check if fibre cleaving is done
+ends thoroughly or increasing the
+Increase pre-fuse power and pre.
+Increase pre-fuse power and pre-This type of problem is present when the current is high and the feed rate is very low. Contaminated electrodes, prefusion time span is also too long, pre-fusion current is too high, gap too wide. Fusion current is very low, pre-fusion time is very short.
+Maintain the current and feed rate.
+Maintain the current and feed rate.
+CHECK YOUR PROGRESS.
+A. Multiple Choice Questions.
+1. A permanent joint formed between two different optical fibres is known as (b) Fibre connector.
+(a) Fibre splicing.
+(c) Fibre attenuator.
+(d) Fibre dispersion.
+2. Which of the following is a major part of fusion splicing?
+(a) Electric arc.
+(b) Heating.
+(c) Fusion.
+(d) Manual joining.
+3. Which of the following defines the term cleaving?
+(a) Cutting the fibre edges.
+(b) Polishing the fibre ends.
+(c) Cleaning the fibre.
+(d) Joining of the fibre.
+4. The loss of light in fusion splicing compared to mechanical splicing is.
+(a) Equal.
+(b) Greater.
+(c) Less.
+(d) Accurate.
+5. Mechanical splicing is also known as (a) V-groove splice.
+(b) Elastic tube splice.
+(c) Rotary splice.
+(d) Fusion splice.
+6. Which of the following joint can be formed using mechanical splicing?
+(a) Temporary joints.
+(b) Permanent joints.
+(c) Loosely joints.
+(d) Partially joints7. Comparing mechanical and fusion splicing, one see (a) Fusion splicing is more accurate than mechanical splicing.
+(b) Mechanical splicing is more accurate than fusion splicing.
+(c) Both mechanical and fusion splicing is accurate.
+(d) Mechanical splicing and fusion splicing are inaccurate.
+8. Which of the following is responsible for core diameter mismatch loss?
+(a) The diameter of the transmitting core is greater than that of the receiving core.
+(b) The diameter of the transmitting core is less than that of the receiving core.
+(c) The diameter of the transmitting core is not precisely aligned with the diameter of the receiving core.
+(d) The diameter of the receiving core is at the low end of the acceptable size range.
+9. Which of the following is responsible for core cladding, diameter mismatch loss?
+(a) The cladding diameter of the transmitting fibre is larger than the cladding of the receiving fibre.
+(b) The cladding diameter of the transmitting fibre is smaller than the cladding of the receiving fibre.
+(c) The cladding diameters of the fibres do not match.
+(d) The cladding diameters of both fibres are slightly larger than normal.
+10. Which of the following loss occurs, if there is a mismatch between the cores of two fibres?
+(a) Concentricity loss.
+(b) Centrality loss.
+(c) Lateral offset loss.
+(d) Slip loss.
+11. If the transmitting and receiving cores are slightly oval, the splice may experience (b) Asymmetrical loss.
+(a) Symmetrical loss.
+(c) Oval loss.
+(d) Cylindrical loss.
+B. Fill in the Blanks.
+1. In mechanical splicing, the joint is temporary and has loss between blank to blank dB/km.
+2. In fusion splicing, the joint is permanent and has loss of blank dB/km.
+3. The technique to join two optical fibre cables are called as blank.4. Moisture in blank may damage the optical fibre cable.
+5. There may be separation in optical fibre cables caused due to contamination in blank.
+C. Short Answer Questions.
+1. What is splicing?
+2. What are the factors that can damage the optical fibre cable?
+3. What are the basic methods used for splicing?
+4. List the two problems, with their cause and remedy, that occur at the time of splicing.
+5. List the common loss in the optical fibre cable.

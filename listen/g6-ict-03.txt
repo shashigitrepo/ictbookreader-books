@@ -1,0 +1,137 @@
+Data Representation and Processing-02 (Word Processing).
+Learning Outcomes.
+Word Processing Document बनाना और उसे Save करना । Document को पढ़ने में आसान और देखने में आकर्षक बनाने के लिए formatting Document को प्रिंट करना। Find and Replace feature का उपयोग करना। Document में hyperlinks add करना।.
+Apache Open Office software suiteबच्ो आज हम Word Processor software की मदद से Document बनाना सीखेंगे। Word processing documents का extension सामानयतः odt या docx होता है।Word Processing का मतलब है कि Documents को बनाने, edit करने, save और print करने के लिए Computer का उपयोग किया जाना। Word processing से हम Letters, Books, Reports, Articles, Newsletters, Notes आदि लिख सकते हैं। Word processing के कुछ लोकप्रिय Softwares Notepad, WordPad, Microsoft Office Suite, Open Office, Google Docs आदि हैं।.
+तो बच्ो, अब हम लोग Open Office Software Suite से Word Processing document बनाना सीखेंगे।Working in Open Office Software Suite.
+Step 1: Windows Search Bar में ‹OpenOffice› टाइप करें।.
+Step 2: Open Office Software Suite को open करने के लिए पर Double Click करें।Step 3: अब 'Text Document' पर double click करें। Click करने के बाद एक 'Blank Document' open हो जायेगा।Step 4: पयारे बच्ो, हमने पहले पाठ में पढ़ा था कि किसी भी file को permanently save करने के लिए हमें उस file को सेकेंडरी memory में save करना होता है। File में कुछ भी लिखने से पहले उसको save कर लेना चाहिए जिससे कि सेकेंडरी memory में save हो जाए। File को save करने के लिए, File पर क्लििक करें, फिर Save पर क्लििक करें।.
+अब एक box open होगा जिसमें हम file को नाम देकर save कर सकते हैं।.
+Step 5: Save हो जाने के बाद हम document में कीबोर्ड की मदद से text टाइप कर कर सकते हैं। टाइप करने के दौरान नियमित अंंतराल के बाद document को Ctrl+S बटन की मदद से save करते रहना चाहिए।
+किसी भी file को permanently save करने के लिए हमें उस file को secondary memory में save करना होता है।Components of an Open Office Word Processor.
+होते हैं उसी तरह से word processing tool में भी कई parts होते हैं।.
+Title Bar: यह window का शीर्षक दिखाता है। Menu Bar: इसमें नौ menus होते हैं जिनके नाम इस ्रकार हैं.
+(1) File (2) Edit (3) View (4) Insert (5) Format (6) Table (7) Tools (8) Window (9) Help Save Button: हम document में जो भी कार्य करते हैं उसे save करने के लिए Save Button का ्रयोग किया जाता है। Minimize, restore and close buttons: Document को Minimize, restore and close करने के लिए Ruler: यह पेज का मार्जिन सेट करता है। Status Bar: यह पेज की स्थिति को दर्शाता है जैसे document में कितने पेज हैं और कौन सा पेज नंंबर है।Inputting and saving text in a word processing tool.
+बच्चोंों, Word processing tool में जो blank document खुला हुआ है उसमें हम कीबोर्ड की मदद से type कर सकते हैं।.
+Document में text type करते समय, नियमित अंंतराल पर save button पर क्लििक करके save किया जाना चाहिए, जिससे कि किए गए changes गायब न होंों, भले ही document किसी भी कारण से अ्रत्याशित रूप से बंंद हो गया हो। सभी text टाइप हो जाने के बाद, किए गए सभी परिवर्तनोंों को अंतिम रूप से save करने के लिए save button पर क्लििक करें।Practice - 1.
+Word Processor में एक नया document बनाकर अंंग्ेज़ी की किताब से अपनी पसंंद की कोई भी कविता उसमे टाइप करें और document को ‹Poem.odt› नाम देकर save करें।.
+हमने जो document बनाया, कया उसे रंंगो की मदद से दखने में और अधिक आकर्षक बना सकते हैं?
+Unformatted Text vs Formatted Text.बच्ो, अब हम word processing tool की मदद से Document को format करना सीखेंगे।.
+Formatting a word document.
+Format text से तात्पर्य word processing tools की मदद से किसी विशेष style में text को ्रदर्शित करने से है। उदाहरण के लिए, हम अलग-अलग रंंगोंों में और अलग-अलग font sizes में text ्रदर्शित कर सकते हैं। Text formatting हमें text की विभिनन विशेषताओंं (जैसे alignment, highlight, color, font, font size, bold, italic, underline, etc.) को बदलने में सक्षम बनाता है।.
+Text Alignment.
+Text Alignment की सहायता से हम अपने डॉकयूमेंट में Text को Margin के अनुसार ्रदर्शित कर सकते हैं. यह चार तरह का होता है।.
+1. Left Align.
+2. Center Align.
+3. Right Align.
+4. Justify AlignText Highlighting.
+Text का background color set करने के लिए हम Text highlighting का इ्तेमाल करते हैं। Text को highlight करने के लिए हम Text के उस भाग को select करके highlighting icon पर click करना होगा। अलग–अलग रंंगो से text को highlight किया जा सकता है।Font.
+बच्ो, जिस ्रकार आप सभी की लिखावट (handwriting) अलग- अलग होती है, उसी ्रकार हम अक्षरोंों को Computer ्क्ीन पर विभिनन आकारोंों और styles में ्रदर्शित कर सकते हैं। text की specific style को font कहा जाता है। अक्षरोंों को नए–नए तरीको से लिखने के लिए हम अलग–अलग fonts का ्रयोग कर सकते हैं
+Computer ्क्ीन पर Text ्रदर्शित करने की विशिष्टष्ट शैली (specific style) को font कहा जाता है।.
+Word processing document में हम text के लिए विभिनन fonts का चयन कर सकते हैं। Times New Roman, Arial और Mangal कुछ लोकप्रिय font हैं।Font Size.
+Word processing document में हम text को बडा या छोटा दिखाने के लिए विभिनन font sizes का उपयोग कर सकते हैं। Text को विभिनन आकारोंों में दिखाने के लिए, हम text को select करके suitable font size का चयन कर सकते हैं।Font Colour.
+Word processing document को अधिक आकर्षक बनाने के लिए हम text को अलग–अलग रंंग में दिखा सकते हैं। Text को अलग रंंग में दिखाने के लिए हम text को select करके Font Color option का उपयोग करके suitable color का चयन कर सकते हैं।.
+Font Color Option पर क्लििक करने पर कलर की list open हो जाएगी, जहाँ से हम अपनी पसंंद का रंंग चुन सकते हैं।Bold, Italic & Underline.
+Bold का ्रयोग text को गहरे रंंग में ्रदर्शित करने के लिए किया जाता है। यदि हम text को थोडा तिरछा दिखाना चाहते हैं तो हम italics का उपयोग कर सकते हैं। यदि हम text के नीचे एक लाइन ्रदर्शित करना चाहते हैं तो हम underline का उपयोग कर सकते हैं।Practice - 2.
+अपने पुराने मित्र के स्वास्थय की जानकारी लेने के लिए, Word Processor में एक नया document बनाकर, एक पत्र लिखिए। पत्र में, bold, italic, underline जैसे formatting options का उपयोग करें, एक उपयुकत font का चयन करें और पत्र को अच्छी तरह से प्रस्तु् तुत करने के लिए विभिनन font sizes for font Colors का उपयोग करें।.
+Find and Replace.
+कभी-कभी हमें document में किसी विशेष शबद (या वाक्यांंश) खोजने और उस शबद (या वाक्यांंश) को दूसरे शबद (या वाक्यांंश) से बदलने की आवशयकता होती है। यह काम हम Find and Replace function की मदद से करते हैं।Our Country: India.
+India is spread over a large geographical area. It is the 7th largest country in the world in terms of area and the second-largest country in the world in terms of population.
+Some facts about India are as follows. Area: Approx 3.28 million sq. km North to South extension; Approx 3200 km East to West extension: Approx 2900 km
+HF B- - SW Y MOAT FZ! tester 2x VM BsSU eau um its ee A-
+India is spread over.
+It is the 7th largest) resuce»an terms of area and the “* the world in terms o
+EA Match case Cl Winete words only
+Some facts about Ind Area: Approx 3.2, — Mereaotens ¥ North to South extension: Approx 3200 km East to West extension: Approx 2900 kmInserting Hyperlinks.
+Hyperlink हमें अपने document में किसी text या image को किसी अनय document में या वर्तमान document में ही किसी नए सेकशन पर जाने की अनुमति देता है। Hyperlink बनाने के लिए, text को select करके Insert -> Hyperlink option पर क्लििक करें। इसके बाद, हम text को किसी भी web address या वर्तमान द्तावेज़ के किसी अनय section से लिंंक कर सकते हैं। Document के अंंदर सेकशन बनाने के लिए Insert -> Section option का उपयोग कर सकते हैं।Hyperlink: Hyperlink हमें अपने डॉकयूमेंट में किसी text या image को किसी अनय डॉकयूमेंट से या वर्तमान डॉकयूमेंट में ही किसी नए सेकशन पर जाने की अनुमति देता है।
+Creating hyperlink that refers outside the current document, Step 1 Text को Select करके insert to hyperlink option पर click, Step 2 Text को नीचे दखाए web address से लंंक करेंं।.
+Creating hyperlink that refers within the current document Hyperlink की मदद से हम Text को Current document के कसी other section से लंंक कर सकते हैंं Document के अंंदर section बनाने के लए आप insert to section option का उपयोग कर सकते हैंं। Step 1 Text को Select करके insert to hyperlink option पर click Step 2 Text को नीचे दखाए गए च ा के अनुसार कसी भी section से लंंक करेंं।Inserting Images.
+Document में image insert करने के लिए Insert -> Picture -> From File option पर क्लििक करें।इसके बाद जिस image को insert इन्सर्ट करना हैं उसे locate करें और Open पर क्लििक करें।Printing a Document.
+बच्ो अब तक हमने word processor में टाइप करके देखा। कया आप देखना चाहोगे कि किस तरह ये सब typed work आप पेपर पर भी देख सकते हो?Step 1: किसी document को प्रिंट करने के लिए, file menu पर जाएँ और print पर क्लििक करें या आप शॉर्टकट Ctrl+P का भी ्रयोग कर सकते हैं।.
+Step 2: अब आपके सामने Print dialog box open हो जायेगा, वहांं से printer select करें और print पर क्लििक करें। अब आपका document print हो जायेगा।Do's and Don'ts.
+नियमित रूप से Save करना: Document में text type करते समय, नियमित अंंतराल पर save
+button पर क्लििक करके save किया जाना चाहिए, जिससे कि किए गए changes lost न होंों, भले ही document किसी भी कारण से अ्रत्याशित रूप से बंंद हो गया हो।.
+उचित formatting का उपयोग: उचित Formatting आपके document को दिखने में अचछा और पढ़ने.
+Spelling and grammatical errors की जाँच: Document में text type करते समय spelling और.
+Don'ts.
+Inappropriate fonts का उपयोग न करें: ऐसे फॉनट का उपयोग करने से बचें जो पढ़ने में कठिन होंों।.
+Formatting का अत्यधिक उपयोग न करें: Formatting का अतयधिक उपयोग करना, जैसे कि Bold या.
+Do not copy and paste anyone elses content: Author को श्ेय दिए बिना इंंटरनेट से text copy-Remember.
+1. File: फाइल एक Computer संंसाधन (resource) है जिसका उपयोग data को store करने के लिए किया जाता है। तयेक documents या फाइल का एक नाम होता है जिसके दवारा उसकी पहचान की जाती है।.
+3. Word Processing: Word Processing का मतलब है कि Document को बनाने, edit करने, save और print और format और करने के लिए Computer का उपयोग किया जाना।.
+4. किसी भी file को permanently save करने के लिए हमें उस फाइल को secondary memory में save करना होता है।.
+5. Title Bar (टाइटल बार): टाइटल बार पर वर्तमान document का नाम दिखाई देता है।.
+6. Menu Bar (मेनू बार): Menu bar में menus होते हैं और जिनकी सहायता से हम विभिनन तरह के कार्य कर सकते हैं।.
+7. Formatting Toolbar: फॉमेर् टंंग टूलबार से हम Text का font face बदल सकते हैं. Text को Bold, Italics व Underline कर सकते हैं और उसका alignment बदल सकते हैं ।.
+8. Status Bar: यह पेज की स्थिति को दर्शाता है जैसे डॉकयूमेंट में कितने पेज हैं और अभी किस नंंबर का पेज खुला हुआ है।.
+9. Rulers: यह formatting toolbar के नीचे की ओर होता हैं। इससे page का margin सेट करते हैं।.
+10. Scroll Bar (्क्रॉल बार): ्क्रॉल बार से हम अपने पेज को ऊपर से नीचे व नीचे से ऊपर और बाएँ से दाएँ व दाएँ से बाएँ move कर सकते हैं।.
+11. Backspace (बैक्पेस): Text को मिटाने के लिए Backspace (बैक्पेस) button ्रयोग किया जाता है।.
+12. कर्सर (Cursor) एक गतिशील संंकेतक (movable indicator) है जिसका उपयोग किसी document में उस position को indicate करने के लिए किया जाता है जहाँ अगला शबद टाइप होगा।.
+13. किसी भी word को खोजने या बदलने के लिए हम find & replace tool की सहायता ले सकते हैं।.
+14. किसी भी Text को bold italic व underline करने से पहले select करें।.
+15. Bold: Bold का ्रयोग text को गहरे रंंग में ्रदर्शित करने के लिए किया जाता है।.
+16. Italics: यदि हम text को थोडा तिरछा दिखाना चाहते हैं तो हम italics का उपयोग कर सकते हैं।.
+17. Underline: यदि हम text के नीचे एक लाइन ्रदर्शित करना चाहते हैं तो हम underline का उपयोग कर सकते हैं।18. Tab (टैब): Tab button का उपयोग किसी द्तावेज़ में कई रिकत ्थान सम्मिलित करने के लिए किया जाता है।.
+19. Text Alignment की सहायता से हम अपने डॉकयूमेंट में Text को Margin के अनुसार ्रदर्शित कर सकते हैं।.
+20. Left Alignment (बाएँ संंरेखण): Left Alignment से हम अपने text को left की ओर set कर सकते हैं।.
+21. Right Alignment (दाएँ संंरेखण): Right Alignment से हम अपने text को right की ओर set कर सकते हैं।.
+22. Center Alignment (केंद्र संंरेखण): Center Alignment से हम अपने text को center की ओर set कर सकते हैं।.
+23. Text Highlighting: Text का background color set करने के लिए हम text highlighting का इ्तेमाल करते हैं।.
+24. Font: Computer ्क्ीन पर Text ्रदर्शित करने की विशिष्टष्ट शैली (specific style) को फॉनट कहा जाता है।.
+25. Hyperlink: Hyperlink हमें अपने डॉकयूमेंट में किसी text या image को किसी अनय डॉकयूमेंट से या वर्तमान डॉकयूमेंट में ही किसी नए सेकशन पर जाने की अनुमति देता है।.
+Shortcut Keys for some basic Operations.
+Operation; Shortcut Key. CUT; CTRL+X. COPY; CTRL+C. PASTE; CTRL+V. UNDO; CTRL+Z. REDO; CTRL+Y. NEW; CTRL+ N. PRINT DOCUMENT; CTRL+P. TO SAVE CHANGES; CTRL+S.
+Operation; Shortcut Key. SELECT ALL; CTRL+ A. OPEN; CTRL+ O. LEFT ALIGNMENT; CTRL+ L. RIGHT ALIGNMENT; CTRL+ R. CENTER ALIGNMENT; CTRL+ E. BOLD; CTRL+ B. ITALIC; CTRL+ I. UNDERLINE; CTRL+U.SELF ASSESSMENT.
+Fill the following assessment sheet with the activity and grades awarded by the student(self) and peer group according to the grade scheme mentioned below. Note: Teachers shall supervise the completion of activities by all students and ensure that all activities are self and peer-assessed. Peer assessment must be done by one peer from the student’s group.
+S.No; Activity; Student Assessment; Peer Assessment. Name of the Pear; Grade. 1; Word Processor में एक नया document बनाकर अंंग्ेज़ी की किताब से अपनी पसंंद की कोई भी कविता उसमे टाइप करें और document को ‹Poem.odt› नाम देकर save करें। अपने पुराने मित्र के स्वास्थय की जानकारी लेने के लिए, Word Processor में एक नया document बनाकर, एक पत्र लिखिए। पत्र में, bold, italic, underline जैसे formatting options का उपयोग करें, एक उपयुकत font का चयन करें और पत्र को अच्छी तरह से प्रस्तु् तुत करने के लिए विभिनन font sizes for font Colors का उपयोग करें।. 2.
+Grade; Remedial Remarks. D; Need Teacher’s Help. C; Requires occasional peers’ help. B; Can work independently. A; Is able to help others.1. MCQs
+a. इनमें से किस विकलप से हम blank document open कर सकते हैं?
+i. File --> New
+ii. File --> Open
+iii. File --> Save
+iv. File --> Save As
+b. इनमें से किस shortcut key से हम file save कर सकते है?
+i. Ctrl + V
+ii. Ctrl + O
+iii. Ctrl + S
+iv. Ctrl + C
+c. इनमें से किस shortcut key से हम text कॉपी कर सकते हैं?
+i. Ctrl + V
+ii. Ctrl + C
+iii. Ctrl + X
+iv. Ctrl + S
+d. वर्ड ्रोसेसर में New File को खोलने की shortcut key कया होता है?
+i. Ctrl + X
+ii. Ctrl + N
+iii. Ctrl + Y
+iv. Ctrl + V
+e. Center Alignment करने की shortcut key कया है?
+i. Ctrl + X
+ii. Ctrl + E
+iii. Ctrl + R
+iv. Ctrl + S
+f. blank वर्तमान document का नाम दर्शाता है?
+i. Status Bar
+ii. Menu Bar
+iii. Title Bar
+iv. Rulers
+i. pptx
+ii. docx
+iii. xlsx
+iv. jpg2. True/False
+a. Word processor एक डॉकयूमेंट है।
+b. वर्ड ्रोसेसर में text को Select करने के लिए Ctrl+S शार्टकट इ्तेमाल होता है।
+c. Clipboard एक परमानेंट ्टोरेज एरिया है जहाँ हम text/ग्राफि़कस को कट/कॉपी करके रखते हैं।
+d. Ms excel एक word processing tool है।.
+3. Short answer types question:
+a. Word Processor किसे कहते हैं?
+b. Menu bar किसे कहते हैं? menu bar में कितने menu होते हैं, नाम सहित बताओ?
+c. Find & Replace का कया उपयोग है?
+4. Long answer types question:
+a. Alignment किसे कहते हैं? विभिनन ्रकार के Alignment का वर्णन करो?
+5. Exhibition & Evaluation of Portfolio & Project.
+Suggested Projects:
+Digital Poster Making:
+इस project का उददेशय छात्रोंों दवारा इंंटरनेट का उपयोग करके जलवायु परिवर्तन, विभिनन बीमारियोंों, या किसी भी अनय सामाजिक मु ोंं के बारे में जानकारी इकटठा करना और Digital Poster (using word document) बनाना है। छात्र Digital Poster में images और text की मदद से सम्या का कारण और ्रभाव दिखा सकते हैं। उदाहरण के लिए, छात्र Global Warming के बारे में जानकारी एकत्र कर सकते हैं और इसके कारण और ्रभाव को दिखाने के लिए images और text का उपयोग करके Digital Poster बना सकते हैं।Appendix.
+Resources to be used for CWSN Students.
+CWSN छात्रोंों को word processing tool को सिखाने के लिए निमनलिखित resources का उपयोग करना चाहिए। Use visual aids: word processing tool के विभिनन features को समझाने के लिए images, videos, और animations जैसे visual aids का उपयोग करें। यह छात्रोंों के सीखने के अनुभव को और अधिक ्रभावी बनाएगा। Inbuilt Accessibility Tools: CWSN छात्रोंों के लिए software को अधिक accessible बनाने के लिए Inbuilt Accessibility Tools का उपयोग करें। उदाहरण के लिए− Text-to-Speech (TTS): Text-to-Speech CWSN छात्रोंों को उनके दवारा लिखे गए text को सुनने में मदद करता है, जिससे उनहें समझने और गलतियोंों को सुधारने में आसानी होती है। Speech-to-Text as input method: ऐसे CWSN छात्र जिनहें कीबोर्ड का उपयोग करने में कठिनाई होती है, Voice recognition software के उपयोग से text को dictate करके automatically टाइप कर सकते हैं। Windows Accessibility Tools: Windows ऑपरेटिंटिंग सिस्टस्टम CWSN उपयोगकर्ताओंं को Computer का अधिक आसानी से उपयोग करने में मदद करने के लिए Narrator और Magnifier जैसे accessibility Tools की सुविधा ्रदान करता है। Narrator: नैरेटर एक text-to-speech tool है जो ्क्ीन पर text को पढ़ता है, जिससे दृष्टिबाधित users के लिए Computer का उपयोग करना आसान हो जाता है। Magnifier: Magnifier ्क्ीन पर text और images को बडा करके दिखाता है, जिससे दृष्टिबाधित users के लिए देखना आसान हो जाता है।

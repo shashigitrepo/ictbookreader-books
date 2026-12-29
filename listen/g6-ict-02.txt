@@ -1,0 +1,121 @@
+Data Representation and Processing–01 (Spreadsheet).
+Learning Outcomes.
+Data और उसके प्रकार की पहचान कर पाएँगे। Data को उचित तरीके से प्रस्तुत करना सीखेंगे। Spreadsheets के प्रयोग से text और numeric data को arrange करना सीखेंगे। Data को उचित शीर्षक देकर functions के प्रयोग से उपयोगी जानकारी निकाल सकेंगे।.
+IntroductionIntroduction to Data.
+Example 1.
+Example 2Introduction to Data Types
+fdlh Hkh Hkk"kk ds v{kj,oa vadksa ds esy ls tks MsVk curk gS mls text data dgrs gSaA.
+साहिल, कया तुुम text data का उदाहरण दे सकते हो?
+vadksa ls tks MsVk curk gS mls numeric.
+सही कहा चीकूू, पर तारीख़ एक अलग प्रकार का data है। हम तारीख 10-11-2022(Day-Month-Year) के फॉर्मेट में लिखते हैं यानी दिन-महीने- साल। 10 नवंबर 2022 को हम 22-11-10 नहीं लिखते हम लिखते हैं: 10-11-2022फोटो image (इमेज) data कहलाता है और वीडियो video(वीडियो) data कहलाता है ।.
+(FM) पर सुुनते हैं कया वह भी data है?Need for data storage and data security.
+Spreadsheet software के उदाहरण: Spreadsheet (Open Office suite), Microsoft Excel (Microsoft Office suite), Libre Office Calc, Google Sheets etc.
+Spreadsheet software computer एपलीकेशन है जो बडी से बडी मात्रा में data को store करने और उस पर कैलकुुलेशन करने में मदद करता है । आओ, इस अधयाय में हम Spreadsheet software का use करना सीखें। Spreadsheet software Open Office (ओपन ऑफि़स) का part है। ओपन ऑफि़स Open Source Application Suite है जिसमें हम वर्ड प्रोसेसिंग, स्प्रैडशीट और प्रेजेंटेशन आदि बनाने का काम कर सकते हैं। इसे हम इंटरनेट की सहायता से वेबसाइट से फ़्र डाउनलोड कर सकते हैं।.
+How to download Open Office.
+1. openoffice.org के page पर जाएं2. अब download tab पर click करें.
+3. operating system, language और version को select कर Download Full Installation, पर.
+4. नीचे दी गई screen आपको दिखाई देगी और.exe file download हो जाएंगी5. downloads पर जाएँ और.exe file को double click कर download करें.
+How to open Spreadsheet.
+Following are the steps to open the Spreadsheet software: Step 1: Windows search bar में ओपन ऑफिस टाइप करें ।
+Step 2: Open Office Software Suite को ओपन करने के लिए OpenOffice पर क्लिक करें ।.
+Step 3: अब Spreadsheet पर double click करें ।Introduction to Spreadsheet.
+बचचो आपने अपने स्कूूल में attendance register (अटेंडेंस रजिसटर) तो देखा ही होगा जिसमें आपकी अध्यापिका आपकी रोजाना की अटेंडेंस को mark करती हैं । Spreadsheet भी अटेंडेंस रजिसटर की तरह ही होती है । यह vertical (वर्टिकल) और horizontal (होरिजेंटल) लाइंस का जाल होती है ।Elements of spreadsheet:
+Title Bar: यह spreadsheet विंडो के सबसे ऊपरी भाग में स्थित होता है। इसमें spreadsheet document का नाम प्रदर्शित होता है। इस समय स्प्रैडशीट डॉक्यूमेंट का नाम untitled है। यह स्प्रैडशीट डॉक्यूमेंट अभी save नहीं किया गया है। जब आप इसको save करेंगे
+Menu Bar: यह Title bar (टाइटल बार) के ठीक नीचे होता है। इसमें कुुल 9 menu होते हैं जो इस.
+File, Edit, View, Insert, Format, Tools, data, Window, Help.
+Formula Bar: यह formatting toolbar के नीचे होता है और इसमें Active Cell का फार्मूला Display.
+Cell: Row और column (कॉलम) के intersection (इंटरसेकशन) को cell (सेल) कहते हैं जिसमें data सटोर किया जाता है। जिस cell के बॉर्डर पर मोटी काली लाइन होती है वह एक्टिव सेल कहलाता है। ऊपर दी गई वर्कशीट में एक्टिव सेल A1 है। इसमें columnका नाम A और row का नाम 1 है। A1 एक्टिव सेल का cell address है। Cell का cell address उस सेल के row के नाम और उस सेल के column के नाम को मिलाकर बनता है।.
+Worksheet and workbook:
+Practice - 1.
+Marked cells का address cell के अंदर लिखें Cell addresses G12, H5, D19 को लाल रंग से शेयर करें.
+Creation of spreadsheet and entering data.
+S.No 1. 2. 3. 4. 5. 6. 7. 8; Planet Name Mercury; Moons 0 0 1 2 80 83 27. Venus. Earth. Mars. Jupiter. Saturn. Uranus. Neptune.Step 1: स्प्रैडशीट खोलें और एक blank वर्कशीट खोलने के लिए File-> new(न्यू) पर क्लिक करें ।.
+Step 2: Row1 में headings लिखें जो कि इस प्रकार हैं: Serial no., Planet name, Moons, Step 3: ग्रहों का data, headings के अनुुसार enter करें।
+Step 4: वर्कशीट को save करने के लिए पहले file पर click करें फिर save या save as पर click करें ।.
+पहली बार save करने पर worksheet का एक नाम देना होता है इसलिए जो dialog बॉकस खुुलेगा उसमें अपना मनचाहा नाम देकर वर्कशीट को save करें ।एक बार save करके, आप हर काम.
+नाम देना चाहते हैं तो save की जगह save as पर click करें, पर याद रहे ऐसा करने से इस वर्कशीट की नई कॉपी बन जाएगी ।.
+Insertion and deletion of rows and columns Insert a column.
+1 जिस column से पहले आप नया column add या insert करना चाहते हैं उस column के किसी भी cell या उस पूूरे column को select करें ।2: Menu bar में insert menu को select करें और column पर क्लिक करें ।.
+3. Select किए गए cell के बाईं ओर एक नया column insert हो जाएगा ।.
+आपके दवारा बनाई गई planets वर्कशीट में moon's column से पहले एक नया column insert करें और इसमें सभी planets को कलर करें ।.
+Insert a row.
+1. जिस row से पहले आप नई row add या insert करना चाहते हैं उस row के किसी भी cell को select करें ।2. Menu bar में insert menu को select करें और row पर click करें ।.
+3. Select किए गए cell के ऊपर एक नई row insert हो जाएगी ।.
+आपके दवारा बनाई गई planets वर्कशीट में सबसे ऊपर एक नई row insert करें और उसमें लिखें- Our Planets ।.
+Delete a column/row.
+1. जिस column/row को आप delete करना चाहते हैं उस पूूरे column/row को Select करें।2. अब column/row हेडर्स या selected cell पर राइट क्लिक करें ।.
+3. एक पॉपअप मैन्यू डिस्प्लेले होगा उसमें delete को Select करें ।.
+4. आप देख सकते हैं कि selected column वर्कशीट से delete हो गया है ।.
+Use of min, max, sum, count and average functions.
+Adventure Stories.
+Classics.
+Fairy Tales, Fables, And Folk Tales.
+Fantasy.
+Historical Fiction.
+Comic Books बचचों की spreadsheet में रुचि देखकर उनहोंने यह भी तय किया है की इस data का analysis spreadsheet में करेंगे। Task 1: Spreadsheet में data सटोर करने के लिए बचचों ने पहले headers (हेडर्स) select करने हैं और उसके बाद headers के अनुुसार data spreadsheet में store करना है।Step 1: Spreadsheet शुुरू करें और उसमें एक खाली worksheet खोलें । Step 2: Row 1 में headings लिखें। हमारे headers इस प्रकार होंगे: Book Category: (Book category का नाम करने के लिए) Text data type Quantity: (किताबों की संखया store करने के लिए) Numeric data type Step 3: Headings के अनुुसार data enter करें । Step 4: Worksheet को उचित सथान पर save करें ।.
+बहुुत खूूब, बचचो!! आपने spreadsheet बनाना सीख लिया। आइए, अब हम spreadsheet में सटोर data का analysis करते हैं और पता लगाते हैं कि इसमें से:
+1. जिस cell में function लिखना है उसे select करेंगे ।.
+3. functions का नाम लिखें और उसके बाद () लगाएं ।.
+4. () के अंदर हमें cell range देनी होती है । आइए, cell range देने का तरीका समझें । ऊपर दी गई वर्कशीट में हमें B2 से लेकर B6 तक अंकित data पर फंकशन लगाने हैं । इसलिए हमारी cell range B2:B6 होगी ।Use of max function.
+Max function का इसतेमाल दी गई numeric (न्यूमैरिक) data में से सबसे बडे data का पता लगाने के लिए किया जाता है । यह पता लगाने के लिए कि किस कैटेगरी की किताबें सबसे ज़यादा हैं, हम नीचे दिए गए steps को करते हैं । Step 1: Cell A9 में Maximum Quantity लिखेंगे ।.
+Step 2: अब हम cell B9 को select करेंगे। cell B9 में maximum quantity दर्शाने के लिए max function का use करेंगे । हमें सेल B2 से B6 में मौजूूद quantity में से maximum quantity निकालनी है इसलिए हमारी cell range B2:B6 होगी । Cell B9 में =max(B2:B6) लिखें और Enter press करें।Use of min function.
+Min function का इसतेमाल दी गई numeric (न्यूमैरिक) data में से सबसे छोटे data का पता लगाने के लिए किया जाता है । यह पता लगाने के लिए कि किस कैटेगरी की किताबें सबसे कम हैं नीचे दिए गए steps को करेंगें । Step 1: Cell A10 में Minimum Quantity लिखेंगे ।.
+Step 2: अब हम cell B10 को select करेंगे । सेल B10 में minimum quantity दर्शाने के लिए min function का use करेंगे । हमें cell B2 से B6 में मौजूूद quantity में से minimum quantity निकालनी है इसलिए हमारी cell range B2:B6 होगी ।Cell B10 में =min(B2:B6) लिखें और Enter press करें।.
+Step 3: Enter दबाने पर cell B10 में सबसे कम quantity नज़र आएगी ।.
+Use of count function.
+Count function का काम cell range में दिए गए cells को count करना होता है। Count function numeric values पर काम करता है। अब हम ऊपर दी गई वर्कशीट में categories को count करते हैं।Step 1: Cell A11 में Total Number Of Categories लिखेंगे ।.
+Step 2: अब हम cell B11 को select करेंगे । Cell B11 में Total Number of Categories दर्शाने के लिए count function का use करेंगे । हमें cell B2 से B6 में मौजूूद quantity को count करना है इसलिए हमारी cell range B2:B6 होगी । Cell B11 में =count(B2:B6) लिखें और Enter press करें।Step 3: Enter दबाने पर cell B11 में Total Number of Categories नज़र आएगी ।.
+Use of sum function.
+Sum function का काम cell range में दिए गए data को add करना होता है। Sum function numeric values पर काम करता है। अब हम ऊपर दी गई वर्कशीट में quantity को add करते हैं। Step 1: Cell A12 में Total Number of Books लिखेंगे ।.
+Step 2: अब हम cell B12 को select करेंगे । cell B12 में Total Number of Books दर्शाने के लिए sum function का use करेंगे ।हमें cell B2 से B6 में मौजूूद quantity को add करना है इसलिए हमारी cell range B2:B6 होगी । Cell B12 में =sum(B2:B6) लिखें और Enter press करें।.
+Step 3: Enter दबाने पर cell B12 में Total Number of Books नज़र आएँगी ।.
+Use of average function.
+Average function का काम cell range में दिए गए cell values का average (औसत) निकालना होता है। Average function numeric values पर काम करता है।अब हम ऊपर दी गई वर्कशीट में quantity column का average (औसत) निकालते हैं । Step 1: Cell A13 में Average Number Of Books लिखेंगे ।.
+Step 2: अब हम cell B13 को select करेंगे । Cell B13 में Average Number of Books दर्शाने के लिए average function का use करेंगे । हमें cell B2 से B6 में मौजूूद quantity का average (औसत) निकालना है इसलिए हमारी cell range B2:B6 होगी । Cell B13 में =average(B2:B6) लिखें और Enter press करें।अपने घर के पास पाए जाने वाले पाँच पौधों के नाम लिखें और उनकी height लिखें। अब इनमें से सबसे अधिक, सबसे कम और average height निकालें । सभी heights का sum भी निकालें ।
+Step 3: Enter दबाने पर cell B13 में Average Number of Books नजर आएँगी ।.
+सभी नदियों की लंबाई का sum निकालें।Remember.
+Data हर जगह है। यह उन चीज़ों, उपकरणों और सेवाओं के पीछे छिपा होता है जिनका हम.
+Data के प्रकार text, numeric, date, image, audio, और video हैं।.
+Spreadsheet एक computer application है जो data को सटोर करने में मदद करती है।.
+Cell, row और column के मेल से बनता है।.
+Spreadsheet के functions जैसे max, min, count, sum, average हमें data को analyse.
+Function हमेशा = से शुुरू होता है।.
+SELF ASSESSMENT.
+Fill the following assessment sheet with the activity and grades awarded by the student (self) and peer group according to the grade scheme mentioned below.
+Note: Teachers shall supervise the completion of activities by all students and ensure that all activities are self- and peer-assessed. Peer assessment must be done by one peer from the student’s group.
+S.No; Activity; Student Assessment; Peer Assessment. Name of the Pear; Grade. 1; बिल को देखकर पता लगाइए कि इसमें कौन-कौन सा data उपस्थित है ।. 2; विभिनन प्रकार के data टाइप को पहचानिए ।. 3; अपने आसपास spreadsheet जैसी दिखने वाली चीज़ों को पहचानिए और उनके नाम लिखिए ।.4; अपनी अंग्रेज़ की पुस्तिका के पहले अधयाय के मुश्किल शबदों और उनके अर्थ की लिसट spreadsheet में सटोर करें ।. 5; अपना कलास टाइम-टेबल स्प्रैडशीट में बनाएँ ।. 6; आपके दवारा बनाई गई planets वर्कशीट में moons कॉलम से पहले एक नया कॉलम इंसर्ट करें और इसमें सभी पलैनेटस के कलर store करें ।. 7; आपके दवारा बनाई गई planets वर्कशीट में सबसे ऊपर एक नई row इंसर्ट करें और उसमें लिखें- Our Planets ।. 8; अपने घर के पास पाए जाने वाले पाँच पौधों के नाम लिखें और उनकी height लिखें । अब इनमें से सबसे अधिक, सबसे कम और average height निकालें । सभी heights का sum भी निकालें ।. 9; भारत के नकशे को धयान से देखें और नीचे दिए गए प्रशनों के आधार पर टेबल बनाएँ। किनहीं भी पाँच नदियों का चयन करें और उनके नाम लिखें। जिस सटेट से वे नदी निकलती है उनका नाम लिखें। उन नदियों की लँबाई लिखें। सबसे अधिक लँबाई निकालें। सबसे कम लँबाई निकालें। सभी नदियों की लँबाई का sum निकालें।.Grade; Remedial Remarks. D; Need Teacher’s Help. C; Requires occasional peers’ help. B; Can work independently. A; Is able to help others.
+1. किसी भी भाषा के अक्षर एवं अंको के मेल से जो data बनता है उसे किस प्रकार का data कहते हैं?
+a. Text
+b. Numeric
+c. Audio
+d. Video.
+2. नीचे दिए गए विकलपों में से सही cell address पहचानें a. A7.
+3. Function हमेशा किस चिनह से शुुरू होता है- a. %.
+4. स्प्रैडशीट में data कैसे organise (ऑर्गेेनाइज) किया जाता है?
+a. Paragraph
+b. Rows and Columns
+c. Images
+d. Video.
+5. गाने या आवाज़ की रिकॉर्डिंग blank data कहलाती है a. Text
+b. Numeric
+c. Audio
+d. Video6. Cell range में दिए गए data को add करने के लिए blank function का इस्ेमाल होता है। a. Count
+b. Sum
+c. Max
+d. Min.
+1. Spreadsheet क्ा है? किन्हीं दो लोकप्रिय spreadsheet software के नाम लिखें।.
+4. Spreadsheet में data सटोर करने के लाभ लिखें.
+1. अंंकिता ने अपने विद्यालय में विभिनन कक्ाओंं और उसमें पढ़ने वाले बच्चों की संंख्ा (strength) की spreadsheet में सूचची बनाई है.
+इस सूचची के आधार पर निमनलिखित का्यों को करने के steps लिखें: a सबसे अधिक strength cell B10 में दर्शाएँ
+b. सबसे कम strength cell B11 में दर्शाएँ
+c. सभी strength का sum cell B12 में दर्शाएँ
+d. सभी strength का average cell B13 में दर्शाएँ
+e. विद्यालय में कुल कितनी कक्ाएँ हैं cell B14 में दर्शाएँ2. हरी ने अपने राजय के हर महीने के temperature की सूूची spreadsheet में बनाई है । इस सूूची के आधार पर निम्नलिखित प्रशनों के उत्तर दें:
+a. सबसे अधिक temperature cell B10 में दर्शाने हेतुु steps लिखें
+b. सबसे कम strength cell B16 में दर्शाने हेतुु steps लिखें
+c. सभी strength का sum cell B17 में दर्शाने हेतुु steps लिखें
+d. सभी strength का average cell B18 में दर्शाने हेतुु steps लिखें
+e. विदयालय में कुुल कितनी कक्ाएं हैं cell B19 में दर्शाने हेतुु steps लिखें.
+Appendix.
+Resources to be used for CWSN Students.
+Special students can use screen reader software while practicing spreadsheet software

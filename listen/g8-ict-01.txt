@@ -1,0 +1,323 @@
+Data Representation and Processing-04 (Spreadsheet).
+Learning Outcomes.
+Spreadsheet में Graphs एिं charts को समझ्नया औि Data dsds आधयाि ij Line Chart, Bar Chart, Pie Chart के ज़रिए data को दशया्ग्नया | Sorting ¼सोट्िंग½]½] एिं Filtering ¼क़ि््
+ij Graph cukukA
+cukukA.
+Open Office software suite Spreadsheet.
+Spreadsheet कया परिच्.
+Spreadsheet कया त्नमया्गण कि उसमें डे्या दज्ग कि्नयाA.
+Rows औि Columns को insert कि्नया औि delete कि्नयाA.
+Min, max, sum, count औि average function कया उप्ोग कि्नयाA.
+,d daI;wVj Applications gS tks.
+Spreadsheet,d daI;wVj
+gS tks Data dks LVksj djus esa enn djrk gSA
+dks LVksj djus esa enn djrk gSA.
+Spreadsheet ds mnkgj.k %
+ds mnkgj.k % Microsoft Excel, Libre Office Calc, Google Sheets इत्याटदAIntroduction ¼ifjp;½
+cPpks]
+e'kgwj oSKkfud] vYcVZ vkbULVhu us dgk Fkk fd ^^gesa Hkkjrh;ksa dk vkHkkj ekuuk pkfg,] ftUgksaus gesa fxurh djuk fl[kk;k] ftlds fcuk dksbZ Hkh lkFkZd oSKkfud [kkst ugha gks ldrh FkhA**
+Hkkjrh; xf.kr ¼400 bZlk ls1600 bZlk½ dh 'kkL=h; vof/k esa vk;ZHkê] cãxqIr] egkohj] HkkLdj.
+Hkkjrh; xf.kr ¼400bZlk ls 1600bZlk½ dh 'kkL=h; vof/k esa vk;ZHkê] cãxqIr] egkohj] HkkLdj f}rh;] laxexzke ds ek/ko vkSj uhydaB lksek;kth tSls fo}kuksa }kjk egRoiw.kZ;ksxnku fn;k x;kA
+'kdqaryk nsoh vius vkiesa,d csgrjhu dSydqysVj Fkha] ftUgas ^^ekuo daI;wVj** ds uke ls tkuk tkrk FkkA mudk uke1982 ds ^^n fxuht cqd vkWQ oYMZ
+ds uke ls tkuk tkrk FkkA mudk uke 1982ds ^^n fxuht cqd vkWQ oYMZ fjdkMZ~l esa ntZ fd;k x;kA.
+Data अप्ने मकूल सिरूप में कोई खयास जया्नकयािी ्नहीं दे पया्तया लेकक्न जब जया्नकयािी को दज किके कंप्कू्ि दियािया processed कक्या जयाए ्तो उसमें अ्धक जया्नकयािी प्रयाप्त हो्ती हैं जजसमें Text, numbers, images audio, vedio, सेंसि data, इस्तेमयाल में आ्ने ियालया Machine Generated Data, बया्ोमेटट्क Data औि सोशल मीडड्या Data आटद शयाभमल हो सक्तया है।
+la[;kRed ldrs gSa fd ^^ Hkkjr dh tula[;k
+la[;kRed data tc NksVh ek=k esa ldrs gSa fd ^^ Hkkjr dh tula[;k 140 djksM+ gS**A ^^^^त्नकुंज dh gkbV yhVj esa
+tc NksVh ek=k esa उपलबध gks rks mldks le>uk ljy gksrk gS tSls ge vklkuh ls dg QqV 11 bap gS**]^^,d dkj ¼fdyksehVj½ dh;k=k dj ldrh gS** bR;kfn
+gks rks mldks le>uk ljy gksrk gS tSls ge vklkuh ls dg djksM+ gS**A tc cgqr lkjk MsVk दशया्ग्नया हो्तया
+bap gS**]^^,d dkj 1 yhVj esa 40 KM ¼fdyksehVj½ dh;k=k dj ldrh gS** bR;kfn | लेकक्न tc cgqr lkjk MsVk
+dh gkbV 5 QqV
+bR;kfn । इसे हम एक उदयाहिण के ज़रिए देख्ते हैं- eku yhft,]
+eku yhft,] 45 cPpksa ds okf"kZd
+cPpksa ds okf"kZd
+ijh{kk ds vad Øekuqlkj bl izdkj gSa %
+lcls T+;knk.
+D;k gS \ lcls de D;k gSa \ bR;kfn ।.
+D;k gS \ lcls de D;k gSa \ bR;kfn.gt Asa, Ast Me Ha, Ca St UH Wo SANT afta fr fhara A aft & fread eat Hist aT YatIet (Data Handling) Pra x é I
+feel mat F SAA Data FT tabular format 4 feraa GI Ades PAST UT ad aI Ww FA Guy fey A data SI Tabular form 4 wx fear FI
+Roll No Marks Roll No Marks Roll No Marks 51 16 37 31 42 2 60 17 88 32 68 3 58 18 84 33 61 4 56 19 91 34 64okg चीककू];g cgqr cf<+;k gS fd vkius
+okg table dks mfpr
+];g cgqr cf<+;k gS fd vkius table dh lgk;rk ls dks mfpr heading nh vkSj fglkc ls yxk;k gSA tks fd,d csgrjhu
+dh lgk;rk ls data dks n'kkZ;k] nh vkSj data dks vkMZj esa];kuh jksy uacj ds dk mnkgj.k gSA bl data
+dks n'kkZ;k]
+dks vkMZj esa];kuh jksy uacj ds fglkc ls yxk;k gSA tks fd,d csgrjhu table dk mnkgj.k gSA bl dk fo'ys"k.k tSls fd lcls vf/kd vad;k lcls de vad <¡w<+us ds fy,;k rks vki vadksa dks /;ku ls ns[ksaxs;k fQj d{kk
+rks vki vadksa dks /;ku ls ns[ksaxs;k fQj d{kk VI esa iz;ksx fd, x, min function dk iz;ksx djds fudkysaxsA
+esa iz;ksx fd, x, max vkSj
+vkSj
+dk iz;ksx djds fudkysaxsA
+ij eSMe]
+ij eSMe] max () vkSj
+geas flQZ+ lcls T+;knk;k de vadksa dks gh fn[kkrk gS tks fdlh,d;k,d ls T+;knk cPPkksa ds Hkh gks ldrs gSaA D;k dksbZ,slk rjhdk gS tks gesa T+;knk gksus dh fLFkfr esa fo"kys"k.k esa le;
+vkSj min () function geas flQZ+ lcls T+;knk;k de vadksa dks
+dksbZ,slk rjhdk gS tks gesa Max;k;k Min vad fdu&fdudks izkIr gq, gSa] mu cPPkksa ds jksy uacj fn[kk,¡A
+vad fdu&fdudks izkIr gq, gSa] mu cPPkksa ds jksy uacj fn[kk,¡A Data T+;knk gksus dh fLFkfr esa fo"kys"k.k esa le; yx ldrk gSA
+dk iz;ksx dj ldrs gSaA Charts/Graphs dk mi;ksx tfVy tkudkjh dks vklku cuk ldrk gS vkSj
+ge Charts@graphs dk iz;ksx dj ldrs gSaA dk mi;ksx tfVy tkudkjh dks vklku cuk ldrk gS esa iSVuZ vkSj cnykoksa dks le> ldrs gSaA
+vkSj Data esa iSVuZ vkSj cnykoksa dks le> ldrs gSaA.
+Types of Chart/Graphs.
+Horizontal Bars (Known as Bar chart).
+Veritical Bars (Known as Column chart)
+है, जबकक ग्या़ि विभिन्न variables के बीच संबंध टदखया्ने के भलए उप्ोग कक्या जया्तया है जो त्रणयातमक (Negative) औि घ्नयातमक (Positive) दो्नयों इकयाइ्यों को असया्नी से दशया्ग सक्तया है। लेकक्न आम्तौि पि charts औि graphs, data को दशया्ग्ने के भलए उप्ोग में लया्े जया्ते हैं | Picture graph ¼fiDpj.
+¼fiDpj ग्या़ि½ dk.iz;ksx vkius
+iz;ksx vkius Maths esa ek/;e ls dj blds ykHk dks le>saA
+esa Data Analysis ds fy, fd;k gSA vkb,] bl iz.kkyh dk v/;;u,d
+ds fy, fd;k gSA vkb,] bl iz.kkyh dk v/;;u,d activity ds.
+A picture is worth a thousand words"
+gt+kj 'kCnksa dh vfHkO;fDr ls vf/kd izHkko'kkyh,d fp= gksrk gSA** vkvks djds ns[ksa एक iqLrd foØsrk us lkIrkfgd iqLrd dh fcØh LVksj fd;k gS] vkb,] bl data dk
+iqLrd foØsrk us lkIrkfgd iqLrd dh fcØh (Weekly Book Sale) dk LVksj fd;k gS] vkb,] bl
+dk data uhps fn, x,
+uhps fn, x, table esa
+esa
+dk Picture graph cuk,¡A
+cuk,¡A.
+Days; Number of Books. Monday; 60. Tuesday; 50. Wednesday; 80. Thursday; 40. Friday; 40. Saturday; 70.
+Åij fn, x, table ds vuqlkj gesa izfrfnu
+ds vuqlkj gesa izfrfnu books dh fcØh n'kkZuh gSA
+dh fcØh n'kkZuh gSA
+geus blds fy,
+geus blds fy, book ds fp= dk iz;ksx djus dk fu.kZ; fy;k gSA
+ds fp= dk iz;ksx djus dk fu.kZ; fy;k gSA.
+Åij fy[ks funsZ'kksa ds vuqlkj lkIrkfgd fcØh ds fy,;g.
+Åij fy[ks funsZ'kksa ds vuqlkj lkIrkfgd fcØh ds fy,;g picture graph rS;kj fd;k gSA
+rS;kj fd;k gSA.
+Days; Number of Books. Monday. Tuesday. Wednesday. Thursday. Friday. Saturday.टद हम इसी चया््ग को spreadsheet के मयाध्म से समझें ्तो ककसी िी एक प्रकयाि के चया््ग कया इस्तेमयाल किके दशया्ग्या जया सक्तया है | इस पयाठ में हम विस्तयाि से त्नम्नभलखख्त charts/graphs को समझेंगे:
+1. लयाइ्न चया््ग (Line Chart).
+2. बयाि चया््ग (Bar Chart).
+3. पयाई चया््ग (Pie Chart).
+Line Chart.
+याइन चया्मा insert करने के चरण:
+1. एक ्नई Spreadsheet खोलें।.
+2. अप्नया Data सयािणीबदध (Tabulor) रूप में डयालें।.
+3. ʺInsertʺ ्ैब में ʺchartʺ पि click किें, जैसे ्नीचे दशया्ग्या ग्या है:ीचे दशया्ग्या ग्या ʺDialogue boxʺ खुलेगया जजसमें हम ज़रूि्त के अ्नुसयाि line chart कया च््न.
+6. आपकया चया््ग टदए गए data के अ्नुसयाि display हो जयाएगया।.
+PRACTICE - 1.
+अप्नी कक्षया के ककनही 05 छयात्रयों की लंबयाई (सें्ीमी्ि में) इक ी किें औि data को प्रदभश्ग्त कि्ने के भलए एक spreadsheet कया उप्ोग किके एक लयाइ्न ग्या़ि ब्नयाएँ। एक लयाइ्न ग्या़ि ब्नया्ने के भलए spreadsheet कया उप्ोग कि्ने के भलए कुछ hints ्हयाँ टदए गए हैं:एक column में सिी छयात्रयों के ्नयाम औि उ्नकी ऊँचयाई (सें्ीमी्ि में) दज्ग किें।.
+दो columns में Data कया च््न.
+Toolbar ्या ribbon menu में chart insert विक्प पि जकलक किें।.
+Chart menu में उपलबध विक्पयों में से line chart कया च््न.
+अप्नी पसंद के अ्नुसयाि chart को ब्नयाएँ। उदयाहिण के भलए, शीष्गक, अक्ष-लेबल, चया््ग ्ततियों के.
+Data प्रस्तु्त.
+Bar Chart:
+Bar Chart insert करने के चरण:
+1. एक ्नई Spreadsheet खोलें.
+2. अप्नया Data सयािणीबदध (Tabulor) रूप में डयालें।.
+3. ʺInsertʺ ्ैब में ʺchartʺ पि click किें।.
+4. ्टद िट््गकल (vertical) bar graph कया च््न सहया््तकॉ्म चया्मा और बयार चया्मा में अंतर: (Column Chart vs Bar Chart).
+हम ्हयाँ ्ह कह सक्ते हैं कक Bar Chart, Column Chart कया ही एक रूप है। इसमें िी Chart graph के रूप में टदखयाई दे्तया है, बस अं्ति इ्त्न (ऊधिया्गधि) हो्तया है औि Bar Chart Horizontal (क्षैज्तज)।.
+PRACTICE - 2.
+2. अप्नी कक्षया में से 20 छयात्रयों के ऊँचयाई के Data कया संग्ह किें। सप्रैडशी् कया उप्ोग किके एक कपॉलम ग्याि ब्नयाएँ। अक्षयों को लेबल कि्नया ्न िकूलें औि अप्ने ग्याि को एक शीष्गक दें। Column Graph दियािया ्ह टदखयाएँ कक कक्त्नेTips:
+सबसे पहले, एक Spreadsheet Software जैसे Microsoft Excel/Open Office Suit आटद खोलें।.
+Data एंट्ी ्ैब पि जयाएँ औि उपलबध ऑपश्न में से Bar chart ्या Column chart चु्नें।.
+अप्ने data को input किें, उ्न Data को चु्नें जजनहें आप chart में शयाभमल कि्नया चयाह्ते हैं।.
+अप्ने chart की डडज़याइ्न औि िपॉमदे् को से् किें। आप chart के लेबल, शीष्गक, िंग, शैली, आकयाि
+chart को संग्ही्त किें औि उसे document image के रूप में save किें।.
+अं्त में, अप्ने प्रोजेक् में इस chart को जोड़्ने के भलए उप्ोग किें। आप chart को document.
+Pie Chart:
+Pie chart एक विशेष प्रकयाि कया chart हो्तया है जजसमें विभिन्न मया्नकयों को उसके अ्नुपया्त के अ्नुसयाि िृ यायाकयाि रूप में दशया्ग्या जया्तया है। Pie Chart insert कि्ने के चिण:
+1. एक ्नई Spreadsheet खोलें।.
+2. अप्नया data सयािणीबदध (Tabulor) रूप में डयालें।.
+3. ʺInsertʺ ्ैब में ʺchartʺ पि click किें।.
+4. टदए गए विक्पयों में से Pie Chart कया च््नPRACTICE - 3.
+अन् प्रकयार के charts:
+Bar chart] Line Chart] Pie Chart ds vykok vkSj Hkh cgqr rjhds ds tSls
+ds vykok vkSj Hkh cgqr rjhds ds chart gksrs gSaA
+gksrs gSaA ¼,fj;k pkVZ½] Bubble Chart ¼ccy pkVZ½]
+tSls Scatter Chart ¼LdSVj pkVZ½] Chart ¼jMkj pkVZ½].
+¼LdSVj pkVZ½] Area Chart ¼,fj;k pkVZ½] ¼jMkj pkVZ½] Doughnut Chart ¼MksuV pkVZ½ A.
+¼ccy pkVZ½] Radar.
+¼MksuV pkVZ½ A.
+Sorting (सोर्िंग):
+टदए गए Data को रिमब ्तिीके से प्रस्तु्त अििोही (decesding) रिम में हो सक्तया है। उदयाहिण के भलए, ्टद आपके पयास एक समकूह के लोगयों के ्नयाम औि उम्र की एक Spreadsheet है। आप उम्र के आधयाि पि Data को sort कि्नया चयाह्ते हैं ्तयाकक आप देख सकें कक समकूह में सबसे बड़े औि सबसे छो्े उम्र के लोग कौ्न हैं।.
+आपको उ्न सिी data िेंज को चु्न्नSpreadsheet excel ribbon में "Data" ्ैब पि जकलक किें औि किि "Sort" ब््न.
+Sort डया्लपॉग बपॉकस में, िह column चु्नें जजसके आधयाि पि आप data को sort कि्नया चयाह्ते हैं । कक्षया VI में आप्ने Home Tab में से Sort option dk iz;ksx dj igys dkWye ds fglkc ls
+dks ascending/descending order esaesa arrange fd;k FkkA ij;fn gesa igys dkWye ds vykok dksbZ Hkh nwljs dkWye ds fglkc ls dk iz;ksx djrs gSaA
+dk iz;ksx dj igys dkWye ds fglkc ls Data dks fd;k FkkA ij;fn gesa igys dkWye ds vykok dksbZ Hkh nwljs
+dkWye ds fglkc ls list ascending/descending order में arrange djuh gks rks ge
+djuh gks rks ge Custom Sort option.
+इसके भलए हम एक सैंपल Data ले्ते हैं। उदयाहिण के ्तौि पि, एक शपॉप पि विभिन्न items को बेचया जया्तया है। त्नम्नभलखख्त data, shop दियािया बेचे गए विभिन्न items की जया्नकयािी दे्तया है: इस data को एक spreadsheet में दज्ग कक्या जया सक्तया है औि उप्ोगक्तया्ग इसे sort कि सक्तया है। उदयाहिण के भलए, उप्ोगक्तया्ग दियािया उतपयाद के ्नयाम के अ्नुसयाि ्ह Data Sort कक्या जया सक्तया है। इसके भलए, उप्ोगक्तया्ग को उतपयाद के ्नयाम कयाॅलम पि जकलक कि्नया होगया, औि किि sort ऑड्गि के या होगया। ऑड्गि में sort कि्ने
+भलए उतपयाद के ्नयाम ियाले column को चु्न्न उप्ोगक्तया्ग data को एक ्न्े के भलए ascending ्या descending sort ऑड्गि को चु्न सक्तया है। ्नीचे टदए गए steps को किें ।.
+Spreadsheet में अप्नया data insert किें जजस पि sorting कि्नी हो ।्े बल को select किें औि menu bar में से data ्ैब पि click किें । Sort option कया च््न जैसया कक ्नीचे टदए गए screenshot में किके टदखया्या है ।.
+किें ्या ऊपि tool bar में से ascending ्या descending icon पि click किें1. आिश्क sorting के भलए dialogue box टदखयाई देगया जजस column पि आप sorting कि्नया चयाह्ते हो ।.
+2. आिश्क्तया अ्नुसयाि आपकया data Sort हो जयाएगया । लेकक्न Custom Sort लयागकू कि्ने औि समझ्ने के भलए ्नीचे टदए गए सैंपल data कया इस्तेमयाल किके देख्ते हैं| आप कोई औि data िी लेकि कोभशश किके देख सक्ते हैं जजसमें 2 से अ्धक columns हयों:
+Name; Age; Gender. Rakesh; 27; Male. Sunita; 32; Female. Ankit; 24; Male. Priya; 28; Female. Mohit; Male. Neha; Female.इसके बयाद आप Custom sort option ियाले ्ैब को click किके च््नFiltering (कि्फ्.
+Filtering एक spreadsheet में उपलबध एक option है, जो data को filter किके उप्ोगक्तया्गओं को उ्नकी आिश्क्तयाओं औि मयाँगयों के अ्नुसयाि एक से अ्धक मया्नयों को संक्क्षप्त रूप से टदखया्तया है। उदयाहिण के भलए, एक Financial spreadsheet में, आप अप्ने ग्याहकयों के accounts को filter कि सक्ते हैं, ्त याकक आप उनहें उ्नकी कुल बकया्या ियाभश औि चयालकू खया्ते की जस्त्त जया्न सकें। Filtering के भलए, आप अप्ने Spreadsheet में टदए गए filter ऑपशंस (options) कया उप्ोग कि सक्ते हैं, जैसे कक ्ेकस्, ्नंबि, त्त्् सं््.
+Filtering कया एक उदयाहिण त्नम्न है जजसमें हम एक sample data पि filtering apply किके देखेंगे:
+टद हम इस data को विज्या्न श्ेणी के आधयाि पि filter कि्नया चयाह्ते हैं, ्तो हम Filter आइक्न पि जकलक किेंगे, किि "श्ेणी" सपै्न के भलए filter option कया च््न filter के बयाद, हमयािे पयास त्नम्नभलखख्त data होगया:्नOpen Office Suite Spreadsheet में filter विक्प कया उप्ोग कि्ने के भलए त्नम्न चिणयों कया पयाल्न किें:
+1. Open Office Calc में spreadsheet खोलें।.
+3. Title menu बयाि में Data menu पि जकलक किें।.
+4. "Filter" पि जकलक किें औि किि "Standard Filter" पि जकलक किें।.
+5. Standard Filter डया्लपॉग बपॉकस में, "़िी्ड ्नेम" ड्पॉप-डयाउ्न सकूची से आप जजस column के आधयाि पि filter कि्नया चयाह्ते हैं, उसे चु्नें।.
+6. "कंडीश्न" ड्पॉप-डयाउ्न सकूची से filter मया्नदंड चु्नें।.
+7. "Value" क्षेत्र में filter मया्न दज्ग किें।.
+8. अत्तरिक्त filter मया्नदंड जोड़्ने के भलए "other option" ब््न.
+9. Filter लयागकू कि्ने के भलए OK पि जकलक किें।.
+10. Filter लयागकू हो्ने के बयाद शी् में filter ककए गए परिणयाम टदखयाए जयाएँगे।.
+इसको रदए गए screenshot के मयाध्म से समझें:
+PROJECT WORK 1.
+"World Heritage Site ¼fo'o /kjksgj LFky½,d {ks= gS ftls UNESCO (United Nations Educational Scientific and Cultural Oraganization ¼la;qDr jk"Vª 'kSf{kd] oSKkfud vkSj lkaLd₹ frd laxBu ¼;wusLdks½
+¼fo'o /kjksgj LFky½,d {ks= gS ftls.
+¼la;qDr jk"Vª 'kSf{kd] oSKkfud vkSj lkaLd₹ frd laxBu ¼;wusLdks½ }kjk lkaLd₹ frd],sfrgkfld] oSKkfud;k vU; egRoiw.kZ dkj.k ds:i esa pquk tkrk gS] vkSj bls varjkZ"Vªh; laf/k;ksa }kjk dkuwuh:i ls lajf{kr fd;k tkrk gSA bu lkbVksa dks ekuork ds lkewfgd fgrksa ds fy, egRoiw.kZ ekuk tkrk gSA;g ekuo bfrgkl ds cgqewY; izek.k gSA**UNESCO us Hkkjro"kZ eas Hkh dqN {ks=kas dks
+us Hkkjro"kZ eas Hkh dqN {ks=kas dks World Heritage Site dh ekU;rk nh gSA
+dh ekU;rk nh gSA
+http:/whc.unesco.org/en/statesparties/in ij vki Hkkjro"kZ eas?kksf"kr
+ij vki Hkkjro"kZ eas?kksf"kr World Heritage Site ds dk v/;;u dj] gj World Heritage Site ds lkFk muds izns'k dk uke igpkusa vkSj djsa %
+ik;saxsA bl
+ik;saxsA bl page dk v/;;u dj] gj table esa uhps fn, x,
+ds lkFk muds izns'k dk uke igpkusa vkSj
+esa uhps fn, x, heading ds vuqlkj
+ds vuqlkj data enter djsa %.
+A; B. 1; World Heritage Site in India. 2; State; Number of World Heritage sites.
+Data enter djus ds ckn mls
+djus ds ckn mls Column Chart ls n'kkZ,¡ vkSj viuh d{kk esa bldh izLrqfr djsaA
+ls n'kkZ,¡ vkSj viuh d{kk esa bldh izLrqfr djsaA.
+PROJECT WORK 2
+vki lHkh eksckbYl vkSj LekVZ Q+ksu ls tqM+s [k+rjksa dks HkyhHkk¡fr tkurs gSa] ijUrq dbZ ckj bls vuns[kk dj nsrs gSaA LekVZ Q+ksu ds T+;knk iz;ksx ls vk¡[kksa dks uqd+lku gks ldrk gSA flMuh ds,d vk¡[kksa ds MkWDVj ds eqrkfcd] tks cPps LekVZ Q+ksu vkSj VScysV dk bLrseky djrs gSa] os fMftVy fMokblst ls uhys izdk'k ds mRltZu ds dkj.k laHkkfor vifjorZuh; vk¡[kksa ds uqd+lku ds [k+rjs dk lkeuk djrs gSaA LekVZ Q+ksu dk iz;ksx djrs le; ge bu lko/kkfu;ksa dk iz;ksx dj ldrs gSa% LekVZ Q+ksu dk iz;ksx cgqr T+;knk u djsaA.
+LekVZ Q+ksu dk iz;ksx cgqr T+;knk u djsaA
+viuh vk¡[kksa dks ckj ckj >idk,¡A
+viuh vk¡[kksa dks ckj ckj >idk,¡A czkbVusl dks de djsaA
+czkbVusl dks de djsaA
+yxkrkj LekVZ Q+ksu ds iz;ksx ls cpsa] FkksM+h nsj dk czsd ysaA
+yxkrkj LekVZ Q+ksu ds iz;ksx ls cpsa] FkksM+h nsj dk czsd ysaA LØhu dks lkQ+ j[ksaA.
+LØhu dks lkQ+ j[ksaA.
+LekVZQ+ksu dks vk¡[kksa ls ftruk nwj gks ldsa] j[ksaA.
+LekVZQ+ksu dks vk¡[kksa ls ftruk nwj gks ldsa] j[ksaA
+gjh lfCt+;k¡] xktj bR;kfn dk lsou djsaA
+gjh lfCt+;k¡] xktj bR;kfn dk lsou djsaA.
+Åij nh xbZ lko/kkfu;k¡ flQZ LekVZ Q+ksu gh ugha] cfYd Vhoh@daI;wVj dk iz;ksx djrs oD+r Hkh cjruh pkfg,A;g gekjh thou 'kSyh dk vfHkUu vax gksuk pkfg,A vki vius lgikfB;ksa ls bl tkudkjh ds ckjs esa iwfN, vkSj muds mÙkj dks
+esa iwfN, vkSj muds mÙkj dks table esaesa enter djsaA;g Survey ¼losZ½ dgykrk gS
+djsaA [;g.
+¼losZ½ dgykrk gS]
+vkidk y{; gS %;g tkuuk fd fdrus yksxksa dks bldh iwjh tkudkjh Fkh] FkksM+h cgqr tkudkjh Fkh];k fcYdqy tkudkjh ugha FkhA & Åij,df=r tkudkjh dk.
+& Åij,df=r tkudkjh dk Pie Chart cuk,¡A
+cuk,¡A.fod Heufeal & ext 4 ered DH 2 ik fat Geafeal } ai 4 ere wr ae 21 — 38 VAN FT Column chart 8 mega PI
+— ¥a UATE a a Pie Chart Y weGa I.
+Sq Wi charts BY BIg heading & Wet YH wt sheet aX fears I sus fey any =a fay ag Sample Infrographics #1 #1 WaT HY Wad #1
+Frequently used shortcuts (@k—4k wart 4 ai ater wicnee).
+Workbook Close ae @ fag Workbook Open #e @ ferg Home Tab
+Workbook Save ei # faq Copy art & fag
+Undo ae & fay.
+Cell contents frert & fag Cell # color wet fey
+Insert tab.
+Bold at & fay.
+Cell & Set # Center align ae fag.
+Page Layout tab.
+Data tab View tab
+Open context menu, ak ae watt 4 SF aTet aT).
+Borders am & fey.
+Column Delete ai @ fag.
+Formula tab ® uM @ fey.
+Selected row #t hide ae # fag Selected column a hide ae & fag
+Press Ctrl+W Ctri+O AlttH Ctri+S Ctrl+C Ctrl+V Ctrl+Z Delet Key Alt+H,H Ctri+X Alt+N Ctri+B Alt+H, A, then C Alt+P AlttA AlttW Shift+F10 AlttH, B Alt+H, D then C AlttM Ctrl+9 Ctrl+0
+Reference:REMEMBER.
+Graph/Chart dks cukus ds fy, lcls igys
+dks cukus ds fy, lcls igys data dks
+dks table ds:i esa
+ds:i esa enter djuk iM+rk gSA
+djuk iM+rk gSA.
+PkkVZ dks.
+PkkVZ dks edit Hkh fd;k tkrk gSA.
+Hkh fd;k tkrk gSA
+gj chart Vkbi ds fy, dbZ izdkj ds.
+Vkbi ds fy, dbZ izdkj ds chart layout gksrs gSaA
+gksrs gSaA.
+Sort ¼lkWVZ½.
+¼lkWVZ½ option dk iz;ksx dj igys
+dk iz;ksx dj igys column ds fglkc ls
+ds fglkc ls data dks A ij;fn igys column ds vykok dksbZ Hkh nwljs
+order esaesa arrange कि्नया है A ij;fn igys List ascending/desecending order easeas arrange djuh gks rks ge
+ds fglkc ls djuh gks rks ge Custom Sort vkI'ku dk iz;ksx
+ds vykok dksbZ Hkh nwljs column ds fglkc ls vkI'ku dk iz;ksx
+djrs gSaA.
+Filter ¼fQYVj½ dk iz;ksx cM+h.
+¼fQYVj½ dk iz;ksx cM+h list eas fof'k"V tkudkjh ij /;ku dsafnzr djuk vklku cukus ds fy, fd;k tkrk gSA
+eas fof'k"V tkudkjh ij /;ku dsafnzr djuk vklku cukus ds fy,
+ftl dkWye ij vki
+ftl dkWye ij vki Filter yxkrs gSa ml dkWye ij
+yxkrs gSa ml dkWye ij funnel dk fu'kku cuk fn[kkbZ nsrk gSA
+dk fu'kku cuk fn[kkbZ nsrk gSA
+izR;sd oxZ ds tksM+ dks
+izR;sd oxZ ds tksM+ dks Subtotal dgrs gSaA
+dgrs gSaA.
+Formula "=" ls 'kq: gksrk gSA
+ls 'kq: gksrk gSA.
+Formula apply djus ds fy,
+djus ds fy, fill handle dks MªSx djus ls]
+dks MªSx djus ls] formula lHkh
+lHkh cells ij
+ij apply gks tkrk gSA
+gks tkrk gSA.
+Spreadsheet esaesa condition dks
+dks apply djus ds fy, dh value dj ldrs gSaA
+djus ds fy, "if" function dk iz;ksx fd;k tkrk gSA dj ldrs gSaA
+dk iz;ksx fd;k tkrk gSA Condition
+ds vuqlkj ge
+ds vuqlkj ge cells dh.
+,d Decision Tree dqN fLFkfr;ksa ds vk/kkj ij fu.kZ; ds laHkkfor lek/kkuksa dk gSA
+dqN fLFkfr;ksa ds vk/kkj ij fu.kZ; ds laHkkfor lek/kkuksa dk graphical:i fn[kkrk.
+:i fn[kkrk
+ge Condition ds vuqlkj ls dj ldrs gSaA
+ds vuqlkj cell dh
+ds Conditional Formatting option.
+Drag djds yxkkrkj pqus x,
+djds yxkkrkj pqus x, Cells dks
+dks Cell range dgrs gSaA
+dgrs gSaA.
+Pivot Table okafNr fjiksVZ izkIr djus ds fy, dh
+okafNr fjiksVZ izkIr djus ds fy, spreadsheet rkfydk esa p;fur dh row dks iquxZfBr vkSj lkjkaf'kr djus nsrk gSA
+rkfydk esa p;fur column vkSj okLro esa spreadsheet ds
+vkSj data ds data dks
+dks iquxZfBr vkSj lkjkaf'kr djus nsrk gSA Pivot Table okLro esa ugha cnyrh gSA
+dks
+infographics infomation fn[kkus dh,d izHkko'kkyh 'kSyh gS tks lwpuk dks text ds ek/;e ls izLrqr djus esa lgk;d gSA
+fn[kkus dh,d izHkko'kkyh 'kSyh gS tks lwpuk dks charts, pictures vkSj
+vkSj
+ds ek/;e ls izLrqr djus esa lgk;d gSA.Other Similar Tools than Open Office Suite: अन् समयान उपकरण:
+Google sheets - Google दियािया प्रदया्न कक्या जया्ने ियालया त्नःशु्क, िेब-आधयारि्त.
+Apple Numbers - एक spreadsheet प्रोग्याम, जो Apple के iWork सकू् कया टहससया है।.
+Libre Office Calc - एक मुक्त, open source spreadsheet प्रोग्याम, जो open office
+calc के समया्न है औि Libre Office suite कया टहससया है।.
+ज़ोहो शी् - एक कलयाउड-आधयारि्त spreadsheet program जो Microsoft Excel औि.
+PROJECT WORK 3.
+Spreadsheet ds iz;ksx ls ijh{kk esa izkIr vad odZ'khV esa 50 ls de gSa] mudks yky jax ls n'kkZ;sa vkSj mlds fjekd~Zl esa
+djas] ftu fo"k;ksa eas vad ls de gSa] mudks yky jax ls n'kkZ;sa vkSj mlds fjekd~Zl esa "hardwork" fy[ksaA viuh djsa vkSj विभिन्न xzkQ+ dh lgk;rk ls vius fo"k;ksa ds vad ds MsVk dks izLrqr djsaA Dykl ekWfuVj gksus ds dkj.k vkidks viuh d{kk ds cPPkksa ls
+ds iz;ksx ls ijh{kk esa izkIr vad odZ'khV esa enter djas] ftu fo"k;ksa eas vad fy[ksaA viuh Hkh calculate djsa vkSj
+xzkQ+ dh lgk;rk ls vius fo"k;ksa ds vad ds.
+Dykl ekWfuVj gksus ds dkj.k vkidks viuh d{kk ds cPPkksa ls picnic ds fy, mudh ialnhnk txg iwNus ds fy, dgk x;k gSA vki
+ds fy, mudh ialnhnk
+txg iwNus ds fy, dgk x;k gSA vki spreadsheet की मदद से इ्नको हल किें ।.
+Filter किके एक जैसी पसंद ियाले बचचयों को दशया्गएँ ।.
+Sorting कया इस्तेमयाल किके दशया्गएँ ।SELF ASSESSMENT Fill the following assessment sheet with the activity and grades awarded by the student(self) and peer group according to the grade scheme mentioned below. Note: Teachers shall supervise the completion of activities by all students and ensure that all activities are self- and peer-assessed. Peer assessment must be done by one peer from the student’s group. S.No; Activity; Student Assessment; Peer Assessment. Name of the Pear; Grade.
+Grade; Remedial Remarks. D; Need Teacher’s Help. C; Requires occasional peers’ help. B; Can work independently. A; Is able to help others.i. सम् के सया् data कया प्रत्तत्न् a. Bar Chart
+b. Line Chart
+c. Pie Chart
+d. Scatter Chart
+ii. Spreadsheet में cell की श्ेणी के ्ोग की गणनया करने के म्ए ककस function कया उप्ोग कक्या जयातया है?
+a. Average
+b. Count
+c. Sum
+d. Max
+iii. Spreadsheet ककसके भलए प्र्ोग की जया्ती है? औि हेििेि कि्ने के भलए
+a. Data को स्ोि, व्िजस््त
+b. Video game खेल्ने के भलए
+iv. Open Office Calc कया उप्ोग शुरू करने के म्ए पह्या कदम क्या है?
+c. एक ्नई Spreadsheet ब्नयाएँ
+v. Spreadsheet में cell ककसमें व्िजस््त a. पंजक्त्
+vi. Open Office Calc में िपॉ़मकू्गलया क्या शुरू कि्तया है?
+vii. Open Office Calc में कया्यों कया उददेश् क्या है?c. Text कया font सयाइज बदल्ने के भलए
+viii. Open Office Calc में cell में Text कया ़िपॉन् आकयाि कैसे बदल्ते हैं?
+a. Formatting toolbar कया उप्ोग किें
+ix. Open Office Calc में ़ियाॅमकू्गलया कया उददेश् क्या है?
+c. Chart औि Graph ब्नया्ने के भलए।
+a. आप spreadsheet में data को sort कि सक्ते हैं।
+b. spreadsheet में chart जोड़ सक्ते हैं।
+c. आप text ़ियाइल से spreadsheet में data आ्या्त कि सक्ते हैं।
+d. एक spreadsheet कया उप्ोग केिल सं्् जया सक्तया है।
+e. Open Office Calc उप्ोग कि्ने के भलए सि्तंत्र है।
+f. Open Office Calc में सकूत्र केस संिेदी हो्ते हैं।
+g. Spreadsheet में पहले सेल को "A1" लेबल कक्या ग्या है।
+h. आप spreadsheet में डे्या को िंग के अ्नुसयाि रिभम्त कि सक्ते हैं।
+i. Open Office Calc में spreadsheet में छवि्याँ जोड़्नया संिि ्नहीं है। याओं के एक समकूह कया औस्त ज्या्त कि्ने के भलए आप Open Office Calc में.
+1. Spreadsheet क्या है?
+2. Spreadsheet में sort कया उददेश् क्या है?
+1. डे्या कया विशलेषण कि्ने के भलए आप spreadsheet कया उप्ोग कैसे कि सक्ते हैं? एक उदयाहिण दें।.
+2. Spreadsheet में विभिन्न प्रकयाि के chart पि चचया्ग किें ।

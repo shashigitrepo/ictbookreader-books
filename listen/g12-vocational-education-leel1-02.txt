@@ -1,45 +1,196 @@
+Busway in Control Panel Design.
+Introduction.
 In Chapter 1, we discussed power generation, transmission and distribution in detail. We learnt that a transformer is used to step up the voltage and step down the current to minimise loss during the transmission of electric power. This step up electric power is transmitted through transmission lines. These transmission lines terminate in an electrical substation, where it is again step down to the operating voltage level. At this lower voltage, power is distributed to the loads safely and precisely. To perform this task a platform is used to direct, assist and route the cable. This platform over which, cables, conduits and heavy conductors are used to transmit electrical power to the load is known as a busway. This chapter will discuss the busway, its construction, type and application.
-An electrical substation plays a major role in the distribution of electric power. This power in is further transmitted by distribution lines. These lines distribute electrical power for residential, commercial and industrial purpose. Residential, commercial and industrial distribution uses several methods totransport electrical energy. These methods of distribution use heavy conductors that run on a tray or conduit. Once these conductors and power cables are installed, it is difficult to change the set-up. Power can also be distributed using busbars in an enclosure. This is called a busway, as shown in Fig. 2.1.
+Busway.
+An electrical substation plays a major role in the distribution of electric power. This power in is further transmitted by distribution lines. These lines distribute electrical power for residential, commercial and
+commercial and industrial distribution uses several methods toof distribution use heavy conductors that run on a tray or conduit. Once these conductors and power cables are installed, it is difficult to change the set-up. Power can also be distributed using busbars in an enclosure. This is called a busway, as shown in Fig. 2.1.
+Fig. 2.1: Electrical busway.
+Fig. 2.2: Internal components of a busway.
 Purpose of a Busway.
-The modern electrical power system is complexly spread over a large geographical area. A busbar is essential in the electrical power system. A busbar is a conductor that serves as a common connection for two or more circuits. It is represented by a straight line with a number of connections attached to it. Standard busbars in a busway are made of aluminium or copper. How to manually assemble a busbar is shown in Fig. 2.3. Fig. 2.4 shows the line diagram of a busbar.A busway is a prefabricated electrical distribution system. The purpose of a busway is to carry the busbars kept in a protective enclosure as shown in Fig. 2.5. A busway includes busbars, an insulating material and housing.
-In a distribution system, electrical power is distributed using power cables and wires. Since the electrical power system is vast and complex it requires a number of wires and cables for distribution. So to protect and safely transmit the electrical power cables and wires, a busway is used in the distribution system as shown in Fig. 2.6. The major advantage of a busway is that it can easily connect to other busway sections. By connecting a number of busways, electrical power can be supplied to any area of a building. It takes less time and manpower for the installation of a busway.
-The distribution system consists of a combination of busway, cable, conduit, distribution transformer, panel board and switchboard as shown in Fig. 2.7. For example, the power coming from a substation or transformer is first received by the energy meter. It then enters the plant through a distribution switchboard. A switchboard acts as the main disconnecting point. In case of any fault or short circuit, the input supply coming to the plant can be turned offmanually or automatically. Simply put, it isolates or stops the power supply coming inside a plant.Fig. 2.8 shows that the power coming to the plant is divided into three sections. There are three feeding points – left feeder, middle feeder and right feeder.The feeder on the left feeds power to the switchboard, which in turn feeds it to the panel board and motor. The middle feeder feeds another switchboard. This switchboard divides the power into three wires, where each wire has three phases, which is distributed in different directions. The feeder on the right is first fed into the step down transformer. The output of the transformer is then fed to the distribution switchboard, through which it is distributed to the lighting and panel board.
+The modern electrical power system is complexly spread over a large geographical area. A busbar is essential in the electrical power system. A busbar is a conductor that serves as a common connection for two or more circuits. It is represented by a straight line with a number of connections attached to it. Standard busbars in a busway are made of aluminium or copper. How to manually assemble a busbar is shown in Fig. 2.3.
+Fig. 2.3: Manual assembly line of a busbar.
+Fig. 2.4: Line diagram of a busbarA busway is a prefabricated electrical distribution system. The purpose of a busway is to carry the busbars kept in a protective enclosure as shown in Fig. 2.5. A busway includes busbars, an insulating material and housing.
+Busway in a Distribution System.
+Fig. 2.5: A busway showing busbar housing.
+In a distribution system, electrical power is distributed using power cables and wires. Since the electrical power system is vast and complex it requires a number of wires and cables for distribution. So to protect and safely transmit the electrical power cables and wires, a busway is used in the distribution system as shown in.
+Fig. 2.6. The major advantage of a busway is that it can easily connect to other busway sections. By connecting a number of busways, electrical power can be supplied to any area of a building. It takes less time and manpower for the installation of a busway.
+Fig. 2.6: A busway in a power distribution system.
+The distribution system consists of a combination of busway, cable, conduit, distribution transformer, panel board and switchboard as shown in Fig. 2.7. For example, the power coming from a substation or transformer is first received by the energy meter. It then enters the plant through a distribution switchboard. A switchboard acts as the main disconnecting point. In case of any fault or short circuit, the input supply coming to the plant can be turned off manually or automatically. Simply put, it isolates or stops the power supply coming inside a plant.Fig. 2.7: A power distribution system.
+Fig. 2.8 shows that the power coming to the plant is divided into three sections. There are three feeding points – left feeder, middle feeder and right feeder.
+Utility Supply, 440 Volts, 3 Phase 4 wire system.
+Ground Fault, Protection, Main Power, Distribution, Switchboard with, Service mains.
+Distribution Transformer 440 Volt 3 phase 3 wire system.
+Disconnect, Switch, Motor, Starter.
+B 440 Volt 3 phase 3 wire system
+440 Volt 3 phase 3 wire system Busways for Motor Loads.
+Lighting and Receptacle Panel boards for Manufacturing Areas and Offices.
+Fig. 2.8: Diagram to show the distribution systemThe feeder on the left feeds power to the switchboard, which in turn feeds it to the panel board and motor. The middle feeder feeds another switchboard. This switchboard divides the power into three wires, where each wire has three phases, which is distributed in different directions. The feeder on the right is first fed into the step down transformer. The output of the transformer is then fed to the distribution switchboard, through which it is distributed to the lighting and panel board.
+Types of Busways.
 Busways are of two types— feeder busway, and plug-in busway.
 Feeder Busway.
-Feeder busways are used to distribute power to loads that are either fixed in place or are concentrated in one physical area. These loads may be a large machine, motor control centre, panel board, or switchboard. In industries there are a number of loads that require a continuous supply from the source for a very long time. In these cases feeder busways are used.
-Feeder busways are used at a service entrance as shown in Fig. 2.9. The service entrance is the point from where supply conductors enter a building or other structure. Feeder busways are used to bring power from a utility transformer to the main switchboard inside a building.
+Feeder busways are used to distribute power to loads that are either fixed in place or are concentrated in one physical area. These loads may be a large machine, motor control centre, panel board, or switchboard. In industries there are a number of loads that require a continuous supply from the source for a very long time. In these cases feeder busways are used. Feeder busways are used at a service entrance as shown in.
+Fig. 2.9: Feeder busway.
 Plug-in Busway.
-By using plug-in busway units, load connections can be addedor relocated easily as shown in Fig. 2.10. A plug-in busway is used in applications where power requirements are distributed over a large area. A plug-in busway is for indoor use only.
+By using plug-in busway units, load connections can be added.
+Fig. 2.10: Plug-in buswayor relocated easily as shown in Fig. 2.10. A plug-in busway is used in applications where power requirements are distributed over a large area. A plug-in busway is for indoor use only.
+Application.
 A busway is used in various industrial applications, and residential installations of the power distribution system. A busway used in an industrial location can supply power to heavy equipment, lighting, and air conditioning as shown in Fig. 2.11. Busway risers or vertical busways can be installed in a high-rise building.
+Fig. 2.11: Industrial application of a busway.
+Busway Construction.
 To understand a busway better, we have to understand the construction of a busway. A busway consists of busbars, enclosure, phase arrangement, busway length, etc.
 Busbar.
-As mentioned earlier, busbars are conductors that carry electric power to the loads. A typical busway has three or four busbars, which are made up of aluminium or copper as shown in Fig. 2.12. These busbars function as electrical conductors. Aluminium busbars can carry current up to 4000 amperes (A) and copper busbars can carry current up to 5000 amperes (A). Busbars manufactured for use in feeder busways differ from those manufactured for use in plug-in busways. Each busbar is called a phase. Busbars are separated electrically with proper insulation.
+Fig. 2.12: A busbar for power distribution
+are conductors that carry electric power to the loads. A typical busway has three or four busbars, which are made up of aluminium or copper as shown in Fig. 2.12. These busbars function as electrical conductors. Aluminium busbars can carry current up to 4000 amperes (A) and copper busbars can carry current up to 5000 amperes (A). Busbars manufactured for use in feeder busways differ from those manufactured for use in plug-in busways. Each busbar is called a phase. Busbars are separated electrically with proper insulation.
+Busway in the enclosure.
+Fig. 2.13: Enclosure on a busbar.
 Enclosure.
 Glass wrap tape is wrapped around busbars, as shown in Fig. 2.13, to provideadditional protection and to hold the bars together. Busbars are then installed in an enclosure. The enclosure provides protection from damage and support to the busbar.
 Phase Arrangement.
-Busbars are required to have phases in sequence, so that an installer can have the same fixed phase arrangement in each termination point. This has been established by the National Electrical Manufacturers Association. Fig. 2.14 illustrates accepted NEMA phase arrangements both vertically and horizontally.
-Fig. 2.15 illustrates the proper phase arrangement of busbars in a busway.
+Busbars are required to have phases in sequence, so that an installer can have the same fixed phase arrangement in each termination point. This has been established by the National Electrical Manufacturers Association.
+Fig. 2.14: Phase arrangement in a busway.
+3-Phase, 3-Wire in busway.
+3-Phase, 4-Wire in busway.
+Fig. 2.15: Busbar representing phases in a busway.
+Fig. 2.16: Number of busbars.
 Number of Busbars.
 The number of bars depends on the number of phases in the power supply and whether or not a neutral or ground is used as shown in Fig. 2.16.Busway Lengths.
 The standard length of a plug-in busway and feeder busway is 10 feet, as shown in Fig. 2.17. A busway is also available in 4 feet, 6 feet and 8 feet lengths.
 Plug-in Outlets.
-A plug-in outlet has the features of a molded guard. This guard prevents accidental finger contact with live conductors as shown in Fig. 2.18. A feeder busway does not have any plug-in outlets.There are a number of components that form a busway system. Some of them have been listed in this section. Certain components available in one type of busway system may not be available in another type.
-Although the components used in various busway systems perform the same or similar functions, they cannot be interchanged from one system to another. Systems are tested and rated as a complete unit and when the components are interchanged, the ratings and system integrity cannot be guaranteed. Fig. 2.19 shows how busbars clamped together with a joint stack or busbars can be bolted.
+A plug-in outlet has the features of a molded guard. This guard prevents accidental finger contact with live conductors as shown in Fig. 2.18. A feeder busway does not have any plug-in outlets.
+Fig. 2.17: Busway lengths.
+Fig. 2.18: Plug-in outlets.
+Practical Exercise.
+Bending or turning the cable in a control panel using a busbar.
+Material required.
+Procedure.
+In a high voltage control panel, thick cables are used to distribute electric
+power to the loads. As shown in Fig. a, these cables are hard and thick, and will not bend even if required. The bus bend bar is a device, that is used to bend the cable without damaging the same. Bended busbars are shown in Figs b and c.Busway System Component.
+There are a number of components that form a busway system. Some of them have been listed in this section. Certain components available in one type of busway system may not be available in another type. Although the components used in various busway systems perform the same or similar functions, they cannot be interchanged from one system to another. Systems are tested and rated as a complete unit and when the components are interchanged, the ratings and system integrity cannot be guaranteed. Fig. 2.19 shows how busbars clamped together with a joint stack or busbars can be bolted.
+Fig. 2.19: Busbar are clamped together with a joint stack.
 Joint Stack.
-A busway system uses a single-bolt joint stack to connect busway sections. The busbars from twobusway sections are slid into a joint stack as shown in Fig. 2.20. The assembly is clamped tightly together with the single bolt located on the joint stack as shown in Fig. 2.21.
-While distributing the electric power using a busway, it is not necessary to always keep the path of the busway straight. As per the requirement it can turn left or right, up or down, ensuring distribution of electric power in all directions. In such a situation, we need components to give the required turn or direction to the busway.
+A busway system uses a single-bolt joint stack to connect busway sections. The busbars from two.
+Fig. 2.20: Joint stack connection.
+Fig. 2.21: Joint stack connecting the busbarbusway sections are slid into a joint stack as shown in.
+Fig. 2.21. While distributing the electric power using a busway,
+it is not necessary to always keep the path of the busway straight. As per the requirement it can turn left or right, up or down, ensuring distribution of electric power in all directions. In such a situation, we need components to give the required turn or direction to the busway.
 Elbows.
 Elbows allow for turns and height changes in a busway system. An elbow can turn the busway system right or left, up or down as shown in Fig. 2.22. Elbows are supplied with a joint stack and covers.
+Up, Left combination elbow.
+Fig. 2.23: Combination elbow in a busway (up left combination elbow).
+Fig. 2.22: Connecting elbow in a busway.
 Combination Elbows.
 Combination elbows can also turn the busway system up or down, and right or left as shown in Fig. 2.23.
 Tees.
 A tee is T-shaped busway. It has three directions. In one section, a new connect can be established, while theother two directions have a joint stack. These joint stacks are used to connect to other busways as shown in Fig. 2.24. Tees can start a new section to the right, left, up, or down. Tees are supplied with two joint stacks.
+Fig. 2.24: Tee connecting a busway.
 Crosses.
 A cross allows a busway run to expand in four directions as shown in Fig. 2.25.
 Offsets.
-Offsets allow the busway system to continue in the same direction. Offsets can move the busway system to the right, left, up, or down. They are supplied with a joint stack as shown in Fig. 2.26. A combination elbow and offset look the same, the difference being that offsets continue in the same direction. An elbow changes the direction of a busway.Cable Tap Boxes.
-In most cases, a busbar is carried by a busway. In the event that a busway is carrying electrical power cables for power distribution, then you need a component, that can connect the cable and busbar. This action can be performed using tap boxes. A tap box is used to connect electrical cables to the busway distribution system. End cable tap boxes can be installed at either end of the busway system as shown in Fig. 2.27.
-Centre or plug-in cable tap boxes can be installed along the length of a busway system as shown in Fig. 2.28. Plug-in cable tap boxes can be used in a plug-in busway.
+Offsets allow the busway system to continue in the same direction. Offsets can move the busway system to the right, left, up, or down. They are supplied with a joint stack as shown in Fig. 2.26. A combination elbow and offset look the same, the difference being that offsets continue in the same direction. An elbow changes the direction of a busway.
+Fig. 2.26: Offset in a buswayCable Tap Boxes.
+End Cable Tap Box.
+Fig. 2.27: End cable tap box.
+In most cases, a busbar is carried by a busway. In the event that a busway is carrying electrical power cables for power distribution, then you need a component, that can connect the cable and busbar. This action can be performed using tap boxes. A tap box is used to connect electrical cables to the busway distribution system. End cable tap boxes can be installed at either end of the busway system as shown
+in Fig. 2.27. Centre or plug-in cable tap boxes can be installed along the length of a busway system as shown in.
+Fig. 2.28. Plug-in cable tap boxes can be used in a plug-in busway.
+Both busbar are connected in center cable tap box.
+Floor Flange, Jam Nut, Level, Nut.
+Fig. 2.28: Installation of a centre tap box along the length of a busway.
 Hangers.
-A busway is supported by various hangers. When a vertical run of a busway passes through a floor, a floor support is required. Spring hangers provide a secure mounting to a busway in riser applications as shown in Fig. 2.29. Several types of hangers are available to suspend the busway from a ceiling, a structural steel support, or mounted to a wall as shown in Fig. 2.30.Flanges.
-Wall, ceiling, and floor flanges are designed to close offthe area around a busway as it passes through a wall, ceiling, or floor. The flange provides an air tight seal around the busway as shown in Fig. 2.31.
+A busway is supported by various hangers. When a vertical run of a busway passes through a floor, a floor support is required. Spring hangers provide a secure mounting to a busway in riser applications as shown in.
+Fig. 2.29: Hanger
+to suspend the busway from a ceiling, a structural steel support, or mounted to a wall as shown in Fig. 2.30.Single Drop Rod Hanger.
+Fig. 2.30: Hangers parts.
+Flanges.
+Wall, ceiling, and floor flanges are designed to close off the area around a busway as it passes through a wall, ceiling, or floor. The flange provides an air tight seal around the busway as shown in Fig. 2.31.
+Fig. 2.31: Flange.
+Assignment 1.
+1. List the components used in a busway system.
+2. List the material that can be used to manufacture a busway.
+Practical Exercise.
+Installation of a busbar in a wiring system.
+Material required.
+Busbar, lugs, spanner, screwdriver, combination plier, drill machineProcedure
+a number of loads in a commercial area and all of them require
+high amount of current for their operation. If we use a wire for the supply to these loads, may as.
+High current will be drawn by the load using outgoing terminal.
+Outgoing terminal to supply different loads
+get the flowing through them is much higher as shown in Fig. a. If such a distribution is used, it will damage the electrical system. To overcome this situation you can use a busbar. Follow the following steps to install a busbar for both low and high voltage panel.
+1. Take a copper busbar of the required length as shown in Fig. b.
+2. Make a hole on the busbar at the required place using a drill machine as shown in Fig. c.
+3. Use a cable instead of wire as shown in Fig. d.
+4. Use the lugs of appropriate sizes to connect to the cable as shown in Fig. e.5. Now, the cable is ready to connect to the busbar as shown in Fig. f.
+6. Align the cable with the busbar as shown in Fig. g.
+7. Screw and tighten them using a screwdriver and spanner for a tight connection as shown in Fig. h.
+Check Your Progress.
+A. Multiple choice questions.
+1. The two types of busways are blank.
+(a) feeder and service entrance.
+(b) feeder and plug-in.
+(c) plug-in and service enter.
+(d) indoor and outdoor.
+2. How many phases are used for heavy voltage supply in the busway?
+(a) Two.
+(b) Four.
+(c) Three.
+(d) Five3. The maximum current rating of a busway with aluminium busbars is blank amperes.
+4. The busbar shown in the figure is used for which busway?
+(a) feeder.
+(b) plug-in.
+(c) service entrance.
+(d) outdoor.
+5. Which of the following is used to provide airtight connection to a busway?
+(a) Reducers.
+(b) Service heads.
+(c) Flanges.
+(d) Expansion fittings.
+6. Which of the following is used to hang the busway?
+(a) End closers.
+(b) Service heads.
+(c) Hanger.
+(d) Flanged ends.
+7. What is the current carrying capacity of a copper busbar?
+(a) 5000 amperes.
+(b) 1000 amperes.
+(c) 2000 amperes.
+(d) 3000 amperes.
+8. Combination elbows can turn a busway system and blank.
+(a) up and right.
+(b) left and down.
+(c) right and left.
+(d) up or down and right or left.
+B. Fill in the blanks.
+1. A blank distributes electrical power throughout a building.
+2. Electrical power in a commercial area can be distributed using blank.
+3. Busways have blank inside their enclosure.4. A standard busbar is made up of blank or blank.
+5. In enclosure, blank tape is used to wrap a busbar.
+6. To provide air tight sealing, blank is used in a busway system.
+7. To continue the busway in the same direction blank is used.
+8. The two types of busways are blank and blank.
+9. To expand the busway in four directions, blank is used.
+10. In high power distribution blank phases and blank neutrals are used in a busway.
+C. State whether the following statements are True or False.
+1. Hangers are used to support a busway. These hangers counter the weight of a busway.
+2. The flange provides an air tight seal around a busway.
+3. Hanger is used to turn the busbar in right or left direction.
+4. Combination elbows can turn a busway system up or down, and right or left.
+5. In a distribution system, electrical power is distributed using a power cable and wires.
+6. NEMA stands for National Electrical Manufacturers Association.
+7. A plug-in busway is dynamic in nature.
+8. A feeder busway is static in nature.
+9. A joint stack is used to terminate a busbar.
+10. A centre tape box is used to hang the bars.
+D. Short answer questions.
+1. What is a busway?
+2. What are the types of a busway? between.
+3. Differentiate plug-in busway.
+4. What is the role of flanges in the busway?
+5. List out the names of various busway system components.6. Identify the components in the following illustration:
+(a) Tee.
+(b) Elbow.
+(c) Feeder Busway.
+(d) Wall Flange.
+(e) Plug-in Unit.
+(f) Plug-in Busway.
+(g) End Closer.
+(h) Plug-in Outlet

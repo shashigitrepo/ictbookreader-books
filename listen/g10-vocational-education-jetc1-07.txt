@@ -1,11 +1,170 @@
-Fibre testing happens at various points to ensure proper performance before and after installation, changing, upgrading, or adding equipment. Fibre testing is the process of verifying the performance of optical fibre cabling. This process includes a range of tests and measurements, such as insertion loss, optical return loss, and fibre length.
-Regularly testing fibre optic cable is an integral part of the maintenance. It ensures the network’s connectivity and system uptime. A visible light source is used to find a fault along a fibre optic cable quickly. A power metre and light source is the best option when looking for and recording the most accurate attenuation levels over a fibre optic cable segment. OTDR (Optical Time Domain Reflectometer) is an excellent tool for troubleshooting issues because of its ability to provide a graph of events along a fibre optic line. By using a combination of all three methods, you can quickly isolate and diagnose issues with your fibre optic cabling and take the necessary steps to upgrade or replace it.
-This unit describes the process of testing optical fibre links by all three methods through practical activities.Testing Optical.
-Fibre Link.
+Testing of Optical Fibre Link.
+Fibre testing happens at various points to ensure proper performance before and after installation, changing, upgrading, or adding equipment. Fibre testing is the process of verifying the performance of optical fibre cabling. This process includes a range of tests and measurements, such as insertion loss, optical return loss, and fibre length. Regularly testing fibre optic cable is an integral part of the maintenance. It ensures the network’s connectivity and system uptime. A visible light source is used to find a fault along a fibre optic cable quickly. A power metre and light source is the best option when looking for and recording the most accurate attenuation levels over a fibre optic cable segment. OTDR (Optical Time Domain Reflectometer) is an excellent tool for troubleshooting issues because of its ability to provide a graph of events along a fibre optic line. By using a combination of all three methods, you can quickly isolate and diagnose issues with your fibre optic cabling and take the necessary steps to upgrade or replace it. This unit describes the process of testing optical fibre links by all three methods through practical activities.Testing Optical Fibre Link.
+Chapter.
 Optical fibre cable (OFC) is made up of glass material. During the installation, a connector may get broken and optical fibre may get damaged. External impact on the cable will lead to the failure in an optical fibre transmission system. Optical fibre communication failure not only causes a direct economic loss, but also causes great inconvenience to people. Therefore, it is important to ensure the wellness of OFC. Testing OFC plays a significant role in monitoring and restoring faults in optical fibre communication systems.
-Testing is done to check the performance of optical fibre elements and systems. Testing is done in different parts, such as fibres, connectors, splices, optical light sources and many more to check the performance of optical fibre parts, cables, and systems. In order to observe the installed system, the installation team frequently takes feedback and tests results. To monitor the installed OFC: 1. Verify the individual splices using OTDR. This will ensure that every splice is working correctly. 2. All fibres must be tested frequently for continuity, correct end-to-end connections, and intermediate losses. 3. Each test is performed depending on the geographical nature of the installation site and the actual layout of the OFC.(c) Optical Time Domain Reflectometer (OTDR).
-It is a measuring device in an optical fibre system. It measures the various parameters of OFC, such as splice loss, measure the cable length, and locate the faults.
-The OTDR is used to collect data. The data produced by the OTDR is typically used to create a picture called as "trace". This information can be stored. Usually, the OTDR analyses the loss at connections and splices. OTDR traces are used for troubleshooting the faults that occured in OFC. Light reflecting back in an optical fibre is the result of reflection or backscatter. Reflections happen when the light travelling through the optical fibre encounters changes in the refractive index. These
-Rayleigh scattering. It is due to density variations in the OFC. Figure 7.17 shows the photons that travel back toward the OTDR are considered backscattered.
-OTDR Operation: A typical OTDR includes eight basic components: the directional coupler, laser generator, time circuit, signal-board computer, Digital SignalProcessor (DSP), the analogy to digital converter, sample-and-hold circuit, and avalanche photodiode. Figure 7.18 is a block diagram of the OTDR showing light launched from laser through the directional coupler into the optical fibre. The directional coupler directs the light, which is returned by the optical fibre
+Testing Optical Fibre.
+Testing is done to check the performance of optical fibre elements and systems. Testing is done in different parts, such as fibres, connectors, splices, optical light sources and many more to check the performance of optical fibre parts, cables, and systems. In order to observe the installed system, the installation team frequently takes feedback and tests results. To monitor the installed OFC:
+1. Verify the individual splices using OTDR. This will ensure that every splice is working correctly.
+2. All fibres must be tested frequently for continuity, correct end-to-end connections, and intermediate losses.
+3. Each test is performed depending on the geographical nature of the installation site and the actual layout of the OFC.4. A lot of time and money can be saved if the installation team knows the correct signal strength, which is to be measured in the installed OFC.
+5. To verify the correct input and output state of OFC, technicians can measure and compare the transmitted and received power. Some of the commonly used test equipment in optical fibre installation, maintenance, repairing are Visual Fault Locator (VFL), Inspection Microscope, and Optical Time Domain Reflectometer (OTDR).
+(a) Visual Fault Locator: This equipment is used to
+visually inspect the fault and leakage of light in the.
+OFC. Let us understand the working of a visual fault locator using practical activity 1.
+Practical Exercises.
+Identify faults using visual fault locator (VFL).
+1. Consider a visual fault locator (VFL). Observe its different parts, such as adapter, battery, and switch as shown in Figure 7.1.
+Fig. 7.1: Visual fault locator.
+2. Starting with adapter, it is used to connect the OFC and various connectors, such as ST-type, SC-type, LC-type. Generally, in VFL 2.5 mm diameter universal adapter is used. The adapter of VFL is shown in Figure 7.2.
+Fig. 7.2: Adapter of visual fault locator3. A battery is fixed from the back portion of VFL. Two batteries of voltage 1.5 V are used in VFL. The battery slot is shown in Figure 7.3.
+Fig. 7.3: Battery slot of visual fault locator.
+4. Last one is switch, this switch has three mode namely OFF, Continuous Wave (CW) and Glint. These three modes are shown in Figure 7.4.
+Fig. 7.4: Three modes of visual fault locator switch.
+5. In OFF mode, light will not appear.
+6. In Continuous Wave (CW) mode, continuous beam of light will come out.
+7. Glint mode helps to find out the correct fibre at the other end of optical fibre if more fibres are present in the cable.
+Practical Exercises.
+Demonstrate continuity testing using VFL.
+Material Required.
+Visual fault locator, optical fibre cable with SC connector, optical fibre cable with LC connector, connector cleaner.
+Procedure.
+1. Consider an optical fibre with SC connector. Clean the connector using 2.5 mm SC cleaner as shown in Figure 7.5.
+Fig. 7.5: SC connector cleaner for 2.5 mm diameter.
+2. After cleaning the SC connector, connect the visual fault locator to SC connector of optical fibre cable as shown in Figure 7.6.
+Fig. 7.6: SC connector connected to the VFL3. Turn ON the light beam, observe the light coming out from the end of OFC as shown in Figure 7.7. If this happens, it shows the OFC has no damage.
+Fig. 7.7: Light travel from one end to other in SC connected OFC.
+4. Consider an optical fibre with LC connector. Clean the connector using 1.25mm LC cleaner.
+5. As you know that the diameter of VFL adapter is 2.5 mm. To connect the VFL adapter to LC-connector of 1.25 mm diameter, the interfacing adapter is used.
+Fig. 7.8: 2.5 mm to 1.25 mm adapter connected to VFL.
+6. This adapter will convert the VFL 2.5 mm diameter to 1.25 mm diameter as shown in Figure 7.9.
+Fig. 7.9: 2.5mm to 1.25mm adapter.
+7. After cleaning the LC connector, connect the VFL to LC connector of OFC as shown in Figure 7.10.
+Fig. 7.10: LC connector cleaner for 1.25mm diameter.
+8. Turn on the VFL, observe the light coming out of the end of OFC as shown in Figure 7.11. If this happens, it shows that the OFC has no damage.
+Fig. 7.11: VFL connected to the LC connected OFC(b) Inspection Microscope: It is equipment used
+to inspect the OFC and connector for any fault or breakage. Let us understand, the working of inspection microscope using the practical activity 3.
+Practical Exercises.
+Demonstrate the parts and functions of the inspection microscope.
+Material Required.
+Procedure.
+1. Consider an inspection microscope. Observe its various parts, such as connector adapters, eyepiece, and switch.
+2. Start with the connector adapter. The SC and LC adapter are shown in Figure 7.12. They are detachable as per the requirement of an optical fibre connector.
+Fig. 7.12: Adapter in the microscope (a) SC adapter (b) LC adapter.
+3. The eyepiece has a lens as shown in Figure 7.13 and is used to focus inside the OFC. The focus of lens can be adjusted using the knob on the microscope.
+Fig. 7.13: Adjustable knob of the lens.
+4. Pressing the switch of inspection microscope will turn it ‘ON’. This will provide an image of optical fibre ends and connector ends.
+Demonstrate the inspection of fibre and connector ends using inspection microscope.
+Material Required.
+Inspection microscope, optical fibre cable.
+Procedure.
+1. Consider an inspection microscope and OFC. Connect them as shown in Figure 7.14.
+Fig. 7.14: Inserting the optical fibre cable into inspection microscope2. If required adjust the screw of the connector adapter of microscope to align the optical fibre cable as shown in Figure 7.15.
+Fig. 7.15: Adjustable screw of the microscope.
+3. Observe the OFC through the eyepiece of microscope, see the image of fibre and connector ends. Check for any contamination in the ends of fibre and connector.
+Fig. 7.16: Optical time domain reflectometer.
+(c) Optical Time Domain Reflectometer (OTDR):
+It is a measuring device in an optical fibre system. It measures the various parameters of OFC, such as splice loss, measure the cable length, and locate the faults. The OTDR is used to collect data. The data produced by the OTDR is typically used to create a picture called as "trace". This information can be stored. Usually, the OTDR analyses the loss at connections and splices. OTDR traces are used for troubleshooting the faults that occured in OFC. Light reflecting back in an optical fibre is the result of reflection or backscatter. Reflections happen when the light travelling through the optical fibre encounters changes in the refractive index. These reflections are called Fresnel reflections, Backscatter, or Rayleigh scattering. It is due to density variations in the.
+OFC. Figure 7.17 shows the photons that travel back toward the OTDR are considered backscattered.
+Fig. 7.17: Backscattered photons.
+OTDR Operation: A typical OTDR includes eight basic components: the directional coupler, laser generator, time circuit, signal-board computer, Digital Signal.Processor (DSP), the analogy to digital converter, sample-and-hold circuit, and avalanche photodiode. Figure 7.18 is a block diagram of the OTDR showing light launched from laser through the directional coupler into the optical fibre. The directional coupler directs the light, which is returned by the optical fibre.
+Analog to digital converter
+Sample-andhold circuit.
+Fig. 7.18: Block representation of OTDR
 to the avalanche photodiode. The avalanche photodiode converts light energy into electrical energy. The electrical energy is sampled at a very high rate by the sampleand-hold circuit. The sample-and-hold circuit converts the electrical value to a numerical value. The numerical value is processed by the digital signal processor and then after processing it will be stored in memory and then displayed on the screen. OTDR Display: The OTDR shows the time or distance on the horizontal axis and amplitude on the vertical axis. On the horizontal axis, measuring unit is metres or kilometres, and dB (decimal) is the vertical axis. OTDR Setup: Correct setting leads to more accurate results. When setting up the OTDR, select the correct fibre type, wavelength, range, resolution, pulse width, refractive index, and backscatter coefficient.
+Launch cable interconnection, Mechanical splice, Receiver cable interconnection.
+Fig. 7.19: Graphical display of signal in OTDRPractical Exercises.
+Identify the parts of OTDR.
+Optical time domain reflectometer, pen, notepad.
+1. Consider an OTDR. Identify and name its functional keys as shown in Figure 7.20. These keys are named as USB Ports, Power Key, Charging Indicator, Soft Keys, Enter Key, Rotary Knob, Arrow Keys, Setup Key, Ethernet Port, DC Supply Connectors, Menu Key.
+Visible light source port, USB type-A port, DC power supply, connector, Top panel
+OTDR/Light source port Optical power metre port Menu key Real time key AVG key.
+Rotary knob Enter key Arrow keys.
+Bottom panel ESC key.
+Setup key LED Power switch.
+Fig. 7.20: Different parts of OTDR.
+2. Observe and note the functions of different keys and indicators.
+Power Port: It is the slot through, which the supply is provided, i.e., AC or DC. USB type-A Port: Used to connect a memory device or USB printer. USB type-B Port: Used to connect the OTDR to the personal computer. Indicator: The charging indicator is used to indicate the charging status of OTDR. A power indicator is used to indicate the status of the power supply, i.e., ON or OFF. Ethernet Port: Used to connect the network. Display: It shows the graphical view of the traces. It also has some options to control with the soft keys. Escape Key: It is used to return to the previous menu.Setup Key: It is used to setup the measurement condition, system setup and file operation menus. Real Time Key: It is used to start-stop the real time optical pulse measurement. AVG Key: It is used to start/stop averaged optical pulse measurement. Rotary Key: It is used to change the features, change settings and move the cursor. Enter Key: It is used to confirm procedures and settings. Arrow Keys: It is used to change values, move between digits and move the cursor. Power Switch: It is used to turn ON or OFF the OTDR.
+Practical Exercises.
+Demonstrate to measure the splice loss in optical fibre cable.
+Material Required.
+OTDR, optical fibre cable, notepad, pen.
+Procedure.
+1. Consider an OTDR. Connect it with OFC.
+2. Consider a spice joint in the OFC.
+3. Now, launch the light pulse into the OFC and observe the graph in the OTDR.
+4. Observe the splice loss in the graph. Trace it using OTDR.
+5. Amount of light loss at the splice joint in decibel, is displayed by the OTDR.
+6. Note the reading of splice loss at the splice joint and, then trace the graph.
+CHECK YOUR PROGRESS.
+A. Multiple Choice Questions.
+1. Which of the following is not used as fault detector in optical fibre cable?
+(a) Optical time domain reflectometer (OTDR).
+(b) Visual fault locator.
+(c) Inspection microscopy.
+(d) Connector.
+2. Which of the following instrument is used to find the distance of the fault occurrence in optical fibre cable?
+(a) OTDR.
+(b) Visual fault locator.
+(c) Inspection microscopy.
+(d) Connector3. The word baseline trace or trace is a familiar term used in blank instruments.
+(a) Optical time domain reflectometer (OTDR).
+(b) Visual fault locator.
+(c) Inspection microscopy.
+(d) Power metre.
+4. Splice loss can be determined using blank the instrument.
+(a) OTDR.
+(b) Visual fault locator.
+(c) Inspection microscopy.
+(d) Power metre.
+5. Which of the following instrument have the adjustable knob control?
+(a) OTDR.
+(b) Visual fault locator.
+(c) Inspection microscopy.
+(d) Power metre.
+6. What size of adapter is used in VFL?
+7. Which of the following instruments has ethernet port connectivity?
+(a) OTDR.
+(b) Visual fault locator.
+(c) Inspection microscopy.
+(d) Connector.
+8. Which of the following functions of the escape key in OTDR?
+(a) Go to the next menu.
+(b) Cancel the task.
+(c) Start the light pulse.
+(d) Back to the previous menu.
+9. In which of the following instruments term glint is used?
+(a) OTDR.
+(b) Visual fault locator.
+(c) Inspection microscopy.
+(d) Power metre.
+10. In which of the following instrument term CW or Continuity Wave mode is used?
+(a) OTDR.
+(b) Visual fault locator.
+(c) Inspection microscopy.
+(d) Power metre.
+B. Fill in the Blanks.
+1. Visual fault locator has blank modes.
+2. In the continuous mode of the visual fault locator, light beam is blank.
+3. The diameter of the LC connector is blank.
+4. The diameter of the SC connector is blank.
+5. Visual microscope uses blank part to focus the optical fibre cable.6. In a visual microscope, an adjustable blank is used to align the optical fibre cable.
+7. In the optical time domain reflectometer, blank is used to connect a memory device or USB printer.
+8. An optical time domain reflectometer, blank is used to connect the OTDR to the personal computer.
+9. In optical fibre cable, reflection due to a change in reflective index is known as blank.
+10. In the OTDR display, the horizontal axis represents blank and vertical axis represents blank.
+C. State whether True or False.
+1. The amount of light loss in decibels is displayed by the OTDR.
+2. Digital signal processing is not performed by the OTDR.
+3. Two batteries of 10V is used in visual fault locator.
+4. Visual microscope used as a light source in optical fibre communication.
+5. Universal connector cleaner is used to clean the SC and LC connector.
+6. Continuous light mode will help to identify a fibre among number of optical fibre.
+7. Glint mode will generate the blinking light beam.
+8. Eyepiece in visual microscope is use to visualise the contamination in the ends of fibre.
+9. OTDR is used to measure the loss in OFC, length of OFC and locate the fault.
+D. Short Answer Questions.
+1. List the name of different functional keys of OTDR.
+2. Define the terms (a) Visual Fault Locator.
+(b) Optical Time Domain Reflectometer (OTDR).
+(c) Connector Cleaner.
+(d) Inspection Microscope

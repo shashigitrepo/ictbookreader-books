@@ -1,53 +1,594 @@
-Biometric systems work on computing device, such as laptop, iPad, tablet or smartphone, and requires an essential software to work which is known as operating system. Biometric devices are connected with computing devices or is an integrated selfcontained unit. An integrated biometric attendance system uses Android operating system while Windows or Linux operating system can be used in a computer. The biometric devices take input from the user and the data is processed in the server. The server also needs an operating system to process the biometric data. When any device or software is operated over a period of time its maintenance and updating is also essential as failure or wear and tear of any component in the biometrics system can cause a problem in operations.
-In this unit, you will understand the need and importance of operating system, its features, functions, and also updating and maintenance.Suppose your father gifts you a bicycle for your birthday and you are exicted to ride it. But as soon as you sit on it, you are unable to balance. Simply owning the cycle cannot help you ride it. Similarly, using an operating system is like riding a bicycle. One cannot use a computer without understanding the functioning of an operating system. In this session, you are going to understand the concept of operating system and embedded operating system. You will also understand the various jobs that can be performed by the operating system. For biometric data collection, we require a different interface. One such interface has also been discussed in this session.
+Operating System and System Maintenance.
+Introduction.
+Biometric systems work on computing device, such as laptop, iPad, tablet or smartphone, and requires an essential software to work which is known as operating system. Biometric devices are connected with computing devices or is an integrated self-contained unit. An integrated biometric attendance system uses Android operating system while Windows or Linux operating system can be used in a computer. The biometric devices take input from the user and the data is processed in the server. The server also needs an operating system to process the biometric data. When any device or software is operated over a period of time its maintenance and updating is also essential as failure or wear and tear of any component in the biometrics system can cause a problem in operations. In this unit, you will understand the need and importance of operating system, its features, functions, and also updating and maintenance.Session 1: Operating System.
+Suppose your father gifts you a bicycle for your birthday and you are exicted to ride it. But as soon as you sit on it, you are unable to balance. Simply owning the cycle cannot help you ride it. Similarly, using an operating system is like riding a bicycle. One cannot use a computer without understanding the functioning of an operating system. In this session, you are going to understand the concept of operating system and embedded operating system. You will also understand the various jobs that can be performed by the operating system. For biometric data collection, we require a different interface. One such interface has also been discussed in this session.
 Operating System.
+Fig. 3.1: Operating system interface.
 An operating system (OS) is a system software that manages computer hardware resources and provides services for programs. OS is an interface between the user and the computer hardware. It allows you to communicate with the computer hardware. It is impossible to use computing hardware without OS. Fig. 3.1 shows an operating system interface. The hardware is placed at the center, the operating system is at the upper level, the User interface is on the next level and the applications are at the outer most level. The User can interact with hardware only through applications.
-The kernel and shell are the main parts of an operating system. Any command given by the user first goes to the shell. The shell interprets it and sends it to the kernel. The kernel processes the request and displays the result on the screen. Fig. 3.2 shows that the kernel is close to the hardware while shell can interact with the kernel and the user. • Kernel: is a bridge between the shell and hardware. It is the core of the operating system as every operation is performed by it. It is responsible for running programs and providing secure access to the hardware.• Shell: acts as an interpreter to convert the commands from the user to a machine code. Shells present in different types of operating systems are of two types—command line shells and graphical shells. The command line shells provide a command line interface while graphical line shells provide a graphical user interface.
-Operating systems are classified as Desktop OS and Server or Network OS. Windows and Linux OS comes for both the Desktop as well as Server OS. Desktop OS is used for single computer while Network OS is installed in server. OS are open source or proprietary. Linux is the open source while Windows is proprietary OS. Desktop OS, such as Windows, Linux, Unix are used for computer while Android and iOS are used in mobile devices, such as tablet and smartphone. OS are classified into different types depending on processing—(i) Single user, (ii) Multiuser, (iii) Multitasking, (iv) Multiprocessing and (v) Embedded. • Single user OS:  is used by a single user in a single computer for performing a single task. MS-DOS is an example of single user OS. It is not in use now. Fig. 3.3 shows a user using single user OS.
-• Single user multitasking OS.
-allows execution of more than one task or process at a time. A user can perform multiple tasks, such as working on the document, printing and listening music at a time. For this, the processor time is divided amongst different tasks. Windows, Linux and Mac OS, are the examples of multitasking OS. Fig. 3.4 shows a single user multitasking OS. • Multiuser OS: allows to be used by multiple users at a time. It is used in networking where data and applications are accessed by multipleusers at the same time. The server OS, such as Windows server, Linux server and Unix server are examples of multiuser OS. Fig. 3.5 shows the such multiuser OS.
-• Multiprocessing OS: has two or.
-more processors running in parallel. It is also called parallel processing. It is used for complex applications, where processing of multiple processes is required. Windows, Linux and UNIX OS supports for multiprocessing. Fig. 3.6 shows multiprocessing OS. In Fig. 3.6 there are three processors–A,B,C. OS manages three different processes running on different processors. Other processes D, and E are kept in que by OS. This is because there is no processor available for their execution. This is how OS manages multiple processes in the computer system. • Embedded OS: is embedded in a device in the ROM. They are specific to a device and are less resource intensive. They are used in appliances like microwaves, washing machines, traffic control systems, Fig. 3.7 shows the embedded OS and standard OS.
-Embedded OS.
-Standard OS.
-Application Software Application Software
-Middleware Middleware
-Middleware Middleware
-Device Driver Device Driver
-Operating System
-Kernel Device Driver Device DriverEmbedded System.
-An embedded system has software embedded in computer hardware as shown in Fig. 3.8. It is dedicated to a specific part of an application or product of a larger system. An embedded system has three main components—embedded system hardware, embedded system software and operating system.
-Airplanes, smartphones, gaming machine, cameras, tablets, printers, electronic medical diagnosis machines, modern cars all use embedded systems for their performance improvement. Fig. 3.9 shows a block diagram of biometric embedded system. It contains sensors, programming software, hardware, storage and output interface.
-Functions of the Operating System.
-An operating system controls and manages the various resources, such as CPU, memory, and input/output devices for optimum use of computer system. Operating system performs some basic task, such as recognising the input from keyboard or mouse, sending output to the display units, keeping track of files and directories on the hard disk, and controlling the peripheral devices, such as printer, scanner. The tasks performed by the operating system are briefly explained below.
-• Input/output management: in a computer,.
-transfer of information from or to the CPU and main memory is considered as Input/Output (I/O). Input and Output devices are used to perform I/O operations. Users should access all devices in a uniform manner. In order to use these devices optimally, they should be managed properly by the system. An operating system manages all I/O devices used in the biometric system. OS maintain security of the devices and optimise the performanceof the I/O system. Iris scanner, fingerprint scanner, face‑capturing cameras can also be controlled by using operating system installed on the computer. Fig. 3.10 shows that I/O instruction is issued to an I/O device and the program executes in ‘busywaiting’ (idle) mode till the I/O is completed. During the busy-wait period the processor is continually interrogating to check if the device has completed I/O.
-• Data management: the data.
-is organised into logical groups that are called files. By using operating system, we can create a file and such file can be stored, read and can be written by using the commands of operating system. Creation, updating, modification and removal or deletion of a file can be achieved through an operating system.  Fig. 3.11 shows data management of operating system. • Memory management: is one of the important task performed by the OS. Memory management is important in multitasking where the OS requires switching of memory from one process to another. Every single program requires some memory space for its execution, which is provided by the memory management unit (MMU). Every computer has a primary memory and secondary memory. Primary memory or RAM of a computer system can be managed by using operating system. It is basically a large array of words with each word having its own address. When the user asks the CPU for access of such memory locations, then it can be achieved through operating system. OSloads the data into RAM and executes the data or program from memory. After completing the execution of program the memory space is made free and is made available for other programs. Fig. 3.12 gives an outlook of memory management of the operating system. • Process management: every job to be performed by the computer system is scheduled in the form of processes. These processes are managed by the operating system. A process is a program in a state of execution. A Running process can be created, Start
-Ready Terminated executed and stopped. A process changes its Wait state during execution as shown in Fig. 3.13.
-•  Start is the initial state when a new process is first started or created. •  Ready when the process is waiting to be assigned to a processor, it is in the ready state. •  Running when the processor is executing the process, it is in the running state. •  Waiting when the process is waiting for some resources or operation then it is in the waiting state. •  Terminate or exit once the process finishes its execution, it is terminated by the operating system and removed from main memory. • Device management is responsible for managing all the devices including the storage device and input output devices. The OS keep track of the status of all the internal or external devices as they are free or busy. If a device requested by a process is free at a specific time, the OS allocates that device to the process. It allocates the devices, such as I/O devices for I/O operations and otherperipherals as and when required by the processes. Once the processes gets completed then devices are made free so that they can be allocated to the other processes whenever required. An OS manages the devices in a computer system with the help of device controllers and device drivers. Fig. 3.14 shows the process flow of device management in operating system. • File management operating system manages all files of the computer system. File management is the process of manipulating files and keeping track of all files in computer system. It includes the process of creating, modifying and deleting the files. OS manages opening and closing of files whenever required. It finds and allocates the file required for the process. When the process is executed it closes the file and remove the file allocation. Fig. 3.15 shows the general hierarchy of the storage in an operating system. The root directory is present at the highest level in the hierarchical structure. It includes all subdirectories in which the files are stored. Subdirectory is a directory present inside another directory in the file storage system. Fig. 3.15, d1, d2, …..d9, indicates the directions at different lends. F1, F2 …………. F13 indicates files at different levels. • User interface is close to the user. It allows users to easily access and communicate with the applications and the hardware. The users can interact with the computer by Command Line Interface (CLI) and Graphical User Interface (GUI).
-• Command Line Interface (CLI) is also known.
-as command line interpreter. It allows to interact user by using commands issued by theuser on the command prompt. The CLI accepts the text based commands on the command line or terminal and executes them. In CLI the correct syntax of commands has to be used, hence the commands need to be remembered by the user. CLI was used by the OS of the early days. DOS and Unix operating systems are the examples of CLI. Although the modern OS are GUI based but it also has command prompt. For example, the CLI of Ubuntu Linux is shown in Fig. 3.16. Have the command prompt indicated by and sign. The name of the terminal appears before the command prompt as shown in Fig. 3.16.
-• Graphical User Interface (GUI) is a modern.
-operating system, such as Windows, Linux and Mac all uses GUI. GUI is easy to operate and userfriendly. GUI use graphics to display the various commands.
-The interface consists of icons, menus, windows and pointers. The user need not to learn the commands, instead, the user can give instructions by moving the pointer on the screen using a mouse and pressing the mouse button. Fig. 3.17 shows the GUI of Ubuntu Linux OS.
-• Time sharing management.
+Structure of operating system.
+The kernel and shell are the main parts of an operating system. Any command given by the user first goes to the shell. The shell interprets it and sends it to the kernel. The kernel processes the request and displays the result on the screen. Fig. 3.2 shows that the kernel is close to the hardware while shell can interact with the kernel and the user.
+Fig. 3.2: Operating system interface showing placement of kernel.
+Kernel: is a bridge between the shell and
+hardware. It is the core of the operating system as every operation is performed by it. It is responsible for running programs and providing secure access to the hardware.Shell: acts as an interpreter to convert the
+commands from the user to a machine code. Shells present in different types of operating systems are of two types—command line shells and graphical shells. The command line shells provide a command line interface while graphical line shells provide a graphical user interface.
+Types of operating systems.
+Operating systems are classified as Desktop OS and Server or Network OS. Windows and Linux OS comes for both the Desktop as well as Server OS. Desktop OS is used for single computer while Network OS is installed in server. OS are open source or proprietary. Linux is the open source while Windows is proprietary OS. Desktop OS, such as Windows, Linux, Unix are used for computer while Android and iOS are used in mobile devices, such as tablet and smartphone. OS are classified into different types depending on processing—(i) Single user,
+(ii) Multiuser, (iii) Multitasking, (iv) Multiprocessing and (v) Embedded.
+Single user OS: is used by a single user in a
+single computer for performing a single task. MS-DOS is an example of single user OS. It is not in use now. Fig. 3.3 shows a user using single user OS.
+Fig. 3.3: Single user OS.
+Single user multitasking OS:
+allows execution of more than one task or process at a time. A user can perform multiple tasks, such as working on the document, printing and listening music at a time. For this, the processor time is divided amongst different tasks. Windows, Linux and Mac OS, are the examples of multitasking.
+OS. Fig. 3.4 shows a single user multitasking OS.
+Fig. 3.4: Single user multitasking OS.
+Multiuser OS: allows to be used by multiple
+users at a time. It is used in networking where data and applications are accessed by multipleusers at the same time. The server OS, such as Windows server, Linux server and Unix server are examples of multiuser OS. Fig. 3.5 shows the such multiuser OS.
+Fig. 3.5: Multiuser OS.
+Operating System process A running process B running process C running process D in queue process E in queue.
+Multiprocessing OS: has two or
+more processors running in parallel. It is also called parallel processing. It is used for complex applications, where
+multiple processes is required. Windows, Linux and UNIX OS supports for multiprocessing. Fig. 3.6 shows multiprocessing OS. In Fig. 3.6 there are three processors–A,B,C. OS manages three different processes running on different processors. Other processes D, and E are kept in que by OS. This is because there is no processor available for their execution. This is how OS manages multiple processes in the computer system.
+Fig. 3.6: Multiprocessing OS.
+Embedded OS: is embedded in a
+device in the ROM. They are specific to a device and are less resource intensive.
+in appliances like microwaves, washing machines, traffic control systems,
+Fig. 3.7: Embedded OS and Standard OSEmbedded System
+software embedded in computer hardware as shown in Fig. 3.8. It is dedicated to a specific part of an application or product of a larger system. An embedded system has three main
+system hardware, embedded system software and operating system. Airplanes, smartphones, gaming machine, cameras, tablets, printers, electronic medical diagnosis machines, modern cars all use embedded systems for their performance improvement. Fig. 3.9 shows a block diagram of biometric embedded system. It contains sensors, programming software, hardware, storage and output interface.
+1; 2; 3; Cancel. 4; 5; 6; Clear. 7; 8; 9; Enter. *; 0; #.
+Fig. 3.8: Embeded system.
+Functions of the Operating System
+and manages the various resources, such as CPU, memory, and input/output devices for optimum use of computer system. Operating system performs some basic task, such as recognising the input from keyboard or mouse, sending output to the display units, keeping track of files and directories on the hard disk, and controlling the peripheral devices, such as printer, scanner. The tasks performed by the operating system are briefly explained below.
+Fig. 3.9: Biometric embedded system.
+Input/output management: in a computer,
+transfer of information from or to the CPU and main memory is considered as Input/Output (I/O). Input and Output devices are used to perform I/O operations. Users should access all devices in a uniform manner. In order to use these devices optimally, they should be managed properly by the system. An operating system manages all I/O devices used in the biometric system. OS maintain security of the devices and optimise the performanceof the I/O system. Iris scanner, fingerprint scanner, face‑capturing cameras can also be controlled by using operating system installed on the computer. that.
+Fig. 3.10: Input output management
+instruction is issued to an I/O device and the program executes in ‘busywaiting’ (idle) mode till the I/O is completed. During the busy-wait period the processor is continually interrogating to check if the device has completed I/O.
+Fig. 3.11: Data management.
+Data management: the data
+is organised into logical groups that are called files. By using operating
+can create a file and such file can be stored, read and can be written by using the commands of operating system. Creation, updating,
+and removal or deletion of a file can be achieved through an operating system. Fig. 3.11 shows data management of operating system.
+Memory management: is one of the important
+task performed by the OS. Memory management is important in multitasking where the OS requires switching of memory from one process to another. Every single program requires some memory space for its execution, which is provided by the memory management unit (MMU). Every computer has a primary memory and secondary memory. Primary memory or RAM of a computer system can be managed by using operating system. It is basically a large array of words with each word having its own address. When the user asks the CPU for access of such memory locations, then it can be achieved through operating system. OSloads the data into RAM and executes the data or program from memory. After
+the execution of program the memory space is made free and is made available for.
+Fig. 3.12: Memory management.
+Process management: every job to be performed
+by the computer system is scheduled in the form of processes. These processes are managed by the operating system. A process is a program in a state of execution. A Ready
+process can be created, executed and stopped. A process changes its state during execution as shown in Fig. 3.13. Stages of the process.
+Fig. 3.13: Different states of process in process management.
+Start is the initial state when a new process is
+first started or created.
+Ready when the process is waiting to be assigned
+to a processor, it is in the ready state.
+Running when the processor is executing the
+process, it is in the running state.
+Waiting when the process is waiting for
+some resources or operation then it is in the waiting state.
+Terminate or exit once the process finishes
+its execution, it is terminated by the operating system and removed from main memory.
+Device management is responsible for managing
+all the devices including the storage device and input output devices. The OS keep track of the status of all the internal or external devices as they are free or busy. If a device requested by a process is free at a specific time, the OS allocates that device to the process. It allocates the devices, such as I/O devices for I/O operations and other.
+Fig. 3.14: Device managementperipherals as and when required by the processes. Once the processes gets completed then devices are made free so that they can be allocated to the other processes whenever required. An OS manages the devices in a computer system with the help of device controllers and device drivers. Fig. 3.14 shows the process flow of device management in operating system.
+File management operating system manages all
+files of the computer system. File management is the process of manipulating files and keeping track of all files in computer system. It includes the process of creating, modifying and deleting the files. OS manages opening and closing of files whenever required. It finds and allocates the file required for the process. When the process is executed it closes the file and remove the file allocation. Fig. 3.15 shows the general hierarchy of the storage in an operating system. The root directory is present at in
+the includes all subdirectories in which the files are stored. Subdirectory is a directory present inside another directory in the file storage system.
+Fig. 3.15: File Management.
+Fig. 3.15, d1, d2, …..d9, indicates the directions at different lends. F1, F2 …………. F13 indicates files at different levels.
+User interface is close to the user. It allows
+users to easily access and communicate with the applications and the hardware. The users can interact with the computer by Command Line.
+Interface Interface (GUI).
+(CLI) and.
+Command Line Interface (CLI) is also known
+as command line interpreter. It allows to interact user by using commands issued by thecommand prompt. The CLI accepts the text based commands on the command line or terminal
+executes them. In CLI the correct syntax of commands has to be.
+Fig. 3.16: Command Line Interface of Ubuntu Linux OS
+the commands need to be remembered by the user. CLI was used by the OS of the early days. DOS and Unix operating systems are the examples of CLI. Although the modern OS are GUI based but it also has command prompt. For example, the CLI of Ubuntu Linux is shown in Fig. 3.16. Have the command prompt indicated by and sign. The name of the terminal appears before the command prompt as shown in Fig. 3.16.
+Graphical User Interface (GUI) is a modern
+operating system, such as Windows, Linux and Mac all uses GUI. GUI is easy to operate and user-friendly. GUI use graphics to display the various commands.
+interface consists of icons, menus, windows and pointers. The user need not to learn the commands,
+the user can give instructions by moving the pointer on the screen using a mouse and pressing the mouse button.
+Fig. 3.17: Graphical User Interface of Ubuntu Linux OS.
+Time sharing management
 in network environment the number of users can use the same computer system in parallel. In time sharing management the each user is allocated certain amount of time to access to the hardware of the computer system. This access time is moved from one user to another user rapidly, so that every user feels that the computer hardware is available for all the time to them. As the number of user increases the response time decrease. Time sharing managesthe CPU time. This time sharing management between the number of users of the computer hardware is performed by the operating systems. Fig. 3.18 shows time sharing management of operating system.
-Advanced Features of.
-Operating System.
-Apart from the above mentioned tasks modern operating system performs many other tasks, such as security management, deadlock prevention and virtual storage. • Security management in security management the security of one user is protected from other users. The security management helps to secure and protect the computer system internally as well as externally. Internal security is the protection of activities of one process from the activities of another process. External security refers to security of data, programs and various resources of the computer system against unauthorised access. External security is necessary specially when the computer is on a network or connected to Internet. • Deadlock prevention the situation where the resource shared by two or more processes cannot continue, because the resource required by a process is held by another, is called deadlock. Fig. 3.19 shows deadlock prevention. For example, the resource A is allocated to process 1 and resource B is allocated to process 2, and later process 1 requests resource B, which is held up by process 2, similarly the process 2 requests resource A which is held up by process 1. All such processes are halted and waiting to free up the resources. Thus, the deadlock occurs. OS ensures that this condition does not hold and deadlock is prevented. OS allocatesthe resources so that deadlock can be avoided. If deadlock cannot be avoided, OS tries to recover it.
-• Virtual.
-storage.
-management.
-sometimes a program is much larger in size than the storage capacity of a computer system. In multiprogramming, many programs are located in the memory along with the OS. In such a case operating system makes use of secondary memory, which is termed as virtual memory. Such virtual storage management can be achieved through operating system. Fig. 3.20 shows that the physical memory gets fully utilised by certain applications. Hence, some portion of secondary memory is used as virtual memory.
+Advanced Features of Operating System.
+User 1 Fig. 3.18: Time sharing management.
+Apart from the above mentioned tasks modern
+performs many other tasks, such as security management, deadlock prevention and virtual storage.
+Security management in security management
+the security of one user is protected from other users. The security management helps to secure and protect the computer system internally as well as externally. Internal security is the protection of activities of one process from the activities of another process. External security refers to security of data, programs and various resources of the computer system against unauthorised
+is necessary specially when the computer is on a network or connected to Internet.
+Deadlock prevention the situation where the
+resource shared by two or more processes cannot continue, because the resource required by a process is held by another, is called deadlock.
+Fig. 3.19 shows deadlock prevention. For example, the resource A is allocated to process 1 and resource B is allocated to process 2, and later process 1 requests resource B, which is held up by process 2, similarly the process 2 requests resource A which is held up by process 1. All such processes are halted and waiting to free up the resources. Thus, the deadlock occurs. OS ensures that this condition does not hold and deadlock is prevented. OS allocates.
+Fig. 3.19: Deadlock preventionthe resources so that deadlock can be avoided. If deadlock cannot be avoided, OS tries to recover it.
+Virtual
+sometimes a program is much larger in size than the storage capacity of a computer system. programs
+in memory along with the OS. In such a case operating system makes use of secondary memory, which is termed as virtual memory. Such virtual storage management can be achieved through operating system. Fig. 3.20 shows that the physical memory gets fully utilised by certain applications. Hence, some portion of secondary memory is used as virtual memory.
+Fig. 3.20: Virtual storage management.
 Examples of Operating System.
-Operating systems are normally preloaded on the computer that you purchase. But it is possible that you can upgrade or you can install the operating system on computer hardware. There are three most common types of operating system— Microsoft Windows, Mac OX and Linux. For mobile devices, such as phones, and tablet computer, the commonly used operating systems are Apple iOS and Google Android. • Microsoft Windows is a graphical user interface (GUI) operating system. In this GUI system all the programs or commands of operating system are available in the form of icons, buttons and menus. Everything within the operating system is clearly displayed on the screen by making a combination of graphics and text. Whenever we want to execute any command or program, the corresponding icon needs to be clicked. There are various versions of Microsoft Windows OS available. Most recent version of Microsoft Windows OS is Windows 10, which is released in 2015. Theearlier versions are Windows 8 released in 2010 and Windows 7 released in 2009. Microsoft Windows is one of the most popular single user operating system. Fig. 3.21 shows typical desktop of Microsoft Windows 10 operating system.
-• Linux is a family of open source operating systems. It means that this OS can be modified and distributed by anyone around the world. OS, such as Windows and Mac OS are proprietary. It means that they can be modified only by the company that owns it. Whenever you want to use proprietary software on your computer system you need to purchase it by paying the cost so that you can get a user license. Linux is a freeware, you need not pay any cost and you can use it for free on your computer system. There are various distributions of Linux, such as Ubuntu, Debian, Fedora, Redhat, Mandriva, each having various versions. For example, the latest version of the Ubuntu Linux is 20.10. Ubuntu releases are given code names using an adjective and an animal with the same first letter. For example, Ubuntu 15.10 (Wily Werewolf), Ubuntu 16.04 LTS (Xenial Xerus), Ubuntu 16.10 (Yakkety Yak), Ubuntu 17.04 (Zesty Zapus), Ubuntu 17.10 (Artful Aardvark), Ubuntu 18.04 LTS (Bionic Beaver), Ubuntu 18.10 (Cosmic Cuttlefish) and Ubuntu 19.04 (Disco Dingo). A desktop image that runs Linux is shown in Fig. 3.22. Linux is also available in the form of GUI. Every program in the Linux OS is displayed in the form of icon, button or graphics. By clicking on the icon or buttonwe can execute that appropriate program. There are many distributions of Linux and accordingly they have named Linux differently. For example we have Ubuntu, Linux mint, Fedora, Suse, Red Hat as the different distribution names of the Linux.
-• Mac OS  is an.
-operating system that is created by apple. It is preloaded OS on Macintosh computer or Macs. An image of Mac OS screen is shown in Fig. 3.23. This operating system has a graphical user interface (GUI). But the GUI of Mac OS is different from that of Microsoft Windows. All the commands and programs available in Mac OS are displayed in the form of icons or buttons. By clicking appropriate buttons, we can execute that program.
-There are various versions of Mac OS. Most recent version of Mac OS is OS X, which is pronounced as OS 10. The latest version released on 24 September 2018 is MAC OS 10.14 and is named as Mojave (Liberty). The earlier versions of Mac OS OS X 10.11: El Capitan (Gala) realised in 30 September 2015, OS X 10.10: Yosemite (Syrah) - 16 October 2014, OS X 10.9 Mavericks (Cabernet) - 22 October 2013, OS X 10.8 Mountain Lion (Zinfandel) - 25 July 2012, OS X 10.7 Lion (Barolo) - 20 July 2011.
+Operating systems are normally preloaded on the computer that you purchase. But it is possible that you can upgrade or you can install the operating system on computer hardware. There are three most common types of operating system— Microsoft Windows, Mac OX and Linux. For mobile devices, such as phones, and tablet computer, the commonly used operating systems are Apple iOS and Google Android.
+Microsoft Windows is a graphical user interface.
+(GUI) operating system. In this GUI system all the programs or commands of operating system are available in the form of icons, buttons and menus. Everything within the operating system is clearly displayed on the screen by making a combination of graphics and text. Whenever we want to execute any command or program, the corresponding icon needs to be clicked.
+There are various versions of Microsoft Windows OS available. Most recent version of Microsoft Windows OS is Windows 10, which is released in 2015. Theearlier versions are Windows released
+and Windows 7 released in 2009. Microsoft
+one of the most popular single user operating system. Fig.
+3.21 shows typical desktop of.
+Linux is a family of open source operating
+systems. It means that this OS can be modified and distributed by anyone around the world. OS, such as Windows and Mac OS are proprietary. It means that they can be modified only by the company that owns it. Whenever you want to use proprietary software on your computer system you need to purchase it by paying the cost so that you can get a user license. Linux is a freeware, you need not pay any cost and you can use it for free on your computer system. There are various distributions of Linux, such as Ubuntu, Debian, Fedora, Redhat, Mandriva, each having various versions. For example, the latest version of the Ubuntu Linux is 20.10. Ubuntu releases are given code names using an adjective and an animal with the same first letter. For example, Ubuntu 15.10 (Wily Werewolf), Ubuntu 16.04 LTS (Xenial Xerus), Ubuntu 16.10 (Yakkety Yak), Ubuntu 17.04 (Zesty Zapus), Ubuntu 17.10 (Artful Aardvark), Ubuntu 18.04 LTS (Bionic Beaver), Ubuntu.
+18.10 (Cosmic Cuttlefish) and Ubuntu 19.04 (Disco Dingo). A desktop image that runs Linux is shown in Fig. 3.22. Linux is also available in the form of GUI. Every program in the Linux OS is displayed in the form of icon, button or graphics. By clicking on the icon or button.
+Fig. 3.22: Ubuntu Linux desktopwe can execute that appropriate program. There are many distributions of Linux and accordingly they have named Linux differently. For example we have Ubuntu, Linux mint, Fedora, Suse, Red Hat as the different distribution names of the Linux.
+Mac OS is an
+operating system that is created by apple. It is preloaded OS on Macintosh computer or Macs. An image of Mac OS screen is shown in
+a graphical user interface (GUI). But the GUI of Mac OS is different from that All
+commands programs available in Mac OS are displayed in the form of icons or buttons. By clicking appropriate buttons, we can execute that program. There are various versions of Mac OS. Most recent version of Mac OS is OS X, which is pronounced as OS 10. The latest version released on 24 September 2018 is MAC OS 10.14 and is named as Mojave (Liberty). The earlier versions of Mac OS OS X 10.11: El Capitan (Gala) realised in 30 September 2015, OS X 10.10: Yosemite (Syrah) - 16 October 2014, OS X 10.9 Mavericks (Cabernet) - 22 October 2013, OS X 10.8 Mountain Lion (Zinfandel) - 25 July 2012, OS X 10.7 Lion (Barolo) - 20 July 2011.
+Fig. 3.23: Mac OS screen.
 OS for Mobile Devices.
-Earlier OS that were having discussed are designed for desktop and laptop computers. But these OS are not suitable for mobile devices such as smart phones and tablet computers. The most commonly used OS for mobile devices are Apple iOS and Google android.This OS is commonly used in Apple mobile phones and iPads. In this OS, the programs or commands that are available are given or displayed in the form of icons or graphical buttons. The screens of an iPhone and iPad are given in Figs. 3.24 (a) and (b).
-These are not fully featured OSs and therefore they are unable to run all the software that can be run on desktop or laptop computers. But still these OS are powerful and we can do a lot of things on mobile devices, such as browsing the web, watching movies, listening to music, playing games and many other things that we normally do on desktop. The latest version of iOS is iOS 14 released in 2020. The earlier versions are iOS 13 released in 2019, iOS 12 released in 2018, iOS 11 released in 2017 and iOS 10 released in 2016. Apple automatically updates OS on iPhones and iPads whenever the new version is released. Apple iOS is said to be the most secure OS on the mobile devices, as only a few viruses can affect Apple iOS.
-Google Android OS is another OS that is used for mobile devices, such as mobile phones and tablet computers. This OS is specifically designed for mobile devices. This OS also has a graphical user interface (GUI) where the most of the programs are available in the form of icons or graphical buttons. Whenever we click on any buttons, then the corresponding program gets executed. The screen of Android OS on mobile phones and tablets is shown in Figs 3.25 (a) and (b).
-Android OS is one of the popular OS in the world as many companies, such as Samsung, Google and even Indian mobile companies make use of this OS for their mobile devices. By using these devices, we can perform many functions, such as telephone call, browsing a website, identifying location by using maps, bank transactions and many other daily routine tasks. We can maintain a calendar, notes and presentations by using such mobile devices. The Android started its version from Android 1.0 and 1.1. After the version 1.0
+Earlier OS that were having discussed are designed for desktop and laptop computers. But these OS are not suitable for mobile devices such as smart phones and tablet computers. The most commonly used OS for mobile devices are Apple iOS and Google android.Apple iOS.
+Fig. 3.24 (a): iPhone screen.
+Fig. 3.24 (b): iPad screen
+mobile phones and iPads. In this OS, the programs or commands that are available are given or displayed in the form of icons or graphical buttons. The screens of an iPhone and iPad are given in Figs. 3.24 (a) and (b). These are not fully featured OSs and therefore they are unable to run all the software that can be run on desktop or laptop computers. But still these OS are powerful and we can do a lot of things on mobile devices, such as browsing the web, watching movies, listening to music, playing games and many other things that we normally do on desktop. The latest version of iOS is iOS 14 released in 2020. The earlier versions are iOS 13 released in 2019, iOS 12 released in 2018, iOS 11 released in 2017 and iOS 10 released in 2016. Apple automatically updates OS on iPhones and iPads whenever the new version is released. Apple iOS is said to be the most secure OS on the mobile devices, as only a few viruses can affect Apple iOS.
+Android OS.
+Fig. 3.25 (a): Android screen on mobile.
+Fig. 3.25 (b): Android screen on tablets.
+Google Android OS is another OS that is used for mobile devices, such as mobile phones and tablet computers. This OS is specifically designed for mobile devices. This OS also has a graphical user interface (GUI) where the most of the programs are available in the form of icons or graphical buttons. Whenever we click on any buttons, then the corresponding program gets executed. The screen of Android OS on mobile phones and tablets is shown in Figs 3.25 (a) and (b). Android OS is one of the popular OS in the world as many companies, such as Samsung, Google and even Indian mobile companies make use of this OS for their mobile devices. By using these devices, we can perform many functions, such as telephone call, browsing a website, identifying location by using maps, bank transactions and many other daily routine tasks. We can maintain a calendar, notes and presentations by using such mobile devices. The Android started its version from Android 1.0 and 1.1. After the version 1.0and 1.1, every other Android version has been named. Latest version of Google Android is Android 9.0 named as Android Pie was released in 2018. The previous versions are Android 8.0 named as Android Oreo was released in 2017, Android 7.0 named as Android Nougat was released in 2016, Android 6.0 named as Android Marshmallow was released in 2015 and Android 5.0 named as Android Lollipop was released in 2015.
+Practical Activity 1.
+List the system elements of various operating systems.
+Material required.
+Computer with various operating systems Windows, Linux, iPad with iOS, tablet mobile phone with android operating systems.
+Procedure For Windows.
+1. Start the desktop computer which has Windows 10 operating system and observe its user interface.
+2. Identify and list the various apps that appear on the desktop.
+3. List the common user interface elements of the Windows 10 as given below.
+Microsoft store.
+Calendar.
+Weather or News.
+Calculator.
+Skype.
+For Linux Ubuntu.
+1. Start the desktop computer which has Ubuntu Linux operating system and observe its user interface.
+2. Identify and list the various apps that appear on the desktop.
+3. List the common user interface elements of the Windows 10 as given below.
+Panels.
+Menu.
+System tray.
+Launcher.
+Dashboards.
+File manager.
+Terminal emulator.
+Text editor.
+Display manageriOS.
+1. Start the iPad or tablet and observe its user interface.
+2. Identify and list the various icons on the initial screen.
+3. List the various default apps of iOS as given below.
+Contact.
+YouTube.
+Play store.
+Email.
+Android.
+1. Take an android tablet or smartphone and observe its user interface.
+2. Identify and list the various apps on the initial screen.
+3. List the various default apps of android OS as given below.
+Play store.
+Calendar.
+Gmail.
+Messaging.
+Gallery.
+File Manager.
+Practical Activity 2.
+Perform common tasks in various operating systems.
+Material required.
+Computer with various operating systems Windows, Linux, iPad with iOS, tablet, mobile phone with android operating systems.
+Procedure.
+Windows OS: Create a document in Microsoft Word 1. Start the computer with Microsoft Windows operating system.
+2. After loading the Microsoft windows, locate the icons or apps for Microsoft Office > Microsoft Word.
+3. Open the application in Microsoft Word by clicking on it.
+4. Create a document in MS Word.
+5. Enter text in the document.
+6. Apply the required formatting feature.
+7. Save the document on the disk.
+8. Exit the application Microsoft Word.
+9. Similarly, open the other installed applications, such as MS Excel, MS Power Point.
+10. Perform the relevant task on it, save your work on the disk and exit the application.
+11. Take the print of the document printed by using the installed printer.Linux OS: perform the above task in Ubuntu Linux operating system. Android OS: similarly perform the following task in android operating system.
+1. Open the Google play store.
+2. Download a scanner app from the Google play store.
+3. Open the app.
+4. Scan some documents using this app and send or share the scanned documents to your friends via email or WhatsApp.
+Operating System Interface for Biometric Data Collection.
+The biometric data collection required for an application, such as Aadhaar card, we require the interface program to get installed or our existing computer system. Fig. 3.26 shows one such sample program ‘Aadhaar Enrolment Client’. Once we click on the Aadhaar Enrolment Client icon, the enrolment window will open as shown in Fig. 3.27. The data entry form shown in Fig. 3.27 is used to enter the various types of biometric data, such as face, fingerprints and iris images.
+Fig. 3.26: Aadhaar Enrolment Client Window Software.
+Fig. 3.27: Aadhaar Enrolment WindowCheck Your Progress.
+A. Fill in the blanks.
+1. The software that manages computer memory, processor and its hardware is called blank.
+2. Operating system is a (an) blank between and user and computer hardware.
+3. We cannot use computer hardware without blank.
+4. When hardware and software are added together to perform a specific function it is called blank system.
+5. Aeroplane, smartphone and gaming machines are examples of blank system.
+6. Input, output and device management is performed by blank.
+7. File creation, updating and modification is referred to as blank.
+8. Loading of the data or program in memory and executing program from the memory is called blank.
+9. Allocation of the CPU to the different processes is known blank.
+10. Allocation of the files to different processes is called blank.
+11. When a number of users use the same computer system in parallel then it is blank management.
+12. In time sharing management every user is allocated a small amount of CPU time and it is known as blank time.
+13. In multiuser operating system the security of one user is protected from the other user and it is referred to as blank management.
+14. When two or more processes cannot continue because they want to share the same resource then this situation is called blank.
+B. Multiple choice questions.
+1. Microsoft Windows is blank operating system.
+(a) single user.
+(b) multi user.
+(c) open source.
+(d) time sharing.
+2. Which of the following does not support more than one program at a time?
+(a) DOS.
+(b) Linux.
+(c) Windows.
+(d) Mac.
+3. Linux is a blank operating system.
+(a) open source.
+(b) proprietary.
+(c) Unix.
+(c) mobile4. Which one of the following is not a multitasking operating system?
+(a) Windows.
+(b) MS DOS.
+(c) Unix.
+(d) Linux.
+5. The primary purpose of an operating system is to blank.
+(a) make the most efficient use of computer hardware.
+(b) allow people to use the computer.
+(c) keep the programmer engaged.
+(d) make the computer easier to use.
+6. Virtual memory means blank memory.
+(a) primary.
+(b) secondary.
+(c) Both (a) and (b).
+(d) None of the above.
+7. The latest version of Microsoft Windows operating system is blank.
+(a) Windows 98.
+(b) Windows 8.
+(c) Windows 10.
+(d) Windows 15.
+8. Operating system developed by the Apple corporation is blank.
+(a) Window.
+(b) Linux.
+(c) Mac.
+(d) Android.
+9. Which of the following is an open source operating system?
+(a) Window.
+(b) Linux.
+(c) Mac.
+(d) Android.
+10. Which of the following is an operating system for mobile device?
+(a) Window.
+(b) Linux.
+(c) Mac.
+(d) Android.
+11. Android 8.0 is named as blank.
+(a) Android Oreo.
+(b) Android Marshmallow.
+(c) Android Lollipop.
+(d) Android Nougada.
+12. In 2018 Apple released blank.
+(a) iOS 11.
+(b) iOS 12.
+(c) iOS 13.
+(d) iOS 14.
+C. State whether the following statements True or False.
+1. Operating system is an application software.
+2. Operating system allows to communicate with computer hardware.
+3. Modern cars are not examples of embedded system.
+4. Input/output device management can be performed by using operating system.5. Data and file management cannot be performed by using operating system.
+6. In process management threads are managed by the operating system.
+7. Only single user can access a computer system in time sharing management.
+8. Virtual storage management can be achieved through operating system.
+9. Microsoft Windows has a graphical user interface.
+10. Mac operating system was developed by Microsoft.
+11. Windows and Mac operating systems are proprietary software.
+12. Ubuntu, Red hat and Fedora are different distributions of Linux operating system.
+13. Mobile devices, such as tablets and mobile phones do not have an operating system.
+D. Short answer questions.
+1. What is a mobile operating system? State the features of a mobile operating system.
+2. Differentiate between single user and multiuser operating systems.
+3. List the features of Windows operating system.
+4. State the features of Linux operating system.
+5. State the different types of tasks that can be performed using an operating system.
+6. What are the advanced features of an operating system?
+7. What are the different types of operating systems?
+Session 2: Maintenance of Biometric System.
+Biometric systems require regular maintenance, else there are chances that the system will not work or the data in the system might get lost. In this session, we are going to study the concept of system maintenance and virus and malware software, importance of taking backup of data. Various antivirus software have also been discussed in this session.
+Biometric System Maintenance.
+Any working system is evaluated by its intended performance. The results obtained from the evaluation process help to determine whether the system is effective and efficient. The process of monitoring, evaluating andmodifying the existing systems to make the required or desirable improvements may be termed as system maintenance. System maintenance is an ongoing activity, which covers a wide variety of activities, including removing program and design errors, updating documentation and user support. Accurate setup, configuration and working of the hardware, software and network components are important in a biometric system. Failure of any component in the biometrics system can compromise the security of assets, operations, the safety of personnel and the accuracy of reporting systems. Biometric system maintenance involves the maintenance of biometric devices, networks, cameras and related systems, operating system and applications that support are controlled by the biometrics solution.
+Virus, Antivirus and Malware Software.
+Malware.
+It is the short form for malicious software. It can harm a computer system, interfere with users’ data, or make the computer perform actions without the users’ knowledge or permission. The use of a computer involves various threats. Malicious software or Malware or malicious codes cause serious harm to computers and networks in many ways. Some examples of such effects are listed below.
+Spyware (spies on
+you).
+Adware (pop up
+adverts all the time).
+Root kits (allows a
+hacker full access to your computer).
+Decreased efficiency of the computer, such as
+improper function, or re-starts again and again.
+Destruction or malfunction of software.
+Inability to install other software.
+Weakened computer hardware.
+Damage of computer networks.
+Data theft and destruction.
+Reduction of the storage capacity of the hard
+disk by storing unnecessary documents and filesA few types of harmful software and how it can cause damage have been discussed below.
+Computer virus is a piece of software that can.
+‘infect’ a computer, that is, it will install itself and copy itself to other computers, without the users’ knowledge or permission. Computer viruses gain entry into the computer through a computer program and spread rapidly within the computer causing enough harm. Viruses can enter a computer through networks, a USB flash drive, external devices like memory chips, or through e-mail. Viruses enter the system as executable files. In other words, the viruses always remain active within the computer. Most computer viruses come with some kind of ‘payload’ — the malware that does something to your computer. For example, the virus might install some spyware, it might search your computer for credit card information, or it might install software that gives someone remote control of your computer.
+Computer worms also act similar to computer
+viruses. Worms, however, are capable of acting and spreading alone using e-mail attachments, false websites and instant messages.
+Spyware.
+Trojan horse is a harmful software based on
+the Greek trojan horse constructed using wood. It presents itself as harmless and enters the system without the knowledge of the user. Trojan horse spyware makes the user uncomfortable by unnecessary opening up windows, producing different desktops, deleting documents and stealing data. Further, it allows other harmful software to gain entry. Trojan enters computer with
+unlike computer viruses and worms, the trojan horse does not spread by itself.Adware is displaying unnecessary notices on
+these advertisements, adware collects commercial information. Adware is not harmful as other computer viruses but disturbs the by displaying ads on the browsers.
+Bots are derived from the word ‘robots’. Bots
+is a harmful software that functions on its own communicating with other networks. Bots are used to collect personal information through Internet messages and conversations.
+Hijacker is capable of misdirecting a user to a
+different website through the Internet, to collect information regarding trade, commerce and advertisements. Hijacker, is similar to adware.
+Phishing is the art of deceiving users to collect
+information about bank accounts or electronic accounts. E-mail is used for the purpose. Such mail is sent through a popular organisation or a friend together with a link for access. With a click on the link, or by filling forms, valuable information and cash deposits related to the unsuspecting user gets stolen.
+Spam is unauthorised e-mail. Most often, spam
+mails are advertisements about products or a mail from any unknown person. The mailbox can get filled with such mails and make the user uncomfortable. Also, spam may collect e-mail addresses that can be used unlawfully for frauds.
+Safeguarding Computer and Network from Harmful Software.
+There are some simple things you can do to help prevent a virus infecting your computer:
+1. Always install the latest version of anti-virus software and keep it up-to-date.
+2. Install anti-malware software that stops software installing without your knowledge.3. Never download and install software from unsecure source.
+4. Do not open e-mail attachments without scanning them.
+5. Do not click suspicious links in websites.
+6. Be careful with the use of a USB memory. Check USBs for possible viruses using antivirus software.
+7. Do not trust cracked versions of software from file-sharing sites. These have viruses and other malware added to them—a Trojan horse.
+If the computer is connected to the Internet.
+1. access secure websites. Check URL for verification.
+2. select only secure websites for the download of software or other material. Before downloading, check it by using antivirus software.
+3. be careful when opening e-mails. Where necessary use
+antivirus attachments.
+4. do not click on suspicious links in e-mail. Avoid opening suspicious e-mails.
+5. avoid suspicious advertisements or messages.
+6. do not enter personal information without checking on security.
+7. use firewall, virus guards, e-mail filters to avoid the risk.
+Some secure, popular antivirus software to be installed on a computer are as follows.
+1. Avast Antivirus AVG Antivirus.
+2. K7 Antivirus.
+3. Digital Defender Antivirus.
+4. Kaspersky Antivirus.
+5. Panda Cloud Antivirus (B).
+6. Microsoft Security Essentials.
+7. Norton Antivirus.
+8. Bit Defender Antivirus.
+9. McAfee Antivirus.
+10. Quick Heal AntivirusPractical Activity 3.
+Updating of windows defender and scanning using Windows defender.
+Material required.
+Computer with Windows 10 operating system.
+Procedure.
+1. Open Windows Defender program either using Start menu search as shown in Fig. a or clicking its icon in system tray, and then check the current version and installed date of definition.
+2. The Windows Defender will open as shown in Fig. b.3. Click on Virus and threat protection, a window will open as shown in Fig. c.
+4. Click on Virus and threat protection updates.
+5. Click on Check for updates as shown in Fig. d. This window will also show the Threat definition version and last updated date.
+6. It will check for updating Windows defender. If your computer is connected to the Internet, it will automatically download the most recent definitions. The updated version of Windows defender is now ready to scan the disk.
+7. To scan the hard disk drive of your computer, open the Windows defender.8. Select and click on Virus and threat protection tab as shown in Fig. e.
+9. Click on the Scan now button to quick scan the hard disk of your computer.
+10. Click on Run a new advanced scan to explore the advanced options. Select the appropriate option Full scan, Custom scan or Offline scan and then click on Scan now as shown inMaintenance of the System.
+Regular maintenance of the system involves:
+Setup and clean up successful setup of a
+biometrics system hinges first and foremost on accurate registration of unique identifiers, for example, fingerprint or iris scans—that are entered into a database. If the registration process is faulty, the system will deliver false positives or erratically deny access. Administration of the database also needs to be meticulous—much like other access control technologies, if someone leaves the company or their status changes, the database must be updated and ‘cleaned’. This is crucial as biometrics databases usually have a limit to the number of registrations they can efficiently process. Exceed this and the system slows down, stalls and begins to fail, affecting operational and productivity efficiencies and increasing risk. In excessive use of biometric system, such as 3000 to 4000 transactions per day there is a chance of wear and tear. All the physical components that make up the system need to be regularly assessed for mechanical or other failure. If the biometrics reader gets grimy or is damaged — through use or exposure to harsh environments or the elements, such as rain, dust, heat. It can literally collapse the entire system. Biometrics secured access is also of little use if the door granting access has faulty locking units. In addition, network access and reliability, including quality of service, need to be regularly reviewed to ensure the biometrics system and all the processes it enables access, time and attendance can operate and respond efficiently.
+Maintenance Optimises Performance.
+Regular maintenance of biometric system on an average for every three months can reduce the occurrences of faults or extends the life of the biometric system. It also helps to optimise the performance of the system so that you need not have its repair and maintenance at it is crucial level at the end by service provider. It is better to have maintenance contract with some agency. It includes doing the necessary diagnostics on allsystems, critically assessing the network, the database, environmental factors and the impact of other devices on the biometrics and related systems.
+Cleaning biometric hardware.
+It is often observed while making fingerprint entry in biometric attendance system; the finger rests during the scanning process and could not properly capture a fingerprint image. The regular use of biometric hardware devices especially fingerprints reader leaves residues or other foreign materials on the surface. The biometric hardware devices are like most other electronic equipment, which requires maintenance.
+Wear and Tear in Fingerprint Biometric Devices.
+Due to regular use of biometric devices the hardware will undergo wear and tear as the end users place their fingers or palms on the device for recognition. The fingerprint readers have shorter life spans due to the fact that an end user must make physical contact with the fingerprint sensor in order for the device to capture a print and identify through a biometric software interface. Within environments where staff is prone to having dirty, greasy, or grimy fingers due to their job responsibilities, it is recommended to clean hands before using either of the fingerprint readers. The dirty residue, oils or other materials on the surface of a fingerprint reader result in false acceptance of data.
+Cleaning easy scan fingerprint reader.
+To clean the fingerprint reader, dampen a lint-free cloth or cotton swab with alcohol or acetone. Gently rub the cloth across the sensor surface in a left and right direction. Move slowly down the sensor to cover the entire surface area. Repeat this process 2–3 times. Visually observe that no residual solution remains on the sensor. Abrasive materials are not recommended for cleaning the fingerprint reader.
+Cleaning the fingerprint reader.
+The scanning surface of the fingerprint scanner is coated with a thin film of silicone. This silicone layer helps theFig. 3.28: Cleaning fingerprint sensor
+reader to capture more ridge detail from rough, dirty and other potentially difficult prints. Treat the silicone layer with care as it is not removable or replaceable. It is not recommended to use alcohol-based industrial cleaning solvents on the scanning surface. The repeated use of such products will definitely lead to the silicone layer on the scanning surface becoming damaged. Such damage will result in decreased capture sensitivity, and will negatively impact the scanner’s performance. A piece of scotch tape, placed sticky side down and then peeled off, should be sufficient to remove any dust or latent oil or dirt build-up caused by normal use. The frequency of use for the tape will vary depending on the amount of traffic a scanner experiences. Typically, once a week should be reasonable as shown in Fig. 3.28. If something unusual does happen, like something sticky gets spilled on the scanner surface, a small amount of mild ammonia-based cleaner (e.g., Windex) can be sprayed onto a cloth (not paper) and blotted or gently wiped on the problem area. Blot the area dry and use scotch tape to remove any leftover particulate. Do not use paper-based products (e.g., paper towels) to clean the surface as they will leave small paper particles stuck to the silicone. You should not spray any cleaners directly on the scanning surface. You should never use an alcohol-based cleaner on the scanning surface. This procedure should only be used if something out of the ordinary gets onto the scanning surface—scotch tape alone will be sufficient for normal maintenance of the scanning surface. It is possible that with heavy use the silicone layer on the scanning surface may become slightly cloudy over time. Use of a mild cleaner, as described above, may help to remove this cloudiness.
+Vascular Biometric Readers — Finger Vein and Palm Vein.
+In vascular biometric readers end users have not to make contact with the sensor that captures the image of the finger or palm vein for recognition. It did not mean that these readers would not be susceptible to becomingdirty but cleaning frequency dropped significantly and the contactless sensor meant a longer life for the hardware. Here is the breakdown of how to clean each vascular reader:
+Finger Vein (FV) scanner maintenance.
+Before performing the FV Scanner maintenance,
+remove the USB cable. Keeping the cable connected with the USB connector during maintenance may cause failures.
+For FV Scanner maintenance, be careful not to
+allow water to come in contact with the inside of FV Scanner. This may cause malfunctioning.
+Do not clean the device using organic solvents,
+such as gasoline and alcohol. This may cause malfunctioning. Maintenance of the external part of the FV Scanner should be about once a month or whenever required according the condition of the scanner. Clean the external part of the scanner by rubbing it with a soft piece of cloth. If dirt is not removed by doing this, soap the surface to be cleaned with detergent and clean using a tightly wrung out piece of damp cloth. If dirt remains, immerse the piece of cloth into water and cleaning detergent, wring tightly and apply to remove the dirt.
+Scanning area maintenance method.
+Use a soft piece of cloth to clean the scanning
+area.
+Lift up and remove the front part of the device
+where the finger is placed.
+Clean the scanning area using a soft piece of
+cloth. In case of big and obvious dirt particles, remove these before cleaning.
+Place the support back into its position once the
+cleaning is finished.
+Palm Vein (PV) scanner maintenance.
+Before performing the PV Scanner maintenance, remove the USB cable. Keeping the cable connected with the USB connector during maintenance may cause failures.For PV scanner maintenance, be careful not to
+allow water to come in contact with the inside of the PV Scanner. This may cause malfunctioning.
+Do not clean the device using organic solvents,
+such as gasoline and alcohol. This may cause malfunctioning. Maintenance of the external part of the PV scanner is required according the condition of the scanner. Clean the external part of the scanner by rubbing it with a soft piece of cloth. If dirt is not removed by doing this, soap the surface to be cleaned with natural detergent and clean using a tightly wrung out piece of damp cloth. If dirt remains, immerse the piece of cloth into water and cleaning detergent, wring tightly and apply to remove the dirt.
+Sensor maintenance
+is regular and systematic cleaning of the enrolment stations to avoid ‘ghost fingerprint’ effect, especially in the case of consultation processes taking place in heavily used check points.
+Software Maintenance.
+Software maintenance actually consists of preventive, adaptive and corrective maintenance. enhancing.
+Perfective
+and modifying the biometric system to respond to changing user requirements and organisational needs, improving biometric system efficiency. changing.
+Adaptive
+the application to adjust it to a new hardware or software environment for biometric system. Adaptive maintenance may involve, for example, moving an application from a mainframe to a client or server environment in biometric system, or converting it from a file to a database environment. correcting discovered.
+Corrective
+error biometric system.Procedure.
+A software maintenance procedure consists of three steps:
+1. Understanding the biometric software to be modified and identifying the biometric device targeted for maintenance.
+2. Modifing the appropriate biometric components of the application system without adversely affecting the rest of the biometric system.
+3. Testing and thus validating the modified biometric components, as well as the entire biometric system.
+Disk Defragmenter.
+Basically biometric devices are connected through a computer system. After long use of computer system there will be a need of disk fragmentation of hard disk for optimal use of hard drive to save biometric data file. The disk defragmenter is another tool that comes with Windows and is used for many different solutions. The main function of the disk defragmenter is to reassemble fragmented files. Whenever a file is modified in any way, the computer stores the file in broken pieces across the hard drive rather than putting the whole file in one spot. This can lead to system malfunction and poor performance because your computer must search for all the pieces of a specific file before it can display it. The disk defragmenter searches for all pieces of every file on your hard drive and reassembles the files into a specific location. This increases the speed at which files are displayed and results in less delay when opening files or programs. Fig. 3.29 (a) shows the disk before defragmentation and.
+Fig. 3.29 (a): Disk before fragmentation.
+Fig. 3.29 (b): Disk after fragmentationPractical Activity 4.
+To defragment hard disk.
+1. Click on the window button. In the search box, type disk defragmenter, and then, click disk defragmenter.
+2. Select the disk to defragment.
+3. Click ‘Analyse disk’ to determine whether the disk needs to be defragmentation.
+4. Once Windows is finished analysing the disk, check the percentage of fragmentation on the disk in the Last Run column. If the number is above 10%, defragment the disk.
+5. Click defragment disk.
+6. Disk defragmenter might take from several minutes to finish, depending on the size and degree of fragmentation of hard disk.
+Checking for Updates for Applications.
+Always check for updates of important applications as mentioned below.
+1. Browsers—Google Chrome, Safari, Opera and Firefox.
+2. Documents—OpenOffice, Adobe Reader, SumatraPDF, Foxit Reader, CutePDF, LibreOffice, PDF Creator Microsoft.
+3. Security—Quick.
+Security, Essentials, Avast, AVG, Norton, McAfee, Malware, Bytes, Ad-Aware, Spybot, Super AntiSpyware.
+4. Online Storage or Backup—Carbonite, Dropbox, Google Drive, Mozy, Microsoft SkyDrive, Biometric data backup and storage.
+5. Create system recovery disks and, if applicable, a file backup plan and create system recovery disks.
+Practical Exercise.
+1. Give the steps to perform disk defragmentation.
+2. Give the steps for taking back up of important data on your computer system.Check Your Progress.
+A. Fill in the blanks.
+1. The process of monitoring, evaluating and modifying the existing system to deliver the desirable performance is called blank.
+2. Biometric system maintenance involves maintenance of blank and blank.
+3. The efficiency of computer system gets decreased because of blank software.
+4. A piece of software that can infect a computer system is called blank.
+5. The computer virus that spreads using email attachment or instant messages is known as blank.
+6. The harmful software that is based on the Greek horse is called blank.
+7. The software that opens unnecessary windows and produces different desktops is called blank.
+8. When unnecessary advertisement are displayed on the screen then this software is called blank.
+9. The harmful software that communicates on its own with other networks is called blank.
+10. Personal information through Internet messages is collected by the software is known as blank.
+B. Multiple choice questions.
+1. Misdirection of the user to a different website is called blank.
+(a) spam.
+(b) phishing.
+(c) hijacking.
+(d) Trojan horse.
+2. When the user information about their bank accounts is collected through email then such activities is called blank.
+(a) spam.
+(b) phishing.
+(c) hijacking.
+(d) Trojan horse.
+3. When the advertisement about the product or a mail from unknown person is received in the mailbox then it is called blank.
+(a) spam.
+(b) spyware.
+(c) adware.
+(d) malware.
+4. When unnecessary notices are displayed on the screen such as commercial advertisement then it blank.
+(a) both.
+(b) phishing.
+(c) virus.
+(d) adware5. If you receive an e-mail with an attachment file then blank.
+(a) do not open the attachment without scanning.
+(b) open the attachment immediately.
+(c) open the attachment after some time.
+(d) never open the attachment.
+6. The most commonly affected device by the computer viruses is the blank.
+(a) keyboard.
+(b) mouse.
+(c) pen drive.
+(d) hard disk drive.
+7. While accessing the website on Internet always prefer blank.
+(a) http.
+(b) https.
+(c) httpe.
+(d) httpm.
+8. Computer virus is a blank.
+(a) hardware.
+(b) sensor.
+(c) arch.
+(d) software.
+9. Windows defender is a blank.
+(a) spyware.
+(b) antivirus program.
+(c) malware.
+(d) application software.
+C. State whether the following statements are True or False.
+1. You can download and install software from unsecure sources.
+2. One should not click on suspicious links.
+3. Use trusted and cracked versions of software.
+4. Do not enter personal information without security check.
+5. A biometric system with multiple transactions per day do not have wear and tear.
+6. Rain, dust and heat can damage a biometric system.
+7. Regular maintenance of the biometric system is not necessary.
+8. Abrasive material is recommended for cleaning a scanner.
+9. Biometric software maintenance must be performed at regular intervals.
+10. Optimal use of hard disk is possible by using disk defragmenter.
+D. Short answer questions.
+1. What do you understand by maintenance and updating of a software?
+2. Give the steps to defragment a hard disk drive.
+3. How are the biometric systems maintained?
+4. How can hardware biometric devices be maintained?
+5. List the steps for maintenance of fingerprint scanner.6. List any four tips to safeguard your computer while using the Internet.
+7. What is computer virus? State the different types of viruses.
+8. What is antivirus? State the different types of antivirus software.
+9. Give the steps for updating of antivirus and cleaning of the computer system using antivirus.
+Session 3: Updating of Biometric System.
+In earlier days, computers were big in size and had low speed. But modern computes are small in size with enhanced speed. We need to replace old technology with the new one. One has to check the compatibility of the existing hardware with the new hardware and updated versions of new devices. In the same way software as well operating system comes with new versions. The updates of operating system may be installed whenever available. The updating technology requirements of biometric systems are poorly understood and neglected. Most biometric systems have basic needs, such as cleaning of the lenses or plates, sensor recalibration when the components or the environment changes, software updates to keep pace with hardware changes, and so on. Evolution of large-scale systems while in use requires careful pretesting to verify the ability to migrate from the old technology to the new and have both coexist in the system simultaneously. Some system components may change without maintaining backward compatibility. Technologies will change significantly over the expected lifespan of a system, and biometric components may need to be updated. In general, biometric systems may be similar to other computer-based systems in that useful lifetimes cannot be expected to surpass 5 to 7 years without becoming obsolete. Unlike some computer-based systems, however, biometric systems are likely to have a critical hardware component, making upgrades and replacements more logistically challenging than, say, pushing software updates to a networked information system.For example, consider the simple case of a single fingerprint sensor, deployed to provide data security rather than convenience by controlling access to a laptop. In normal operation, this application will be limited to repeated private interactions between the owner and machine for the machine’s full life. However, a sensor can fail from simply wearing out, from Physical damage due to rough usage, from a dirty environment, or from intentional damage by an unauthorised user who obtains control of the machine. The fingerprint acquisition and/or fingerprint matching software, or the file with the enrolled biometric template—a software issue—can also be corrupted. Quality control, especially in large-scale systems, is critically important. When engineering a biometric system, planning how to ensure continued high-quality performance is key. At the same time, mechanisms are needed to detect and accommodate degraded performance, should it occur.
+Components of Biometric System.
+A biometric system is a complex system comprising various components, such as (i) Computer system,
+(ii) Biometric devices (iii) Biometric technology and.
+(iv) Biometric software. Updating of biometric system involves updating of its components.
+Need of Upgradation.
+All electronic devices have a limited span of life. There is a depreciation of about 20 to 30% in case of electronic devices. Hence the electronic devices becomes absolute in a span of 3 to 5 years. Therefore it is necessary to upgrade the electronic devices in the span of 3 to 5 years. In biometric system, biometric devices are used extensively. For example, a punching device is used by several people throughout the day. All these devices are continuously working 24 x 7, once they are installed. Many times we find that the environment conditions of these devices are not good. Sometimes they are exposedto the sunlight and rain also. All such things causes wear and tear of the biometric devices. Hence it becomes necessary to upgrade the biometric devices in a span of 3 to 5 years. Biometric technology is enhancing in a rapid pace. A lot of new modification are added in hardware and the biometric algorithms. Hence, it is necessary to upgrade the biometric system at regular intervals so that the user can have an access to the advanced technology.
+Updating of Biometric Hardware.
+Biometric hardware comprises computer system and various biometric devices, such as punching machine or biometric attendance system, iris scanner, camera and fingerprint or palm scanner. If we observe the development of these devices over a period of last 20 years, then we easily find that these devices and their functionality is changing at rapid pace. For example, in early days people make use of LAN-based biometric devices. But now most of the devices are cloud-based devices and they do not require any wired connection. Cloud-based devices makes use of android operating system. Most of the cloud-based devices are platform independent devices and hence they can be used on any platform. Also observe that the data of these devices is stored on the cloud server. Therefore, a large amount of data can easily stored and accessed by using these devices. Companies can easily maintain these devices by using Internet technology, i.e., online maintenance of these devices is possible. If we observe the various performing parameters then we can easily differentiate between the modern biometric devices and old biometric devices. Modern biometric devices has a very high verification speed. Almost instantly authentication is done without any time gap. In early days these machines requires certain amount of time which is about 2 to 3 seconds for the purpose of authentication. The size of the devices is reduced drastically. Modern devices are compact in size and can be easily installed on the wall. These devices consist of high quality optical sensors. The resolution quality is more than 500 dots per inch.The error rates in the modern biometric devices are reduced. These devices can also work on battery. Due to the advancement in the battery technology it is possible to have several hours backup for these devices. The restriction on the number of users of these devices is almost removed because of large availability of the storage space on server.
+Table 3.1: Comparison of specifications or parameters of old and modern
+biometric devices. Device; Specifications or parameters; Old device; Modern device. Computer system; Processor; 2.44 GHz; 4.2GHz. Primary Memory; 512 MB; 8 GB. Secondary storage; 500 GB; 1TB. Cost; 30,000; 55,000. Printer; Type; Laser printer; Multi-function printer. Speed; 1 to 20 ppm; 55 ppm. Printing quality; Low; High. Cost; 6,000; 15,000. Fingerprint sensor; Optical scanner; Simple scanner sensor; Optical scratch free sensor. Operating system; Windows 2000,Windows Server 2003/2007/2008, Linux; Windows 7,8,10, Windows Vista, Windows 2000, Windows Server 2003/2007/2008 Linux, Windows ME, Windows 98 SE SDK, Libraries and Drivers support across all above. RAM; 512 MB; 1GB or Higher. Hard Disk; 16GB; 80GB or Higher. Camera; Resolution; 320x240; 2240x1680. Zoom; 3x optical zoom; 20x optical zoom. Type; SLR; DSLRs. Sensor size; 332 sq. mm; 858 sq. mm.Image stabilisation; No; Yes. Iris scanner; Resolution; 640 x 480 pixels; 800 x 1280 pixels. Operating system; Windows 2000,Windows Server 2003/2007; Windows 32/64-Bit, Android, Linux, Embedded RTOS. Palm scanner; Optical sensor; Optical fingerprint sensor; Optical Scratch free sensor. Operating system; Windows 2000,Windows Server 2003/2007/2008, Linux; Windows 7,8,10, Windows Vista, Windows 2000,Windows Server 2003/2007/2008 Linux, Windows ME, Windows 98 SE SDK, Libraries and Drivers support across all above. RAM; 512 MB; 1GB or Higher. Sensor; Ambient Light Sensor; Ambient Light Sensor, Accelerometer, Gyroscope, Proximity Sensor Supported. Biometric technology comprises the following technologies: 1. Face recognition technology 2. Pattern recognition technology 3. Networking technology 4. Character and signature recognition technology Many new algorithms are developed and added so that the performance of biometric system gets enhanced. Biometric algorithms comprises various algorithms such as face recognition algorithm and pattern recognition algorithms. Face recognition technologies suffers from various parameters such as bad lighting conditions and change in the pose of the face. But soft computing technologies, such as fuzzy logic and neural network are enhancing the performance of face recognition algorithms in biometric system. These biometric algorithms are used for authentication purpose, i.e., matching of the face with the stored data faces and.
+matching of the fingerprint or iris with the stored images is performed by these algorithms.In networking technology many new concepts such as cloud computing, is added. This technology has changed the way biometric devices can be accessed and their performance is enhanced. The uploading and downloading speed of the data are increased to a new peak level because of advancement in networking technology. Recognition of character and signature recognition is widely used in modern biometric systems. Modern algorithms for character recognition can recognise the characters written in Indian languages as well, i.e., character written in regional languages such as Marathi, Hindi, Tamil, Malayalam can also be recognised by the recently developed algorithms. In future it is possible that all handwritten data can be recognised by a system automatically.
+Updating of Biometric Software.
+Software technology comprises various programs through which one can make access to the biometric hardware. Also with biometric software, we can generate various reports that are needed for organisation. Reports, such as daily attendance, weekly attendance, monthly attendance, salary sheet, shift-wise report, total working hours of employee can be easily generated with biometric software. Biometric software also allows us to perform many other task. For example, when the government wants to disburse the subsidy to the farmer then the authentication of the farmers can be done by using Aadhaar card software. Whenever a new person wants to open a bank account the authentication can be easily done by entering his or her Aadhaar number in the computer system of the bank. The authentication of the user can be verified by using the Aadhaar server software. Thus, we observe that because of the development of the software in biometric systems, many tasks can be easily performed as illustrated in Fig. 3.30.5; AADHAAR CARD USES IN INDIA; 5. 5. anytime-where identity not depend on caste; A. Fill in the blanks 1. Replacing old systems with modern systems is called blank. 2. Updating is necessary because all electronic devices have blank. 3. In case of electronic devices there is a depreciation of blank annually. 4. Using biometric devices extensively causes blank. 5. Modern biometric systems use blank operating system. 6. Number of users of any biometric system can be virtually blank.
+Get to know your Aadhaar card details online or using your phone.
+Proof of identity and address across India.
+Empowers resident of India with the unique identity and a digital platform to authenticate anytime anywhere.
+Avail benefits of various services if you carry your Aadhaar card.
+Works as proof of identity during travel.
+Helps you to get a mobile connection, LPG connection, or opening a bank account, etc.
+Radom generated number that does creed, religion and geography.
+Fig. 3.30: Use of Aadhaar in various schemes.
+There are many new enhancements in the client side software of biometric systems. The features of the modern biometric software are enlisted in Table 2.4.
+Table 2.4: Features and values of software.
+Feature name of software; Feature value. Operating system platform; Multi-Modal Hybrid Biometric Platform™. Software technology used; Multimodal biometric authentication systems. Connectivity of operating system; Windows 7/8/10, Linux, Android. Internet access; Wired and wireless.
+Check Your Progress.B. Multiple choice questions.
+1. Which is the latest processor used in modern computer system?
+(a) i7 8th generation.
+(b) i7 8th generation.
+(c) i5 8th generation.
+(d) i3 7th generation.
+2. In early days the primary memory used was in blank.
+3. The secondary storage device capacity used in modern computer is about several blank.
+4. The resolution of the camera is enhanced to blank megapixel.
+5. The sensitivity of the iris scanner is blank.
+(a) high.
+(b) low.
+(c) medium (d) very low.
+6. The connectivity of palm scanner is blank.
+(a) 600ppi, 1100ppi.
+(b) 500ppi, 1000ppi.
+(c) 400ppi, 700ppi.
+(d) 600ppi, 600ppi.
+7. The error rates in fingerprint sensor are blank.
+(a) four optical sensors.
+(b) one optical sensors.
+(c) three optical sensors.
+(d) two optical sensors.
+8. Cost of the modern printer is blank.
+(a) low.
+(b) high.
+(c) very low (d) very high.
+C. State whether the following statements are True or False.
+1. Face recognition technology makes use of fuzzy logic and neural network.
+2. Modern pattern recognition technology cannot recognise Indian language characters.
+3. Uploading and downloading speed of the network is decreased nowadays.
+4. By using biometric software we cannot generate the salary sheet.
+5. By using Aadhaar card, authentication of the farmers can be done.
+6. Shift-wise report can be generated in biometric software.
+7. Upgradation of biometric devices is not possible.
+8. Biometrics software cannot be updated.
+9. Upgradation of biometric system ensures quality control.
+D. Short answer question.
+1. What do you mean by updating of biometric system?
+2. Why is updating important?
+3. How can biometric devices be upgraded?
+4. State the features of upgradation in biometric technology.
+5. State the features of upgradation in biometric software.

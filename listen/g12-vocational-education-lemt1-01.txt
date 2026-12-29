@@ -1,2 +1,724 @@
+Layout and Installation of Microirrigation System.
 This unit deals with the layout and installation of microirrigation systems, essential for efficient water management in agriculture. It begins with Session 1, which introduces the various components of a microirrigation system, such as, filters, valves and control units, explaining their roles in distributing water effectively. Session 2, focuses on the installation of the head unit, which includes the pump and filtration systems, ensuring proper water pressure and filtration. In Session 3, you will learn the process of installation of the pipe network, emphasising how to properly lay out and connect main and sub-main pipes for optimal water distribution. Session 4 deals with emission devices like drippers and sprinklers, along with the fertigation system, which integrates fertiliser application into the irrigation process for efficient nutrient delivery to crops.
-Microirrigation, also called localised irrigation, low volume irrigation, or trickle irrigation system, is an irrigation method in which water is applied to the root zone of the plants directly, with a lower pressure and flow
+Session 1: Layout of Microirrigation System.
+Microirrigation, also called localised irrigation, low volume irrigation, or trickle irrigation system, is an irrigation method in which water is applied to the root zone of the plants directly, with a lower pressure and flowrate than the traditional irrigation systems. A pressure piped irrigation system is a network installation consisting of pipes, fittings, and other devices properly designed and installed to supply water under pressure from the source of the water to the irrigable area. Microirrigation is broadly classified into two categories:
+Drip irrigation.
+Sprinkler Irrigation.
+The drip irrigation includes Surface drip irrigation, Sub-surface drip irrigation, Family drip, Online drip, and In-line drip. The sprinkler irrigation includes Centre pivot, Towable pivot, Rain gun, Impact sprinkler, Pop-up sprinkler, and Linear move sprinkler. Bubbler irrigation and Spray Irrigation comes under other types of microirrigation. Microirrigation is effective in saving water and increasing water use efficiency, compared to conventional surface irrigation methods. Besides, it also helps in reducing:
+water consumption,
+growth of unwanted plants (weeds),
+soil erosion, and
+cost of cultivation.
+Microirrigation can be adopted in all kinds of land, especially when there is a problem of water scarcity or when the flooding method of irrigation is not possible. In flooding irrigation, a field is flooded with water. Flooding results in significant anaerobic conditions in the soil and around the root zone, which does not allow the supply of sufficient nutrients to the plants. It also results in a significant loss of water. Installation of a microirrigation system is a very important aspect and needs proper planning for the effective performance of the system. Installation work is to be done as per the design, installation guidelines, and product specifications. A microirrigation technician should study the design sheet or drawing before starting the work. In case of any difficulty in understanding the layout, the technician should consult the Irrigation Design Engineer for clearing the doubts.Components of a microirrigation system.
+The components of a typical microirrigation or a drip irrigation system can be broadly grouped into the following:
+1. Control head.
+2. Distribution network.
+3. Accessories and fittings.
+Control head.
+The control head of a drip irrigation system includes a pump, filter, pressure regulating valves, pressure gauge, water metre, and fertigation equipment. This is also known as Head Control Unit (HCU) because it is the control station of a microirrigation system. A head control unit of the drip irrigation system is shown in Fig. 1.1. The pump or an overhead tank is required to provide sufficient pressure in the system. The type and size of the pump will depend on the amount of water required, desired pressure, and the location of the pump relative to the distribution network. The installation of the pump requires appropriate power connections and matching equipment. Centrifugal pumps are usually used for low-pressure drip or trickle systems. Water metres provide information regarding water application that is essential for irrigation scheduling, and the monitoring of dripper clogging. A water meter installed at the head of a drip irrigation system or small water meters placed at the head of selected dripper lines can help in the detection of dripper clogging. A water meter, which is installed close to a valve, elbow, or tee may not provide accurate information. Pressure gauge, shown in Fig. 1.2 in a drip irrigation system provides vital information concerning the pressure at multiple water control accessories in a drip irrigation system. They help in the detection of leaks and clogging and in the management of filters, chemical injectors, and in keeping the system in its operating range. One should always measure the pressure at a variety of key points along with the microirrigation system, i.e., at the head of the system, at the head of each irrigation.
+Fig. 1.1: Control head.
+Fig. 1.2: Pressure gaugezone, and at the inlet and end of selected dripper lines in the field.
+Filters
+for microirrigation could be either from a tank, river, canal, or tube well. Due to this, water may contain impurities, suspended
+salts, pathogenic bacteria, algae, etc. Hence, filters are used to reduce the hazard of blocking or clogging emitters due to physical, chemical, or biological reasons. A single filter or a combination of filters in a series are used, depending upon factors like source of irrigation, level of impurities present in water, desired quality of filtered water, and the investment capacity of the farmer. A filter is used for efficient and trouble-free operation of the microirrigation system. However, it requires frequent cleaning or flushing (Fig. 1.3). Microirrigation system can be broadly classified into two categories:
+Fig. 1.3: A series of filters installed for a drip irrigation system.
+Distribution network.
+Distribution lines consist of a network of pipes. It consists of main line, sub-main line, laterals, and drippers or emitters, and other accessories. The major components of the distribution network are described below:
+1. Main and sub-main line: These are.
+Fig. 1.4: Main line and sub-main line.
+Vinyl (High-Density pipes are of 63 mm diameter and above, with a pressure rating of 4 to 8 kg/cm squared. The exact diameter of the main and sub-main lines (Fig. 1.4) and pressure rating are decided in the process of drip irrigation design that mainly depends on the size of the field to be irrigated, topography, static and delivery head, etc.2. Laterals or lateral pipe: These are normally
+manufactured from LDPE (Low-Density Polyethylene) or LLDPE (Linear Low-Density Polyethylene) material. Generally, lateral pipes of 10, 12, and 16 mm internal diameter, with wall thickness varying from 1 to 3 mm is widely used in a drip irrigation system. Lateral pipes (Fig. 1.5) generally operate at 1–2 kg/cm squared.
+Fig. 1.5: Lateral pipe.
+3. Emitters or drippers: These are the outlet devices attached to lateral pipes that deliver water directly to the root zone of plants at a controlled and uniform rate (Fig. 1.6). Emitters are made of polypropylene plastic material. Emitters are classified based on the following:
+(a) Design geometry and working principle: It
+includes orifice, long path, perforated pipe, double-wall pipe types, microtubes.
+Fig. 1.6: Emitter.
+(b) Emission source: It includes point source (generally for wide-spaced crops) and line source (for close spaced crops).
+(c) Pressure exponent: Pressure compensating
+and non-pressure compensating type.
+(d) Method of attachment: In-line and on-line.
+(e) Flow regime: Turbulent and laminar flow.
+(f) Discharge rates: Low (<4 litres per hour), medium (4–10 litres per hour), and high (>10 litres per hour).
+Most of the point source drippers are either online or inline drippers. On-line emitters are fixed or fastened on the laterals after punching holes of suitable size in the lateral pipe. In-line drippers are fixed in the lateral pipes during the manufacturing process by inserting drip emitters into the lateral pipes at evenly spaced intervals. The most common emitters or drippers in surface drip irrigation systems are non-pressure compensating and pressure compensating types. Other types of emitting devices, like adjustable discharge types, porous pipes, or drip tapes are also being used. In the case of micro-spray, the emitters are classified as per droplet size viz., aerosol emitters, foggers, misters, mini-sprinklers, micro-sprinklers, and jets.Accessories and fittings.
+Fig. 1.7: Flush valve.
+Accessories and fittings include take-off, rubber grommet, end plug, joiners, tees, reducers, elbows, connectors, gate valves, and manifolds. Sometimes silt escapes through the filters and settles in sub-mains and laterals. Also, some algae and bacteria lead to the formation of slimes or pastes in the pipe and laterals. To remove these, the sub-mains should be flushed by opening the flush valves (Fig. 1.7). The lateral lines are flushed by removing the ‘end caps’ to remove the traces of accumulated salts. The flushing is stopped once the water coming out of the lateral lines is clean.
+Pre-requisites for installation.
+A well-designed drip irrigation system should provide a uniform and adequate quantity of water to all plants in the field at high irrigation efficiency. The layout of the drip irrigation system is shown in Fig. 1.8. Before designing a drip irrigation system, the following preliminary data needs to be collected at the first instance:
+1. Water source and its location: The source of water
+is usually a well or a tank storing rainwater or groundwater. The requirement of main and sub-main.
+Sand Separator, Hydro-cyclone, NRV.
+Fig. 1.8: Layout of drip irrigation systemlines would be decided based on the location of the water source.
+2. Type of crop: The general layout of a drip irrigation system depends on the type of crop, planting geometry, and root zone.
+3. Topographic condition: The general relief of the
+land, where the drip system is to be installed, must be known which will help in determining the location of the main, sub-main, and laterals.
+4. Type of soil: The type of soil and its various physical and chemical properties must be known beforehand so that the scheduling of irrigation can be done properly.
+5. Climatic records: The climatic records will show when and how often irrigation is needed in a cropping season.
+Generally, the main and sub-main pipes are laid along the slope and the laterals are placed across the slope. Laterals may be allowed to take off directly from the main pipe in a small field. But in large fields, it may be advisable to divide it into blocks. Each block may be provided with one sub-main and a control valve. Lateral pipes are then connected with sub-mains. The layout of the drip system includes the alignment of the main pipe, sub-main pipe and lateral pipes connected to the water source.
+Pre-requisites during installation.
+1. Site Preparation.
+Clearing the Area: Remove any debris, rocks, or
+vegetation that may obstruct installation.
+Levelling the Ground: Ensure the area is level or
+graded to facilitate even water distribution.
+2. Component Inspection.
+Quality Check: Inspect all components (pipes,
+emitters, filters) for defects or damage before installation.
+Correct Sizing: Verify that all components are the
+correct size and type for your system design.
+3. Layout Implementation.
+Marking the Design: Clearly mark the layout of pipes
+and emitter placement according to the design plan.Distance.
+Measurement: Measure distances accurately to ensure proper spacing between emitters based on crop needs.
+4. Installation Techniques.
+Pipe Laying: Lay pipes according to the marked
+layout, ensuring they are straight and secure. fittings.
+Connections:
+and connectors, ensuring they are watertight to prevent leaks.
+Emitter Placement: Install emitters at designated
+intervals, ensuring they are positioned correctly for optimal coverage.
+5. Filtering and Pressure Regulation.
+Filter Installation: Install filters at the water source
+to remove impurities that could clog emitters. Regulators: Ensure that pressure.
+Pressure
+regulators are installed to maintain consistent pressure throughout the system.
+6. Check Valves and Drainage.
+Backflow Prevention: Install check valves to
+prevent backflow and protect the water source.
+Drainage Options: Ensure there are drainage
+options for the system to prevent waterlogging or freezing.
+7. System Testing.
+Pressure Test: Conduct a pressure test to check
+for leaks and ensure the system can handle the required pressure.
+Flow Rate Verification: Test the flow rate at various
+points to confirm that it meets design specifications.
+8. Final Adjustments.
+Emitter Adjustments: Fine-tune emitter flow rates
+if needed to ensure uniform distribution.
+System Calibration: Calibrate the system based on
+initial test results to optimise performance.
+9. Documentation.
+Record Keeping: Document the installation process,
+including component specifications, layouts, and any adjustments made.10. Safety Measures.
+Personal Protective Equipment (PPE): Ensure that all
+personnel wear appropriate PPE during installation.
+Site Safety: Maintain a safe work environment,
+keeping tools and materials organised to prevent accidents.
+Tools,
+materials installation of microirrigation system
+equipment,
+and
+for.
+The following tools and equipment are required for the installation of a microirrigation system, besides other fittings and materials.
+1. Pipe Wrench (18”, 24” or 36” size).
+2. Spanner Set (preferably adjusting sly wrench).
+3. Drill Machine (with drill bits of different sizes).
+4. Drill Guide.
+5. Screwdriver and Pliers.
+6. Hack Saw with Blade (at least one spare blade).
+7. Measuring Tape and Scale.
+8. Ejector Punch, Hand Punch, S-hose Pump, Plier Punch.
+9. Take-off Tool.
+10. Solvent Cement.
+11. Teflon Tape.
+12. Jute.
+13. Galvanized Iron (GI) threaded joint’s synthetic compound.
+14. Pencil/Marker.
+15. Pressure Gauge with adopter and nozzle.
+Practical Exercises.
+Identify and name the components of the microirrigation system in the following table.
+S. No; Picture; Name of the Component. 1.Installation of drip irrigation system The students can perform the activity or observe it in the agricultural field under the supervision of the teacher/trainer/ farmer.
+Material Needed.
+Water pump, Water meter, Filter unit, Pressure gauge, Fertigation unit, PVC/HDPE main pipes, PVC/HDPE sub-main pipes, LDPE lateral pipes, Drippers (emitters), Take-off connectors, Elbows, Tees, Couplers, Reducers, End caps/plugs, Water source connection fittings, Teflon (PTFE) tape, Solvent cement, Pipe cutter/hacksaw, Punch tool, Measuring tape, Marking pegs/stakes, String line, Shovel/spade, Rake, Flush valves, Stopwatch, Repair couplers, Installation diary/logbook, Pen/pencil, Data recording sheet, Cleaning cloth/rags, Safety gloves, Safety goggles, Safety footwear.
+Procedure Step 1: Site Preparation and Planning.
+Clear the designated area of weeds, rocks, and debris, then level the ground surface to ensure uniform water distribution.
+Step 2: Head Unit Assembly (Pump, Filter, and Gauges).
+Assemble the main control head by connecting the pump, water meter, filter, pressure gauge, and fertigation equipment. Apply Teflon tape to threaded joints to prevent leaks. Verify that the pressure gauge and filter are oriented in the correct flow direction before the system is connected to a water source.Step 3: Laying Mainlines and Sub-main Pipes.
+Lay out the PVC/HDPE main and sub-main pipes according to the layout plan. Cut pipes to size and use solvent cement to secure the connectors and joints. The teacher/trainer/farmer will demonstrate the safe use of pipe cutters and the proper application of solvent cement. Inspect the bonded joints before they are pressurised.
+Step 4: Connecting Laterals and Emitters.
+Roll out the flexible LDPE lateral pipes along the crop rows. Use a punch tool to create holes at designated intervals and insert the drippers (emitters) securely. Connect the laterals to the sub-main pipes using take-off connectors.
+Step 5: System Flushing and Testing.
+Before sealing the ends of the lateral pipes, open the main valve to flush out any dirt or plastic shavings from the lines. Once clear, close the end caps/plugs. Turn on the system to perform pressure and flow rate tests, and calibrate the emitters.
+Step 6: Data Recording and Final Adjustments.
+Use the water meter and a stopwatch to record flow rates. Check individual drippers to ensure uniform discharge, make necessary adjustments, and document the entire installation process in the diary.
+Check Your Progress.
+A. Multiple Choice Questions.
+1. Which among the following is not a commonly available size of drip lateral?
+2. Generally, laterals are laid blank.
+(a) Along the slope.
+(b) Across the slope.
+(c) Diagonal to slope.
+(d) Perpendicular to the slope.
+3. Which among the following are not required while designing a drip irrigation system?
+(a) Type of crop.
+(b) Topography.
+(c) Water source.
+(d) Wind velocity.
+4. What is the primary benefit of microirrigation systems?
+(a) Increased soil erosion.
+(b) Efficient water usage.
+(c) Higher cultivation cost (d) Increased weed growth.
+5. Which type of emitter is commonly used in surface drip irrigation systems?
+(a) Adjustable discharge emitter.
+(b) In-line emitter.
+(c) Perforated pipe emitter.
+(d) Fogger emitter6. Which material is commonly used for making the main and sub-main pipes in a drip irrigation system?
+(a) PVC.
+(b) Copper.
+(c) Steel.
+(d) Rubber.
+7. What does the water meter in a drip irrigation system help with?
+(a) Identifying water quality.
+(b) Monitoring water pressure.
+(c) Scheduling irrigation.
+(d) Detecting dripper clogging.
+8. Which of the following is a component of the control head unit in a microirrigation system?
+(a) Fertigation equipment (b) Emitter (d) Drip tape.
+(c) Lateral pipe.
+9. What is the purpose of filters in a microirrigation system?
+(a) To regulate pressure.
+(b) To remove impurities and prevent clogging.
+(c) To increase water flow.
+(d) To monitor flow rate.
+B. Fill in the Blanks.
+1. The medium blank rate of an emitter typically ranges from 4 to 10 litres per hour (lph).
+2. Emitters are classified according to the flow regime as blank flow emitters and turbulent flow emitters.
+3. The lateral pipe size commonly available ranges between blank mm to 16 mm.
+C. Subjective Questions.
+1. List any three equipments required for installing a drip irrigation system in the field.
+2. What is the role of the mainline in a microirrigation system?
+3. What is the role of emitters in drip irrigation?
+4. What is the function of a filter in a microirrigation system?
+5. What is a pressure regulator used for in microirrigation?
+What have you learned?
+After completing this session, you will be able to:
+describe the types of microirrigation systems and components.
+identify the key components of a microirrigation system.
+determine the best layout for a microirrigation system.
+explain the role of pressure regulators, filters, and meters.
+classify emitter types based on design and function.
+demonstrate proper installation techniques for microirrigation
+systems.Session 2: Installation of Head Unit.
+To install the head unit of a microirrigation system, first gather all necessary materials, including the water source, filters, pressure regulators, flow meters (if applicable), valves, and possibly a fertiliser injector. Select an accessible and stable location near the water source, ensuring it is clear of debris. Begin by connecting the head unit to the water source using appropriate fittings, ensuring all connections are secure and leak-free. Position the filter immediately after the mainline connection, followed by the pressure regulators, making sure they are oriented correctly for water flow. If using flow meters, place them between the pressure regulator and the distribution lines. Install valves for flow control, ensuring they are easily accessible. If incorporating a fertiliser injector, place it after the pressure regulator and before the distribution lines, following the manufacturer’s instructions for connection. Connect the distribution lines securely to the head unit, then test the system for leaks and check flow rates. Finally, secure all components, label them for easy identification, and document the installation for future reference. This organised approach will help ensure an efficient and effective microirrigation set-up.
+Components of head control unit.
+The head control unit is the heart of a microirrigation system. It regulates water pressure, filters impurities, and ensures efficient distribution to the crop area. Proper installation of components like pumps, filters, valves, and pressure gauges is essential for reliable and uniform irrigation. This section outlines the installation steps and key components of the head unit.
+Water pump.
+The water pump is used to create the desired water pressure and also to deliver the desired water discharge for the operation of the microirrigation system. Pumps can broadly be classified into two types:
+1. Positive displacement pumps.
+2. Non-positive displacement pumpsPositive displacement pumps.
+A positive displacement pump moves a fixed volume of fluid during each operating cycle. It functions by trapping a specific amount of liquid within a chamber and forcing (displacing) it from the inlet (suction side) to the outlet (delivery side). These pumps are especially effective when managing:
+Accurate flow rates.
+High operating pressures.
+Viscous liquids.
+Based on their mechanical operation and working principles, positive displacement pumps are divided into the following three main types:
+1. Piston pump
+classic piston-cylinder arrangement where a high-pressure seal reciprocates alongside the piston. The operation involves the following:
+Design.
+Operation: It employs a.
+(a) Return Stroke: As the piston retracts after a delivery stroke, it creates low pressure inside the cylinder, opening the suction valve to draw water in. Stroke: The piston advances,
+(b) Forward
+compressing the trapped water and forcing the delivery valve open to discharge the fluid.
+2. Diaphragm pump Design and Operation: It utilises the reciprocating action of a flexible diaphragm, typically made of rubber, thermoplastic, or Teflon, working in tandem with non-return check valves to pump water smoothly.
+3. Plunger pump Design and Operation: It features a high-pressure, stationary seal and a smooth cylindrical plunger that slides back and forth through the seal to displace the fluid.
+Types of positive displacement pumps.
+Positive displacement pumps are divided into two main categories based on their internal movement mechanics:
+reciprocating pumps and rotary pumps.1. Reciprocating pumps Reciprocating
+a (to-and-fro) linear motion to transfer fluids. Mechanism: A piston, plunger, or flexible diaphragm moves inside a closed cylinder to alternate between creating suction (draw) and pressure (discharge). Characteristics: Each individual stroke draws in a fixed, precise volume of liquid and forcibly expels it under pressure.
+Examples.
+(a) Piston Pump: It uses a reciprocating piston to draw and discharge fluid. It is highly suitable for standard high-pressure industrial applications.
+(b) Plunger Pump: It operates similarly to a piston pump but is engineered with high-pressure stationary seals, making it suitable for even higher pressure levels.
+(c) Diaphragm Pump: It uses a flexible diaphragm instead of a rigid piston or plunger. Because it lacks sliding mechanical seals, it is ideal for handling corrosive, abrasive, or hazardous fluids without leaking.
+2. Rotary pumps Rotary pumps move fluids continuously using the mechanical rotation of internal components. Mechanism: Rotating elements—such as gears, screws, vanes, or lobes—trap a fixed amount of fluid between the moving surfaces and the pump casing, pushing it smoothly from the inlet to the outlet. continuous, suited handling.
+Characteristics: They provide
+near-pulsation-free for struggle to move.
+Examples.
+(a) Gear Pump: It features two meshing external or internal gears that trap fluid between the gear teeth and the housing to move it along the perimeter.(b) Screw Pump: It utilises one or more intermeshing screws that rotate to carry the liquid axially, providing a highly continuous, smooth, and quiet flow.
+(c) Vane Pump: It relies on sliding vanes mounted inside a rotating rotor that constantly adjust contact with the casing wall to maintain a steady, uniform flow rate.
+(d) Lobe Pump: It uses two lobed rotors that rotate in tandem without making direct contact with one another. The lack of friction and internal wear makes them ideal for sanitary applications like food, beverage, or dairy processing.
+Non-positive displacement pumps.
+A non-positive displacement pump (also known as dynamic pump) delivers a variable volume of fluid that depends directly on system pressure and pump operating speed. Unlike positive displacement models, these pumps do not trap a fixed volume of liquid, instead, they continuously transfer fluid by imparting kinetic energy (velocity), which is subsequently converted into pressure energy.
+Working principle.
+The non-positive displacement pump works on the principle of dynamic action and energy conversion.
+(a) Dynamic Action: The continuous movement of fluid relies entirely on dynamic forces rather than mechanical trapping.
+(b) Energy Conversion: A rotating component.
+(such as an impeller) accelerates the fluid to a high velocity. As the fluid exits the impeller and expands into the casing, this high-speed kinetic energy converts efficiently into pressure energy.
+(c) Pressure Dependence: The flow rate fluctuates with the resistance of the system. If the discharge (outlet) valve is closed entirely, the flow stops immediately while the pump continues spinning, proving that the output depends on system counter-pressure.Types of non-positive displacement pumps.
+1. Centrifugal pump The centrifugal pump is the most widely used dynamic pump across agricultural and industrial systems. A rapidly spinning impeller throws the fluid outward away from the centre via centrifugal force, simultaneously amplifying its velocity and pressure.
+Core components of centrifugal pump.
+(a) Impeller: The active rotating element embedded with vanes that transfers mechanical energy directly to the fluid.
+(b) Casing: The outer housing that encloses the impeller, captures the high-velocity fluid, and smoothly channels it toward the outlet.
+(c) Suction and Delivery Pipes: Dedicated inlet
+and outlet conduits designed to guide the fluid into the eye of the impeller and away to the distribution system.
+2. Axial flow pump In an axial flow design, fluid travels along a linear path parallel to the pump shaft, mimicking the way air moves through a traditional cooling fan. The impeller blades function like propellers, lifting and driving the fluid forward. They are ideal for applications requiring high discharge volumes at low to moderate pressures.
+3. Mixed flow pump The mixed flow pump combines the operating principles of both centrifugal and axial flow pumps, providing a balance between pressure generation and flow capacity. As the fluid passes through the impeller, it flows in a diagonal direction, having both radial and axial components. The impeller imparts energy to the fluid through a combination of centrifugal action and axial thrust, resulting in simultaneous increases in pressure head and velocity. The mixed flow pump delivers a moderate flow rate at a moderate head and offers intermediate performance between centrifugal and axial flow pumps. It provides higher discharge than centrifugal pumps andFig. 1.9: Centrifugal pump
+higher head than axial flow pumps. It is widely used in irrigation systems, flood control, drainage pumping stations, cooling water circulation, and large-scale water supply systems where medium-head, medium-discharge performance is required. Centrifugal pump A centrifugal pump operates when water is drawn into the central chamber of a spinning impeller (Fig. 1.9). It is then engaged by the vanes that drive the water outside the pump volute casing. This process transforms the kinetic energy of the impeller into the pressure head used to discharge water from sprinklers or emitters located in the area to be irrigated. One of the limitations of a centrifugal pump is that the impeller casing and intake (suction) pipe must be filled with water before starting. This process is called ‘priming’. When the pump is turned ‘ON’, a differential pressure is formed that is required to draw water into the pump. As the water flows from the impeller to the delivery system, an area of low pressure is created at the impeller centre. This draws a continuous stream of water from the source into the impeller. Centrifugal pump performance capacity can be calculated in the following way: Q = b1·(π·D1-δ·Z)·C1= b2·(π·D2-δ·Z)·C2 Where, = centrifugal pump performance capacity, m cubed/s
+b1,2 = widths of impeller pass through diameters D1 and D2, m D1,2 = inlet external diameter (1) and impeller external diameter (2), m Z.
+= the thickness of blades, m = number of blades C1,2 = radial components of absolute velocities at impeller inlet (1) and its outlet (2), m/s Installation of centrifugal pump Centrifugal pumps must be installed and operated according to guidelines that address electrical connection requirements— the foundation on which the pump isinstalled, the number of bends on the delivery, the suction side, and the shelter that protects the pump from various weather conditions. A centrifugal pump is installed close to a water source. It must be located at an accessible place in a clean, dry, and ventilated area. To ensure the maximum utilisation of the pump’s capacity, the site selected must permit the use of the shortest and most direct suction and discharge pipes. The pump is installed on a concrete foundation to tolerate vibrations. It must have minimum plumbing fittings to avoid friction losses. Bends, elbows, tees and other fittings’ usage must be kept to a minimum to reduce heat loss in the discharge line. The current carrying capacity of wires used in pump installation needs to be sufficient to avoid excessive heating of wires and hazards like fire. Operation of centrifugal pump If one is starting the pump for the first time, attention must be paid to the following:
+Check the alignment of the pump. Any misalignment
+is to be corrected by placing shims under the pump or driver.
+Make sure that the engine or motor drives the
+pump in the direction indicated on the pump body.
+It must be ensured that the gland is tightly and
+evenly adjusted, and the pump shaft revolves freely when turned by hand.
+Check for airtightness of the suction pipe and
+leakage in the foot valve.
+Fill the suction line and pump with water and
+remove air from the pump casing.
+Attend to lubrication requirements.
+Valves.
+Valves are an important component of drip irrigation systems and play key roles in controlling pressure, flow, and distribution under different conditions to optimise performance, facilitate the management, and reduce maintenance requirements. Generally, bypass or pressure regulating valves, non-return valves, and air release valves are used in drip irrigation systems. A polypropylene ball valve is depicted in Fig. 1.10.
+Fig. 1.10: Polypropylene ball valveTypes of valves 1. Bypass valve or pressure regulating valve: A
+pressure regulating valve controls the pressure of a fluid or water to the desired value. These valves may be installed at any point where the possibility exists for excessively high pressures. A Pressure Reducing Valve (PRV) reduces higher upstream pressure to lower constant downstream pressure regardless of fluctuating demand and opens fully upon line pressure drop. A back-pressure regulator is a control valve that maintains the set pressure at its inlet side by opening to allow flow when the inlet pressure exceeds the set value. It differs from an over-pressure relief valve because the over-pressure valve is only intended to be open when the contained pressure is excessive and it is not required to keep upstream pressure constant. A bypass arrangement is the simplest and most cost-effective means to avoid problems of high pressure instead of using costly pressure relief valves.
+2. Non-return valve: Check valves, also called non-return valves, permit flow in one direction only and prevent reversal flow in piping using an automatic check mechanism. This valve prevents the backward flow of water that may contain fertiliser and/or other chemicals, into the main supply system.
+Non-return valves come in two basic types:
+(a) The swing check, which can be installed in horizontal or vertical piping; and.
+(b) The lift check, which is used in horizontal lines only. Water flow keeps the check valves open, and the gravity and reversal of flow close them automatically. They are placed in-line at the head control unit, that is, immediately after the pump.
+Fig. 1.11: Air release valve.
+3. Air release valve: This is also known as pressure release valve. This valve is provided at the highest point in the mainline to release entrapped air during the start of the system and break the vacuum during shut-off. The purpose of an air release valve is to prevent air from being sucked in the main sub-main pipes, laterals, and emitters when the system is turned off (Fig. 1.11).Filters.
+The hazard of blocking or clogging necessitates the use of filters for efficient and trouble-free operation of the microirrigation system. The design of a filtration system involves the selection of filter type and filter size (capacity) depending on the water source and the amounts of particulate matter, nutrients, carbonates, and iron present in the water supply. The selection of one or more filters mainly depends on the quality of irrigation water available. The different types of filters used in microirrigation systems are available in 5, 10, 20, 40, and 50 m cubed/hr filtration capacities. Most drip irrigation systems require filtration of 125 microns (120 mesh) or higher.
+Types of filters.
+The types of filters used in drip irrigation systems are as follows:
+1. Centrifugal or hydrocyclonic filter: Centrifugal
+filters, as shown in Fig. 1.12, also called as pre-filters, are effective in filtering sand, fine gravel, and other high-density materials from open wells or river water. Water is introduced tangentially at the top of a cone and creates a circular motion resulting in a centrifugal force, which throws the heavy suspended particles against the walls. The separated particles are collected in the narrow collecting vessel at the bottom. These filters are particularly effective for primary filtering of irrigation water and should be installed before the media or screen filters.
+Fig. 1.12: Hydrocyclone filter.
+2. Gravel or media filter: Media filters consist of fine gravel or coarse quartz sand of selected sizes (usually.
+1.5 – 4 mm in diameter), free of calcium carbonate placed in a cylindrical tank. These filters are effective in removing light-suspended materials, such as algae and other organic materials, fine sand, and silt particles. This type of filtration is essential for the primary filtration of irrigation water obtained from open water reservoirs, canals, or reservoirs. Water is introduced at the top, while a layer of coarse gravelis placed near the bottom of outlet. Reversing the direction of flow and opening the water drainage valve cleans the filter. Pressure gauges are placed at the inlet and outlet ends of the filter to measure the head loss across the filter. If the head loss in the media filter is about 2 m, it means the filter is clean. However, the filter needs backwashing if the head loss exceeds more than 0.5 kg/cm squared.
+Fig. 1.13: Screen filter.
+3. Screen filter: Screen filters are the most commonly used filters in microirrigation systems (Fig. 1.13). This filter consists of a cylindrical screen that removes suspended particles like fine sand, dust, etc., present in the irrigation water. The material used for the screen is generally nylon, polyester, or stainless steel. The size of filter perforation is expressed either in mesh or micron (1/1000 mm). Mesh size represents the number of pores (openings) per linear inch (typically 40–200 mesh) but does not represent the size of each pore. Various mesh sizes are available in the screen filter, ranging between 20 – 200 mesh. In a micro-sprinkler system, a 70 mesh filter, and in the drip irrigation system, 100 mesh or 150 microns are generally recommended to remove most clogging materials. Screen filters can be cleaned either by flushing or manually cleaning due to their easier opening feature. The self-cleaning screen filter is one of the most common types of filter used in drip irrigation systems.
+Fig. 1.14: Disc filter.
+4. Disc filter: Disc filters are an improved form of screen and sand media filters (Fig. 1.14). They are used with surface water systems, wells, or municipal water sources. These filters comprise of a series of grooved plastic discs stacked together with a total equivalent screen size ranging from 40 to 400 mesh. The disc captures debris and is very effective in the filtration of organic material and algae. During the filtration mode, the discs are pressed together. There is an angle in the alignment of two adjacent discs, resulting in cavities of varying size and partly turbulent flow.
+5. Sand filter: The sand filter should be installed on a levelled and hard surface to avoid mishaps (Fig. 1.15).To install the sand filter, a platform of cement concrete is constructed for the filter station, which is usually done as per the dimensions and the location finalised by the engineer.
+Fig. 1.15: Sand Filter.
+The size of the platform depends on the size of the sand filter and its multiple tanks. For 1.5′′ sand filter, the minimum platform size should be 5′ × 3′, whereas for 2′′ and 3′′ sand filters, it should be 6′ × 4′ and 6′ × 5′, respectively. If a fertiliser tank is to be provided, then the platform size will have to be increased accordingly. A filtration system should be planned to filter water at two stages: (i) primary and (ii) secondary. The primary stage is responsible for filtering relatively large size particles near the water source. It generally comprises of a media or disc filter. A hydrocyclone sand separator should be placed before the main filter in cases where sand or other heavy particles (50 microns or bigger) are present in the water source. In the secondary stage, filtering of relatively small particles remaining after the primary stage filtration takes place (Fig. 1.16). Screen and disc filters can be used for secondary filtration.
+Fig. 1.16: Cross-section view of sand filter with filtration mechanismPressure gauge.
+Fig. 1.17 (a): Pressure gauge.
+Pressure gauges are used to observe the operating pressure of microirrigation system (Fig. 1.17). It is installed at inlet and outlet points of the filters and other components of the microirrigation system where the pressure is to be recorded. It also indicates the level of filter clogging so that filters can be cleaned from time to time during the operation. Commercially glycerine-filled pressure gauges are available for accurate measurement and trouble-free operation.
+Practical Exercise.
+Building and labelling a model of a microirrigation head unit.
+Material Required.
+Fig. 1.17 (b): Pressure gauge installed on a screen filter.
+Cardboard sheet/thermocol board (base).
+Coloured chart paper.
+Empty plastic bottles (for filters).
+Drinking straws or flexible pipes.
+Bottle caps.
+Small cardboard boxes.
+Glue, scissors, tape.
+Markers and labels.
+Thread or yarn.
+Pictures of actual head unit components (optional).
+Procedure Step 1: Group Formation.
+Divide the class into groups of 4–5 students.
+Step 2: Component Assignment.
+Each group prepares miniature models of:
+Water source.
+Pump.
+Check valve.
+Sand/media filter.
+Screen/disc filter.
+Pressure gauge.
+Venturi injector.
+Control valve.
+Mainline pipeStep 3: Model Construction.
+Students use waste and craft materials to create the components:
+Plastic bottle.
+Sand filter, Pressure gauge, Pipes, Pump, Venturi injector.
+Small bottle cap.
+Straw pieces.
+Small box.
+Bent straw.
+Step 4: Assembly.
+Arrange and connect the components on the cardboard base in the correct sequence: Sand Filter Venturi Injector.
+Water Source.
+Pump, Pressure Gauge, Mainline.
+Screen Filter Control Valve.
+Step 5: Labelling.
+Students attach labels to each component and indicate the direction of water flow using arrows.
+Step 6: Presentation.
+Each group explains:
+the name of each component,
+its function, and
+why it is placed at that position in the head unit.
+Designing and testing simple filters for microirrigation.
+Material Required (per group).
+3 transparent plastic bottles (cut in half).
+Fine sand.
+Gravel/pebbles.
+Cotton cloth or mesh.
+Plastic mesh/sieve.
+Muddy water (prepared by mixing soil and water).
+Measuring cup.
+Beakers or containers.
+Rubber bands.
+Observation sheet.
+Procedure Part A: Model Construction.
+1. Divide students into groups of 4–5.
+2. Construct three simple filter models:
+Model; Represents. Sand + gravel filter; Media (sand) filter. Plastic mesh filter; Screen filter. Multiple layers of cloth/ mesh; Disc filter (conceptual model).
+3. Place each filter in a separate inverted bottle.1. Pour the same quantity of muddy water through each filter.
+2. Collect the filtered water in separate containers.
+3. Observe:
+(a) Clarity of water.
+(b) Time taken for filtration.
+(c) Amount of sediment retained.
+Compare results and discuss:
+1. Which filter removed the most impurities?
+2. Which filter worked fastest?
+3. Which filter would be best for removing sand particles? are.
+4. Why.
+Check Your Progress.
+A. Multiple Choice Questions.
+1. Which among the following filter is used for sand separation?
+(a) Screen.
+(b) Gravel.
+(c) Hydrocyclone.
+(d) None of these.
+2. Selection of one or more than one filters mainly depends on the quality of blank.
+(a) Irrigation water.
+(b) Particulate matter.
+(c) Nutrients present in the water.
+(d) None of the above.
+3. Mesh size of 100 is equal to blank microns.
+4. What is the primary purpose of the filter in a microirrigation system?
+(a) To regulate the water temperature.
+(b) To remove suspended particles that could clog the system.
+(c) To measure water flow.
+(d) To distribute water evenly across the field.
+5. Which type of pump does not create water pressure by trapping and forcing a fixed amount of water into the discharge pipe?
+(a) Centrifugal pump.
+(b) Piston pump.
+(c) Diaphragm pump.
+(d) Plunger pump.
+6. What type of valve prevents the backward flow of water, particularly when containing fertilisers or chemicals?
+(a) Bypass valve.
+(b) Non-return valve.
+(c) Air release valve.
+(d) Pressure relief valve7. Which of the following is not a commonly used type of filter in a microirrigation system?
+(a) Centrifugal filter.
+(b) Gravel filter.
+(c) Water softening filter.
+(d) Screen filter.
+B. Fill in the Blanks.
+1. A blank pump should be installed on a solid foundation with the shortest and most direct pipes to ensure maximum efficiency.
+2. The non-return valve permits the flow of water in blank direction and prevents reversal flow in piping using an automatic check mechanism.
+3. blank valves come in two basic types: (i) the swing check and (ii) the lift check.
+4. The blank valve releases the entrapped air from the mainline during the start of the system and breaks the vacuum during shut off.
+What have you learned?
+After completing this session, you will be able to:
+describe the components of the head control unit in a
+identify the types of valves used in microirrigation systems.
+classify different types of filters used in microirrigation
+demonstrate the installation process of a pressure gauge in.
+Session 3: Installation of Pipe Network.
+Irrigation water needs to be distributed evenly to each plant in a field so that every plant receives a similar amount of water. If the irrigation is uneven, certain areas will receive excessive water while others will not get enough. In this scenario, the pipe network plays an important role in water distribution and delivery. The uniformity of water application from a microirrigation system is affected both by the water pressure distribution in the pipe network and by the hydraulic properties of the emitters used. The emitter’s hydraulic properties include the effects of emitter design, water quality, water temperature, system pressure, and other factors on emitter flow rate. Factors such as emitter plugging and wear and tear of emitter components will affectwater distribution. Fig. 1.18 depicts a simple pipe distribution system. Water distribution pipes network consists of main, sub-main, and laterals. In a microirrigation system, irrigation water is carried from the source (well or tank) to a large number of application points through a network of different pipes. The role of the pipe distribution system is to convey water from the source to the field. Distribution systems may be above ground (easily movable) or underground (less likely to be damaged). When water flows through a pipe network, pressure losses occur because of friction losses in the pipes and fittings. Pressure changes also occur as the water flows uphill (pressure loss) or downhill (pressure gain) in a pipe network. If a microirrigation system is poorly designed or improperly installed, pressure losses may be high. Water application uniformity may be greatly affected by the design of the pipe network. Pipes used for water distribution are most commonly made of polyvinyl chloride (PVC) or other polyethylene plastics material [Fig. 1.19 (a) and (b)]. The size and shape of the distribution system may vary widely from field to field and from farm to farm. Pipe network optimisation is generally directly or indirectly related to the total cost of the pipe network. The total cost of the pipe network is a function of pipe materials, lengths, and diameters. The description and function of different components of a water distribution network in a microirrigation system, such as main pipe, sub-main pipe, and fittings of main and sub-main pipe, laterals and fittings of lateral pipe are as follows.
+Primary filter, Pressure gauge, Valve.
+Fig. 1.18: A simple pipe distribution system.
+Microirrigation pipes.
+Main pipe.
+Rigid Poly Vinyl Chloride (PVC) and High-Density Polyethylene (HDPE) pipes are normally used as main pipes to minimise corrosion and clogging. Pipes of 63 mmdiameter and above with a pressure of 4 to 8 kg/cm squared are recommended for main pipes. Function: Main pipes supply water from the main source to the sub-main lines of the microirrigation system. It is the primary artery of a drip system, usually laid along the length of the field, which serves as a conveyance system for delivering the total amount of water to the sub-mains at the required water pressure. The main pipe is normally buried at about 45 – 60 cm below the soil surface.
+Sub-main pipe.
+Sub-main pipes are made up of light PVC/HDPE/Linear Low-Density Polyethylene (LLDPE) material. Pipes having an outer diameter, ranging from 32 mm to 75 mm with a pressure rating of 2.5–6.0 kg/cm squared are used. The diameter of main and sub-main pipes depends on the water requirement of the crop and the size of the field. Both main and sub-main lines are provided with the flush valve at the outlets to occasionally flush the pipes for removal of sediments from the pipes. Function: The sub-main unit is a function of hydraulic design, which runs perpendicular to the lateral and delivers water to the lateral on one or both sides.
+Fig. 1.19 (a): PVC pipes.
+Lateral pipe.
+Laterals are the tubes on which emitters are mounted or within which they are inserted or cast at the time of extrusion. Laterals are usually made of LDPE or HDPE material, ranging from 10 mm to 20 mm in diameter, with a wall thickness varying from 1 to 3 mm and a pressure rating of 2.5 kg/cm squared. Lateral pipes are usually flexible, non-corrodible, and resistant to solar radiation and temperature fluctuations. Lateral pipes are usually black in colour. Function: The laterals carry a uniform supply of water through the emitters. In drip laterals, the pressure drop between the lateral lines must not exceed 20 per cent of the emitter operating pressure. Each lateral is connected to either the main or sub-main pipe. Water flow in each lateral depends upon the number of drippers on that lateral.
+Fig. 1.19 (b): HDPE pipesFittings and accessories.
+During the installation of the drip irrigation system, some fittings and accessories are required for the proper installation and functioning of the system. The details of the commonly used fittings and accessories are given in Table 1.
+Table 1: Commonly used fitting and accessories.
+Tee: Tee is a joint used to connect the main and sub-main pipe longitudinally. It is made of PVC plastic (Fig. 1.20).
+Fig. 1.20: Tee.
+Elbow: An elbow is used to change the direction perpendicular to the main and sub-main pipe, as per the layout of the system and field boundaries. It is made of PVC plastic.
+(Fig. 1.21).
+Fig. 1.21: Elbow.
+Socket: A socket is used to connect the same sizes of main and sub-main pipes (Fig. 1.22).
+Fig. 1.22: Socket.
+Flow control valve: A flow control valve is used to control (to allow or cut-off the water supply to main/ sub-main line) the flow of water.
+(Fig. 1.23).
+Fig. 1.23: Flow control valve.
+Reducer: A reducer is used to connect the large diameter pipe with the smaller diameter pipe or vice versa. It is made of PVC plastic.
+(Fig. 1.24).
+Fig. 1.24: Reducer.
+Rubber grommet: A rubber grommet is used to hold the take-off tightly with the lateral line during the operation of the irrigation system.
+(Fig. 1.25).
+Fig. 1.25: Rubber grommetGrommet take-off: A grommet take-off is used to connect the lateral with sub-main lines (Fig. 1.26).
+Fig. 1.26: Grommet take-off.
+Teflon tape: Teflon tape is used to prevent the leakages of threaded components (Fig. 1.27).
+Solvent cement: Solvent cement is synthetic glue used to make watertight joints for two different PVC components.
+(Fig. 1.28).
+Male threaded adapter: A male threaded adapter is the adapter used to couple with the female threaded component (Fig. 1.29).
+Female threaded adapter: A female threaded adapter is the adapter used to couple with the male threaded component (Fig. 1.30).
+Lateral end cap: The lateral end cap is connected at the end of the lateral for ease in flushing, as well as to maintain the pressure in the lateral pipes (Fig. 1.31).
+Fig. 1.27: Teflon tape.
+Fig. 1.28: Solvent cement.
+Fig. 1.29: Male threaded adapter.
+Fig. 1.30: Female threaded adapter.
+Fig. 1.31: Lateral end cap.
+Flush valve: A flush valve is connected at the end of the main or sub-main lines for flushing. It is made up of PVC plastic material.
+(Fig. 1.32).
+Fig. 1.32: Flush valvePoly joiner: A poly joiner is used to connect or join the polytube or laterals. It is made up of polypropylene (PP) plastic (Fig. 1.33).
+Fig. 1.33: Poly joiner.
+Poly elbow: A poly elbow is used to connect polytube or laterals when it is turned 90 degrees. It is made up of PP plastic (Fig. 1.34).
+Fig. 1.34: Poly elbow.
+Poly tee: A poly tee is used when three poly tubes or laterals are connected. It is made up of PP plastic.
+(Fig. 1.35).
+Fig. 1.35: Poly tee.
+Joining of pipes and pipe fittings.
+The general instructions that need to be followed for the joining of pipes and pipe fittings are as follows:
+Remove burr, if any, from the edges of the PVC pipe
+before applying solvent cement.
+Fig. 1.36: Joining pipe and pipe fittings.
+Before applying solvent cement on PVC pipes, the
+outer surface of the pipe and the inner surface of the fittings should be cleaned with sandpaper.
+Apply a thin layer of solvent cement on the surfaces
+of the pipe and fittings. Rotate for even spreading of the solvent cement and join immediately. Hold it tightly for a few seconds.
+The insert end of the pipe must be pushed into the
+socket to the depth of the entering mark.
+Do not apply solvent cement on the threaded part.
+(male/female) of PVC fittings or valves. Also, do not apply solvent cement externally on PVC joints.
+As far as possible make use of PVC bends instead of
+elbows on sharp curves.
+Control valves should be installed at least one feet
+above the ground level and should be straight in position, both vertically and horizontally.
+For PVC or PP fittings, make use of Teflon tape to
+avoid leakage of water through threaded ends. Avoid over-tightening of fittings.Give proper support or fill in the trenches
+immediately after joining the PVC pipes or fittings on curves and installation of valves.
+Backfilling of trenches should be done only after
+testing is over and all backfilling material should be free of stones and hard material that can damage the pipes.
+Laying of lateral pipes.
+The general instructions that must be followed while laying the lateral pipes are as follows:
+Lateral placement or carrying is done according to
+row distance with sufficient shrinking allowance. An extra length of pipe is provided at the end. The lateral is fixed to one end of the take-off.
+To connect the laterals (poly-tube) to the sub-mains,
+holes are drilled on the PVC sub-main pipes using an appropriate drill guide and drill. Holes are drilled at a distance equal to the row spacing of the crop. The size of the hole depends on the size of the lateral and the grommet take-off (GTO). For 8 mm ID GTO, a drill of 11.9 mm diameter is used and for 13 mm ID GTO, 16.5 mm drill is used.
+Grommets are fixed in the holes and take-offs are
+inserted and fixed on the grommets. Laterals are then connected to the take-offs.
+A sufficient extra length of lateral (about.
+60 – 90 cm) is provided at the end of the last tree/plant to account for the snaking effect and shrinking allowance.
+On the laterals so laid, holes are punched with the
+help of drip punch as per the designed spacing and online drippers are fixed in these holes.
+The efficiency of the drip irrigation system depends
+largely on the proper placement of the drippers. The drippers should be placed upwards to prevent contact with soil. Dripper placement and spacing depend on the type of soil, the age of the crop, and the extent of the root zone.
+Always run the drip irrigation system with proper
+pressure (0.8 – 1.5 kg/cm squared) to get maximum life or benefit of it.Fixing of drippers or emitters.
+Fig. 1.37: Making hole in lateral.
+Fig. 1.38: Fixing of dripper.
+The following procedure may be followed for punching of laterals and fixing of drippers or emitters:
+1. Punching of lateral pipes should start from the sub-main (Fig. 1.37). Fill the laterals with water before fixing the drippers. Flow the water through lateral pipeline, and get it flushed, so that the lateral pipe can get bulge and make the punching easy. Locate the points of drippers on laterals as per design requirements (Fig. 1.38). The dripper position is fixed as per the spacing requirement. Mark a few drippers with arrows. The arrowhead should be towards the sub-main.
+2. To fix the drippers, push it inside the hole made in the lateral and pull it slightly. Do not fix drippers on the lateral until complete lateral is punched. Close the end of lateral using end cap.
+Laying of drip tape.
+Drip tapes are thin-walled integral drip lines with emission points spaced 10, 20, 30, 45 cm or any other distance apart, delivering lower quantities of water than the usual drippers at very low pressures, i.e.,
+0.4 – 1.0 litres/hour at 0.6 – 1.0 kg/cm squared (0.6 – 1.0 bar). Drip tapes are made of LDPE or other soft PE materials in various diameters from 12 to 20 mm and in several wall thicknesses (0.10 – 1.25 mm). A filtration system is incorporated inside the tubing, therefore, they are less susceptible to mechanical and biological blockages than conventional drippers. Laying of the drip tape is either done on the surface or buried beneath the soil. The drip tape is usually buried between 15 to 25 cm (6 and 10 inches) below the surface; in a few root crops, the tape can be buried at a little deeper depth. However, the depth of tape in the soil depends on the crop, soil type, crop rooting pattern, soil wetting pattern, and tillage practices used in the field. For example, in loamy soil the water moves downward and laterally from the tape better than in sandy soil. Therefore, the tape should be buried at shallow depths in sandy soils rather than in loamy soils.The step-by-step procedure followed for laying drip tape is as follows:
+The drip tape should be placed close to the plant.
+In general, the drip tapes are placed between 15 to 25 cm (6 and 12 inches) below the soil surface. A little more distance is used in the soils which have good lateral movement or when other means of irrigation are used to germinate the seed or to establish the seedlings.
+The tape should be placed in such a way that the
+emitters are pointed upwards. This causes the settlement of soil, silt, and clay particles away from the emitters.
+The drip tape can be laid on the soil surface,
+especially if it is used in conjunction with black plastic gloss.
+Advantages of this arrangement are that it is easy to
+install and repair them, but there is the possibility of greater evaporation loss in the early crop growth stage, and the tape is likely to get damaged by the wind and animals.
+After installation, walk through the system and
+check that all the connections has been done properly and the installation is carried out as per the set guidelines.
+The system should be tested before the final
+backfilling of trenches. Ensure that there are no leaks at the joints in the pipeline and the start nipple.
+In the case of the sand filter as a primary filter,
+backflush the same. Maintain adequate sand level.
+Test all irrigation blocks and flush sub-main lines
+with adequate pressure. Check for leakages; if found, rectify it immediately.
+Check for the pressure at the lateral end. Always
+maintain a minimum of 1 kg/cm squared pressure at the lateral end for proper discharge through emitters and minimise clogging chances.
+Check for the discharge through emitters randomly.
+Compare it with emitter specifications.Check pressure at various points in the system.
+Also, check for pressure loss during filtration.
+Pressure relief valves should be adjusted to set pressure in the system.
+If adequate pressure is not achieved in the system,
+check for pump set performance.
+Flush out laterals one by one or in a group of 10 – 12
+laterals at a time. This will help with flushing of laterals or drip lines under adequate pressure to remove all impurities in lines. Thus, the proper selection, installation, and joining of pipes and pipe fittings are crucial for the efficient operation of a microirrigation system. The appropriate use of fittings such as elbows, tees, reducers, joiners, and connectors facilitate smooth water flow, minimises leakage, and helps maintain the required pressure throughout the pipe network. Adhering to recommended installation and joining practices enhances the durability, reliability, and overall performance of the system. A properly installed pipe network ensures uniform water distribution, promotes efficient use of water resources, and contributes to improved agricultural productivity.
+Practical Exercise.
+Identify and name the connectors and accessories of drip irrigation in the following table:
+Name of the accessoriesPipe joining and assembly.
+PVC pipes.
+PVC solvent cement.
+Sandpaper.
+Cleaning cloth.
+Fittings (Elbows, Tees, etc.).
+1. Clean the edges of pipes with sandpaper.
+2. Apply a thin layer of solvent cement to the pipe and fitting.
+3. Join the pipe and fitting, rotate for even cement distribution, and hold for a few seconds.
+4. Repeat for all connections and ensure no leaks after assembly.Drip tape.
+Shovel tape.
+Drip emitters.
+1. Dig a trench of 15–25 cm deep along the crop rows.
+2. Lay the drip tape in the trench, ensuring the emitters face upwards.
+3. If laying on the surface, ensure the tape is not exposed to sunlight and is protected from damage.
+4. Backfill the trench, ensuring the tape is not damaged.
+Check Your Progress.
+A. Multiple Choice Questions.
+1. What is the primary function of the main pipe in a microirrigation system?
+(a) To supply water from the source to the sub-main pipes.
+(b) To connect laterals to the sub-main pipes.
+(c) To regulate water flow to the emitters.
+(d) To carry water from the field to the storage tank.
+2. Which material is most commonly used for the construction of main pipes in microirrigation systems?
+(a) Steel.
+(b) Polyvinyl Chloride (PVC).
+(c) Concrete.
+(d) Copper.
+3. What is the recommended pressure for main pipes in a microirrigation system?
+4. Which component is used to control the water flow to the main or sub-main lines in a microirrigation system?
+(a) Flush valve.
+(b) Flow control valve.
+(c) Reducer.
+(d) Tee.
+5. What is the recommended pressure range for laterals in a drip irrigation system to ensure proper operation?
+6. What is the main advantage of laying drip tape on the soil surface, as opposed to burying it?
+(a) It reduces evaporation loss.
+(b) It is easy to install and repair.
+(c) It prevents animal damage.
+(d) It increases water pressureB. Fill in the Blanks.
+1. Water distribution pipes network consists of main, sub-main and blank.
+2. Rigid Poly Vinyl Chloride (PVC) and High-Density Polyethylene (HDPE) pipes are normally used as main pipe to blank corrosion and clogging.
+3. Diameter of main and sub-main pipes depends on the blank requirement of crop and size of the fields.
+4. Both main and sub-main lines are provided with flush valve at the outlets to occasionally flush the pipes to remove blank from the pipes.
+C. Subjective Questions.
+1. Explain the process involved in the installation of lateral pipes.
+2. Describe the different components of a water distribution network in a microirrigation system.
+3. Describe the method of maintenance of pipes and fittings.
+4. Why is it important to maintain uniform slope during pipe installation?
+5. What is the function of a sub-main line in the pipe network?
+6. What type of fittings are used in pipe network installation?
+What have you learned?
+After completing this session, you will be able to:
+describe the function of microirrigation pipes.
+identify key components of a pipe network.
+explain the process of laying lateral pipes.
+demonstrate proper pipe joining techniques.
+Session 4: Emission Devices and Fertigation System.
+A drip irrigation system consists of emission devices serviced by a water distribution network. Drip irrigation emission devices include point source emitters, multiple outlet emitters, pressure compensating drippers, microsprays, bubblers, and misters. Emission devices vary according to their flow rate, hydraulic characteristics, and wetting pattern. The dripper or emitter is the most important device or system element, which makes drip irrigation dissipate pressure and discharge water at a low constant rate at different points along the lateral.Drippers function as energy dissipaters, reducing the inlet pressure head (0.5 to 1.5 atmospheres) to zero atmospheres at the outlet. These drippers are usually manufactured from polypropylene or LLDPE material. Drip irrigation emission devices are typically installed on the surface and sometimes in the sub-surface (below the soil surface) such that placement and convenience are flexible for management. An ideal emission device is durable, resists clogging, insensitive to pressure variation that occurs as a result of slope and/or lengths of the run, and is economically affordable. Emission devices used should have the following characteristics:
+Compact, serviceable and inexpensive.
+Relatively low discharge.
+Discharge does not vary with pressure.
+Covers a relatively large cross-section area.
+Classification of emission devices.
+The emission devices can be classified as follows:
+1. Location of the emitters.
+Fig.1.39: On-line Dripper.
+(a) On-line Emitters: This type of emitter or dripper is used in widely spaced crops, such as fruit crops (for example, mango, guava, and pomegranate).
+(Fig. 1.39 and 1.40). These emitters are fixed on the plain lateral pipe as per the crop spacing and water requirement of the crop.
+Fig. 1.40: On-line Dripper Components.
+(b) In-line Emitters: In-line emitters are inserted in the lateral pipes at pre-decided or desired spacing during manufacturing (Fig. 1.41). This type of emitter is used in closely spaced crops, such as vegetables, maize, fodder and close-growing row crops; for example, onion, cabbage, cotton, banana, leafy vegetables, etc.
+Fig. 1.41: In-line Drippers (L) and; Polypropylene Cylindrical In-line (R)2. Wetting patterns made by emitters.
+Based on the wetting pattern, the emitters are classified into the following types:
+(a) Point source: These emitters discharge water from individual or multiple outlets. They are commonly used in the large canopy or widely spaced fruit and plantation crops (for example, mango, litchi, coconut, and coffee).
+(b) Line source: These are used primarily on small canopy fruits (for example strawberries, melons, and vegetables (For example, tomato, and capsicum) or other closely spaced crops (For example, Groundnut, Chickpea, etc.).
+(c) Disc source: These include micro-sprinklers, micro-sprayers, and bubblers which can be used for close-growing and under-irrigation of tree and fruit plants grown in irrigated areas (for example wheat, green pea, grass lawns).
+3. Pressure regulation by emitters.
+The emitters (both in-line and on-line) can be classified as pressure compensating and non-pressure compensating drippers.
+(a) Pressure compensating drippers: A pressure
+compensating type dripper supplies water uniformly all along the rows and on uneven slopes (Fig. 1.42). These are manufactured with high-quality flexible rubber or silicone diaphragm or disc inside the emitter that changes its shape according to the operating pressure and delivers uniform discharge. These are suitable on sloppy lands and undulating topographic terrains. In.
+(b) Non-pressure
+such types of drippers, discharge tends to vary with the varying operating pressures (Fig. 1.43).
+Fig. 1.42: Pressure compensating dripper.
+Fig. 1.43: Non-pressure compensating drippersThese could be simple thread type, labyrinth type, zig-zag path, vortex flow path type, or have float type arrangement to dissipate energy. These are suitable for levelled fields and smaller farms. These are relatively cheaper than pressure compensating types.
+Microtubes.
+Microtubes are tubes of small diameter (3–5 mm) made up of Linear Low-Density Polyethylene or Low-Density Polyethylene material (Fig. 1.44). These are used as emission devices or as an extension tube to fit the dripper on it.
+Fig. 1.44: Microtubes.
+Drip tapes.
+Fig. 1.45: Drip tapes.
+Drip tapes are thin-walled integral drip lines with emission points spaced 10, 20, 30, or 45 cm, delivering lower quantities of water than the usual drippers at very low pressures, that is 4–10 litre/hour at 0.6–1.0 kg/cm squared.
+(Fig. 1.45). They are integrated drip lines where the drippers are built in the pipe walls at the desired spacing during the manufacturing process. They are readymade dripper laterals, with very high uniformity of application. Drip tapes are made of LLDPE or other soft PE materials in various diameters from 12 to 20 mm and in several wall thicknesses (0.10–1.25 mm). Drip tape is used on a wide variety of row crops (for example strawberries, peppers, tomatoes, watermelons, etc.). Drip tape is also used on sub-surface systems for cotton, sugarcane, and other similar crops. It is generally recommended to bury the drip tape under the soil with the emitters facing up. This aids in keeping the tape in place due to expansion or contraction, and helps prevent the tape from plugging due to settling particles in water.These tapes seem to be able to use less pressure so that they can irrigate more area (more lines/rows) at one time and are much cheaper than drip lateral pipes.
+Porous pipes.
+The porous pipes release water into the ground along the entire length. The risk of clogging is minimal in porous pipes (Fig. 1.46). The pressure drop along its pipe length is significant as compared to the traditional lateral pipe.
+Fertigation.
+Fertigation is a system in which fertiliser or chemicals are applied along with the irrigation water. Fertigation is a technology for distributing fertilisers to the crops along with water through drip or sprinkler irrigation continually in a controlled manner, to allow for steady uptake of nutrients by plants. Fertigation is an efficient method of fertiliser application that gives higher nutrient use efficiency. A drip irrigation system provides for the application of
+other chemicals to be applied along with irrigation water to place them directly in the root zone resulting in a significant savings on the costly fertilisers. An additional component is required to inject liquid fertilisers or chemicals which is called a fertiliser injecting device. Application of fertiliser and other chemicals into a pressurised irrigation system is done by either a bypass pressure tank or Venturi injector or direct injection system (piston pump). Different types of commonly used fertiliser injecting devices are fertiliser tank, venturi injector, and piston pump. These units are installed just before the secondary filters.
+Fig. 1.46: Porous pipes.
+Types of fertigation units.
+1. Bypass system.
+This method of fertigation employs a tank into which the fertiliser solution is filled. These tanks are generally made of mild steel and are available in different capacities. The tank is connected to the main irrigation line using a bypass pipeline. Some amount of the irrigation water is.
+Fig. 1.47: Fertiliser tank assemblydiverted from the main irrigation line and flows through the tank (Fig. 1.47). Function: Water entering the tank dilutes the fertiliser solution. This bypass flow is brought about by a pressure gradient between the entrance and exit of the tank or created by a permanent constriction in the line or by a control valve. Due to its robust design and to sustain high pressure, the cost of fertiliser tank is relatively higher than the venturi injectors. Due to the metallic constitution of the fertiliser tank, corrosion due to reactive chemicals and fertilisers is significant.
+2. Venturi injector.
+Venturi injector, also known as venturi pumps, are made of LDPE or PP plastic material. The venturi injector consists of a converging section, throat and diverging section. A venturi creates a constriction within a pipe that varies the flow characteristics of a fluid travelling through the tube. As the fluid velocity in the throat is increased there is a consequential drop in pressure. To start the venturi system, the desired pressure difference between the entrance and exit gauges is created by using pressure regulating valves which enable the flow of fertiliser into the drip system. The rate of flow is regulated using the valves. It is installed in parallel to the main pipeline. Function: A venturi pump works on Bernoulli’s principle, which states that an increase in a liquid’s speed decreases pressure and a decrease in a liquid speed creates a increase pressures (Fig. 1.48). When the flowing water passes through the constricted throat section, its velocity increases and the pressure reduces, creating a suction effect. Due to suction, liquid fertiliser enters into the drip system through a tube from the fertiliser tank. The flow rate is regulated using the valves. The venturi system works because of differential pressure in the system (usually 20 %) from one side of the device to the other. Venturi injectors are popular in India mainly due to their simple design and cheaper cost. The flow of fertilisers is visible and thus its duration and volume can easily be controlled in venturi injectors.Fig. 1.48: Schematic diagram of venturi injector.
+3. Fertiliser injection pump.
+Fertiliser injection pumps differ in their operation based on the energy source. Some are electrically powered, but this limits their use where electricity is available.
+(Fig. 1.49).
+Fig. 1.49: Fertiliser injection pump.
+Water-powered pumps are installed in-line and derive their operational energy from the pressure of the water in a drip system. The pumping rate and the concentration of the stock solution can be adjusted to attain the desired level of fertiliser application. Function: The fertiliser pump draws the fertiliser solution from a fertiliser tank and injects it under pressure into the irrigation system. With this fertigation system, fertilisers may be supplied to the irrigation water at a more or less constant rate.Practical Exercise.
+Visit a farmland and study the various types of drippers or emitters in the drip irrigation system.
+Material Required.
+Notebook.
+Pen.
+Measuring Tape.
+Camera.
+Procedure.
+1. Visit a farm with a drip irrigation system.
+2. Identify and observe different types of emitters (in-line, on-line, pressure compensating).
+3. Measure emitter spacing and note wetting patterns.
+4. Document flow rate and emitter performance.
+Material Required.
+In-line Emitters.
+On-line Emitters.
+Lateral Pipes.
+Grommets.
+Drill Tool.
+Procedure.
+1. Identify the required spacing for emitters based on crop type.
+2. Install in-line emitters at predetermined spacing along the lateral pipes.
+3. For on-line emitters, attach them at specific intervals on the lateral pipe.
+4. Secure the emitters using grommets and ensure no leakage.
+Identify and name the drippers in the following table:
+Name of the dripperCheck Your Progress.
+A. Multiple Choice Questions.
+1. On-line emitters are installed on blank.
+(a) Main.
+(b) Sub-main.
+(c) Lateral.
+(d) None of these.
+2. Which of the following material is generally used for dripper manufacturing?
+(a) PVC.
+(c) HDPE.
+(d) Clay.
+3. Size of internal diameter of microtube is blank.
+4. Which among the following is not a fertiliser application system?
+(a) Venturi Injector.
+(b) Injection pump.
+(c) Lateral.
+(d) Fertigation tank.
+5. Venturi injector does not have blank.
+(a) Throat.
+(b) Non-return Valve.
+(c) Diverging section.
+(d) Converging section.
+6. Bypass valve in the drip fertigation system is used to regulate blank.
+(a) Pressure.
+(b) Temperature.
+(c) Density.
+(d) ViscosityB. Fill in the Blanks.
+1. Drippers function as energy dissipaters, reducing the inlet pressure head to zero atmospheres at the blank.
+2. The blank devices can be classified on the basis of location, wetting patterns and pressure regulation.
+3. Point source emitter discharges water from blank or multiple outlets.
+4. A pressure compensating type dripper supplies water blank all along row and on uneven slope.
+5. blank injector consists of converging section, throat and diverging section.
+C. Subjective Questions.
+1. Explain, with examples, the types of emitters used in a drip irrigation system based on location, wetting pattern, and pressure regulation?
+2. What is a fertigation system in microirrigation?
+3. What are the benefits of fertigation?
+4. What safety measure is required when using a fertigation system?
+What have you learned?
+After completing this session, you will be able to:
+identify and differentiate between various types of emission
+devices such as drippers, sprinklers, and micro-sprayers.
+describe the primary function of emission devices in
+irrigation systems.
+demonstrate the proper installation techniques for
+emission devices in irrigation set-ups.
+identify common issues in emission devices such as uneven
+water distribution, and propose solutions.
+describe fertigation and explain its significance in modern
+agriculture.
+identify the key components of a fertigation system,
+including pumps, tanks, valves, and injectors.
+operate fertigation systems efficiently to achieve uniform
+distribution of nutrients and water.
+explain how fertigation reduces wastage of water and
+fertilisers compared to traditional methods. and
+diagnose
+in fertigation systems, such as blockages and uneven nutrient distribution.

@@ -1,46 +1,162 @@
-Notes.
 Chapter 1: Electrical Power.
 A. Multiple choice questions.
 B. Fill in the blanks.
+1. short circuit and ground faults.
+2. surge arrester.
+3. trim.
+4. generating, distributing.
+5. static.
+6. surge.
+7. turbine.
+8. fault, interrupter.
+9. arc, fault, interrupter.
+10. switchgear.
 C. State whether the following statements are True or False.
 Chapter 2: Busway in Control Panel Design.
 A. Multiple choice questions.
 B. Fill in the blanks.
+1. switchboard.
+2. busway.
+3. busbar.
+4. aluminium or copper.
+5. glass wrap.
+6. flange.
+7. offset.
+8. feeder and plugin.
+9. crosses.
+10. 3 and 1.
 C. State whether the following statements are True or False.
 Chapter 3: Circuit Breaker.
-A. Multiple choice questions.Notes.
-B. Fill in the blanks.
+A. Multiple choice questionsB. Fill in the blanks.
+1. steel, brass.
+2. copper or aluminium.
+3. electromechanical.
+4. low resistance.
+5. ground.
+6. line to line or line to neutral.
+9. hertz.
+10. heat absorbing.
 C. State whether the following statements are True or False.
 Chapter 4: Installation of Residential Control Panel.
 A. Multiple choice questions.
 B. Fill in the blanks.
+1. power distribution.
+2. trim assembly.
+3. breaker, lug.
+4. secondary or downstream panel.
+5. series.
+6. galvanised steel.
+7. knockouts.
+8. moisture.
+9. trim.
+10. amperage.
 C. State whether the following statements are True or False.
-Chapter 5:  Installation of Industrial Control Panel.
+Chapter 5: Installation of Industrial Control Panel.
 A. Multiple choice questions.
 B. Fill in the blanks.
+1.industrial 2.aluminium, copper 3.fusible disconnect switch 4.power 5.main breaker, main lug only.
 C. State whether the following statements are True or False.
 Chapter 6: Installation of a Switchboard.
-A. Multiple choice questions.B. Fill in the blanks.
-Notes.
+A. Multiple choice questionsB. Fill in the blanks.
+2.90 inches, 38 inches 3.switch board 4.load devices 5.metal bus.
 C. State whether the following statements are True or False.
 Chapter 7: AC Drives and Soft Starters.
 A. Multiple choice questions.
 B. Fill in the blanks.
+1.tapped 2.pulsating DC 3.capacitor, resistor 4.microcontroller or microprocessor 5.scalar, vector, direct torque.
 C. State whether the following statements are True or False.
 Chapter 8: Electrical Machines.
 A. Multiple choice questions.
 B. Fill in the blanks.
+1. mechanical energy, electrical energy.
+2. left.
+3. right.
+4. artificial.
+5. alternator.
+6. induction.
 C. State whether the following statements are True or False.
 Chapter 9: Programmable Logic Controller.
 A. Multiple choice questions.
 B. Fill in the blanks.
-C. State whether the following statements are True or False.Notes.
-Chapter 10: Testing and Measurement in an Electrical Panel.
+1. digital.
+2. input and output.
+3. processor.
+5. data handler, overseer.
+C. State whether the following statements are True or FalseChapter 10: Testing and Measurement in an Electrical Panel.
 A. Multiple choice questions.
 B. Fill in the blanks.
+1.electrical 2.step-up 3.step-down 4.less, high 5.high, less.
 C. State whether the following statements are True or False.
 Chapter 11: Occupational Health and Safety Measures.
 A. Multiple choice questions.
 B. Fill in the blanks.
-C. State whether the following statements are True or False.Notes.
-Alternating Current (AC):  refers to an electric current that reverses direction at regular intervals. The abbreviation AC is commonly used. Ammeter:  meter which is used to measure the amount of electric current flowing in an electric circuit. Amperage:  refers to the strength of an electrical current. It is measured in amperes. Amplitude:  is the maximum absolute value reached by a voltage or current waveform. ANSI:  stands for American National Standards Institute. It is an institute for the development of technology standards in the United States. Architecture:  computing, it is the description of basic components and basic operations of chip. Each processor family has its own architecture. Assembly language is a programming language used  in particular processor. Armature:  is a rotating part of motor which is used to generate the magnetic field in the motor. Automation:  is the creation and application of technologies to produce and deliver goods and services with minimal human intervention. Bearing Ball:  is rolling element, which is used to reduce the friction in a rotating part of a machine. Cabinet:  is a closed box, which acts a safety box for the electrical and electronic components. Cable:  alternatively referred to as a cord, connector or plug, a cable consists of one or more wires covered with plastic. A cable transmits power or data to devices or locations. Capacitor:  is a device used in electrical circuits. A capacitor stores an electrical charge for a short duration, and then, returns it to the circuit. Common types of capacitor includes tantalum, electrolytic, ceramic and film capacitors. Capacitance:  is the property of a capacitor to hold charge. It is measured in Farad. Cathode:  is a type of electrode through which electrons move. Charging:  is a time required to charge the capacitor. Clampmeter:  is an electrical test tool that combines a basic digital multimeter with a current sensor. It is also called as tong tester. Coil:  refers to a series of circles formed by the winding of an insulated wire, which creates a magnetic field when electric current passes through the circles. Conductor:  is a substance that allows electricity or heat to pass through it. Conduit:  is a pipe, channel, tube or trough for protecting electrical wires or cables from environmental effects.
+1. insulating.
+2. electric shock.
+3. electrical equipment.
+4. Cardio-Pulmonary Resuscitation.
+5. insulators.
+6. plastic, paper, cloth.
+7. carbon-di-oxide or dry powder.
+8. Class B.
+9. chemical leakage.
+10. safety gears.
+C. State whether the following statements are True or FalseAlternating Current (AC): refers to an electric current that reverses direction at regular intervals. The abbreviation AC is commonly used. Ammeter: meter which is used to measure the amount of electric current flowing in an electric circuit. Amperage: refers to the strength of an electrical current. It is measured in amperes. Amplitude: is the maximum absolute value reached by a voltage or current waveform. ANSI: stands for American National Standards Institute. It is an institute for the development of technology standards in the United States. Architecture: computing, it is the description of basic components and basic operations of chip. Each processor family has its own architecture. Assembly language is a programming language used in particular processor. Armature: is a rotating part of motor which is used to generate the magnetic field in the motor. Automation: is the creation and application of technologies to produce and deliver goods and services with minimal human intervention. Bearing Ball: is rolling element, which is used to reduce the friction in a rotating part of a machine. Cabinet: is a closed box, which acts a safety box for the electrical and electronic components. Cable: alternatively referred to as a cord, connector or plug, a cable consists of one or more wires covered with plastic. A cable transmits power or data to devices or locations. Capacitor: is a device used in electrical circuits. A capacitor stores an electrical charge for a short duration, and then, returns it to the circuit. Common types of capacitor includes tantalum, electrolytic, ceramic and film capacitors. Capacitance: is the property of a capacitor to hold charge. It is measured in Farad. Cathode: is a type of electrode through which electrons move. Charging: is a time required to charge the capacitor. Clampmeter: is an electrical test tool that combines a basic digital multimeter with a current sensor. It is also called as tong tester. Coil: refers to a series of circles formed by the winding of an insulated wire, which creates a magnetic field when electric current passes through the circles. Conductor: is a substance that allows electricity or heat to pass through it. Conduit: is a pipe, channel, tube or trough for protecting electrical wires or cables from environmental effects.Conveyor: is a system in which mechanical devices or assemblies is used to transport material with minimal effort. CPU: is the processor of computer. It is also acts heart of computing system. Direct Current (DC): refers to electric current flowing in one direction only (i.e., current produced using a battery). The abbreviated form DC is commonly used. Discharging: is a time required for the discharging of capacitor. Drill Machine: is a hand handle tool primarily used for making round holes. Driver: in computing, a device driver is a computer program that operates or controls a particular type of device that is attached to a computer. Electro Motive Force (EMF): is the measurement of energy that causes current to flow through a circuit. It can also be defined as the potential difference in charge between two points in a circuit. Earth: is the connection between electrical installation systems via a conductor to the buried plate in the ground. Earthed: when an electrical device, appliance or wiring system is connected to the earth through earth electrode, it is known as earthed device or ‘earthed’. Electricity: is a form of energy produced from charged elementary particles, usually, supplied as electric current through cables, wires, etc., for lighting, heating, driving machines, etc. Electromagnet: is a coil of wire, usually, wound on an iron core, which produces a strong magnetic field when current is passed through the coil. Enclosure: an area that is surrounded by a barrier Fault Current: is the electrical current, which flows through a circuit during an electrical fault condition. Filter: is a circuit, which allow particular range of frequency signals. Frequency: is the rate at which a sound or electromagnetic wave vibrates per unit of time. It is expressed in Hertz (Hz). Fuse Box: houses the fuse used in control panel. Galvanized Steel: is a manufacturing process where a coating of zinc is applied to steel or iron to offer protection and prevent rusting Ground Fault: refers to inadvertent contact between an energised conductor and ground or equipment frame. IEEE: is the abbreviated form of the Institute of Electrical and Electronic Engineers. Indicator: is used to indicate the state or level of something. Insulator: is a material or device used to prevent heat, electricity or sound from escaping something. In other words, it is a material whose internal electric charges do not flow freely. Little electriccurrent will flow through it under the influence of an electric field. This is opposite to other material, semiconductors and conductors, which conduct electric current easily. Inverter: is a power electronic device or circuitry that changes direct current (DC) to alternating current (AC). kWh: is a measure of electrical energy equivalent to power consumption of one watt for one hour. LED: stands for Light Emitting Diode. Semiconductor material is used in their manufacturing. Load: is an electrical component or portion of a circuit that consumes (active) electric power. Lug: is used to connect electrical devices and cables. This ensures safe handling of cables and wires. Usually one end of the electrical lug is used for connecting a cable to an electrical device. Magnetic Flux: is defined as the number of magnetic field lines passing through a given closed surface. Microcontroller: is a compact integrated circuit designed to execute a specific operation in a system. A typical microcontroller includes a processor, memory and input/output (I/O) peripherals on a single chip. Microprocessor: is an electronic component that is used by a computer to do its work. It is a central processing unit on a single integrated circuit chip containing millions of very small components including transistors, resistors, and diodes that work together. Electric Motor: is an electrical machine converts electrical energy into mechanical energy. Multimeter: is an electronic measuring instrument that combines several measurement functions in one unit. A typical multimeter can measure voltage, current and resistance. Mutual Induction: is a phenomenon in which an EMF is induced across a coil, due to rate of change current in adjacent coil. NEC: is a standard for safe installation of electrical wiring and equipment. NEMA: stands for “National Electrical Manufacturers Association”. Power Supply: is an electrical device that supplies electric power to an electrical and electronic loads. Pulley: is a wheel on an axle or shaft that is used to transfer the power between the shaft and cable or belt. Push Button: is a simple button which is used to control the switch mechanism in a machine or a process Rectifier: circuit that converts AC power supply to DC power supply. Relay: refers to an electrically controlled device that opens and closes electrical contacts to affect the operation of other devices in same or another electrical circuit. Rotor: is the rotating part of an electric generator and motor.RS-232: is a standard connector used for transmission of data. It is widely used in industrial communication devices. It is used for point to point transmission of data. RS-485: is a standard connector used for transmission of data. It is widely used in industrial communication devices. It is used for point to multipoint transmission of data. Semiconductor: is a solid material, whose electrical conductivity at room temperature is between that of a conductor and insulator. The most common semiconductor material is silicon. Sensor: a device detects and responds to some type of input from the physical environment. The specific input could be light, heat, motion, moisture, pressure and many more. Silicon: is a chemical element with the symbol ‘Si’ and atomic number 14. It is a hard, brittle crystalline solid with a blue-grey metallic lustre. It is a tetravalent metalloid and semiconductor. Sine wave: also called sinusoid, sine wave is a mathematical curve that describes smooth periodic oscillation. A sine wave is a continuous wave. Single-phase: in electrical engineering, single-phase electric power is the distribution of alternating current electric power. It is a two wire system. It has one phase and one neutral. Stator: is a stationary part of a rotary system found in electric generators and motors. Surge: is the sudden rise in the flow of charge due to thundering and lightning effect. Semiconductor: is a solid material, whose electrical conductivity at room temperature is between that of a conductor and insulator. The most common semiconductor material is silicon. Test lamp: is a portable lamp with free leads to connect to various points of a faulty circuit to locate a defect. Three phase: in electrical engineering, three-phase electric power is the distribution of alternating current electric power. It is a four wire system. It has three phase and one neutral. It is used for high voltage requirement. Toggle: is defined as the unstable state of a device, circuit, network. Torque: is the measure of the force that can cause an object to rotate about an axis. Transistor: is a small electronic device, containing a semiconductor and at least three electrical contacts used in a circuit as an amplifier, detector or switch. Transmission towers: are large structures that support the high-voltage transmission lines. Transmission lines carry electricity over long distances. Trip: refers to automatic opening (turning off) of a circuit by a circuit breakerTurbine: is a device that extracts thermal energy from pressurized steam or kinetic energy of fluid and uses it to do mechanical work on a rotating output shaft. USB: stands for Universal Serial Bus. It also establishes specifications for cables and connectors and protocols for connection, communication and power supply between computers, peripherals and other computers Volt: is the unit of electric potential and its symbol is ‘V’. Voltmeter: is a meter used to measure the supply voltage.The following figures have been drawn or clicked by Deepak D. Shudhalwar, Professor (CSE) and Head, Department of Engineering and Technology, PSSCIVE, Bhopal; Abhinaw Kumar Dwivedi, Assistant Professor, Jeetender Kumar, DTP Operator and Parag Shrivastava, Consultant, PSSCIVE, Bhopal.
+Chapter 1.
+Fig.1.2, Fig.1.3, Fig.1.4, Fig.1.6, Fig.1.7, Fig.1.8, Fig.1.9, Fig.1.10, Fig.1.12, Fig.1.13, Fig.1.14, Fig.1.15, Fig.1.16, Fig.1.17, Fig.1.18, Fig.1.19, Fig.1.20, Fig.1.21, Fig.1.22, Fig.1.23, Fig.1.24, Fig.1.25, Fig.1.26, Fig.1.27, Fig.1.28, Fig.1.29, Fig.1.30, Fig.1.31, Fig.1.32, Fig.1.33, Fig.1.34, Fig.1.35, Fig.1.36, Fig.1.37, Fig.1.38, Fig.1.39, Fig.1.40, Fig.1.41, Fig.1.42, Fig.1.43, Fig.1.44.
+Practical Activity 1.
+Fig. a, Fig. b.
+Practical Activity 2.
+Fig. a, Fig. b, Fig. c, Fig. d, Fig. e, Fig. f, Fig. g, Fig. h, Fig. i, Fig. j,
+Fig. k, Fig. l, Fig. m, Fig. n, Fig. o.
+Chapter 2.
+Fig.2.1, Fig.2.2, Fig.2.4, Fig.2.5, Fig.2.7, Fig.2.8, Fig.2.9, Fig.2.10, Fig.2.12, Fig.2.13, Fig.2.14, Fig.2.15, Fig.2.16, Fig.2.17, Fig.2.18, Fig.2.19, Fig.2.20, Fig.2.21, Fig.2.22, Fig.2.23, Fig.2.24, Fig.2.25, Fig.2.26, Fig.2.27, Fig.2.28, Fig.2.29, Fig.2.30, Fig.2.31.
+Practical Activity 1.
+Fig. a, Fig. b, Fig. c.
+Practical Activity 2.
+Fig. a, Fig. b, Fig. c, Fig. d, Fig. e, Fig. f, Fig. g, Fig. h.
+Chapter 3.
+Fig.3.1, Fig.3.2, Fig.3.3, Fig.3.4, Fig.3.5, Fig.3.6, Fig.3.7, Fig.3.8, Fig.3.9, Fig.3.10, Fig.3.11, Fig.3.12, Fig.3.13, Fig.3.14, Fig.3.15, Fig.3.16, Fig.3.17, Fig.3.18, Fig.3.19, Fig.3.20, Fig.3.21, Fig.3.22, Fig.3.23.
+Practical Activity 1.
+Practical Activity 2.
+Practical Activity 3.
+Practical Activity 4.
+Fig. a, Fig. b, Fig. c.
+Chapter 4.
+Fig.4.1, Fig.4.2, Fig.4.3, Fig.4.4, Fig.4.5, Fig.4.6, Fig.4.7, Fig.4.8, Fig.4.9, Fig.4.10, Fig.4.11, Fig.4.12, Fig.4.13, Fig.4.14, Fig.4.15, Fig.4.16, Fig.4.17, Fig.4.18, Fig.4.19Practical Activity 1.
+Fig. a, Fig. b, Fig. c.
+Practical Activity 3.
+Practical Activity 4.
+Fig. a, Fig. b, Fig. c, Fig. d.
+Chapter 5.
+Fig.5.1, Fig.5.2, Fig.5.3, Fig.5.4, Fig.5.5, Fig.5.6, Fig.5.7, Fig.5.8, Fig.5.9, Fig.5.10, Fig.5.11, Fig.5.12, Fig.5.13, Fig.5.14, Fig.5.15, Fig.5.16, Fig.5.17, Fig.5.18, Fig.5.19, Fig.5.20, Fig.5.21.
+Practical Activity 1.
+Fig. a, Fig. b, Fig. c, Fig. d.
+Practical Activity 2.
+Fig. a, Fig. b, Fig. c, Fig. d.
+Chapter 6.
+Fig.6.1, Fig.6.2, Fig.6.3, Fig.6.4, Fig.6.5, Fig.6.6, Fig.6.7, Fig.6.8, Fig.6.9, Fig.6.10, Fig.6.11, Fig.6.12, Fig.6.13, Fig.6.14, Fig.6.15, Fig.6.16, Fig.6.17.
+Practical Activity 1.
+Chapter 7.
+Fig.7.1, Fig.7.2, Fig.7.3, Fig.7.4, Fig.7.6, Fig.7.7, Fig.7.8, Fig.7.9, Fig.7.10, Fig.7.12, Fig.7.13, Fig.7.14, Fig.7.15, Fig.7.16, Fig.7.17, Fig.7.18, Fig.7.19, Fig.7.20, Fig.7.21, Fig.7.22, Fig.7.23, Fig.7.24, Fig.7.25, Fig.7.26, Fig.7.27, Fig.7.28, Fig.7.30, Fig.7.31, Fig.7.32, Fig.7.33, Fig.7.34.
+Chapter 8.
+Fig.8.1, Fig.8.2, Fig.8.3, Fig.8.4, Fig.8.5, Fig.8.6, Fig.8.7, Fig.8.8, Fig.8.9, Fig.8.10, Fig.8.11, Fig.8.12, Fig.8.13, Fig.8.14, Fig.8.15, Fig.8.16, Fig.8.17, Fig.8.18, Fig.8.19, Fig.8.20, Fig.8.21, Fig.8.22, Fig.8.23, Fig.8.24, Fig.8.25, Fig.8.26, Fig.8.27, Fig.8.28, Fig.8.29, Fig.8.30, Fig.8.31.
+Practical Activity 1.
+Fig. a, Fig. b, Fig. c, Fig. d, Fig. e.
+Practical Activity 2.
+Fig. a, Fig. b, Fig. c, Fig. d, Fig. e.
+Practical Activity 3.
+Fig. a, Fig. b, Fig. c, Fig. d, Fig. e, Fig. f, Fig. g, Fig. h, Fig. i.
+Practical Activity 4.
+Fig. a, Fig. b.
+Practical Activity 5.
+Fig. a, Fig. b, Fig. c, Fig. d, Fig. e, Fig. f, Fig. g, Fig. h, Fig. i, Fig. j,
+Fig. k,Practical Activity 6.
+Fig. a, Fig. b, Fig. c.
+Chapter 9.
+Fig.9.1, Fig.9.2, Fig.9.3, Fig.9.4, Fig.9.5, Fig.9.6, Fig.9.7, Fig.9.8, Fig.9.9, Fig.9.10, Fig.9.11, Fig.9.12, Fig.9.13.
+Practical Exercise.
+Chapter 10.
+Fig.10.1, Fig.10.2, Fig.10.3, Fig.10.4, Fig.10.5, Fig.10.6, Fig.10.7,
+Fig.10.8, Fig.10.9 Practical Activity 1 Fig. a Practical Activity 2 Fig. a, Fig. b Practical Activity 3 Fig. a, Fig. b Practical Activity 4 Fig. a, Fig. b Practical Activity 5 Fig. a, Fig. b, Fig. c, Fig. d Practical Activity 6 Fig. a, Fig. b, Fig. c, Fig. d, Fig. e Chapter 11 Fig.11.8, Fig.11.9, Fig.11.10, Fig.11.11, Fig.11.12, Fig.11.13, Fig.11.14, Fig.11.15, Fig.11.16, Fig.11.17, Fig.11.18, Fig.11.19, Fig.11.20, Fig.11.21, Fig.11.22, Fig.11.23, Fig.11.24, Fig.11.25, Fig.11.26, Fig.11.28, Fig.11.29, Fig.11.30, Fig.11.31, Fig.11.32, Fig.11.33, Fig.11.34 Practical Activity 1 Fig. a. URL. zenon-energy-hydro-electric-power-plants/. Fig.2.6; Fig.7.29; Fig.11.27;
+Fig.11.1, Fig.11.2, Fig.11.3, Fig.11.4, Fig.11.5, Fig.11.6, Fig.11.7,
+Images other than these have been taken from the following sources:
