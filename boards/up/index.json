@@ -1,7 +1,9 @@
 {
- "version": 2,
+ "version": 3,
  "hide_subjects": [
-  "teacher-resources-cbse-circulars"
+  "teacher-resources-cbse-circulars",
+  "teacher-resources-chapter-worksheets",
+  "teacher-resources-ict-curriculum"
  ],
  "classes": {
   "10": [
