@@ -1,5 +1,5 @@
 {
- "version": 9,
+ "version": 10,
  "hide_subjects": [
   "teacher-resources-cbse-circulars",
   "teacher-resources-chapter-worksheets",
@@ -2016,6 +2016,290 @@
       "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/chemistry/hindi-medium/10-biomolecules.pdf"
      },
      "number": 10
+    }
+   ]
+  },
+  {
+   "id": "g12-biology-notes",
+   "gradeId": "g12",
+   "subjectId": "g12-biology",
+   "title": "Biology – Chapter Notes",
+   "order": 100,
+   "publisher": "Padhaku",
+   "medium": "en",
+   "type": "notes",
+   "chapters": [
+    {
+     "id": "up-g12-biology-notes-01",
+     "title": "Sexual Reproduction in Flowering Plants",
+     "order": 1,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/01-sexual-reproduction-in-flowering-plants.pdf"
+     },
+     "number": 1
+    },
+    {
+     "id": "up-g12-biology-notes-02",
+     "title": "Human Reproduction",
+     "order": 2,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/02-human-reproduction.pdf"
+     },
+     "number": 2
+    },
+    {
+     "id": "up-g12-biology-notes-03",
+     "title": "Reproductive Health",
+     "order": 3,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/03-reproductive-health.pdf"
+     },
+     "number": 3
+    },
+    {
+     "id": "up-g12-biology-notes-04",
+     "title": "Principles of Inheritance and Variation",
+     "order": 4,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/04-principles-of-inheritance-and-variation.pdf"
+     },
+     "number": 4
+    },
+    {
+     "id": "up-g12-biology-notes-05",
+     "title": "Molecular Basis of Inheritance",
+     "order": 5,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/05-molecular-basis-of-inheritance.pdf"
+     },
+     "number": 5
+    },
+    {
+     "id": "up-g12-biology-notes-06",
+     "title": "Evolution",
+     "order": 6,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/06-evolution.pdf"
+     },
+     "number": 6
+    },
+    {
+     "id": "up-g12-biology-notes-07",
+     "title": "Human Health and Disease",
+     "order": 7,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/07-human-health-and-disease.pdf"
+     },
+     "number": 7
+    },
+    {
+     "id": "up-g12-biology-notes-08",
+     "title": "Microbes in Human Welfare",
+     "order": 8,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/08-microbes-in-human-welfare.pdf"
+     },
+     "number": 8
+    },
+    {
+     "id": "up-g12-biology-notes-09",
+     "title": "Biotechnology: Principles and Processes",
+     "order": 9,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/09-biotechnology-principles-and-processes.pdf"
+     },
+     "number": 9
+    },
+    {
+     "id": "up-g12-biology-notes-10",
+     "title": "Biotechnology and its Applications",
+     "order": 10,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/10-biotechnology-and-its-applications.pdf"
+     },
+     "number": 10
+    },
+    {
+     "id": "up-g12-biology-notes-11",
+     "title": "Organisms and Populations",
+     "order": 11,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/11-organisms-and-populations.pdf"
+     },
+     "number": 11
+    },
+    {
+     "id": "up-g12-biology-notes-12",
+     "title": "Ecosystem",
+     "order": 12,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/12-ecosystem.pdf"
+     },
+     "number": 12
+    },
+    {
+     "id": "up-g12-biology-notes-13",
+     "title": "Biodiversity and Conservation",
+     "order": 13,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/13-biodiversity-and-conservation.pdf"
+     },
+     "number": 13
+    }
+   ]
+  },
+  {
+   "id": "g12-biology-notes-hindi-medium",
+   "gradeId": "g12",
+   "subjectId": "g12-biology",
+   "title": "जीव विज्ञान – अध्याय नोट्स",
+   "order": 101,
+   "publisher": "Padhaku",
+   "medium": "hi",
+   "type": "notes",
+   "chapters": [
+    {
+     "id": "up-g12-biology-notes-hindi-medium-01",
+     "title": "पुष्पी पादपों में लैंगिक प्रजनन",
+     "order": 1,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/hindi-medium/01-sexual-reproduction-in-flowering-plants.pdf"
+     },
+     "number": 1
+    },
+    {
+     "id": "up-g12-biology-notes-hindi-medium-02",
+     "title": "मानव जनन",
+     "order": 2,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/hindi-medium/02-human-reproduction.pdf"
+     },
+     "number": 2
+    },
+    {
+     "id": "up-g12-biology-notes-hindi-medium-03",
+     "title": "जनन स्वास्थ्य",
+     "order": 3,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/hindi-medium/03-reproductive-health.pdf"
+     },
+     "number": 3
+    },
+    {
+     "id": "up-g12-biology-notes-hindi-medium-04",
+     "title": "वंशागति तथा विविधता के सिद्धांत",
+     "order": 4,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/hindi-medium/04-principles-of-inheritance-and-variation.pdf"
+     },
+     "number": 4
+    },
+    {
+     "id": "up-g12-biology-notes-hindi-medium-05",
+     "title": "वंशागति का आणविक आधार",
+     "order": 5,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/hindi-medium/05-molecular-basis-of-inheritance.pdf"
+     },
+     "number": 5
+    },
+    {
+     "id": "up-g12-biology-notes-hindi-medium-06",
+     "title": "विकास",
+     "order": 6,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/hindi-medium/06-evolution.pdf"
+     },
+     "number": 6
+    },
+    {
+     "id": "up-g12-biology-notes-hindi-medium-07",
+     "title": "मानव स्वास्थ्य तथा रोग",
+     "order": 7,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/hindi-medium/07-human-health-and-disease.pdf"
+     },
+     "number": 7
+    },
+    {
+     "id": "up-g12-biology-notes-hindi-medium-08",
+     "title": "मानव कल्याण में सूक्ष्मजीव",
+     "order": 8,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/hindi-medium/08-microbes-in-human-welfare.pdf"
+     },
+     "number": 8
+    },
+    {
+     "id": "up-g12-biology-notes-hindi-medium-09",
+     "title": "जैव प्रौद्योगिकी- सिद्धांत व प्रक्रम",
+     "order": 9,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/hindi-medium/09-biotechnology-principles-and-processes.pdf"
+     },
+     "number": 9
+    },
+    {
+     "id": "up-g12-biology-notes-hindi-medium-10",
+     "title": "जैव प्रौद्योगिकी एवं उसके उपयोग",
+     "order": 10,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/hindi-medium/10-biotechnology-and-its-applications.pdf"
+     },
+     "number": 10
+    },
+    {
+     "id": "up-g12-biology-notes-hindi-medium-11",
+     "title": "जीव और समष्टियाँ",
+     "order": 11,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/hindi-medium/11-organisms-and-populations.pdf"
+     },
+     "number": 11
+    },
+    {
+     "id": "up-g12-biology-notes-hindi-medium-12",
+     "title": "पारितंत्र",
+     "order": 12,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/hindi-medium/12-ecosystem.pdf"
+     },
+     "number": 12
+    },
+    {
+     "id": "up-g12-biology-notes-hindi-medium-13",
+     "title": "जैव-विविधता एवं संरक्षण",
+     "order": 13,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/hindi-medium/13-biodiversity-and-conservation.pdf"
+     },
+     "number": 13
     }
    ]
   }
