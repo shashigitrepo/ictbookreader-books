@@ -1,0 +1,331 @@
+{
+ "version": 3,
+ "common": {
+  "settings": {
+   "mock_free_per_subject": "2",
+   "ncert_mirror_first": "true",
+   "board_exam_dates": "",
+   "board_date_sheet": "",
+   "mock_patterns_url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/boards/{id}/patterns.json",
+   "pyq_list_url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/boards/{id}/papers.json",
+   "sqp_list_url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/boards/{id}/sample-papers.json",
+   "toppers_list_url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/boards/{id}/toppers.json",
+   "board_analysis_url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/boards/{id}/analysis.json"
+  },
+  "texts": {
+   "launch_companion": {
+    "en": "Your {board} & NCERT Learning Companion",
+    "hi": "आपका {board_hi} और एनसीईआरटी अध्ययन साथी"
+   },
+   "launch_tagline_highlight": {
+    "en": "Class 9 to 12 {board} studies",
+    "hi": "{board_hi} की पढ़ाई, कक्षा 9 से 12"
+   },
+   "launch_feature_books_detail": {
+    "en": "Textbooks of your board, chapter-wise",
+    "hi": "आपके बोर्ड की किताबें, अध्याय अनुसार"
+   },
+   "launch_chip_cbse": {
+    "en": "For {board} students",
+    "hi": "{board_hi} के विद्यार्थियों के लिए"
+   },
+   "home_class_range": {
+    "en": "Class 9–12 ({board})",
+    "hi": "कक्षा 9–12 ({board_hi})"
+   },
+   "home_paper_description": {
+    "en": "{board} style question papers with answer keys, ready in minutes.",
+    "hi": "उत्तर कुंजी के साथ {board_hi} शैली के प्रश्न पत्र, कुछ ही मिनटों में।"
+   },
+   "home_paper_sign_in_text": {
+    "en": "Make {board} style question papers with an answer key, as PDF or Word. Sign in with Google and choose “Teacher” to use it. Your first paper is free.",
+    "hi": "उत्तर कुंजी सहित {board_hi} जैसे प्रश्न पत्र PDF या Word में बनाएँ। इसके लिए Google से साइन इन करें और “शिक्षक” चुनें। पहला प्रश्न पत्र मुफ़्त है।"
+   },
+   "home_paper_hero_text": {
+    "en": "{board} style paper + scoring guide, PDF or Word",
+    "hi": "{board_hi} शैली का पेपर + स्कोरिंग गाइड, PDF या Word"
+   },
+   "home_board_countdown_sub": {
+    "en": "Practise with full {board} style papers",
+    "hi": "{board_hi} शैली के पूरे पेपरों से अभ्यास करें"
+   },
+   "hub_board_practice_title": {
+    "en": "{board} Style Practice Paper",
+    "hi": "{board_hi} शैली अभ्यास पेपर"
+   },
+   "hub_board_practice_subtitle": {
+    "en": "Full practice papers and written answers with step marks",
+    "hi": "पूरे अभ्यास पेपर और चरण-अंकों सहित लिखित उत्तर"
+   },
+   "board_title": {
+    "en": "{board} Style Practice Paper",
+    "hi": "{board_hi} शैली अभ्यास पेपर"
+   },
+   "board_hero_text": {
+    "en": "Exam-style questions, chapter by chapter. Write your answer, then check it against the marking scheme.",
+    "hi": "परीक्षा जैसे प्रश्न, अध्याय-दर-अध्याय। अपना उत्तर लिखें, फिर अंकन योजना से मिलाएँ।"
+   },
+   "mock_title": {
+    "en": "Full {board} style paper",
+    "hi": "पूरा {board_hi} शैली का प्रश्न-पत्र"
+   },
+   "mock_card_title": {
+    "en": "Full {board} style paper ✍️",
+    "hi": "पूरा {board_hi} शैली का प्रश्न-पत्र ✍️"
+   },
+   "mock_session": {
+    "en": "Pattern: {board} %1$s",
+    "hi": "पैटर्न: {board_hi} %1$s"
+   },
+   "plan_task_paper": {
+    "en": "Solve one full practice paper (like the exam)",
+    "hi": "एक पूरा अभ्यास पेपर हल करें (परीक्षा की तरह)"
+   },
+   "group_papers_sub": {
+    "en": "Model papers and previous year papers",
+    "hi": "मॉडल पेपर और पिछले वर्षों के पेपर"
+   },
+   "pro_s_point_exam": {
+    "en": "{board} Style Practice Paper with step marks, \"also accept\" and common mistakes",
+    "hi": "{board_hi} शैली अभ्यास पेपर में चरणवार अंक, \"यह भी मान्य\" और आम गलतियाँ"
+   },
+   "pro_sb_exam_sub": {
+    "en": "Step marks, \"also accept\" answers and common mistakes in {board} Style Practice Paper",
+    "hi": "{board_hi} शैली अभ्यास पेपर में चरण-अंक, मान्य उत्तर और आम गलतियाँ"
+   },
+   "pro_b_papers_sub": {
+    "en": "{board} pattern in minutes, with blueprint and full scoring guide",
+    "hi": "मिनटों में {board_hi} पैटर्न, ब्लूप्रिंट और पूरी अंक-योजना के साथ"
+   },
+   "pro_brand_header": {
+    "en": "Padhaku – free study app",
+    "hi": "पढ़ाकू – निःशुल्क अध्ययन ऐप"
+   },
+   "lp_hero_text": {
+    "en": "Ready lesson plans for each chapter – print or edit in minutes.",
+    "hi": "हर अध्याय की तैयार पाठ योजना – कुछ ही मिनटों में प्रिंट या संपादित करें।"
+   },
+   "lp_point_assessment": {
+    "en": "Pre-test, activities, exam questions, exit ticket",
+    "hi": "पूर्व-परीक्षण, गतिविधियाँ, परीक्षा के प्रश्न, निर्गम पर्ची"
+   },
+   "lp_tile_subtitle": {
+    "en": "Ready chapter plans: activities, assessment, exam questions",
+    "hi": "अध्यायों की तैयार योजनाएँ: गतिविधियाँ, आकलन, परीक्षा के प्रश्न"
+   },
+   "lp_footer": {
+    "en": "Based on the NCERT textbook. Not an official publication of NCERT or any school board. Made with Padhaku app.",
+    "hi": "एनसीईआरटी पाठ्यपुस्तक पर आधारित। यह एनसीईआरटी या किसी स्कूल बोर्ड का आधिकारिक प्रकाशन नहीं है। पढ़ाकू ऐप से बनाया गया।"
+   },
+   "vlab_short": {
+    "en": "Do practicals on your phone",
+    "hi": "प्रयोग अपने फ़ोन पर करें"
+   },
+   "vlab_text": {
+    "en": "School practicals with Padhaku's own simulations: change the values, see what happens, then use the practical sheet for your file and viva.",
+    "hi": "पढ़ाकू के अपने सिमुलेशन के साथ स्कूल के प्रयोग: मान बदलें, देखें क्या होता है, फिर अपनी फ़ाइल और मौखिकी के लिए प्रयोग पत्रक देखें।"
+   },
+   "teacher_res_hero_text": {
+    "en": "Worksheets, manuals and guides, all in one place.",
+    "hi": "कार्यपत्रक, मैनुअल और मार्गदर्शिकाएँ, सब एक जगह।"
+   },
+   "check_profile_sub": {
+    "en": "Latest textbooks, two checks, marking schemes",
+    "hi": "नवीनतम किताबें, दो बार जाँच, अंकन योजना"
+   },
+   "check_step3_title": {
+    "en": "In the pattern of your board",
+    "hi": "आपके बोर्ड के पैटर्न में"
+   },
+   "check_step3_text": {
+    "en": "Full practice papers follow the question types, marks and time of the {board} exam.",
+    "hi": "पूरे अभ्यास पेपर {board_hi} परीक्षा के प्रश्न-प्रकार, अंक और समय के अनुसार हैं।"
+   },
+   "check_step4_text": {
+    "en": "Padhaku is an independent app and is not affiliated with NCERT or any school board.",
+    "hi": "पढ़ाकू एक स्वतंत्र ऐप है और एनसीईआरटी या किसी स्कूल बोर्ड से संबद्ध नहीं है।"
+   },
+   "share_app_message": {
+    "en": "📚 I study with Padhaku – free textbooks, solutions, notes, quizzes and practice papers, in English and Hindi. Download it free: %1$s",
+    "hi": "📚 मैं पढ़ाकू से पढ़ाई करता/करती हूँ – मुफ़्त किताबें, हल, नोट्स, क्विज़ और अभ्यास पेपर, हिंदी और अंग्रेज़ी में। मुफ़्त डाउनलोड करें: %1$s"
+   },
+   "share_message": {
+    "en": "%1$s\n\nRead free textbooks on the Padhaku app: %2$s",
+    "hi": "%1$s\n\nपढ़ाकू ऐप पर मुफ़्त किताबें पढ़ें: %2$s"
+   },
+   "week_report_footer": {
+    "en": "Made with Padhaku – free study app",
+    "hi": "पढ़ाकू से बना – मुफ़्त पढ़ाई ऐप"
+   }
+  },
+  "hide": {
+   "all": [
+    "pyq",
+    "toppers-sheets",
+    "board-analysis",
+    "papers",
+    "practical-file",
+    "practical-paper",
+    "cs-ip-solutions"
+   ]
+  }
+ },
+ "boards": [
+  {
+   "id": "cbse",
+   "name": "CBSE",
+   "name_hi": "सीबीएसई",
+   "short": "CBSE",
+   "short_hi": "सीबीएसई",
+   "color": "#17388F",
+   "order": 0,
+   "classes": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "visible": true
+  },
+  {
+   "id": "up",
+   "name": "Uttar Pradesh Board",
+   "name_hi": "उत्तर प्रदेश बोर्ड",
+   "short": "UP Board",
+   "short_hi": "यूपी बोर्ड",
+   "badge": "UP",
+   "badge_hi": "यूपी",
+   "color": "#B4461B",
+   "order": 1,
+   "classes": [
+    10,
+    11,
+    12
+   ],
+   "visible": true,
+   "min_app": 114,
+   "index": "boards/up/index.json",
+   "hide": {
+    "11": [
+     "sample-papers"
+    ]
+   },
+   "texts": {
+    "home_class_range": {
+     "en": "Class 10–12 (UP Board)",
+     "hi": "कक्षा 10–12 (यूपी बोर्ड)"
+    },
+    "launch_tagline_highlight": {
+     "en": "Class 10 to 12 UP Board studies",
+     "hi": "यूपी बोर्ड की पढ़ाई, कक्षा 10 से 12"
+    },
+    "hub_sample_papers_title": {
+     "en": "UP Board Model Papers",
+     "hi": "यूपी बोर्ड मॉडल पेपर"
+    },
+    "hub_sample_papers_subtitle": {
+     "en": "Official model papers of this session",
+     "hi": "इस सत्र के आधिकारिक मॉडल पेपर"
+    },
+    "sqp_paper": {
+     "en": "Model Paper",
+     "hi": "मॉडल पेपर"
+    },
+    "sqp_hero_session": {
+     "en": "Official UP Board model papers for %1$s.",
+     "hi": "%1$s के आधिकारिक यूपी बोर्ड मॉडल पेपर।"
+    },
+    "sqp_point_official": {
+     "en": "Official UP Board papers",
+     "hi": "आधिकारिक यूपी बोर्ड पेपर"
+    },
+    "sqp_point_scheme": {
+     "en": "For Class 10 and 12",
+     "hi": "कक्षा 10 और 12 के लिए"
+    },
+    "sqp_source": {
+     "en": "Source: UP Board (upmsp.edu.in).",
+     "hi": "स्रोत: यूपी बोर्ड (upmsp.edu.in)।"
+    }
+   }
+  },
+  {
+   "id": "rajasthan",
+   "name": "Rajasthan Board",
+   "name_hi": "राजस्थान बोर्ड",
+   "short": "Rajasthan Board",
+   "short_hi": "राजस्थान बोर्ड",
+   "badge": "RAJ",
+   "badge_hi": "राज",
+   "color": "#A3195B",
+   "order": 2,
+   "classes": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "visible": false,
+   "min_app": 114,
+   "index": "boards/rajasthan/index.json",
+   "hide": {
+    "all": [
+     "sample-papers"
+    ]
+   }
+  },
+  {
+   "id": "mp",
+   "name": "Madhya Pradesh Board",
+   "name_hi": "मध्य प्रदेश बोर्ड",
+   "short": "MP Board",
+   "short_hi": "एमपी बोर्ड",
+   "badge": "MP",
+   "badge_hi": "एमपी",
+   "color": "#0B7A55",
+   "order": 3,
+   "classes": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "visible": false,
+   "min_app": 114,
+   "index": "boards/mp/index.json",
+   "hide": {
+    "all": [
+     "sample-papers"
+    ]
+   }
+  },
+  {
+   "id": "bihar",
+   "name": "Bihar Board",
+   "name_hi": "बिहार बोर्ड",
+   "short": "Bihar Board",
+   "short_hi": "बिहार बोर्ड",
+   "badge": "BR",
+   "badge_hi": "बिहार",
+   "color": "#6A2BC2",
+   "order": 4,
+   "classes": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "visible": false,
+   "min_app": 114,
+   "index": "boards/bihar/index.json",
+   "hide": {
+    "all": [
+     "sample-papers"
+    ]
+   }
+  }
+ ]
+}

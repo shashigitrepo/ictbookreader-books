@@ -1,0 +1,213 @@
+{
+ "session": "2026-27",
+ "updated": "2026-12-29",
+ "source": "UP Board model papers, upmsp.edu.in",
+ "importantByGrade": {
+  "10": [
+   "Hindi",
+   "English",
+   "Mathematics",
+   "Science",
+   "Social Science",
+   "Sanskrit",
+   "Computer",
+   "Elementary Hindi"
+  ],
+  "12": [
+   "Hindi",
+   "General Hindi",
+   "English",
+   "Mathematics",
+   "Physics",
+   "Chemistry",
+   "Biology",
+   "Accountancy",
+   "Business Studies",
+   "Economics",
+   "History",
+   "Geography",
+   "Civics",
+   "Sociology",
+   "Psychology",
+   "Sanskrit",
+   "Computer"
+  ]
+ },
+ "papers": [
+  {
+   "grade": 10,
+   "subject": "Hindi",
+   "kind": "main",
+   "sqp": "https://www.upmsp.edu.in/Downloads/ModelPaper/class10/901-Hindi.pdf",
+   "sqpSize": 240430
+  },
+  {
+   "grade": 10,
+   "subject": "Elementary Hindi",
+   "kind": "main",
+   "sqp": "https://www.upmsp.edu.in/Downloads/ModelPaper/class10/902-Elementary-Hindi.pdf",
+   "sqpSize": 304845
+  },
+  {
+   "grade": 10,
+   "subject": "English",
+   "kind": "main",
+   "sqp": "https://www.upmsp.edu.in/Downloads/ModelPaper/class10/917-English.pdf",
+   "sqpSize": 642744
+  },
+  {
+   "grade": 10,
+   "subject": "Sanskrit",
+   "kind": "main",
+   "sqp": "https://www.upmsp.edu.in/Downloads/ModelPaper/class10/923-Sanskrit.pdf",
+   "sqpSize": 492131
+  },
+  {
+   "grade": 10,
+   "subject": "Mathematics",
+   "kind": "main",
+   "sqp": "https://www.upmsp.edu.in/Downloads/ModelPaper/class10/928-Math.pdf",
+   "sqpSize": 632618
+  },
+  {
+   "grade": 10,
+   "subject": "Science",
+   "kind": "main",
+   "sqp": "https://www.upmsp.edu.in/Downloads/ModelPaper/class10/931-Science.pdf",
+   "sqpSize": 994205
+  },
+  {
+   "grade": 10,
+   "subject": "Social Science",
+   "kind": "main",
+   "sqp": "https://www.upmsp.edu.in/Downloads/ModelPaper/class10/932-Social-Science.pdf",
+   "sqpSize": 664905
+  },
+  {
+   "grade": 10,
+   "subject": "Computer",
+   "kind": "main",
+   "sqp": "https://www.upmsp.edu.in/Downloads/ModelPaper/class10/941-Computer.pdf",
+   "sqpSize": 277157
+  },
+  {
+   "grade": 12,
+   "subject": "Hindi",
+   "kind": "main",
+   "sqp": "https://www.upmsp.edu.in/Downloads/ModelPaper/class12/101-Hindi.pdf",
+   "sqpSize": 225788
+  },
+  {
+   "grade": 12,
+   "subject": "General Hindi",
+   "kind": "main",
+   "sqp": "https://www.upmsp.edu.in/Downloads/ModelPaper/class12/102-General-Hindi.pdf",
+   "sqpSize": 122932
+  },
+  {
+   "grade": 12,
+   "subject": "Sanskrit",
+   "kind": "main",
+   "sqp": "https://www.upmsp.edu.in/Downloads/ModelPaper/class12/103-Sanskrit.pdf",
+   "sqpSize": 391767
+  },
+  {
+   "grade": 12,
+   "subject": "English",
+   "kind": "main",
+   "sqp": "https://www.upmsp.edu.in/Downloads/ModelPaper/class12/117-English.pdf",
+   "sqpSize": 693749
+  },
+  {
+   "grade": 12,
+   "subject": "History",
+   "kind": "main",
+   "sqp": "https://www.upmsp.edu.in/Downloads/ModelPaper/class12/128-History.pdf",
+   "sqpSize": 175846
+  },
+  {
+   "grade": 12,
+   "subject": "Geography",
+   "kind": "main",
+   "sqp": "https://www.upmsp.edu.in/Downloads/ModelPaper/class12/129-Geography.pdf",
+   "sqpSize": 461785
+  },
+  {
+   "grade": 12,
+   "subject": "Civics",
+   "kind": "main",
+   "sqp": "https://www.upmsp.edu.in/Downloads/ModelPaper/class12/130-Civics.pdf",
+   "sqpSize": 488334
+  },
+  {
+   "grade": 12,
+   "subject": "Mathematics",
+   "kind": "main",
+   "sqp": "https://www.upmsp.edu.in/Downloads/ModelPaper/class12/131-Math.pdf",
+   "sqpSize": 529063
+  },
+  {
+   "grade": 12,
+   "subject": "Psychology",
+   "kind": "main",
+   "sqp": "https://www.upmsp.edu.in/Downloads/ModelPaper/class12/133-Psychology.pdf",
+   "sqpSize": 403659
+  },
+  {
+   "grade": 12,
+   "subject": "Economics",
+   "kind": "main",
+   "sqp": "https://www.upmsp.edu.in/Downloads/ModelPaper/class12/136-Economics.pdf",
+   "sqpSize": 218716
+  },
+  {
+   "grade": 12,
+   "subject": "Sociology",
+   "kind": "main",
+   "sqp": "https://www.upmsp.edu.in/Downloads/ModelPaper/class12/142-Sociology.pdf",
+   "sqpSize": 156241
+  },
+  {
+   "grade": 12,
+   "subject": "Computer",
+   "kind": "main",
+   "sqp": "https://www.upmsp.edu.in/Downloads/ModelPaper/class12/144-Computer.pdf",
+   "sqpSize": 102558
+  },
+  {
+   "grade": 12,
+   "subject": "Physics",
+   "kind": "main",
+   "sqp": "https://www.upmsp.edu.in/Downloads/ModelPaper/class12/151-Physics.pdf",
+   "sqpSize": 552907
+  },
+  {
+   "grade": 12,
+   "subject": "Chemistry",
+   "kind": "main",
+   "sqp": "https://www.upmsp.edu.in/Downloads/ModelPaper/class12/152-Chemistry.pdf",
+   "sqpSize": 458670
+  },
+  {
+   "grade": 12,
+   "subject": "Biology",
+   "kind": "main",
+   "sqp": "https://www.upmsp.edu.in/Downloads/ModelPaper/class12/153-Biology.pdf",
+   "sqpSize": 565498
+  },
+  {
+   "grade": 12,
+   "subject": "Accountancy",
+   "kind": "main",
+   "sqp": "https://www.upmsp.edu.in/Downloads/ModelPaper/class12/156-Lekhashastra.pdf",
+   "sqpSize": 301455
+  },
+  {
+   "grade": 12,
+   "subject": "Business Studies",
+   "kind": "main",
+   "sqp": "https://www.upmsp.edu.in/Downloads/ModelPaper/class12/157-Business-Studies.pdf",
+   "sqpSize": 88248
+  }
+ ]
+}

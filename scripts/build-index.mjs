@@ -29,7 +29,8 @@ const readInfo = (folder) => {
 };
 
 const walk = (dir) => readdirSync(dir).flatMap((name) => {
-  if (name.startsWith('.') || name === 'scripts') return [];
+  // boards/ holds the state boards: their lists are written by hand (boards/<board>/index.json), never put in this index.
+  if (name.startsWith('.') || name === 'scripts' || (dir === ROOT && name === 'boards')) return [];
   const full = join(dir, name);
   return statSync(full).isDirectory() ? walk(full) : [relative(ROOT, full).split(sep).join('/')];
 });
@@ -329,6 +330,29 @@ if (existsSync(CATALOG)) {
 if (errors.length) {
   console.error(`Fix these first:\n  ${errors.join('\n  ')}`);
   process.exit(1);
+}
+
+// State boards (boards/, used by app 114+): a broken file fails this Action (GitHub emails the owner); the app ignores it.
+if (existsSync(join(ROOT, 'boards', 'boards.json'))) {
+  const parse = (path) => {
+    try { return JSON.parse(readFileSync(join(ROOT, path), 'utf8')); } catch (e) { errors.push(`${path}: ${e.message}`); return null; }
+  };
+  for (const board of parse('boards/boards.json')?.boards ?? []) {
+    if (!/^[a-z][a-z0-9-]{1,30}$/.test(board.id ?? '') || !board.name) errors.push(`boards/boards.json: every board needs an id (small letters) and a name`);
+    if (board.id === 'cbse') continue;
+    if (!/^boards\/[a-z0-9-]+\/[a-z0-9-]+\.json$/.test(board.index ?? '')) { errors.push(`boards/boards.json: "${board.id}" needs an index like boards/${board.id}/index.json`); continue; }
+    const own = parse(board.index);
+    for (const [number, list] of Object.entries(own?.classes ?? {})) {
+      for (const s of list) if (!s.use?.startsWith(`g${number}-`)) errors.push(`${board.index}: "${s.use}" is listed under class ${number}`);
+    }
+    for (const book of own?.books ?? []) for (const ch of book.chapters ?? []) {
+      const url = ch.source?.url ?? '';
+      const path = url.startsWith(BASE_URL) ? decodeURI(url.slice(BASE_URL.length)) : null;
+      if (path ? !existsSync(join(ROOT, path)) : !/^https:\/\/(ncert\.nic\.in\/|github\.com\/shashigitrepo\/ictbookreader-books\/releases\/download\/)/.test(url)) {
+        errors.push(`${board.index}: chapter "${ch.id}" links to a file that is not in this repository: ${url}`);
+      }
+    }
+  }
 }
 
 // Solutions are listed apart from the books: app versions that do not know them ignore the list.
