@@ -1,5 +1,5 @@
 {
- "version": 7,
+ "version": 8,
  "hide_subjects": [
   "teacher-resources-cbse-circulars",
   "teacher-resources-chapter-worksheets",
@@ -1488,6 +1488,310 @@
       "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/english/language/10-translation-hindi-to-english.pdf"
      },
      "number": 10
+    }
+   ]
+  },
+  {
+   "id": "g12-physics-notes",
+   "gradeId": "g12",
+   "subjectId": "g12-physics",
+   "title": "Physics – Chapter Notes",
+   "order": 100,
+   "publisher": "Padhaku",
+   "medium": "en",
+   "type": "notes",
+   "chapters": [
+    {
+     "id": "up-g12-physics-notes-01",
+     "title": "Electric Charges and Fields",
+     "order": 1,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/physics/01-electric-charges-and-fields.pdf"
+     },
+     "number": 1
+    },
+    {
+     "id": "up-g12-physics-notes-02",
+     "title": "Electrostatic Potential and Capacitance",
+     "order": 2,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/physics/02-electrostatic-potential-and-capacitance.pdf"
+     },
+     "number": 2
+    },
+    {
+     "id": "up-g12-physics-notes-03",
+     "title": "Current Electricity",
+     "order": 3,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/physics/03-current-electricity.pdf"
+     },
+     "number": 3
+    },
+    {
+     "id": "up-g12-physics-notes-04",
+     "title": "Moving Charges and Magnetism",
+     "order": 4,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/physics/04-moving-charges-and-magnetism.pdf"
+     },
+     "number": 4
+    },
+    {
+     "id": "up-g12-physics-notes-05",
+     "title": "Magnetism and Matter",
+     "order": 5,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/physics/05-magnetism-and-matter.pdf"
+     },
+     "number": 5
+    },
+    {
+     "id": "up-g12-physics-notes-06",
+     "title": "Electromagnetic Induction",
+     "order": 6,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/physics/06-electromagnetic-induction.pdf"
+     },
+     "number": 6
+    },
+    {
+     "id": "up-g12-physics-notes-07",
+     "title": "Alternating Current",
+     "order": 7,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/physics/07-alternating-current.pdf"
+     },
+     "number": 7
+    },
+    {
+     "id": "up-g12-physics-notes-08",
+     "title": "Electromagnetic Waves",
+     "order": 8,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/physics/08-electromagnetic-waves.pdf"
+     },
+     "number": 8
+    },
+    {
+     "id": "up-g12-physics-notes-09",
+     "title": "Ray Optics and Optical Instruments",
+     "order": 9,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/physics/09-ray-optics-and-optical-instruments.pdf"
+     },
+     "number": 9
+    },
+    {
+     "id": "up-g12-physics-notes-10",
+     "title": "Wave Optics",
+     "order": 10,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/physics/10-wave-optics.pdf"
+     },
+     "number": 10
+    },
+    {
+     "id": "up-g12-physics-notes-11",
+     "title": "Dual Nature of Radiation and Matter",
+     "order": 11,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/physics/11-dual-nature-of-radiation-and-matter.pdf"
+     },
+     "number": 11
+    },
+    {
+     "id": "up-g12-physics-notes-12",
+     "title": "Atoms",
+     "order": 12,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/physics/12-atoms.pdf"
+     },
+     "number": 12
+    },
+    {
+     "id": "up-g12-physics-notes-13",
+     "title": "Nuclei",
+     "order": 13,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/physics/13-nuclei.pdf"
+     },
+     "number": 13
+    },
+    {
+     "id": "up-g12-physics-notes-14",
+     "title": "Semiconductor Electronics: Materials, Devices and Simple Circuits",
+     "order": 14,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/physics/14-semiconductor-electronics-materials-devices-and-simple-circu.pdf"
+     },
+     "number": 14
+    }
+   ]
+  },
+  {
+   "id": "g12-physics-notes-hindi-medium",
+   "gradeId": "g12",
+   "subjectId": "g12-physics",
+   "title": "भौतिकी – अध्याय नोट्स",
+   "order": 101,
+   "publisher": "Padhaku",
+   "medium": "hi",
+   "type": "notes",
+   "chapters": [
+    {
+     "id": "up-g12-physics-notes-hindi-medium-01",
+     "title": "वैद्युत आवेश तथा क्षेत्र",
+     "order": 1,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/physics/hindi-medium/01-electric-charges-and-fields.pdf"
+     },
+     "number": 1
+    },
+    {
+     "id": "up-g12-physics-notes-hindi-medium-02",
+     "title": "स्थिरवैद्युत विभव तथा धारिता",
+     "order": 2,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/physics/hindi-medium/02-electrostatic-potential-and-capacitance.pdf"
+     },
+     "number": 2
+    },
+    {
+     "id": "up-g12-physics-notes-hindi-medium-03",
+     "title": "विद्युत धारा",
+     "order": 3,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/physics/hindi-medium/03-current-electricity.pdf"
+     },
+     "number": 3
+    },
+    {
+     "id": "up-g12-physics-notes-hindi-medium-04",
+     "title": "गतिमान आवेश और चुंबकत्व",
+     "order": 4,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/physics/hindi-medium/04-moving-charges-and-magnetism.pdf"
+     },
+     "number": 4
+    },
+    {
+     "id": "up-g12-physics-notes-hindi-medium-05",
+     "title": "चुंबकत्व एवं द्रव्य",
+     "order": 5,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/physics/hindi-medium/05-magnetism-and-matter.pdf"
+     },
+     "number": 5
+    },
+    {
+     "id": "up-g12-physics-notes-hindi-medium-06",
+     "title": "वैद्युतचुंबकीय प्रेरण",
+     "order": 6,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/physics/hindi-medium/06-electromagnetic-induction.pdf"
+     },
+     "number": 6
+    },
+    {
+     "id": "up-g12-physics-notes-hindi-medium-07",
+     "title": "प्रत्यावर्ती धारा",
+     "order": 7,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/physics/hindi-medium/07-alternating-current.pdf"
+     },
+     "number": 7
+    },
+    {
+     "id": "up-g12-physics-notes-hindi-medium-08",
+     "title": "वैद्युतचुंबकीय तरंगें",
+     "order": 8,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/physics/hindi-medium/08-electromagnetic-waves.pdf"
+     },
+     "number": 8
+    },
+    {
+     "id": "up-g12-physics-notes-hindi-medium-09",
+     "title": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+     "order": 9,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/physics/hindi-medium/09-ray-optics-and-optical-instruments.pdf"
+     },
+     "number": 9
+    },
+    {
+     "id": "up-g12-physics-notes-hindi-medium-10",
+     "title": "तरंग-प्रकाशिकी",
+     "order": 10,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/physics/hindi-medium/10-wave-optics.pdf"
+     },
+     "number": 10
+    },
+    {
+     "id": "up-g12-physics-notes-hindi-medium-11",
+     "title": "विकिरण तथा द्रव्य की द्वैत प्रकृति",
+     "order": 11,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/physics/hindi-medium/11-dual-nature-of-radiation-and-matter.pdf"
+     },
+     "number": 11
+    },
+    {
+     "id": "up-g12-physics-notes-hindi-medium-12",
+     "title": "परमाणु",
+     "order": 12,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/physics/hindi-medium/12-atoms.pdf"
+     },
+     "number": 12
+    },
+    {
+     "id": "up-g12-physics-notes-hindi-medium-13",
+     "title": "नाभिक",
+     "order": 13,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/physics/hindi-medium/13-nuclei.pdf"
+     },
+     "number": 13
+    },
+    {
+     "id": "up-g12-physics-notes-hindi-medium-14",
+     "title": "अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ",
+     "order": 14,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/physics/hindi-medium/14-semiconductor-electronics-materials-devices-and-simple-circu.pdf"
+     },
+     "number": 14
     }
    ]
   }
