@@ -1,5 +1,5 @@
 {
- "version": 3,
+ "version": 4,
  "patterns": [
   {
    "subject": "g10-science",
@@ -1007,8 +1007,13 @@
       {
        "type": "mcq",
        "marks": 1,
-       "count": 5,
+       "count": 4,
        "parts": 5
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 1
       }
      ]
     },
