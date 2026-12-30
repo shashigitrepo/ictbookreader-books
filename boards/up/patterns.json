@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "patterns": [
   {
    "subject": "g10-science",
@@ -51,7 +51,12 @@
       {
        "type": "mcq",
        "marks": 1,
-       "count": 6
+       "count": 5
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 1
       }
      ]
     },
@@ -69,7 +74,12 @@
       {
        "type": "mcq",
        "marks": 1,
-       "count": 7
+       "count": 6
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 1
       }
      ]
     },
@@ -813,8 +823,13 @@
       {
        "type": "mcq",
        "marks": 1,
-       "count": 6,
+       "count": 5,
        "parts": 6
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 1
       }
      ]
     },
@@ -899,8 +914,13 @@
       {
        "type": "mcq",
        "marks": 1,
-       "count": 4,
+       "count": 3,
        "parts": 4
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 1
       }
      ]
     },

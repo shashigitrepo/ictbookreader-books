@@ -52,6 +52,11 @@ for (const path of walk(ROOT)) {
   if (!path.endsWith('.pdf')) continue;
   const parts = path.split('/');
   const file = parts.pop();
+  // notes/<board>/class-N/… and solutions/<board>/…: a state board's own files, listed by hand in boards/<board>/index.json (checked below).
+  if (NOTES_SECTIONS[parts[0]] && existsSync(join(ROOT, 'boards', parts[1] ?? '', 'index.json'))) {
+    if (!FILE_PATTERN.test(file)) errors.push(`${path}: file name must look like 01-chapter-title.pdf`);
+    continue;
+  }
   if (parts[0] === 'solutions' && parts[1] === 'papers') {
     if (parts.length !== 4 || !/^class-(10|12)$/.test(parts[2])) {
       errors.push(`${path}: put paper solutions in solutions/papers/class-10/<paper>/ or solutions/papers/class-12/<paper>/`);

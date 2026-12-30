@@ -1,5 +1,5 @@
 {
- "version": 13,
+ "version": 14,
  "patterns": [
   {
    "subject": "g10-science",
@@ -5313,6 +5313,264 @@
        "type": "long",
        "marks": 6,
        "count": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "g12-economics",
+   "title": "Economics",
+   "title_hi": "अर्थशास्त्र",
+   "marks": 80,
+   "minutes": 180,
+   "session": "2026-27",
+   "instructions": [
+    "This question paper has 34 questions in two sections, A (Macroeconomics) and B (Indian Economic Development). All questions are compulsory.",
+    "In each section: questions of 1 mark are multiple choice; then two 3-mark questions (60–80 words), three 4-mark questions (80–100 words) and two 6-mark questions (100–150 words).",
+    "There is an internal choice in one 3-mark, one 4-mark and one 6-mark question of each section.",
+    "Show the steps of numerical questions and draw neat, labelled diagrams wherever asked."
+   ],
+   "instructions_hi": [
+    "इस प्रश्न पत्र में दो खंडों, क (समष्टि अर्थशास्त्र) और ख (भारतीय अर्थव्यवस्था का विकास), में 34 प्रश्न हैं। सभी प्रश्न अनिवार्य हैं।",
+    "प्रत्येक खंड में: एक अंक के प्रश्न बहुविकल्पीय हैं; फिर तीन अंक के दो प्रश्न (60–80 शब्द), चार अंक के तीन प्रश्न (80–100 शब्द) और छह अंक के दो प्रश्न (100–150 शब्द) हैं।",
+    "प्रत्येक खंड में तीन अंक के एक, चार अंक के एक और छह अंक के एक प्रश्न में आंतरिक विकल्प है।",
+    "संख्यात्मक प्रश्नों के चरण दिखाइए और जहाँ कहा गया हो वहाँ स्वच्छ, नामांकित आरेख बनाइए।"
+   ],
+   "sections": [
+    {
+     "name": "Section A – Macroeconomics",
+     "name_hi": "खंड क – समष्टि अर्थशास्त्र",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 7
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 3
+      },
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 2,
+       "choice": 1
+      },
+      {
+       "type": "short",
+       "marks": 4,
+       "count": 2,
+       "choice": 1
+      },
+      {
+       "type": "case_based",
+       "marks": 4,
+       "count": 1
+      },
+      {
+       "type": "long",
+       "marks": 6,
+       "count": 2,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section B – Indian Economic Development",
+     "name_hi": "खंड ख – भारतीय अर्थव्यवस्था का विकास",
+     "chapters": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 7
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 3
+      },
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 2,
+       "choice": 1
+      },
+      {
+       "type": "short",
+       "marks": 4,
+       "count": 2,
+       "choice": 1
+      },
+      {
+       "type": "case_based",
+       "marks": 4,
+       "count": 1
+      },
+      {
+       "type": "long",
+       "marks": 6,
+       "count": 2,
+       "choice": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "g12-business-studies",
+   "title": "Business Studies",
+   "title_hi": "व्यवसाय अध्ययन",
+   "marks": 80,
+   "minutes": 180,
+   "session": "2026-27",
+   "instructions": [
+    "This question paper has 34 questions. All questions are compulsory.",
+    "Questions 1–20 are multiple choice questions of 1 mark each.",
+    "Questions 21–24 carry 3 marks each (50–75 words); questions 25–30 carry 4 marks each (about 150 words); questions 31–34 carry 6 marks each (about 200 words).",
+    "There is an internal choice in two 3-mark, two 4-mark and two 6-mark questions. In case-based questions, quote the lines of the case that support your answer."
+   ],
+   "instructions_hi": [
+    "इस प्रश्न पत्र में 34 प्रश्न हैं। सभी प्रश्न अनिवार्य हैं।",
+    "प्रश्न 1–20 एक-एक अंक के बहुविकल्पीय प्रश्न हैं।",
+    "प्रश्न 21–24 तीन-तीन अंक के हैं (50–75 शब्द); प्रश्न 25–30 चार-चार अंक के हैं (लगभग 150 शब्द); प्रश्न 31–34 छह-छह अंक के हैं (लगभग 200 शब्द)।",
+    "तीन अंक के दो, चार अंक के दो और छह अंक के दो प्रश्नों में आंतरिक विकल्प है। प्रकरण आधारित प्रश्नों में अपने उत्तर के समर्थन में प्रकरण की पंक्तियाँ उद्धृत कीजिए।"
+   ],
+   "sections": [
+    {
+     "name": "Section A – Multiple choice questions",
+     "name_hi": "खंड क – बहुविकल्पीय प्रश्न",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 16
+      },
+      {
+       "type": "assertion_reason",
+       "marks": 1,
+       "count": 4
+      }
+     ]
+    },
+    {
+     "name": "Section B – Short answer questions (3 marks)",
+     "name_hi": "खंड ख – लघु उत्तरीय प्रश्न (3 अंक)",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 4,
+       "choice": 2
+      }
+     ]
+    },
+    {
+     "name": "Section C – Short answer questions (4 marks)",
+     "name_hi": "खंड ग – लघु उत्तरीय प्रश्न (4 अंक)",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 4,
+       "count": 1
+      },
+      {
+       "type": "short",
+       "marks": 4,
+       "count": 5,
+       "choice": 2
+      }
+     ]
+    },
+    {
+     "name": "Section D – Long answer questions (6 marks)",
+     "name_hi": "खंड घ – दीर्घ उत्तरीय प्रश्न (6 अंक)",
+     "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "items": [
+      {
+       "type": "case_based",
+       "marks": 6,
+       "count": 1
+      },
+      {
+       "type": "long",
+       "marks": 6,
+       "count": 3,
+       "choice": 2
       }
      ]
     }

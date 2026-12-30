@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 6,
  "common": {
   "settings": {
    "mock_free_per_subject": "2",
@@ -10,12 +10,14 @@
    "pyq_list_url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/boards/{id}/papers.json",
    "sqp_list_url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/boards/{id}/sample-papers.json",
    "toppers_list_url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/boards/{id}/toppers.json",
-   "board_analysis_url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/boards/{id}/analysis.json"
+   "board_analysis_url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/boards/{id}/analysis.json",
+   "practice_skip_types": "*:assertion_reason,case_based; english:assertion_reason",
+   "paper_skip_types": "*:assertion_reason,case_based; english:assertion_reason"
   },
   "texts": {
    "launch_companion": {
-    "en": "Your {board} & NCERT Learning Companion",
-    "hi": "आपका {board_hi} और एनसीईआरटी अध्ययन साथी"
+    "en": "{board} and NCERT Learning Companion",
+    "hi": "{board_hi} और एनसीईआरटी अध्ययन साथी"
    },
    "launch_tagline_highlight": {
     "en": "Class 9 to 12 {board} studies",
@@ -156,6 +158,14 @@
    "week_report_footer": {
     "en": "Made with Padhaku – free study app",
     "hi": "पढ़ाकू से बना – मुफ़्त पढ़ाई ऐप"
+   },
+   "ws_objective": {
+    "en": "Objective questions · %1$d available",
+    "hi": "वस्तुनिष्ठ प्रश्न · %1$d उपलब्ध"
+   },
+   "ws_written": {
+    "en": "Written questions (short and long) · %1$d available",
+    "hi": "लिखित प्रश्न (लघु और दीर्घ उत्तरीय) · %1$d उपलब्ध"
    }
   },
   "hide": {
@@ -166,7 +176,8 @@
     "papers",
     "practical-file",
     "practical-paper",
-    "cs-ip-solutions"
+    "cs-ip-solutions",
+    "teacher-resources"
    ]
   }
  },
@@ -205,7 +216,7 @@
     11,
     12
    ],
-   "visible": false,
+   "visible": true,
    "min_app": 114,
    "index": "boards/up/index.json",
    "hide": {
@@ -250,6 +261,12 @@
      "en": "Source: UP Board (upmsp.edu.in).",
      "hi": "स्रोत: यूपी बोर्ड (upmsp.edu.in)।"
     }
+   },
+   "settings": {
+    "practice_skip_types": "*:assertion_reason,case_based,true_false,fill_blank; g11:assertion_reason,case_based,true_false; g12:assertion_reason,case_based,true_false; english:assertion_reason,true_false; g10-science:true_false,fill_blank; g11-biology:case_based,true_false; g12-biology:case_based,true_false; g12-history:case_based,true_false; g11-chemistry:case_based,true_false; g12-chemistry:case_based,true_false",
+    "paper_skip_types": "*:assertion_reason,case_based,true_false,fill_blank; g11:assertion_reason,case_based,true_false; g12:assertion_reason,case_based,true_false; english:assertion_reason,true_false; g10-mathematics:assertion_reason,true_false,fill_blank; g10-science:true_false,fill_blank; g11-biology:case_based,true_false; g12-biology:case_based,true_false; g12-history:case_based,true_false; g11-chemistry:case_based,true_false; g12-chemistry:true_false",
+    "board_exam_dates": "10=2027-02-05,12=2027-02-05",
+    "board_date_sheet": "{\"10\": {\"hindi\": \"2027-02-05\", \"social-science\": \"2027-02-08\", \"english\": \"2027-02-10\", \"mathematics\": \"2027-02-13\", \"sanskrit\": \"2027-02-15\", \"science\": \"2027-02-17\"}, \"12\": {\"hindi\": \"2027-02-05\", \"english\": \"2027-02-08\", \"political-science\": \"2027-02-09\", \"history\": \"2027-02-10\", \"mathematics\": \"2027-02-12\", \"biology\": \"2027-02-12\", \"economics\": \"2027-02-13\", \"chemistry\": \"2027-02-15\", \"sociology\": \"2027-02-15\", \"geography\": \"2027-02-16\", \"physics\": \"2027-02-17\", \"psychology\": \"2027-02-20\", \"business-studies\": \"2027-02-22\", \"accountancy\": \"2027-02-23\"}}"
    }
   },
   {
@@ -322,9 +339,46 @@
    "min_app": 114,
    "index": "boards/bihar/index.json",
    "hide": {
-    "all": [
+    "9": [
+     "sample-papers"
+    ],
+    "11": [
      "sample-papers"
     ]
+   },
+   "settings": {
+    "practice_skip_types": "*:assertion_reason,case_based,true_false,fill_blank; english:assertion_reason,true_false,fill_blank",
+    "paper_skip_types": "*:assertion_reason,case_based,true_false,fill_blank; english:assertion_reason,true_false,fill_blank"
+   },
+   "texts": {
+    "hub_sample_papers_title": {
+     "en": "Bihar Board Model Papers",
+     "hi": "बिहार बोर्ड मॉडल पेपर"
+    },
+    "hub_sample_papers_subtitle": {
+     "en": "Official model papers of this session",
+     "hi": "इस सत्र के आधिकारिक मॉडल पेपर"
+    },
+    "sqp_paper": {
+     "en": "Model Paper",
+     "hi": "मॉडल पेपर"
+    },
+    "sqp_hero_session": {
+     "en": "Official Bihar Board model papers for %1$s.",
+     "hi": "%1$s के आधिकारिक बिहार बोर्ड मॉडल पेपर।"
+    },
+    "sqp_point_official": {
+     "en": "Official Bihar Board papers",
+     "hi": "आधिकारिक बिहार बोर्ड पेपर"
+    },
+    "sqp_point_scheme": {
+     "en": "For Class 10 and 12",
+     "hi": "कक्षा 10 और 12 के लिए"
+    },
+    "sqp_source": {
+     "en": "Source: Bihar Board (biharboardonline.com).",
+     "hi": "स्रोत: बिहार बोर्ड (biharboardonline.com)।"
+    }
    }
   }
  ]
