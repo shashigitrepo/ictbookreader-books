@@ -1,5 +1,5 @@
 {
- "version": 10,
+ "version": 11,
  "hide_subjects": [
   "teacher-resources-cbse-circulars",
   "teacher-resources-chapter-worksheets",
@@ -2298,6 +2298,290 @@
      "source": {
       "type": "remote",
       "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/hindi-medium/13-biodiversity-and-conservation.pdf"
+     },
+     "number": 13
+    }
+   ]
+  },
+  {
+   "id": "g12-mathematics-notes",
+   "gradeId": "g12",
+   "subjectId": "g12-mathematics",
+   "title": "Mathematics – Chapter Notes",
+   "order": 100,
+   "publisher": "Padhaku",
+   "medium": "en",
+   "type": "notes",
+   "chapters": [
+    {
+     "id": "up-g12-mathematics-notes-01",
+     "title": "Relations and Functions",
+     "order": 1,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/01-relations-and-functions.pdf"
+     },
+     "number": 1
+    },
+    {
+     "id": "up-g12-mathematics-notes-02",
+     "title": "Inverse Trigonometric Functions",
+     "order": 2,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/02-inverse-trigonometric-functions.pdf"
+     },
+     "number": 2
+    },
+    {
+     "id": "up-g12-mathematics-notes-03",
+     "title": "Matrices",
+     "order": 3,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/03-matrices.pdf"
+     },
+     "number": 3
+    },
+    {
+     "id": "up-g12-mathematics-notes-04",
+     "title": "Determinants",
+     "order": 4,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/04-determinants.pdf"
+     },
+     "number": 4
+    },
+    {
+     "id": "up-g12-mathematics-notes-05",
+     "title": "Continuity and Differentiability",
+     "order": 5,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/05-continuity-and-differentiability.pdf"
+     },
+     "number": 5
+    },
+    {
+     "id": "up-g12-mathematics-notes-06",
+     "title": "Application of Derivatives",
+     "order": 6,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/06-application-of-derivatives.pdf"
+     },
+     "number": 6
+    },
+    {
+     "id": "up-g12-mathematics-notes-07",
+     "title": "Integrals",
+     "order": 7,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/07-integrals.pdf"
+     },
+     "number": 7
+    },
+    {
+     "id": "up-g12-mathematics-notes-08",
+     "title": "Application of Integrals",
+     "order": 8,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/08-application-of-integrals.pdf"
+     },
+     "number": 8
+    },
+    {
+     "id": "up-g12-mathematics-notes-09",
+     "title": "Differential Equations",
+     "order": 9,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/09-differential-equations.pdf"
+     },
+     "number": 9
+    },
+    {
+     "id": "up-g12-mathematics-notes-10",
+     "title": "Vector Algebra",
+     "order": 10,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/10-vector-algebra.pdf"
+     },
+     "number": 10
+    },
+    {
+     "id": "up-g12-mathematics-notes-11",
+     "title": "Three Dimensional Geometry",
+     "order": 11,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/11-three-dimensional-geometry.pdf"
+     },
+     "number": 11
+    },
+    {
+     "id": "up-g12-mathematics-notes-12",
+     "title": "Linear Programming",
+     "order": 12,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/12-linear-programming.pdf"
+     },
+     "number": 12
+    },
+    {
+     "id": "up-g12-mathematics-notes-13",
+     "title": "Probability",
+     "order": 13,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/13-probability.pdf"
+     },
+     "number": 13
+    }
+   ]
+  },
+  {
+   "id": "g12-mathematics-notes-hindi-medium",
+   "gradeId": "g12",
+   "subjectId": "g12-mathematics",
+   "title": "गणित – अध्याय नोट्स",
+   "order": 101,
+   "publisher": "Padhaku",
+   "medium": "hi",
+   "type": "notes",
+   "chapters": [
+    {
+     "id": "up-g12-mathematics-notes-hindi-medium-01",
+     "title": "संबंध एवं फलन",
+     "order": 1,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/hindi-medium/01-relations-and-functions.pdf"
+     },
+     "number": 1
+    },
+    {
+     "id": "up-g12-mathematics-notes-hindi-medium-02",
+     "title": "प्रतिलोम त्रिकोणमितीय फलन",
+     "order": 2,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/hindi-medium/02-inverse-trigonometric-functions.pdf"
+     },
+     "number": 2
+    },
+    {
+     "id": "up-g12-mathematics-notes-hindi-medium-03",
+     "title": "आव्यूह",
+     "order": 3,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/hindi-medium/03-matrices.pdf"
+     },
+     "number": 3
+    },
+    {
+     "id": "up-g12-mathematics-notes-hindi-medium-04",
+     "title": "सारणिक",
+     "order": 4,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/hindi-medium/04-determinants.pdf"
+     },
+     "number": 4
+    },
+    {
+     "id": "up-g12-mathematics-notes-hindi-medium-05",
+     "title": "सांतत्य तथा अवकलनीयता",
+     "order": 5,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/hindi-medium/05-continuity-and-differentiability.pdf"
+     },
+     "number": 5
+    },
+    {
+     "id": "up-g12-mathematics-notes-hindi-medium-06",
+     "title": "अवकलज के अनुप्रयोग",
+     "order": 6,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/hindi-medium/06-application-of-derivatives.pdf"
+     },
+     "number": 6
+    },
+    {
+     "id": "up-g12-mathematics-notes-hindi-medium-07",
+     "title": "समाकलन",
+     "order": 7,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/hindi-medium/07-integrals.pdf"
+     },
+     "number": 7
+    },
+    {
+     "id": "up-g12-mathematics-notes-hindi-medium-08",
+     "title": "समाकलनों के अनुप्रयोग",
+     "order": 8,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/hindi-medium/08-application-of-integrals.pdf"
+     },
+     "number": 8
+    },
+    {
+     "id": "up-g12-mathematics-notes-hindi-medium-09",
+     "title": "अवकल समीकरण",
+     "order": 9,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/hindi-medium/09-differential-equations.pdf"
+     },
+     "number": 9
+    },
+    {
+     "id": "up-g12-mathematics-notes-hindi-medium-10",
+     "title": "सदिश बीजगणित",
+     "order": 10,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/hindi-medium/10-vector-algebra.pdf"
+     },
+     "number": 10
+    },
+    {
+     "id": "up-g12-mathematics-notes-hindi-medium-11",
+     "title": "त्रि-विमीय ज्यामिति",
+     "order": 11,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/hindi-medium/11-three-dimensional-geometry.pdf"
+     },
+     "number": 11
+    },
+    {
+     "id": "up-g12-mathematics-notes-hindi-medium-12",
+     "title": "रैखिक प्रोग्रामन",
+     "order": 12,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/hindi-medium/12-linear-programming.pdf"
+     },
+     "number": 12
+    },
+    {
+     "id": "up-g12-mathematics-notes-hindi-medium-13",
+     "title": "प्रायिकता",
+     "order": 13,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/hindi-medium/13-probability.pdf"
      },
      "number": 13
     }
