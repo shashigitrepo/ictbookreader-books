@@ -1,0 +1,277 @@
+{
+ "session": "2027",
+ "updated": "2026-12-30",
+ "source": "Bihar Board model papers, biharboardonline.com",
+ "importantByGrade": {
+  "10": [
+   "Hindi (Mother Tongue)",
+   "Hindi (Second Language)",
+   "Sanskrit",
+   "Urdu",
+   "English",
+   "Mathematics",
+   "Science",
+   "Social Science",
+   "Advanced Mathematics",
+   "Commerce",
+   "Economics",
+   "Home Science"
+  ],
+  "12": [
+   "Hindi",
+   "English",
+   "Sanskrit",
+   "Urdu",
+   "Physics",
+   "Chemistry",
+   "Biology",
+   "Mathematics",
+   "Computer Science",
+   "Business Studies",
+   "Economics (Commerce)",
+   "Accountancy",
+   "History",
+   "Political Science",
+   "Geography",
+   "Psychology",
+   "Sociology",
+   "Economics",
+   "Home Science",
+   "Philosophy",
+   "Agriculture"
+  ]
+ },
+ "papers": [
+  {
+   "grade": 10,
+   "subject": "Hindi (Mother Tongue)",
+   "kind": "main",
+   "sqp": "https://biharboardonline.com/files/MatricModelPaper/2027/101_HINDI(MT).pdf",
+   "sqpSize": 759919
+  },
+  {
+   "grade": 10,
+   "subject": "Hindi (Second Language)",
+   "kind": "main",
+   "sqp": "https://biharboardonline.com/files/MatricModelPaper/2027/106_HINDI_SIL.pdf",
+   "sqpSize": 821962
+  },
+  {
+   "grade": 10,
+   "subject": "Sanskrit",
+   "kind": "main",
+   "sqp": "https://biharboardonline.com/files/MatricModelPaper/2027/105_Sanskrit(SIL).pdf",
+   "sqpSize": 820857
+  },
+  {
+   "grade": 10,
+   "subject": "Urdu",
+   "kind": "main",
+   "sqp": "https://biharboardonline.com/files/MatricModelPaper/2027/103_URDU.pdf",
+   "sqpSize": 7459973
+  },
+  {
+   "grade": 10,
+   "subject": "English",
+   "kind": "main",
+   "sqp": "https://biharboardonline.com/files/MatricModelPaper/2027/113_English.pdf",
+   "sqpSize": 761668
+  },
+  {
+   "grade": 10,
+   "subject": "Mathematics",
+   "kind": "main",
+   "sqp": "https://biharboardonline.com/files/MatricModelPaper/2027/110_Mathematics.pdf",
+   "sqpSize": 1120936
+  },
+  {
+   "grade": 10,
+   "subject": "Science",
+   "kind": "main",
+   "sqp": "https://biharboardonline.com/files/MatricModelPaper/2027/112_Science.pdf",
+   "sqpSize": 1144551
+  },
+  {
+   "grade": 10,
+   "subject": "Social Science",
+   "kind": "main",
+   "sqp": "https://biharboardonline.com/files/MatricModelPaper/2027/111_Social%20Science.pdf",
+   "sqpSize": 859374
+  },
+  {
+   "grade": 10,
+   "subject": "Advanced Mathematics",
+   "kind": "main",
+   "sqp": "https://biharboardonline.com/files/MatricModelPaper/2027/114_Adv%20Math.pdf",
+   "sqpSize": 962383
+  },
+  {
+   "grade": 10,
+   "subject": "Commerce",
+   "kind": "main",
+   "sqp": "https://biharboardonline.com/files/MatricModelPaper/2027/115_Commerce.pdf",
+   "sqpSize": 1095707
+  },
+  {
+   "grade": 10,
+   "subject": "Economics",
+   "kind": "main",
+   "sqp": "https://biharboardonline.com/files/MatricModelPaper/2027/116_Econmics.pdf",
+   "sqpSize": 1013156
+  },
+  {
+   "grade": 10,
+   "subject": "Home Science",
+   "kind": "main",
+   "sqp": "https://biharboardonline.com/files/MatricModelPaper/2027/118_Home%20Science.pdf",
+   "sqpSize": 897004
+  },
+  {
+   "grade": 12,
+   "subject": "Hindi",
+   "kind": "main",
+   "sqp": "https://biharboardonline.com/files/InterModelPaper/2027/106_Hindi_125_206_224.pdf",
+   "sqpSize": 840830
+  },
+  {
+   "grade": 12,
+   "subject": "English",
+   "kind": "main",
+   "sqp": "https://biharboardonline.com/files/InterModelPaper/2027/105_English_205_305.pdf",
+   "sqpSize": 813394
+  },
+  {
+   "grade": 12,
+   "subject": "Sanskrit",
+   "kind": "main",
+   "sqp": "https://biharboardonline.com/files/InterModelPaper/2027/109_Sanskrit_209_309_505.pdf",
+   "sqpSize": 762017
+  },
+  {
+   "grade": 12,
+   "subject": "Urdu",
+   "kind": "main",
+   "sqp": "https://biharboardonline.com/files/InterModelPaper/2027/107_207_307_503_Urdu.pdf",
+   "sqpSize": 7904730
+  },
+  {
+   "grade": 12,
+   "subject": "Physics",
+   "kind": "main",
+   "sqp": "https://biharboardonline.com/files/InterModelPaper/2027/117_Physics.pdf",
+   "sqpSize": 1280786
+  },
+  {
+   "grade": 12,
+   "subject": "Chemistry",
+   "kind": "main",
+   "sqp": "https://biharboardonline.com/files/InterModelPaper/2027/118_Chemistry.pdf",
+   "sqpSize": 1107285
+  },
+  {
+   "grade": 12,
+   "subject": "Biology",
+   "kind": "main",
+   "sqp": "https://biharboardonline.com/files/InterModelPaper/2027/119_Biology.pdf",
+   "sqpSize": 913797
+  },
+  {
+   "grade": 12,
+   "subject": "Mathematics",
+   "kind": "main",
+   "sqp": "https://biharboardonline.com/files/InterModelPaper/2027/121_327_MATH.pdf",
+   "sqpSize": 1003395
+  },
+  {
+   "grade": 12,
+   "subject": "Computer Science",
+   "kind": "main",
+   "sqp": "https://biharboardonline.com/files/InterModelPaper/2027/122_Computer%20Science_221_328.pdf",
+   "sqpSize": 892827
+  },
+  {
+   "grade": 12,
+   "subject": "Business Studies",
+   "kind": "main",
+   "sqp": "https://biharboardonline.com/files/InterModelPaper/2027/217_Business%20Studies.pdf",
+   "sqpSize": 796476
+  },
+  {
+   "grade": 12,
+   "subject": "Economics (Commerce)",
+   "kind": "main",
+   "sqp": "https://biharboardonline.com/files/InterModelPaper/2027/219_Economics.pdf",
+   "sqpSize": 1091081
+  },
+  {
+   "grade": 12,
+   "subject": "Accountancy",
+   "kind": "main",
+   "sqp": "https://biharboardonline.com/files/InterModelPaper/2027/220_Accountancy.pdf",
+   "sqpSize": 824891
+  },
+  {
+   "grade": 12,
+   "subject": "History",
+   "kind": "main",
+   "sqp": "https://biharboardonline.com/files/InterModelPaper/2027/321_History.pdf",
+   "sqpSize": 1037338
+  },
+  {
+   "grade": 12,
+   "subject": "Political Science",
+   "kind": "main",
+   "sqp": "https://biharboardonline.com/files/InterModelPaper/2027/322_Political%20Science.pdf",
+   "sqpSize": 934564
+  },
+  {
+   "grade": 12,
+   "subject": "Geography",
+   "kind": "main",
+   "sqp": "https://biharboardonline.com/files/InterModelPaper/2027/323_Geography.pdf",
+   "sqpSize": 1021999
+  },
+  {
+   "grade": 12,
+   "subject": "Psychology",
+   "kind": "main",
+   "sqp": "https://biharboardonline.com/files/InterModelPaper/2027/324_Psychology.pdf",
+   "sqpSize": 878871
+  },
+  {
+   "grade": 12,
+   "subject": "Sociology",
+   "kind": "main",
+   "sqp": "https://biharboardonline.com/files/InterModelPaper/2027/325_Sociology.pdf",
+   "sqpSize": 1020318
+  },
+  {
+   "grade": 12,
+   "subject": "Economics",
+   "kind": "main",
+   "sqp": "https://biharboardonline.com/files/InterModelPaper/2027/326_Economics.pdf",
+   "sqpSize": 1062715
+  },
+  {
+   "grade": 12,
+   "subject": "Home Science",
+   "kind": "main",
+   "sqp": "https://biharboardonline.com/files/InterModelPaper/2027/319_Home%20science.pdf",
+   "sqpSize": 952823
+  },
+  {
+   "grade": 12,
+   "subject": "Philosophy",
+   "kind": "main",
+   "sqp": "https://biharboardonline.com/files/InterModelPaper/2027/320_Philosophy.pdf",
+   "sqpSize": 974496
+  },
+  {
+   "grade": 12,
+   "subject": "Agriculture",
+   "kind": "main",
+   "sqp": "https://biharboardonline.com/files/InterModelPaper/2027/120_Agriculture.pdf",
+   "sqpSize": 854577
+  }
+ ]
+}
