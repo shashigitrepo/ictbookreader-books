@@ -1,5 +1,5 @@
 {
- "version": 11,
+ "version": 12,
  "hide_subjects": [
   "teacher-resources-cbse-circulars",
   "teacher-resources-chapter-worksheets",
@@ -2582,6 +2582,362 @@
      "source": {
       "type": "remote",
       "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/hindi-medium/13-probability.pdf"
+     },
+     "number": 13
+    }
+   ]
+  },
+  {
+   "id": "g12-english-notes-flamingo",
+   "gradeId": "g12",
+   "subjectId": "g12-english",
+   "title": "Flamingo – Chapter Notes",
+   "order": 101,
+   "publisher": "Padhaku",
+   "medium": "en",
+   "type": "notes",
+   "chapters": [
+    {
+     "id": "up-g12-english-notes-flamingo-01",
+     "title": "The Last Lesson",
+     "order": 1,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/flamingo/01-the-last-lesson.pdf"
+     },
+     "number": 1
+    },
+    {
+     "id": "up-g12-english-notes-flamingo-02",
+     "title": "Lost Spring",
+     "order": 2,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/flamingo/02-lost-spring.pdf"
+     },
+     "number": 2
+    },
+    {
+     "id": "up-g12-english-notes-flamingo-03",
+     "title": "Deep Water",
+     "order": 3,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/flamingo/03-deep-water.pdf"
+     },
+     "number": 3
+    },
+    {
+     "id": "up-g12-english-notes-flamingo-04",
+     "title": "The Rattrap",
+     "order": 4,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/flamingo/04-the-rattrap.pdf"
+     },
+     "number": 4
+    },
+    {
+     "id": "up-g12-english-notes-flamingo-05",
+     "title": "Indigo",
+     "order": 5,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/flamingo/05-indigo.pdf"
+     },
+     "number": 5
+    },
+    {
+     "id": "up-g12-english-notes-flamingo-06",
+     "title": "Poets and Pancakes",
+     "order": 6,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/flamingo/06-poets-and-pancakes.pdf"
+     },
+     "number": 6
+    },
+    {
+     "id": "up-g12-english-notes-flamingo-07",
+     "title": "The Interview",
+     "order": 7,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/flamingo/07-the-interview.pdf"
+     },
+     "number": 7
+    },
+    {
+     "id": "up-g12-english-notes-flamingo-08",
+     "title": "Going Places",
+     "order": 8,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/flamingo/08-going-places.pdf"
+     },
+     "number": 8
+    },
+    {
+     "id": "up-g12-english-notes-flamingo-11",
+     "title": "My Mother at Sixty-six",
+     "order": 9,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/flamingo/11-my-mother-at-sixty-six.pdf"
+     },
+     "number": 11
+    },
+    {
+     "id": "up-g12-english-notes-flamingo-12",
+     "title": "Keeping Quiet",
+     "order": 10,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/flamingo/12-keeping-quiet.pdf"
+     },
+     "number": 12
+    },
+    {
+     "id": "up-g12-english-notes-flamingo-13",
+     "title": "A Thing of Beauty",
+     "order": 11,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/flamingo/13-a-thing-of-beauty.pdf"
+     },
+     "number": 13
+    },
+    {
+     "id": "up-g12-english-notes-flamingo-14",
+     "title": "A Roadside Stand",
+     "order": 12,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/flamingo/14-a-roadside-stand.pdf"
+     },
+     "number": 14
+    },
+    {
+     "id": "up-g12-english-notes-flamingo-15",
+     "title": "Aunt Jennifer's Tigers",
+     "order": 13,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/flamingo/15-aunt-jennifers-tigers.pdf"
+     },
+     "number": 15
+    }
+   ]
+  },
+  {
+   "id": "g12-english-notes-vistas",
+   "gradeId": "g12",
+   "subjectId": "g12-english",
+   "title": "Vistas – Chapter Notes",
+   "order": 102,
+   "publisher": "Padhaku",
+   "medium": "en",
+   "type": "notes",
+   "chapters": [
+    {
+     "id": "up-g12-english-notes-vistas-01",
+     "title": "The Third Level",
+     "order": 1,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/vistas/01-the-third-level.pdf"
+     },
+     "number": 1
+    },
+    {
+     "id": "up-g12-english-notes-vistas-02",
+     "title": "The Tiger King",
+     "order": 2,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/vistas/02-the-tiger-king.pdf"
+     },
+     "number": 2
+    },
+    {
+     "id": "up-g12-english-notes-vistas-03",
+     "title": "Journey to the End of the Earth",
+     "order": 3,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/vistas/03-journey-to-the-end-of-the-earth.pdf"
+     },
+     "number": 3
+    },
+    {
+     "id": "up-g12-english-notes-vistas-04",
+     "title": "The Enemy",
+     "order": 4,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/vistas/04-the-enemy.pdf"
+     },
+     "number": 4
+    },
+    {
+     "id": "up-g12-english-notes-vistas-05",
+     "title": "On the Face of It",
+     "order": 5,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/vistas/05-on-the-face-of-it.pdf"
+     },
+     "number": 5
+    },
+    {
+     "id": "up-g12-english-notes-vistas-06",
+     "title": "Memories of Childhood",
+     "order": 6,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/vistas/06-memories-of-childhood.pdf"
+     },
+     "number": 6
+    }
+   ]
+  },
+  {
+   "id": "up-g12-english-notes-language",
+   "gradeId": "g12",
+   "subjectId": "g12-english",
+   "title": "Reading, Writing, Grammar and Translation – Chapter Notes",
+   "order": 103,
+   "publisher": "Padhaku",
+   "medium": "en",
+   "type": "notes",
+   "chapters": [
+    {
+     "id": "up-g12-english-notes-language-01",
+     "title": "Reading: Unseen Passage",
+     "order": 1,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/language/01-unseen-passage.pdf"
+     },
+     "number": 1
+    },
+    {
+     "id": "up-g12-english-notes-language-02",
+     "title": "Writing: Articles",
+     "order": 2,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/language/02-article-writing.pdf"
+     },
+     "number": 2
+    },
+    {
+     "id": "up-g12-english-notes-language-03",
+     "title": "Writing: Letters",
+     "order": 3,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/language/03-letter-writing.pdf"
+     },
+     "number": 3
+    },
+    {
+     "id": "up-g12-english-notes-language-04",
+     "title": "Grammar: Narration (Direct and Indirect Speech)",
+     "order": 4,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/language/04-narration.pdf"
+     },
+     "number": 4
+    },
+    {
+     "id": "up-g12-english-notes-language-05",
+     "title": "Grammar: Synthesis (Combining Sentences)",
+     "order": 5,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/language/05-synthesis.pdf"
+     },
+     "number": 5
+    },
+    {
+     "id": "up-g12-english-notes-language-06",
+     "title": "Grammar: Transformation of Sentences",
+     "order": 6,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/language/06-transformation.pdf"
+     },
+     "number": 6
+    },
+    {
+     "id": "up-g12-english-notes-language-07",
+     "title": "Grammar: Correct Sentences (Syntax)",
+     "order": 7,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/language/07-correct-sentences-syntax.pdf"
+     },
+     "number": 7
+    },
+    {
+     "id": "up-g12-english-notes-language-08",
+     "title": "Vocabulary: Synonyms and Antonyms",
+     "order": 8,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/language/08-synonyms-and-antonyms.pdf"
+     },
+     "number": 8
+    },
+    {
+     "id": "up-g12-english-notes-language-09",
+     "title": "Vocabulary: Idioms and Phrasal Verbs",
+     "order": 9,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/language/09-idioms-and-phrasal-verbs.pdf"
+     },
+     "number": 9
+    },
+    {
+     "id": "up-g12-english-notes-language-10",
+     "title": "Vocabulary: One-Word Substitution",
+     "order": 10,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/language/10-one-word-substitution.pdf"
+     },
+     "number": 10
+    },
+    {
+     "id": "up-g12-english-notes-language-11",
+     "title": "Vocabulary: Words Often Confused (Homophones)",
+     "order": 11,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/language/11-words-often-confused.pdf"
+     },
+     "number": 11
+    },
+    {
+     "id": "up-g12-english-notes-language-12",
+     "title": "Translation: Hindi into English",
+     "order": 12,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/language/12-translation-hindi-to-english.pdf"
+     },
+     "number": 12
+    },
+    {
+     "id": "up-g12-english-notes-language-13",
+     "title": "Poetry: Figures of Speech",
+     "order": 13,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/language/13-figures-of-speech.pdf"
      },
      "number": 13
     }
