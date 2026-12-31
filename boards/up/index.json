@@ -1,5 +1,5 @@
 {
- "version": 8,
+ "version": 13,
  "hide_subjects": [
   "teacher-resources-cbse-circulars",
   "teacher-resources-chapter-worksheets",
@@ -11,7 +11,8 @@
     "use": "g10-science"
    },
    {
-    "use": "g10-mathematics"
+    "use": "g10-mathematics",
+    "own_questions": "g10-up-mathematics"
    },
    {
     "use": "g10-social-science"
@@ -67,7 +68,8 @@
     "use": "g12-physics"
    },
    {
-    "use": "g12-chemistry"
+    "use": "g12-chemistry",
+    "own_questions": "g12-up-chemistry"
    },
    {
     "use": "g12-mathematics"
@@ -1792,6 +1794,1154 @@
       "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/physics/hindi-medium/14-semiconductor-electronics-materials-devices-and-simple-circu.pdf"
      },
      "number": 14
+    }
+   ]
+  },
+  {
+   "id": "g12-chemistry-notes",
+   "gradeId": "g12",
+   "subjectId": "g12-chemistry",
+   "title": "Chemistry – Chapter Notes",
+   "order": 100,
+   "publisher": "Padhaku",
+   "medium": "en",
+   "type": "notes",
+   "chapters": [
+    {
+     "id": "up-g12-chemistry-notes-01",
+     "title": "Solutions",
+     "order": 1,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/chemistry/01-solutions.pdf"
+     },
+     "number": 1
+    },
+    {
+     "id": "up-g12-chemistry-notes-02",
+     "title": "Electrochemistry",
+     "order": 2,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/chemistry/02-electrochemistry.pdf"
+     },
+     "number": 2
+    },
+    {
+     "id": "up-g12-chemistry-notes-03",
+     "title": "Chemical Kinetics",
+     "order": 3,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/chemistry/03-chemical-kinetics.pdf"
+     },
+     "number": 3
+    },
+    {
+     "id": "up-g12-chemistry-notes-04",
+     "title": "The d- and f-Block Elements",
+     "order": 4,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/chemistry/04-the-d-and-f-block-elements.pdf"
+     },
+     "number": 4
+    },
+    {
+     "id": "up-g12-chemistry-notes-05",
+     "title": "Coordination Compounds",
+     "order": 5,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/chemistry/05-coordination-compounds.pdf"
+     },
+     "number": 5
+    },
+    {
+     "id": "up-g12-chemistry-notes-06",
+     "title": "Haloalkanes and Haloarenes",
+     "order": 6,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/chemistry/06-haloalkanes-and-haloarenes.pdf"
+     },
+     "number": 6
+    },
+    {
+     "id": "up-g12-chemistry-notes-07",
+     "title": "Alcohols, Phenols and Ethers",
+     "order": 7,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/chemistry/07-alcohols-phenols-and-ethers.pdf"
+     },
+     "number": 7
+    },
+    {
+     "id": "up-g12-chemistry-notes-08",
+     "title": "Aldehydes, Ketones and Carboxylic Acids",
+     "order": 8,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/chemistry/08-aldehydes-ketones-and-carboxylic-acids.pdf"
+     },
+     "number": 8
+    },
+    {
+     "id": "up-g12-chemistry-notes-09",
+     "title": "Amines",
+     "order": 9,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/chemistry/09-amines.pdf"
+     },
+     "number": 9
+    },
+    {
+     "id": "up-g12-chemistry-notes-10",
+     "title": "Biomolecules",
+     "order": 10,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/chemistry/10-biomolecules.pdf"
+     },
+     "number": 10
+    }
+   ]
+  },
+  {
+   "id": "g12-chemistry-notes-hindi-medium",
+   "gradeId": "g12",
+   "subjectId": "g12-chemistry",
+   "title": "रसायन – अध्याय नोट्स",
+   "order": 101,
+   "publisher": "Padhaku",
+   "medium": "hi",
+   "type": "notes",
+   "chapters": [
+    {
+     "id": "up-g12-chemistry-notes-hindi-medium-01",
+     "title": "विलयन",
+     "order": 1,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/chemistry/hindi-medium/01-solutions.pdf"
+     },
+     "number": 1
+    },
+    {
+     "id": "up-g12-chemistry-notes-hindi-medium-02",
+     "title": "वैद्युत रसायन",
+     "order": 2,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/chemistry/hindi-medium/02-electrochemistry.pdf"
+     },
+     "number": 2
+    },
+    {
+     "id": "up-g12-chemistry-notes-hindi-medium-03",
+     "title": "रासायनिक बलगतिकी",
+     "order": 3,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/chemistry/hindi-medium/03-chemical-kinetics.pdf"
+     },
+     "number": 3
+    },
+    {
+     "id": "up-g12-chemistry-notes-hindi-medium-04",
+     "title": "d- एवं f-ब्लॉक के तत्व",
+     "order": 4,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/chemistry/hindi-medium/04-the-d-and-f-block-elements.pdf"
+     },
+     "number": 4
+    },
+    {
+     "id": "up-g12-chemistry-notes-hindi-medium-05",
+     "title": "उपसहसंयोजन यौगिक",
+     "order": 5,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/chemistry/hindi-medium/05-coordination-compounds.pdf"
+     },
+     "number": 5
+    },
+    {
+     "id": "up-g12-chemistry-notes-hindi-medium-06",
+     "title": "हैलोऐल्केन तथा हैलोऐरीन",
+     "order": 6,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/chemistry/hindi-medium/06-haloalkanes-and-haloarenes.pdf"
+     },
+     "number": 6
+    },
+    {
+     "id": "up-g12-chemistry-notes-hindi-medium-07",
+     "title": "ऐल्कोहॉल, फ़ीनॉल एवं ईथर",
+     "order": 7,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/chemistry/hindi-medium/07-alcohols-phenols-and-ethers.pdf"
+     },
+     "number": 7
+    },
+    {
+     "id": "up-g12-chemistry-notes-hindi-medium-08",
+     "title": "ऐल्डिहाइड, कीटोन एवं कार्बोक्सिलिक अम्ल",
+     "order": 8,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/chemistry/hindi-medium/08-aldehydes-ketones-and-carboxylic-acids.pdf"
+     },
+     "number": 8
+    },
+    {
+     "id": "up-g12-chemistry-notes-hindi-medium-09",
+     "title": "ऐमीन",
+     "order": 9,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/chemistry/hindi-medium/09-amines.pdf"
+     },
+     "number": 9
+    },
+    {
+     "id": "up-g12-chemistry-notes-hindi-medium-10",
+     "title": "जैव-अणु",
+     "order": 10,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/chemistry/hindi-medium/10-biomolecules.pdf"
+     },
+     "number": 10
+    }
+   ]
+  },
+  {
+   "id": "g12-biology-notes",
+   "gradeId": "g12",
+   "subjectId": "g12-biology",
+   "title": "Biology – Chapter Notes",
+   "order": 100,
+   "publisher": "Padhaku",
+   "medium": "en",
+   "type": "notes",
+   "chapters": [
+    {
+     "id": "up-g12-biology-notes-01",
+     "title": "Sexual Reproduction in Flowering Plants",
+     "order": 1,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/01-sexual-reproduction-in-flowering-plants.pdf"
+     },
+     "number": 1
+    },
+    {
+     "id": "up-g12-biology-notes-02",
+     "title": "Human Reproduction",
+     "order": 2,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/02-human-reproduction.pdf"
+     },
+     "number": 2
+    },
+    {
+     "id": "up-g12-biology-notes-03",
+     "title": "Reproductive Health",
+     "order": 3,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/03-reproductive-health.pdf"
+     },
+     "number": 3
+    },
+    {
+     "id": "up-g12-biology-notes-04",
+     "title": "Principles of Inheritance and Variation",
+     "order": 4,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/04-principles-of-inheritance-and-variation.pdf"
+     },
+     "number": 4
+    },
+    {
+     "id": "up-g12-biology-notes-05",
+     "title": "Molecular Basis of Inheritance",
+     "order": 5,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/05-molecular-basis-of-inheritance.pdf"
+     },
+     "number": 5
+    },
+    {
+     "id": "up-g12-biology-notes-06",
+     "title": "Evolution",
+     "order": 6,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/06-evolution.pdf"
+     },
+     "number": 6
+    },
+    {
+     "id": "up-g12-biology-notes-07",
+     "title": "Human Health and Disease",
+     "order": 7,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/07-human-health-and-disease.pdf"
+     },
+     "number": 7
+    },
+    {
+     "id": "up-g12-biology-notes-08",
+     "title": "Microbes in Human Welfare",
+     "order": 8,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/08-microbes-in-human-welfare.pdf"
+     },
+     "number": 8
+    },
+    {
+     "id": "up-g12-biology-notes-09",
+     "title": "Biotechnology: Principles and Processes",
+     "order": 9,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/09-biotechnology-principles-and-processes.pdf"
+     },
+     "number": 9
+    },
+    {
+     "id": "up-g12-biology-notes-10",
+     "title": "Biotechnology and its Applications",
+     "order": 10,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/10-biotechnology-and-its-applications.pdf"
+     },
+     "number": 10
+    },
+    {
+     "id": "up-g12-biology-notes-11",
+     "title": "Organisms and Populations",
+     "order": 11,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/11-organisms-and-populations.pdf"
+     },
+     "number": 11
+    },
+    {
+     "id": "up-g12-biology-notes-12",
+     "title": "Ecosystem",
+     "order": 12,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/12-ecosystem.pdf"
+     },
+     "number": 12
+    },
+    {
+     "id": "up-g12-biology-notes-13",
+     "title": "Biodiversity and Conservation",
+     "order": 13,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/13-biodiversity-and-conservation.pdf"
+     },
+     "number": 13
+    }
+   ]
+  },
+  {
+   "id": "g12-biology-notes-hindi-medium",
+   "gradeId": "g12",
+   "subjectId": "g12-biology",
+   "title": "जीव विज्ञान – अध्याय नोट्स",
+   "order": 101,
+   "publisher": "Padhaku",
+   "medium": "hi",
+   "type": "notes",
+   "chapters": [
+    {
+     "id": "up-g12-biology-notes-hindi-medium-01",
+     "title": "पुष्पी पादपों में लैंगिक प्रजनन",
+     "order": 1,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/hindi-medium/01-sexual-reproduction-in-flowering-plants.pdf"
+     },
+     "number": 1
+    },
+    {
+     "id": "up-g12-biology-notes-hindi-medium-02",
+     "title": "मानव जनन",
+     "order": 2,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/hindi-medium/02-human-reproduction.pdf"
+     },
+     "number": 2
+    },
+    {
+     "id": "up-g12-biology-notes-hindi-medium-03",
+     "title": "जनन स्वास्थ्य",
+     "order": 3,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/hindi-medium/03-reproductive-health.pdf"
+     },
+     "number": 3
+    },
+    {
+     "id": "up-g12-biology-notes-hindi-medium-04",
+     "title": "वंशागति तथा विविधता के सिद्धांत",
+     "order": 4,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/hindi-medium/04-principles-of-inheritance-and-variation.pdf"
+     },
+     "number": 4
+    },
+    {
+     "id": "up-g12-biology-notes-hindi-medium-05",
+     "title": "वंशागति का आणविक आधार",
+     "order": 5,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/hindi-medium/05-molecular-basis-of-inheritance.pdf"
+     },
+     "number": 5
+    },
+    {
+     "id": "up-g12-biology-notes-hindi-medium-06",
+     "title": "विकास",
+     "order": 6,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/hindi-medium/06-evolution.pdf"
+     },
+     "number": 6
+    },
+    {
+     "id": "up-g12-biology-notes-hindi-medium-07",
+     "title": "मानव स्वास्थ्य तथा रोग",
+     "order": 7,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/hindi-medium/07-human-health-and-disease.pdf"
+     },
+     "number": 7
+    },
+    {
+     "id": "up-g12-biology-notes-hindi-medium-08",
+     "title": "मानव कल्याण में सूक्ष्मजीव",
+     "order": 8,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/hindi-medium/08-microbes-in-human-welfare.pdf"
+     },
+     "number": 8
+    },
+    {
+     "id": "up-g12-biology-notes-hindi-medium-09",
+     "title": "जैव प्रौद्योगिकी- सिद्धांत व प्रक्रम",
+     "order": 9,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/hindi-medium/09-biotechnology-principles-and-processes.pdf"
+     },
+     "number": 9
+    },
+    {
+     "id": "up-g12-biology-notes-hindi-medium-10",
+     "title": "जैव प्रौद्योगिकी एवं उसके उपयोग",
+     "order": 10,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/hindi-medium/10-biotechnology-and-its-applications.pdf"
+     },
+     "number": 10
+    },
+    {
+     "id": "up-g12-biology-notes-hindi-medium-11",
+     "title": "जीव और समष्टियाँ",
+     "order": 11,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/hindi-medium/11-organisms-and-populations.pdf"
+     },
+     "number": 11
+    },
+    {
+     "id": "up-g12-biology-notes-hindi-medium-12",
+     "title": "पारितंत्र",
+     "order": 12,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/hindi-medium/12-ecosystem.pdf"
+     },
+     "number": 12
+    },
+    {
+     "id": "up-g12-biology-notes-hindi-medium-13",
+     "title": "जैव-विविधता एवं संरक्षण",
+     "order": 13,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/biology/hindi-medium/13-biodiversity-and-conservation.pdf"
+     },
+     "number": 13
+    }
+   ]
+  },
+  {
+   "id": "g12-mathematics-notes",
+   "gradeId": "g12",
+   "subjectId": "g12-mathematics",
+   "title": "Mathematics – Chapter Notes",
+   "order": 100,
+   "publisher": "Padhaku",
+   "medium": "en",
+   "type": "notes",
+   "chapters": [
+    {
+     "id": "up-g12-mathematics-notes-01",
+     "title": "Relations and Functions",
+     "order": 1,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/01-relations-and-functions.pdf"
+     },
+     "number": 1
+    },
+    {
+     "id": "up-g12-mathematics-notes-02",
+     "title": "Inverse Trigonometric Functions",
+     "order": 2,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/02-inverse-trigonometric-functions.pdf"
+     },
+     "number": 2
+    },
+    {
+     "id": "up-g12-mathematics-notes-03",
+     "title": "Matrices",
+     "order": 3,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/03-matrices.pdf"
+     },
+     "number": 3
+    },
+    {
+     "id": "up-g12-mathematics-notes-04",
+     "title": "Determinants",
+     "order": 4,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/04-determinants.pdf"
+     },
+     "number": 4
+    },
+    {
+     "id": "up-g12-mathematics-notes-05",
+     "title": "Continuity and Differentiability",
+     "order": 5,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/05-continuity-and-differentiability.pdf"
+     },
+     "number": 5
+    },
+    {
+     "id": "up-g12-mathematics-notes-06",
+     "title": "Application of Derivatives",
+     "order": 6,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/06-application-of-derivatives.pdf"
+     },
+     "number": 6
+    },
+    {
+     "id": "up-g12-mathematics-notes-07",
+     "title": "Integrals",
+     "order": 7,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/07-integrals.pdf"
+     },
+     "number": 7
+    },
+    {
+     "id": "up-g12-mathematics-notes-08",
+     "title": "Application of Integrals",
+     "order": 8,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/08-application-of-integrals.pdf"
+     },
+     "number": 8
+    },
+    {
+     "id": "up-g12-mathematics-notes-09",
+     "title": "Differential Equations",
+     "order": 9,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/09-differential-equations.pdf"
+     },
+     "number": 9
+    },
+    {
+     "id": "up-g12-mathematics-notes-10",
+     "title": "Vector Algebra",
+     "order": 10,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/10-vector-algebra.pdf"
+     },
+     "number": 10
+    },
+    {
+     "id": "up-g12-mathematics-notes-11",
+     "title": "Three Dimensional Geometry",
+     "order": 11,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/11-three-dimensional-geometry.pdf"
+     },
+     "number": 11
+    },
+    {
+     "id": "up-g12-mathematics-notes-12",
+     "title": "Linear Programming",
+     "order": 12,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/12-linear-programming.pdf"
+     },
+     "number": 12
+    },
+    {
+     "id": "up-g12-mathematics-notes-13",
+     "title": "Probability",
+     "order": 13,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/13-probability.pdf"
+     },
+     "number": 13
+    }
+   ]
+  },
+  {
+   "id": "g12-mathematics-notes-hindi-medium",
+   "gradeId": "g12",
+   "subjectId": "g12-mathematics",
+   "title": "गणित – अध्याय नोट्स",
+   "order": 101,
+   "publisher": "Padhaku",
+   "medium": "hi",
+   "type": "notes",
+   "chapters": [
+    {
+     "id": "up-g12-mathematics-notes-hindi-medium-01",
+     "title": "संबंध एवं फलन",
+     "order": 1,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/hindi-medium/01-relations-and-functions.pdf"
+     },
+     "number": 1
+    },
+    {
+     "id": "up-g12-mathematics-notes-hindi-medium-02",
+     "title": "प्रतिलोम त्रिकोणमितीय फलन",
+     "order": 2,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/hindi-medium/02-inverse-trigonometric-functions.pdf"
+     },
+     "number": 2
+    },
+    {
+     "id": "up-g12-mathematics-notes-hindi-medium-03",
+     "title": "आव्यूह",
+     "order": 3,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/hindi-medium/03-matrices.pdf"
+     },
+     "number": 3
+    },
+    {
+     "id": "up-g12-mathematics-notes-hindi-medium-04",
+     "title": "सारणिक",
+     "order": 4,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/hindi-medium/04-determinants.pdf"
+     },
+     "number": 4
+    },
+    {
+     "id": "up-g12-mathematics-notes-hindi-medium-05",
+     "title": "सांतत्य तथा अवकलनीयता",
+     "order": 5,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/hindi-medium/05-continuity-and-differentiability.pdf"
+     },
+     "number": 5
+    },
+    {
+     "id": "up-g12-mathematics-notes-hindi-medium-06",
+     "title": "अवकलज के अनुप्रयोग",
+     "order": 6,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/hindi-medium/06-application-of-derivatives.pdf"
+     },
+     "number": 6
+    },
+    {
+     "id": "up-g12-mathematics-notes-hindi-medium-07",
+     "title": "समाकलन",
+     "order": 7,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/hindi-medium/07-integrals.pdf"
+     },
+     "number": 7
+    },
+    {
+     "id": "up-g12-mathematics-notes-hindi-medium-08",
+     "title": "समाकलनों के अनुप्रयोग",
+     "order": 8,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/hindi-medium/08-application-of-integrals.pdf"
+     },
+     "number": 8
+    },
+    {
+     "id": "up-g12-mathematics-notes-hindi-medium-09",
+     "title": "अवकल समीकरण",
+     "order": 9,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/hindi-medium/09-differential-equations.pdf"
+     },
+     "number": 9
+    },
+    {
+     "id": "up-g12-mathematics-notes-hindi-medium-10",
+     "title": "सदिश बीजगणित",
+     "order": 10,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/hindi-medium/10-vector-algebra.pdf"
+     },
+     "number": 10
+    },
+    {
+     "id": "up-g12-mathematics-notes-hindi-medium-11",
+     "title": "त्रि-विमीय ज्यामिति",
+     "order": 11,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/hindi-medium/11-three-dimensional-geometry.pdf"
+     },
+     "number": 11
+    },
+    {
+     "id": "up-g12-mathematics-notes-hindi-medium-12",
+     "title": "रैखिक प्रोग्रामन",
+     "order": 12,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/hindi-medium/12-linear-programming.pdf"
+     },
+     "number": 12
+    },
+    {
+     "id": "up-g12-mathematics-notes-hindi-medium-13",
+     "title": "प्रायिकता",
+     "order": 13,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/mathematics/hindi-medium/13-probability.pdf"
+     },
+     "number": 13
+    }
+   ]
+  },
+  {
+   "id": "g12-english-notes-flamingo",
+   "gradeId": "g12",
+   "subjectId": "g12-english",
+   "title": "Flamingo – Chapter Notes",
+   "order": 101,
+   "publisher": "Padhaku",
+   "medium": "en",
+   "type": "notes",
+   "chapters": [
+    {
+     "id": "up-g12-english-notes-flamingo-01",
+     "title": "The Last Lesson",
+     "order": 1,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/flamingo/01-the-last-lesson.pdf"
+     },
+     "number": 1
+    },
+    {
+     "id": "up-g12-english-notes-flamingo-02",
+     "title": "Lost Spring",
+     "order": 2,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/flamingo/02-lost-spring.pdf"
+     },
+     "number": 2
+    },
+    {
+     "id": "up-g12-english-notes-flamingo-03",
+     "title": "Deep Water",
+     "order": 3,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/flamingo/03-deep-water.pdf"
+     },
+     "number": 3
+    },
+    {
+     "id": "up-g12-english-notes-flamingo-04",
+     "title": "The Rattrap",
+     "order": 4,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/flamingo/04-the-rattrap.pdf"
+     },
+     "number": 4
+    },
+    {
+     "id": "up-g12-english-notes-flamingo-05",
+     "title": "Indigo",
+     "order": 5,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/flamingo/05-indigo.pdf"
+     },
+     "number": 5
+    },
+    {
+     "id": "up-g12-english-notes-flamingo-06",
+     "title": "Poets and Pancakes",
+     "order": 6,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/flamingo/06-poets-and-pancakes.pdf"
+     },
+     "number": 6
+    },
+    {
+     "id": "up-g12-english-notes-flamingo-07",
+     "title": "The Interview",
+     "order": 7,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/flamingo/07-the-interview.pdf"
+     },
+     "number": 7
+    },
+    {
+     "id": "up-g12-english-notes-flamingo-08",
+     "title": "Going Places",
+     "order": 8,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/flamingo/08-going-places.pdf"
+     },
+     "number": 8
+    },
+    {
+     "id": "up-g12-english-notes-flamingo-11",
+     "title": "My Mother at Sixty-six",
+     "order": 9,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/flamingo/11-my-mother-at-sixty-six.pdf"
+     },
+     "number": 11
+    },
+    {
+     "id": "up-g12-english-notes-flamingo-12",
+     "title": "Keeping Quiet",
+     "order": 10,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/flamingo/12-keeping-quiet.pdf"
+     },
+     "number": 12
+    },
+    {
+     "id": "up-g12-english-notes-flamingo-13",
+     "title": "A Thing of Beauty",
+     "order": 11,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/flamingo/13-a-thing-of-beauty.pdf"
+     },
+     "number": 13
+    },
+    {
+     "id": "up-g12-english-notes-flamingo-14",
+     "title": "A Roadside Stand",
+     "order": 12,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/flamingo/14-a-roadside-stand.pdf"
+     },
+     "number": 14
+    },
+    {
+     "id": "up-g12-english-notes-flamingo-15",
+     "title": "Aunt Jennifer's Tigers",
+     "order": 13,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/flamingo/15-aunt-jennifers-tigers.pdf"
+     },
+     "number": 15
+    }
+   ]
+  },
+  {
+   "id": "g12-english-notes-vistas",
+   "gradeId": "g12",
+   "subjectId": "g12-english",
+   "title": "Vistas – Chapter Notes",
+   "order": 102,
+   "publisher": "Padhaku",
+   "medium": "en",
+   "type": "notes",
+   "chapters": [
+    {
+     "id": "up-g12-english-notes-vistas-01",
+     "title": "The Third Level",
+     "order": 1,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/vistas/01-the-third-level.pdf"
+     },
+     "number": 1
+    },
+    {
+     "id": "up-g12-english-notes-vistas-02",
+     "title": "The Tiger King",
+     "order": 2,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/vistas/02-the-tiger-king.pdf"
+     },
+     "number": 2
+    },
+    {
+     "id": "up-g12-english-notes-vistas-03",
+     "title": "Journey to the End of the Earth",
+     "order": 3,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/vistas/03-journey-to-the-end-of-the-earth.pdf"
+     },
+     "number": 3
+    },
+    {
+     "id": "up-g12-english-notes-vistas-04",
+     "title": "The Enemy",
+     "order": 4,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/vistas/04-the-enemy.pdf"
+     },
+     "number": 4
+    },
+    {
+     "id": "up-g12-english-notes-vistas-05",
+     "title": "On the Face of It",
+     "order": 5,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/vistas/05-on-the-face-of-it.pdf"
+     },
+     "number": 5
+    },
+    {
+     "id": "up-g12-english-notes-vistas-06",
+     "title": "Memories of Childhood",
+     "order": 6,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/vistas/06-memories-of-childhood.pdf"
+     },
+     "number": 6
+    }
+   ]
+  },
+  {
+   "id": "up-g12-english-notes-language",
+   "gradeId": "g12",
+   "subjectId": "g12-english",
+   "title": "Reading, Writing, Grammar and Translation – Chapter Notes",
+   "order": 103,
+   "publisher": "Padhaku",
+   "medium": "en",
+   "type": "notes",
+   "chapters": [
+    {
+     "id": "up-g12-english-notes-language-01",
+     "title": "Reading: Unseen Passage",
+     "order": 1,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/language/01-unseen-passage.pdf"
+     },
+     "number": 1
+    },
+    {
+     "id": "up-g12-english-notes-language-02",
+     "title": "Writing: Articles",
+     "order": 2,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/language/02-article-writing.pdf"
+     },
+     "number": 2
+    },
+    {
+     "id": "up-g12-english-notes-language-03",
+     "title": "Writing: Letters",
+     "order": 3,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/language/03-letter-writing.pdf"
+     },
+     "number": 3
+    },
+    {
+     "id": "up-g12-english-notes-language-04",
+     "title": "Grammar: Narration (Direct and Indirect Speech)",
+     "order": 4,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/language/04-narration.pdf"
+     },
+     "number": 4
+    },
+    {
+     "id": "up-g12-english-notes-language-05",
+     "title": "Grammar: Synthesis (Combining Sentences)",
+     "order": 5,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/language/05-synthesis.pdf"
+     },
+     "number": 5
+    },
+    {
+     "id": "up-g12-english-notes-language-06",
+     "title": "Grammar: Transformation of Sentences",
+     "order": 6,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/language/06-transformation.pdf"
+     },
+     "number": 6
+    },
+    {
+     "id": "up-g12-english-notes-language-07",
+     "title": "Grammar: Correct Sentences (Syntax)",
+     "order": 7,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/language/07-correct-sentences-syntax.pdf"
+     },
+     "number": 7
+    },
+    {
+     "id": "up-g12-english-notes-language-08",
+     "title": "Vocabulary: Synonyms and Antonyms",
+     "order": 8,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/language/08-synonyms-and-antonyms.pdf"
+     },
+     "number": 8
+    },
+    {
+     "id": "up-g12-english-notes-language-09",
+     "title": "Vocabulary: Idioms and Phrasal Verbs",
+     "order": 9,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/language/09-idioms-and-phrasal-verbs.pdf"
+     },
+     "number": 9
+    },
+    {
+     "id": "up-g12-english-notes-language-10",
+     "title": "Vocabulary: One-Word Substitution",
+     "order": 10,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/language/10-one-word-substitution.pdf"
+     },
+     "number": 10
+    },
+    {
+     "id": "up-g12-english-notes-language-11",
+     "title": "Vocabulary: Words Often Confused (Homophones)",
+     "order": 11,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/language/11-words-often-confused.pdf"
+     },
+     "number": 11
+    },
+    {
+     "id": "up-g12-english-notes-language-12",
+     "title": "Translation: Hindi into English",
+     "order": 12,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/language/12-translation-hindi-to-english.pdf"
+     },
+     "number": 12
+    },
+    {
+     "id": "up-g12-english-notes-language-13",
+     "title": "Poetry: Figures of Speech",
+     "order": 13,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/english/language/13-figures-of-speech.pdf"
+     },
+     "number": 13
     }
    ]
   }
