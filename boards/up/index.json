@@ -1,5 +1,5 @@
 {
- "version": 12,
+ "version": 13,
  "hide_subjects": [
   "teacher-resources-cbse-circulars",
   "teacher-resources-chapter-worksheets",
@@ -11,7 +11,8 @@
     "use": "g10-science"
    },
    {
-    "use": "g10-mathematics"
+    "use": "g10-mathematics",
+    "own_questions": "g10-up-mathematics"
    },
    {
     "use": "g10-social-science"
@@ -67,7 +68,8 @@
     "use": "g12-physics"
    },
    {
-    "use": "g12-chemistry"
+    "use": "g12-chemistry",
+    "own_questions": "g12-up-chemistry"
    },
    {
     "use": "g12-mathematics"

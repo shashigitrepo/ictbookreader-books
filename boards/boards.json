@@ -1,5 +1,5 @@
 {
- "version": 7,
+ "version": 8,
  "common": {
   "settings": {
    "mock_free_per_subject": "2",
@@ -264,7 +264,7 @@
    },
    "settings": {
     "practice_skip_types": "*:assertion_reason,case_based,true_false,fill_blank; g11:assertion_reason,case_based,true_false; g12:assertion_reason,case_based,true_false; english:assertion_reason,true_false; g10-science:true_false,fill_blank; g11-biology:case_based,true_false; g12-biology:case_based,true_false; g12-history:case_based,true_false; g11-chemistry:case_based,true_false; g12-chemistry:case_based,true_false; g12-mathematics:case_based,true_false",
-    "paper_skip_types": "*:assertion_reason,case_based,true_false,fill_blank; g11:assertion_reason,case_based,true_false; g12:assertion_reason,case_based,true_false; english:assertion_reason,true_false; g10-mathematics:assertion_reason,true_false,fill_blank; g10-science:true_false,fill_blank; g11-biology:case_based,true_false; g12-biology:case_based,true_false; g12-history:case_based,true_false; g11-chemistry:case_based,true_false; g12-chemistry:true_false; g12-mathematics:case_based,true_false",
+    "paper_skip_types": "*:assertion_reason,case_based,true_false,fill_blank; g11:assertion_reason,case_based,true_false; g12:assertion_reason,case_based,true_false; english:assertion_reason,true_false; g10-science:true_false,fill_blank; g11-biology:case_based,true_false; g12-biology:case_based,true_false; g12-history:case_based,true_false; g11-chemistry:case_based,true_false; g12-chemistry:case_based,true_false; g12-mathematics:case_based,true_false",
     "board_exam_dates": "10=2027-02-05,12=2027-02-05",
     "board_date_sheet": "{\"10\": {\"hindi\": \"2027-02-05\", \"social-science\": \"2027-02-08\", \"english\": \"2027-02-10\", \"mathematics\": \"2027-02-13\", \"sanskrit\": \"2027-02-15\", \"science\": \"2027-02-17\"}, \"12\": {\"hindi\": \"2027-02-05\", \"english\": \"2027-02-08\", \"political-science\": \"2027-02-09\", \"history\": \"2027-02-10\", \"mathematics\": \"2027-02-12\", \"biology\": \"2027-02-12\", \"economics\": \"2027-02-13\", \"chemistry\": \"2027-02-15\", \"sociology\": \"2027-02-15\", \"geography\": \"2027-02-16\", \"physics\": \"2027-02-17\", \"psychology\": \"2027-02-20\", \"business-studies\": \"2027-02-22\", \"accountancy\": \"2027-02-23\"}}"
    }

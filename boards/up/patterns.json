@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 5,
  "patterns": [
   {
    "subject": "g10-science",
@@ -205,7 +205,7 @@
        "parts": 6
       },
       {
-       "type": "case_based",
+       "type": "long",
        "marks": 4,
        "count": 6,
        "parts": 6,
@@ -805,14 +805,12 @@
    "instructions": [
     "The time includes 15 minutes to read the paper.",
     "All questions are compulsory. Where OR is given, answer only one of the two.",
-    "Marks are printed beside every part of a question.",
-    "The 4-mark questions are based on a short passage here."
+    "Marks are printed beside every part of a question."
    ],
    "instructions_hi": [
     "पेपर के समय में प्रश्न पत्र पढ़ने के 15 मिनट भी शामिल हैं।",
     "सभी प्रश्न अनिवार्य हैं। जहाँ \"अथवा\" दिया है, वहाँ दोनों में से केवल एक का उत्तर दें।",
-    "प्रश्न के हर भाग के अंक उसके सामने लिखे हैं।",
-    "यहाँ 4 अंक वाले प्रश्न एक छोटे गद्यांश पर आधारित हैं।"
+    "प्रश्न के हर भाग के अंक उसके सामने लिखे हैं।"
    ],
    "sections": [
     {
@@ -865,7 +863,7 @@
      "chapters": [],
      "items": [
       {
-       "type": "case_based",
+       "type": "long",
        "marks": 4,
        "count": 4,
        "parts": 4
