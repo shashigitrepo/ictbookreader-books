@@ -1,5 +1,5 @@
 {
- "version": 14,
+ "version": 15,
  "hide_subjects": [
   "teacher-resources-cbse-circulars",
   "teacher-resources-chapter-worksheets",
@@ -130,6 +130,18 @@
    },
    {
     "use": "g12-sociology"
+   },
+   {
+    "use": "g12-up-hindi"
+   },
+   {
+    "use": "g12-up-samanya-hindi"
+   },
+   {
+    "use": "g12-up-sanskrit"
+   },
+   {
+    "use": "g12-up-computer"
    }
   ]
  },
@@ -3441,6 +3453,796 @@
      "number": 8
     }
    ]
+  },
+  {
+   "id": "up-g12-computer-notes",
+   "gradeId": "g12",
+   "subjectId": "g12-up-computer",
+   "title": "Computer – Chapter Notes",
+   "order": 100,
+   "publisher": "Padhaku",
+   "medium": "en",
+   "type": "notes",
+   "chapters": [
+    {
+     "id": "up-g12-computer-notes-01",
+     "title": "Introduction to Object-Oriented Programming",
+     "order": 1,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/computer/01-object-oriented-programming.pdf"
+     },
+     "number": 1
+    },
+    {
+     "id": "up-g12-computer-notes-02",
+     "title": "Getting Started with Java",
+     "order": 2,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/computer/02-getting-started-with-java.pdf"
+     },
+     "number": 2
+    },
+    {
+     "id": "up-g12-computer-notes-03",
+     "title": "Data Types, Variables and Operators",
+     "order": 3,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/computer/03-data-types-variables-operators.pdf"
+     },
+     "number": 3
+    },
+    {
+     "id": "up-g12-computer-notes-04",
+     "title": "Input, Output, Decisions and Loops",
+     "order": 4,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/computer/04-input-output-decisions-loops.pdf"
+     },
+     "number": 4
+    },
+    {
+     "id": "up-g12-computer-notes-05",
+     "title": "Methods, Overloading and Constructors",
+     "order": 5,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/computer/05-methods-overloading-constructors.pdf"
+     },
+     "number": 5
+    },
+    {
+     "id": "up-g12-computer-notes-06",
+     "title": "Inheritance in Java",
+     "order": 6,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/computer/06-inheritance.pdf"
+     },
+     "number": 6
+    },
+    {
+     "id": "up-g12-computer-notes-07",
+     "title": "Encapsulation, Interface and Abstraction",
+     "order": 7,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/computer/07-encapsulation-interface-abstraction.pdf"
+     },
+     "number": 7
+    },
+    {
+     "id": "up-g12-computer-notes-08",
+     "title": "Arrays and Strings",
+     "order": 8,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/computer/08-arrays-and-strings.pdf"
+     },
+     "number": 8
+    },
+    {
+     "id": "up-g12-computer-notes-09",
+     "title": "Packages, Exception Handling and Multithreading",
+     "order": 9,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/computer/09-packages-exceptions-multithreading.pdf"
+     },
+     "number": 9
+    },
+    {
+     "id": "up-g12-computer-notes-10",
+     "title": "Abstract Window Toolkit (AWT)",
+     "order": 10,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/computer/10-awt.pdf"
+     },
+     "number": 10
+    },
+    {
+     "id": "up-g12-computer-notes-11",
+     "title": "Introduction to Robotics",
+     "order": 11,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/computer/11-introduction-to-robotics.pdf"
+     },
+     "number": 11
+    },
+    {
+     "id": "up-g12-computer-notes-12",
+     "title": "Drone Technology and Calibration",
+     "order": 12,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/computer/12-drone-technology-calibration.pdf"
+     },
+     "number": 12
+    },
+    {
+     "id": "up-g12-computer-notes-13",
+     "title": "Practical Work: Programs, Projects and Viva",
+     "order": 13,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/computer/13-practical-programs-projects-viva.pdf"
+     },
+     "number": 13
+    }
+   ]
+  },
+  {
+   "id": "up-g12-computer-notes-hindi-medium",
+   "gradeId": "g12",
+   "subjectId": "g12-up-computer",
+   "title": "कंप्यूटर – अध्याय नोट्स",
+   "order": 101,
+   "publisher": "Padhaku",
+   "medium": "hi",
+   "type": "notes",
+   "chapters": [
+    {
+     "id": "up-g12-computer-notes-hindi-medium-01",
+     "title": "ऑब्जेक्ट ओरिएंटेड प्रोग्रामिंग का परिचय",
+     "order": 1,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/computer/hindi-medium/01-object-oriented-programming.pdf"
+     },
+     "number": 1
+    },
+    {
+     "id": "up-g12-computer-notes-hindi-medium-02",
+     "title": "जावा का परिचय",
+     "order": 2,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/computer/hindi-medium/02-getting-started-with-java.pdf"
+     },
+     "number": 2
+    },
+    {
+     "id": "up-g12-computer-notes-hindi-medium-03",
+     "title": "डेटा टाइप, वेरिएबल और ऑपरेटर",
+     "order": 3,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/computer/hindi-medium/03-data-types-variables-operators.pdf"
+     },
+     "number": 3
+    },
+    {
+     "id": "up-g12-computer-notes-hindi-medium-04",
+     "title": "इनपुट, आउटपुट, निर्णय और लूप",
+     "order": 4,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/computer/hindi-medium/04-input-output-decisions-loops.pdf"
+     },
+     "number": 4
+    },
+    {
+     "id": "up-g12-computer-notes-hindi-medium-05",
+     "title": "मेथड, ओवरलोडिंग और कंस्ट्रक्टर",
+     "order": 5,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/computer/hindi-medium/05-methods-overloading-constructors.pdf"
+     },
+     "number": 5
+    },
+    {
+     "id": "up-g12-computer-notes-hindi-medium-06",
+     "title": "जावा में इनहेरिटेंस",
+     "order": 6,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/computer/hindi-medium/06-inheritance.pdf"
+     },
+     "number": 6
+    },
+    {
+     "id": "up-g12-computer-notes-hindi-medium-07",
+     "title": "एनकैप्सूलेशन, इंटरफेस और एब्सट्रैक्शन",
+     "order": 7,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/computer/hindi-medium/07-encapsulation-interface-abstraction.pdf"
+     },
+     "number": 7
+    },
+    {
+     "id": "up-g12-computer-notes-hindi-medium-08",
+     "title": "ऐरे और स्ट्रिंग",
+     "order": 8,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/computer/hindi-medium/08-arrays-and-strings.pdf"
+     },
+     "number": 8
+    },
+    {
+     "id": "up-g12-computer-notes-hindi-medium-09",
+     "title": "पैकेज, एक्सेप्शन हैंडलिंग और मल्टीथ्रेडिंग",
+     "order": 9,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/computer/hindi-medium/09-packages-exceptions-multithreading.pdf"
+     },
+     "number": 9
+    },
+    {
+     "id": "up-g12-computer-notes-hindi-medium-10",
+     "title": "एब्सट्रैक्ट विंडो टूलकिट (AWT)",
+     "order": 10,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/computer/hindi-medium/10-awt.pdf"
+     },
+     "number": 10
+    },
+    {
+     "id": "up-g12-computer-notes-hindi-medium-11",
+     "title": "रोबोटिक्स का परिचय",
+     "order": 11,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/computer/hindi-medium/11-introduction-to-robotics.pdf"
+     },
+     "number": 11
+    },
+    {
+     "id": "up-g12-computer-notes-hindi-medium-12",
+     "title": "ड्रोन टेक्नोलॉजी और कैलिब्रेशन",
+     "order": 12,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/computer/hindi-medium/12-drone-technology-calibration.pdf"
+     },
+     "number": 12
+    },
+    {
+     "id": "up-g12-computer-notes-hindi-medium-13",
+     "title": "प्रयोगात्मक कार्य: प्रोग्राम, प्रोजेक्ट और मौखिक प्रश्न",
+     "order": 13,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/computer/hindi-medium/13-practical-programs-projects-viva.pdf"
+     },
+     "number": 13
+    }
+   ]
+  },
+  {
+   "id": "up-g12-sanskrit-notes",
+   "gradeId": "g12",
+   "subjectId": "g12-up-sanskrit",
+   "title": "संस्कृत – अध्याय नोट्स",
+   "order": 100,
+   "publisher": "Padhaku",
+   "medium": "hi",
+   "type": "notes",
+   "chapters": [
+    {
+     "id": "up-g12-sanskrit-notes-01",
+     "title": "रघुवंशम् (द्वितीय सर्ग), श्लोक 41 से 52",
+     "order": 1,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/sanskrit/01-raghuvansham-shlok-41-52.pdf"
+     },
+     "number": 1
+    },
+    {
+     "id": "up-g12-sanskrit-notes-02",
+     "title": "रघुवंशम् (द्वितीय सर्ग), श्लोक 53 से 64",
+     "order": 2,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/sanskrit/02-raghuvansham-shlok-53-64.pdf"
+     },
+     "number": 2
+    },
+    {
+     "id": "up-g12-sanskrit-notes-03",
+     "title": "रघुवंशम् (द्वितीय सर्ग), श्लोक 65 से 75",
+     "order": 3,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/sanskrit/03-raghuvansham-shlok-65-75.pdf"
+     },
+     "number": 3
+    },
+    {
+     "id": "up-g12-sanskrit-notes-04",
+     "title": "महाकवि कालिदास: जीवन, रचनाएँ और शैली",
+     "order": 4,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/sanskrit/04-kalidas-parichay-shaili.pdf"
+     },
+     "number": 4
+    },
+    {
+     "id": "up-g12-sanskrit-notes-05",
+     "title": "अभिज्ञानशाकुन्तलम् (चतुर्थ अंक): विदाई का मार्ग",
+     "order": 5,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/sanskrit/05-shakuntalam-ank-4-bhag-1.pdf"
+     },
+     "number": 5
+    },
+    {
+     "id": "up-g12-sanskrit-notes-06",
+     "title": "अभिज्ञानशाकुन्तलम् (चतुर्थ अंक): सन्देश और उपदेश",
+     "order": 6,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/sanskrit/06-shakuntalam-ank-4-bhag-2.pdf"
+     },
+     "number": 6
+    },
+    {
+     "id": "up-g12-sanskrit-notes-07",
+     "title": "चतुर्थ अंक: कथासार, पात्र और सूक्तियाँ",
+     "order": 7,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/sanskrit/07-shakuntalam-saar-patra-suktiyan.pdf"
+     },
+     "number": 7
+    },
+    {
+     "id": "up-g12-sanskrit-notes-08",
+     "title": "चन्द्रापीडकथा: कथासार, पात्र और बाणभट्ट",
+     "order": 8,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/sanskrit/08-chandrapidakatha-banabhatta.pdf"
+     },
+     "number": 8
+    },
+    {
+     "id": "up-g12-sanskrit-notes-09",
+     "title": "संस्कृत निबन्ध",
+     "order": 9,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/sanskrit/09-sanskrit-nibandh.pdf"
+     },
+     "number": 9
+    },
+    {
+     "id": "up-g12-sanskrit-notes-10",
+     "title": "अलंकार: उपमा और रूपक",
+     "order": 10,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/sanskrit/10-alankar.pdf"
+     },
+     "number": 10
+    },
+    {
+     "id": "up-g12-sanskrit-notes-11",
+     "title": "कारक और विभक्ति (चतुर्थी से सप्तमी)",
+     "order": 11,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/sanskrit/11-karaka-vibhakti.pdf"
+     },
+     "number": 11
+    },
+    {
+     "id": "up-g12-sanskrit-notes-12",
+     "title": "समास: द्वन्द्व, अव्ययीभाव और द्विगु",
+     "order": 12,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/sanskrit/12-samas.pdf"
+     },
+     "number": 12
+    },
+    {
+     "id": "up-g12-sanskrit-notes-13",
+     "title": "सन्धि: व्यंजन और विसर्ग",
+     "order": 13,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/sanskrit/13-sandhi.pdf"
+     },
+     "number": 13
+    },
+    {
+     "id": "up-g12-sanskrit-notes-14",
+     "title": "शब्दरूप 1: नपुंसकलिङ्ग संज्ञा शब्द",
+     "order": 14,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/sanskrit/14-shabdarupa-napunsak.pdf"
+     },
+     "number": 14
+    },
+    {
+     "id": "up-g12-sanskrit-notes-15",
+     "title": "शब्दरूप 2: सर्वनाम और संख्यावाचक शब्द",
+     "order": 15,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/sanskrit/15-sarvanam-sankhya.pdf"
+     },
+     "number": 15
+    },
+    {
+     "id": "up-g12-sanskrit-notes-16",
+     "title": "धातुरूप 1: आत्मनेपद",
+     "order": 16,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/sanskrit/16-dhaturupa-atmanepada.pdf"
+     },
+     "number": 16
+    },
+    {
+     "id": "up-g12-sanskrit-notes-17",
+     "title": "धातुरूप 2: उभयपद",
+     "order": 17,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/sanskrit/17-dhaturupa-ubhayapada.pdf"
+     },
+     "number": 17
+    },
+    {
+     "id": "up-g12-sanskrit-notes-18",
+     "title": "प्रत्यय और वाच्य परिवर्तन",
+     "order": 18,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/sanskrit/18-pratyaya-vachya.pdf"
+     },
+     "number": 18
+    },
+    {
+     "id": "up-g12-sanskrit-notes-19",
+     "title": "अनुवाद: उपपद विभक्तियों का प्रयोग",
+     "order": 19,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/sanskrit/19-anuvad.pdf"
+     },
+     "number": 19
+    }
+   ]
+  },
+  {
+   "id": "up-g12-hindi-notes",
+   "gradeId": "g12",
+   "subjectId": "g12-up-hindi",
+   "title": "हिन्दी (101) – अध्याय नोट्स",
+   "order": 100,
+   "publisher": "Padhaku",
+   "medium": "hi",
+   "type": "notes",
+   "chapters": [
+    {
+     "id": "up-g12-hindi-notes-01",
+     "title": "हिन्दी गद्य साहित्य का इतिहास",
+     "order": 1,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/hindi/01-gadya-sahitya-ka-itihas.pdf"
+     },
+     "number": 1
+    },
+    {
+     "id": "up-g12-hindi-notes-02",
+     "title": "हिन्दी पद्य साहित्य का इतिहास (आधुनिक काल)",
+     "order": 2,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/hindi/02-padya-sahitya-ka-itihas.pdf"
+     },
+     "number": 2
+    },
+    {
+     "id": "up-g12-hindi-notes-03",
+     "title": "गद्य लेखकों का जीवन और साहित्य परिचय",
+     "order": 3,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/hindi/03-lekhak-parichay.pdf"
+     },
+     "number": 3
+    },
+    {
+     "id": "up-g12-hindi-notes-04",
+     "title": "कवियों का जीवन और साहित्य परिचय",
+     "order": 4,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/hindi/04-kavi-parichay.pdf"
+     },
+     "number": 4
+    },
+    {
+     "id": "up-g12-hindi-notes-05",
+     "title": "कहानियाँ: सारांश, पात्र और समीक्षा",
+     "order": 5,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/hindi/05-kahaniyan.pdf"
+     },
+     "number": 5
+    },
+    {
+     "id": "up-g12-hindi-notes-06",
+     "title": "खण्डकाव्य: कथावस्तु, सर्ग और पात्र",
+     "order": 6,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/hindi/06-khandkavya.pdf"
+     },
+     "number": 6
+    },
+    {
+     "id": "up-g12-hindi-notes-07",
+     "title": "रस",
+     "order": 7,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/hindi/07-ras.pdf"
+     },
+     "number": 7
+    },
+    {
+     "id": "up-g12-hindi-notes-08",
+     "title": "अलंकार",
+     "order": 8,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/hindi/08-alankar.pdf"
+     },
+     "number": 8
+    },
+    {
+     "id": "up-g12-hindi-notes-09",
+     "title": "छन्द",
+     "order": 9,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/hindi/09-chhand.pdf"
+     },
+     "number": 9
+    },
+    {
+     "id": "up-g12-hindi-notes-10",
+     "title": "निबन्ध लेखन",
+     "order": 10,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/hindi/10-nibandh-lekhan.pdf"
+     },
+     "number": 10
+    },
+    {
+     "id": "up-g12-hindi-notes-11",
+     "title": "पत्र लेखन",
+     "order": 11,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/hindi/11-patra-lekhan.pdf"
+     },
+     "number": 11
+    },
+    {
+     "id": "up-g12-hindi-notes-12",
+     "title": "संस्कृत व्याकरण: सन्धि",
+     "order": 12,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/hindi/12-sanskrit-sandhi.pdf"
+     },
+     "number": 12
+    },
+    {
+     "id": "up-g12-hindi-notes-13",
+     "title": "संस्कृत व्याकरण: समास",
+     "order": 13,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/hindi/13-sanskrit-samas.pdf"
+     },
+     "number": 13
+    },
+    {
+     "id": "up-g12-hindi-notes-14",
+     "title": "संस्कृत व्याकरण: प्रत्यय और विभक्ति",
+     "order": 14,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/hindi/14-sanskrit-pratyaya-vibhakti.pdf"
+     },
+     "number": 14
+    }
+   ]
+  },
+  {
+   "id": "up-g12-samanya-hindi-notes",
+   "gradeId": "g12",
+   "subjectId": "g12-up-samanya-hindi",
+   "title": "सामान्य हिन्दी (102) – अध्याय नोट्स",
+   "order": 100,
+   "publisher": "Padhaku",
+   "medium": "hi",
+   "type": "notes",
+   "chapters": [
+    {
+     "id": "up-g12-samanya-hindi-notes-01",
+     "title": "हिन्दी गद्य साहित्य का इतिहास",
+     "order": 1,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/hindi/01-gadya-sahitya-ka-itihas.pdf"
+     },
+     "number": 1
+    },
+    {
+     "id": "up-g12-samanya-hindi-notes-02",
+     "title": "हिन्दी पद्य साहित्य का इतिहास (आधुनिक काल)",
+     "order": 2,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/hindi/02-padya-sahitya-ka-itihas.pdf"
+     },
+     "number": 2
+    },
+    {
+     "id": "up-g12-samanya-hindi-notes-03",
+     "title": "गद्य लेखकों का जीवन और साहित्य परिचय",
+     "order": 3,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/hindi/03-lekhak-parichay.pdf"
+     },
+     "number": 3
+    },
+    {
+     "id": "up-g12-samanya-hindi-notes-04",
+     "title": "कवियों का जीवन और साहित्य परिचय",
+     "order": 4,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/hindi/04-kavi-parichay.pdf"
+     },
+     "number": 4
+    },
+    {
+     "id": "up-g12-samanya-hindi-notes-05",
+     "title": "कहानियाँ: सारांश, पात्र और समीक्षा",
+     "order": 5,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/hindi/05-kahaniyan.pdf"
+     },
+     "number": 5
+    },
+    {
+     "id": "up-g12-samanya-hindi-notes-06",
+     "title": "खण्डकाव्य: कथावस्तु, सर्ग और पात्र",
+     "order": 6,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/hindi/06-khandkavya.pdf"
+     },
+     "number": 6
+    },
+    {
+     "id": "up-g12-samanya-hindi-notes-07",
+     "title": "रस",
+     "order": 7,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/hindi/07-ras.pdf"
+     },
+     "number": 7
+    },
+    {
+     "id": "up-g12-samanya-hindi-notes-08",
+     "title": "अलंकार",
+     "order": 8,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/hindi/08-alankar.pdf"
+     },
+     "number": 8
+    },
+    {
+     "id": "up-g12-samanya-hindi-notes-09",
+     "title": "छन्द",
+     "order": 9,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/hindi/09-chhand.pdf"
+     },
+     "number": 9
+    },
+    {
+     "id": "up-g12-samanya-hindi-notes-10",
+     "title": "निबन्ध लेखन",
+     "order": 10,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/hindi/10-nibandh-lekhan.pdf"
+     },
+     "number": 10
+    },
+    {
+     "id": "up-g12-samanya-hindi-notes-11",
+     "title": "पत्र लेखन",
+     "order": 11,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/hindi/11-patra-lekhan.pdf"
+     },
+     "number": 11
+    },
+    {
+     "id": "up-g12-samanya-hindi-notes-12",
+     "title": "मुहावरे, लोकोक्तियाँ और शब्द-ज्ञान",
+     "order": 12,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/samanya-hindi/12-muhavare-shabd-gyan.pdf"
+     },
+     "number": 12
+    },
+    {
+     "id": "up-g12-samanya-hindi-notes-13",
+     "title": "वाक्यों में त्रुटि-मार्जन",
+     "order": 13,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/samanya-hindi/13-truti-marjan.pdf"
+     },
+     "number": 13
+    },
+    {
+     "id": "up-g12-samanya-hindi-notes-14",
+     "title": "अपठित गद्यांश और पद्यांश",
+     "order": 14,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-12/samanya-hindi/14-apathit.pdf"
+     },
+     "number": 14
+    }
+   ]
   }
  ],
  "subjects": [
@@ -3465,6 +4267,38 @@
    "gradeId": "g10",
    "name": "Computer",
    "order": 7,
+   "medium": "en",
+   "productKey": "up_computer"
+  },
+  {
+   "id": "g12-up-hindi",
+   "gradeId": "g12",
+   "name": "Hindi (101)",
+   "order": 20,
+   "medium": "hi",
+   "productKey": "up_hindi"
+  },
+  {
+   "id": "g12-up-samanya-hindi",
+   "gradeId": "g12",
+   "name": "Samanya Hindi (102)",
+   "order": 21,
+   "medium": "hi",
+   "productKey": "up_samanya-hindi"
+  },
+  {
+   "id": "g12-up-sanskrit",
+   "gradeId": "g12",
+   "name": "Sanskrit",
+   "order": 22,
+   "medium": "hi",
+   "productKey": "up_sanskrit"
+  },
+  {
+   "id": "g12-up-computer",
+   "gradeId": "g12",
+   "name": "Computer",
+   "order": 23,
    "medium": "en",
    "productKey": "up_computer"
   }
