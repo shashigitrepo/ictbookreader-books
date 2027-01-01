@@ -1,5 +1,5 @@
 {
- "version": 5,
+ "version": 7,
  "patterns": [
   {
    "subject": "g10-science",
@@ -707,6 +707,594 @@
    ]
   },
   {
+   "subject": "g10-up-computer",
+   "title": "Computer",
+   "title_hi": "कंप्यूटर",
+   "marks": 70,
+   "minutes": 195,
+   "session": "2026-27",
+   "instructions": [
+    "The time includes 15 minutes to read the paper.",
+    "Section A has 20 multiple choice questions of 1 mark each. In the board examination they are marked on an OMR sheet. Section B has written questions of 50 marks.",
+    "All questions are compulsory. Where OR is given, answer only one of the two.",
+    "Answers: 2 marks 20–25 words, 3 marks 40–50 words, 4 marks 50–60 words, 8 marks about 150 words."
+   ],
+   "instructions_hi": [
+    "पेपर के समय में प्रश्न पत्र पढ़ने के 15 मिनट भी शामिल हैं।",
+    "खण्ड अ में 1-1 अंक के 20 बहुविकल्पीय प्रश्न हैं। बोर्ड परीक्षा में इनके उत्तर ओ.एम.आर. शीट पर भरे जाते हैं। खण्ड ब में 50 अंक के लिखित प्रश्न हैं।",
+    "सभी प्रश्न अनिवार्य हैं। जहाँ \"अथवा\" दिया है, वहाँ दोनों में से केवल एक का उत्तर दें।",
+    "उत्तर की लंबाई: 2 अंक 20–25 शब्द, 3 अंक 40–50 शब्द, 4 अंक 50–60 शब्द, 8 अंक लगभग 150 शब्द।"
+   ],
+   "sections": [
+    {
+     "name": "Section A – Unit 1: C language",
+     "name_hi": "खण्ड अ – इकाई 1: C भाषा",
+     "chapters": [
+      1,
+      2
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 3
+      }
+     ]
+    },
+    {
+     "name": "Section A – Unit 2: arrays, functions and strings",
+     "name_hi": "खण्ड अ – इकाई 2: ऐरे, फंक्शन और स्ट्रिंग",
+     "chapters": [
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 6
+      }
+     ]
+    },
+    {
+     "name": "Section A – Unit 3: pointers and files",
+     "name_hi": "खण्ड अ – इकाई 3: पॉइंटर और फ़ाइल",
+     "chapters": [
+      8,
+      9
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 2
+      }
+     ]
+    },
+    {
+     "name": "Section A – Unit 4: AI and drones",
+     "name_hi": "खण्ड अ – इकाई 4: AI और ड्रोन",
+     "chapters": [
+      10,
+      11
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 4
+      }
+     ]
+    },
+    {
+     "name": "Section A – Unit 5: e-commerce and cyber security",
+     "name_hi": "खण्ड अ – इकाई 5: ई-कॉमर्स और साइबर सुरक्षा",
+     "chapters": [
+      12,
+      13
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 5
+      }
+     ]
+    },
+    {
+     "name": "Section B – Unit 1: C language",
+     "name_hi": "खण्ड ब – इकाई 1: C भाषा",
+     "chapters": [
+      1,
+      2
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 3
+      },
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 2
+      }
+     ]
+    },
+    {
+     "name": "Section B – Unit 2: arrays, functions and strings",
+     "name_hi": "खण्ड ब – इकाई 2: ऐरे, फंक्शन और स्ट्रिंग",
+     "chapters": [
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 1
+      },
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "Section B – Unit 4: AI and drones",
+     "name_hi": "खण्ड ब – इकाई 4: AI और ड्रोन",
+     "chapters": [
+      10,
+      11
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 1
+      },
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 3
+      }
+     ]
+    },
+    {
+     "name": "Section B – Unit 5: e-commerce and cyber security",
+     "name_hi": "खण्ड ब – इकाई 5: ई-कॉमर्स और साइबर सुरक्षा",
+     "chapters": [
+      12,
+      13
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 2
+      },
+      {
+       "type": "short",
+       "marks": 4,
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "Section B – 4 marks: functions, strings, pointers and files",
+     "name_hi": "खण्ड ब – 4 अंक: फंक्शन, स्ट्रिंग, पॉइंटर और फ़ाइल",
+     "chapters": [
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 4,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Section B – Long answer",
+     "name_hi": "खण्ड ब – दीर्घ उत्तरीय",
+     "chapters": [
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 8,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "g10-up-sanskrit",
+   "title": "संस्कृत – व्याकरण, अनुवाद और निबन्ध (70 में से 35 अंक)",
+   "title_hi": "संस्कृत – व्याकरण, अनुवाद और निबन्ध (70 में से 35 अंक)",
+   "marks": 35,
+   "minutes": 100,
+   "session": "2026-27",
+   "instructions": [
+    "यह बोर्ड के 70 अंक के प्रश्न पत्र का उपखण्ड ख (35 अंक) है: व्याकरण, अनुवाद, निबन्ध और वाक्य-प्रयोग।",
+    "उपखण्ड क (गद्य, पद्य और कथा-नाटक के पाठ, 35 अंक) इस पेपर में नहीं है। उसका अभ्यास अपनी पाठ्यपुस्तक से करें।",
+    "बहुविकल्पीय प्रश्न 1-1 अंक के हैं। बोर्ड परीक्षा में इनके उत्तर ओ.एम.आर. शीट पर भरे जाते हैं।",
+    "सभी प्रश्न अनिवार्य हैं। जहाँ \"अथवा\" दिया है, वहाँ दोनों में से केवल एक का उत्तर दें।"
+   ],
+   "sections": [
+    {
+     "name": "खण्ड अ – प्रत्याहार, उच्चारण-स्थान और सन्धि",
+     "name_hi": "खण्ड अ – प्रत्याहार, उच्चारण-स्थान और सन्धि",
+     "chapters": [
+      1
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 2,
+       "topic": "प्रत्याहार"
+      },
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 2,
+       "topic": "सन्धि"
+      }
+     ]
+    },
+    {
+     "name": "खण्ड अ – शब्दरूप",
+     "name_hi": "खण्ड अ – शब्दरूप",
+     "chapters": [
+      2
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 2
+      }
+     ]
+    },
+    {
+     "name": "खण्ड अ – धातुरूप",
+     "name_hi": "खण्ड अ – धातुरूप",
+     "chapters": [
+      3
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 2
+      }
+     ]
+    },
+    {
+     "name": "खण्ड अ – समास",
+     "name_hi": "खण्ड अ – समास",
+     "chapters": [
+      4
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 2
+      }
+     ]
+    },
+    {
+     "name": "खण्ड ब – कारक और विभक्ति",
+     "name_hi": "खण्ड ब – कारक और विभक्ति",
+     "chapters": [
+      5
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 2,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "खण्ड ब – प्रत्यय",
+     "name_hi": "खण्ड ब – प्रत्यय",
+     "chapters": [
+      6
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 2,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "खण्ड ब – वाच्य परिवर्तन",
+     "name_hi": "खण्ड ब – वाच्य परिवर्तन",
+     "chapters": [
+      7
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "खण्ड ब – अनुवाद",
+     "name_hi": "खण्ड ब – अनुवाद",
+     "chapters": [
+      8
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 2,
+       "count": 5,
+       "attempt": 3,
+       "parts": 5
+      }
+     ]
+    },
+    {
+     "name": "खण्ड ब – निबन्ध",
+     "name_hi": "खण्ड ब – निबन्ध",
+     "chapters": [
+      9
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 8,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "खण्ड ब – वाक्यों में प्रयोग",
+     "name_hi": "खण्ड ब – वाक्यों में प्रयोग",
+     "chapters": [
+      10
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 2,
+       "count": 5,
+       "attempt": 2,
+       "parts": 5
+      }
+     ]
+    }
+   ],
+   "instructions_hi": [
+    "यह बोर्ड के 70 अंक के प्रश्न पत्र का उपखण्ड ख (35 अंक) है: व्याकरण, अनुवाद, निबन्ध और वाक्य-प्रयोग।",
+    "उपखण्ड क (गद्य, पद्य और कथा-नाटक के पाठ, 35 अंक) इस पेपर में नहीं है। उसका अभ्यास अपनी पाठ्यपुस्तक से करें।",
+    "बहुविकल्पीय प्रश्न 1-1 अंक के हैं। बोर्ड परीक्षा में इनके उत्तर ओ.एम.आर. शीट पर भरे जाते हैं।",
+    "सभी प्रश्न अनिवार्य हैं। जहाँ \"अथवा\" दिया है, वहाँ दोनों में से केवल एक का उत्तर दें।"
+   ]
+  },
+  {
+   "subject": "g10-up-hindi",
+   "title": "हिन्दी – इतिहास, व्याकरण और लेखन (70 में से 41 अंक)",
+   "title_hi": "हिन्दी – इतिहास, व्याकरण और लेखन (70 में से 41 अंक)",
+   "marks": 41,
+   "minutes": 115,
+   "session": "2026-27",
+   "instructions": [
+    "यह बोर्ड के 70 अंक के प्रश्न पत्र (कोड 901) के 41 अंकों का अभ्यास है: साहित्य का इतिहास, काव्य सौन्दर्य, व्याकरण, जीवन परिचय, पत्र और निबन्ध।",
+    "गद्यांश, पद्यांश, संस्कृत खण्ड और खण्डकाव्य (29 अंक) इस पेपर में नहीं हैं। उनका अभ्यास अपनी पाठ्यपुस्तक से करें।",
+    "बहुविकल्पीय प्रश्न 1-1 अंक के हैं। बोर्ड परीक्षा में इनके उत्तर ओ.एम.आर. शीट पर भरे जाते हैं।",
+    "सभी प्रश्न अनिवार्य हैं। जहाँ \"अथवा\" दिया है, वहाँ दोनों में से केवल एक का उत्तर दें।"
+   ],
+   "sections": [
+    {
+     "name": "खण्ड अ – हिन्दी गद्य का विकास",
+     "name_hi": "खण्ड अ – हिन्दी गद्य का विकास",
+     "chapters": [
+      2
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 5
+      }
+     ]
+    },
+    {
+     "name": "खण्ड अ – हिन्दी पद्य का विकास",
+     "name_hi": "खण्ड अ – हिन्दी पद्य का विकास",
+     "chapters": [
+      3
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 5
+      }
+     ]
+    },
+    {
+     "name": "खण्ड अ – रस, अलंकार और छन्द",
+     "name_hi": "खण्ड अ – रस, अलंकार और छन्द",
+     "chapters": [
+      1
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 1,
+       "topic": "रस"
+      },
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 1,
+       "topic": "अलंकार"
+      },
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 1,
+       "topic": "छन्द"
+      }
+     ]
+    },
+    {
+     "name": "खण्ड अ – शब्द रचना",
+     "name_hi": "खण्ड अ – शब्द रचना",
+     "chapters": [
+      4
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 1,
+       "topic": "उपसर्ग"
+      },
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 1,
+       "topic": "समास"
+      },
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 1,
+       "topic": "तत्सम"
+      }
+     ]
+    },
+    {
+     "name": "खण्ड अ – वाक्य, वाच्य, सर्वनाम और पद परिचय",
+     "name_hi": "खण्ड अ – वाक्य, वाच्य, सर्वनाम और पद परिचय",
+     "chapters": [
+      5
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 1,
+       "topic": "वाक्य भेद"
+      },
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 1,
+       "topic": "वाच्य"
+      },
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 1,
+       "topic": "संस्कृत सर्वनाम"
+      },
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 1,
+       "topic": "पद परिचय"
+      }
+     ]
+    },
+    {
+     "name": "खण्ड ब – जीवन परिचय",
+     "name_hi": "खण्ड ब – जीवन परिचय",
+     "chapters": [
+      8
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "topic": "लेखक",
+       "choice": 1
+      },
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "topic": "कवि",
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "खण्ड ब – पत्र लेखन",
+     "name_hi": "खण्ड ब – पत्र लेखन",
+     "chapters": [
+      6
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 4,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "खण्ड ब – निबन्ध",
+     "name_hi": "खण्ड ब – निबन्ध",
+     "chapters": [
+      7
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 7,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    }
+   ],
+   "instructions_hi": [
+    "यह बोर्ड के 70 अंक के प्रश्न पत्र (कोड 901) के 41 अंकों का अभ्यास है: साहित्य का इतिहास, काव्य सौन्दर्य, व्याकरण, जीवन परिचय, पत्र और निबन्ध।",
+    "गद्यांश, पद्यांश, संस्कृत खण्ड और खण्डकाव्य (29 अंक) इस पेपर में नहीं हैं। उनका अभ्यास अपनी पाठ्यपुस्तक से करें।",
+    "बहुविकल्पीय प्रश्न 1-1 अंक के हैं। बोर्ड परीक्षा में इनके उत्तर ओ.एम.आर. शीट पर भरे जाते हैं।",
+    "सभी प्रश्न अनिवार्य हैं। जहाँ \"अथवा\" दिया है, वहाँ दोनों में से केवल एक का उत्तर दें।"
+   ]
+  },
+  {
    "subject": "g12-physics",
    "title": "Physics",
    "title_hi": "भौतिक विज्ञान",
@@ -1258,6 +1846,1029 @@
       }
      ]
     }
+   ]
+  },
+  {
+   "subject": "g12-up-computer",
+   "title": "Computer",
+   "title_hi": "कंप्यूटर",
+   "marks": 60,
+   "minutes": 195,
+   "session": "2026-27",
+   "instructions": [
+    "The time includes 15 minutes to read the paper.",
+    "This is the written paper of 60 marks. The practical examination has 40 marks.",
+    "All questions are compulsory. Where OR is given, answer only one of the two.",
+    "Write programs in Java and show the output where it is asked."
+   ],
+   "instructions_hi": [
+    "पेपर के समय में प्रश्न पत्र पढ़ने के 15 मिनट भी शामिल हैं।",
+    "यह 60 अंक का लिखित पेपर है। प्रयोगात्मक परीक्षा 40 अंक की होती है।",
+    "सभी प्रश्न अनिवार्य हैं। जहाँ \"अथवा\" दिया है, वहाँ दोनों में से केवल एक का उत्तर दें।",
+    "प्रोग्राम जावा में लिखें और जहाँ पूछा जाए, वहाँ आउटपुट भी दिखाएँ।"
+   ],
+   "sections": [
+    {
+     "name": "Unit 1: object-oriented programming",
+     "name_hi": "इकाई 1: ऑब्जेक्ट ओरिएंटेड प्रोग्रामिंग",
+     "chapters": [
+      1
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 1
+      },
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 1
+      },
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 1
+      },
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 2
+      },
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Unit 2: programming in Java",
+     "name_hi": "इकाई 2: जावा में प्रोग्रामिंग",
+     "chapters": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 1
+      },
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 1
+      },
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 1
+      },
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 2
+      },
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Unit 3: advanced Java",
+     "name_hi": "इकाई 3: उच्च स्तरीय जावा",
+     "chapters": [
+      8,
+      9,
+      10
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 1
+      },
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 2
+      },
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Unit 4: robotics",
+     "name_hi": "इकाई 4: रोबोटिक्स",
+     "chapters": [
+      11
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 1
+      },
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 1
+      },
+      {
+       "type": "short",
+       "marks": 3,
+       "count": 1
+      },
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "Unit 5: drone technology",
+     "name_hi": "इकाई 5: ड्रोन तकनीक",
+     "chapters": [
+      12
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 1
+      },
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 2
+      },
+      {
+       "type": "very_short",
+       "marks": 2,
+       "count": 1
+      },
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "g12-up-sanskrit",
+   "title": "संस्कृत (100 में से 90 अंक)",
+   "title_hi": "संस्कृत (100 में से 90 अंक)",
+   "marks": 90,
+   "minutes": 175,
+   "session": "2026-27",
+   "instructions": [
+    "यह बोर्ड के 100 अंक के प्रश्न पत्र (कोड 103) के 90 अंकों का अभ्यास है।",
+    "गद्यांश पर आधारित प्रश्न (10 अंक) इस पेपर में नहीं है। उसका अभ्यास अपनी पाठ्यपुस्तक के गद्य से करें।",
+    "सभी प्रश्न अनिवार्य हैं। जहाँ \"अथवा\" दिया है, वहाँ दोनों में से केवल एक का उत्तर दें।",
+    "पात्र, कवि और शैली वाले उत्तर अधिकतम 100 शब्दों में लिखें।"
+   ],
+   "sections": [
+    {
+     "name": "गद्य – कादम्बरी",
+     "name_hi": "गद्य – कादम्बरी",
+     "chapters": [
+      8
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 4,
+       "count": 1,
+       "topic": "पात्र",
+       "choice": 1
+      },
+      {
+       "type": "long",
+       "marks": 4,
+       "count": 1,
+       "topic": "लेखक",
+       "choice": 1
+      },
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 2
+      }
+     ]
+    },
+    {
+     "name": "पद्य – रघुवंशम्",
+     "name_hi": "पद्य – रघुवंशम्",
+     "chapters": [
+      1,
+      2,
+      3
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 7,
+       "count": 1,
+       "topic": "हिन्दी व्याख्या",
+       "choice": 1
+      },
+      {
+       "type": "long",
+       "marks": 7,
+       "count": 1,
+       "topic": "संस्कृत व्याख्या",
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "पद्य – कालिदास की काव्य-शैली",
+     "name_hi": "पद्य – कालिदास की काव्य-शैली",
+     "chapters": [
+      4
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 4,
+       "count": 1,
+       "topic": "काव्य-शैली",
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "पद्य – वस्तुनिष्ठ प्रश्न",
+     "name_hi": "पद्य – वस्तुनिष्ठ प्रश्न",
+     "chapters": [
+      1,
+      2,
+      3
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 2
+      }
+     ]
+    },
+    {
+     "name": "नाटक – पद्य की व्याख्या",
+     "name_hi": "नाटक – पद्य की व्याख्या",
+     "chapters": [
+      5,
+      6
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 7,
+       "count": 1,
+       "topic": "पद्य की व्याख्या",
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "नाटक – सूक्ति की व्याख्या",
+     "name_hi": "नाटक – सूक्ति की व्याख्या",
+     "chapters": [
+      5,
+      6,
+      7
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 7,
+       "count": 1,
+       "topic": "सूक्ति",
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "नाटक – पात्र और नाट्य-शैली",
+     "name_hi": "नाटक – पात्र और नाट्य-शैली",
+     "chapters": [
+      4,
+      7
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 4,
+       "count": 1,
+       "topic": "नाट्य-शैली|पात्र",
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "नाटक – वस्तुनिष्ठ प्रश्न",
+     "name_hi": "नाटक – वस्तुनिष्ठ प्रश्न",
+     "chapters": [
+      5,
+      6,
+      7
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 2
+      }
+     ]
+    },
+    {
+     "name": "निबन्ध",
+     "name_hi": "निबन्ध",
+     "chapters": [
+      9
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 10,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "अलंकार",
+     "name_hi": "अलंकार",
+     "chapters": [
+      10
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 2,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "संस्कृत में अनुवाद",
+     "name_hi": "संस्कृत में अनुवाद",
+     "chapters": [
+      16,
+      17,
+      19
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 2,
+       "count": 6,
+       "topic": "अनुवाद",
+       "attempt": 4,
+       "parts": 6
+      }
+     ]
+    },
+    {
+     "name": "कारक और विभक्ति",
+     "name_hi": "कारक और विभक्ति",
+     "chapters": [
+      11
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 2,
+       "count": 1,
+       "topic": "कारक",
+       "choice": 1
+      },
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 1,
+       "topic": "कारक"
+      }
+     ]
+    },
+    {
+     "name": "समास",
+     "name_hi": "समास",
+     "chapters": [
+      12
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 2,
+       "count": 1,
+       "topic": "समास",
+       "choice": 1
+      },
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 1,
+       "topic": "समास"
+      }
+     ]
+    },
+    {
+     "name": "सन्धि",
+     "name_hi": "सन्धि",
+     "chapters": [
+      13
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 2,
+       "count": 1,
+       "topic": "सन्धि",
+       "choice": 1
+      },
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 1,
+       "topic": "सन्धि"
+      }
+     ]
+    },
+    {
+     "name": "शब्दरूप",
+     "name_hi": "शब्दरूप",
+     "chapters": [
+      14,
+      15
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 2,
+       "count": 1,
+       "topic": "शब्दरूप",
+       "choice": 1
+      },
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 1,
+       "topic": "शब्दरूप"
+      }
+     ]
+    },
+    {
+     "name": "धातुरूप",
+     "name_hi": "धातुरूप",
+     "chapters": [
+      16,
+      17
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 2,
+       "count": 1,
+       "topic": "धातुरूप",
+       "choice": 1
+      },
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 1,
+       "topic": "धातुरूप"
+      }
+     ]
+    },
+    {
+     "name": "प्रत्यय",
+     "name_hi": "प्रत्यय",
+     "chapters": [
+      18
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 2,
+       "count": 1,
+       "topic": "प्रत्यय",
+       "choice": 1
+      },
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 1,
+       "topic": "प्रत्यय"
+      }
+     ]
+    },
+    {
+     "name": "वाच्य परिवर्तन",
+     "name_hi": "वाच्य परिवर्तन",
+     "chapters": [
+      18
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 2,
+       "count": 1,
+       "topic": "वाच्य",
+       "choice": 1
+      }
+     ]
+    }
+   ],
+   "instructions_hi": [
+    "यह बोर्ड के 100 अंक के प्रश्न पत्र (कोड 103) के 90 अंकों का अभ्यास है।",
+    "गद्यांश पर आधारित प्रश्न (10 अंक) इस पेपर में नहीं है। उसका अभ्यास अपनी पाठ्यपुस्तक के गद्य से करें।",
+    "सभी प्रश्न अनिवार्य हैं। जहाँ \"अथवा\" दिया है, वहाँ दोनों में से केवल एक का उत्तर दें।",
+    "पात्र, कवि और शैली वाले उत्तर अधिकतम 100 शब्दों में लिखें।"
+   ]
+  },
+  {
+   "subject": "g12-up-hindi",
+   "title": "हिन्दी, कोड 101 (100 में से 62 अंक)",
+   "title_hi": "हिन्दी, कोड 101 (100 में से 62 अंक)",
+   "marks": 62,
+   "minutes": 120,
+   "session": "2026-27",
+   "instructions": [
+    "यह बोर्ड के 100 अंक के प्रश्न पत्र (कोड 101) के 62 अंकों का अभ्यास है।",
+    "गद्यांश, पद्यांश और संस्कृत पाठों के प्रश्न (38 अंक) इस पेपर में नहीं हैं। उनका अभ्यास अपनी पाठ्यपुस्तक से करें।",
+    "सभी प्रश्न अनिवार्य हैं। जहाँ \"अथवा\" दिया है, वहाँ दोनों में से केवल एक का उत्तर दें।",
+    "खण्डकाव्य में केवल अपने जनपद वाले काव्य का प्रश्न करें।",
+    "80 शब्दों की सीमा वाले प्रश्नों में उत्तर 80 शब्दों से अधिक न लिखें। निबन्ध 250 शब्दों तक लिखें।"
+   ],
+   "sections": [
+    {
+     "name": "खण्ड क – हिन्दी गद्य का इतिहास",
+     "name_hi": "खण्ड क – हिन्दी गद्य का इतिहास",
+     "chapters": [
+      1
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 5
+      }
+     ]
+    },
+    {
+     "name": "खण्ड क – हिन्दी पद्य का इतिहास",
+     "name_hi": "खण्ड क – हिन्दी पद्य का इतिहास",
+     "chapters": [
+      2
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 5
+      }
+     ]
+    },
+    {
+     "name": "खण्ड क – लेखक और कवि परिचय",
+     "name_hi": "खण्ड क – लेखक और कवि परिचय",
+     "chapters": [
+      3,
+      4
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "topic": "लेखक",
+       "choice": 1
+      },
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "topic": "कवि",
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "खण्ड क – कहानी",
+     "name_hi": "खण्ड क – कहानी",
+     "chapters": [
+      5
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "topic": "कहानी",
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "खण्ड क – खण्डकाव्य",
+     "name_hi": "खण्ड क – खण्डकाव्य",
+     "chapters": [
+      6
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "topic": "खण्डकाव्य"
+      }
+     ]
+    },
+    {
+     "name": "खण्ड ख – रस, अलंकार और छन्द",
+     "name_hi": "खण्ड ख – रस, अलंकार और छन्द",
+     "chapters": [
+      7,
+      8,
+      9
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 2,
+       "count": 1,
+       "topic": "रस",
+       "choice": 1
+      },
+      {
+       "type": "short",
+       "marks": 2,
+       "count": 1,
+       "topic": "अलंकार",
+       "choice": 1
+      },
+      {
+       "type": "short",
+       "marks": 2,
+       "count": 1,
+       "topic": "छन्द",
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "खण्ड ख – निबन्ध",
+     "name_hi": "खण्ड ख – निबन्ध",
+     "chapters": [
+      10
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 9,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "खण्ड ख – संस्कृत सन्धि",
+     "name_hi": "खण्ड ख – संस्कृत सन्धि",
+     "chapters": [
+      12
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 3,
+       "topic": "सन्धि"
+      }
+     ]
+    },
+    {
+     "name": "खण्ड ख – संस्कृत समास",
+     "name_hi": "खण्ड ख – संस्कृत समास",
+     "chapters": [
+      13
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 2,
+       "count": 1,
+       "topic": "समास",
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "खण्ड ख – प्रत्यय और विभक्ति",
+     "name_hi": "खण्ड ख – प्रत्यय और विभक्ति",
+     "chapters": [
+      14
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 2,
+       "topic": "प्रत्यय"
+      },
+      {
+       "type": "short",
+       "marks": 2,
+       "count": 1,
+       "topic": "विभक्ति",
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "खण्ड ख – पत्र लेखन",
+     "name_hi": "खण्ड ख – पत्र लेखन",
+     "chapters": [
+      11
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 8,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    }
+   ],
+   "instructions_hi": [
+    "यह बोर्ड के 100 अंक के प्रश्न पत्र (कोड 101) के 62 अंकों का अभ्यास है।",
+    "गद्यांश, पद्यांश और संस्कृत पाठों के प्रश्न (38 अंक) इस पेपर में नहीं हैं। उनका अभ्यास अपनी पाठ्यपुस्तक से करें।",
+    "सभी प्रश्न अनिवार्य हैं। जहाँ \"अथवा\" दिया है, वहाँ दोनों में से केवल एक का उत्तर दें।",
+    "खण्डकाव्य में केवल अपने जनपद वाले काव्य का प्रश्न करें।",
+    "80 शब्दों की सीमा वाले प्रश्नों में उत्तर 80 शब्दों से अधिक न लिखें। निबन्ध 250 शब्दों तक लिखें।"
+   ]
+  },
+  {
+   "subject": "g12-up-samanya-hindi",
+   "title": "सामान्य हिन्दी, कोड 102 (100 में से 66 अंक)",
+   "title_hi": "सामान्य हिन्दी, कोड 102 (100 में से 66 अंक)",
+   "marks": 66,
+   "minutes": 130,
+   "session": "2026-27",
+   "instructions": [
+    "यह बोर्ड के 100 अंक के प्रश्न पत्र (कोड 102) के 66 अंकों का अभ्यास है।",
+    "गद्यांश, पद्यांश और संस्कृत पाठों के प्रश्न (34 अंक) इस पेपर में नहीं हैं। उनका अभ्यास अपनी पाठ्यपुस्तक से करें।",
+    "सभी प्रश्न अनिवार्य हैं। जहाँ \"अथवा\" दिया है, वहाँ दोनों में से केवल एक का उत्तर दें।",
+    "खण्डकाव्य में केवल अपने जनपद वाले काव्य का प्रश्न करें।",
+    "80 शब्दों की सीमा वाले प्रश्नों में उत्तर 80 शब्दों से अधिक न लिखें। निबन्ध 250 शब्दों तक लिखें।"
+   ],
+   "sections": [
+    {
+     "name": "खण्ड क – हिन्दी गद्य का इतिहास",
+     "name_hi": "खण्ड क – हिन्दी गद्य का इतिहास",
+     "chapters": [
+      1
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 5
+      }
+     ]
+    },
+    {
+     "name": "खण्ड क – हिन्दी पद्य का इतिहास",
+     "name_hi": "खण्ड क – हिन्दी पद्य का इतिहास",
+     "chapters": [
+      2
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 5
+      }
+     ]
+    },
+    {
+     "name": "खण्ड क – लेखक और कवि परिचय",
+     "name_hi": "खण्ड क – लेखक और कवि परिचय",
+     "chapters": [
+      3,
+      4
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "topic": "लेखक",
+       "choice": 1
+      },
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "topic": "कवि",
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "खण्ड क – कहानी",
+     "name_hi": "खण्ड क – कहानी",
+     "chapters": [
+      5
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "topic": "कहानी",
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "खण्ड क – खण्डकाव्य",
+     "name_hi": "खण्ड क – खण्डकाव्य",
+     "chapters": [
+      6
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "topic": "खण्डकाव्य"
+      }
+     ]
+    },
+    {
+     "name": "खण्ड ख – शब्द-ज्ञान",
+     "name_hi": "खण्ड ख – शब्द-ज्ञान",
+     "chapters": [
+      12
+     ],
+     "items": [
+      {
+       "type": "mcq",
+       "marks": 1,
+       "count": 2,
+       "topic": "शब्द-युग्म"
+      },
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 2,
+       "topic": "अनेकार्थी"
+      },
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 2,
+       "topic": "एक शब्द"
+      }
+     ]
+    },
+    {
+     "name": "खण्ड ख – त्रुटि-मार्जन",
+     "name_hi": "खण्ड ख – त्रुटि-मार्जन",
+     "chapters": [
+      13
+     ],
+     "items": [
+      {
+       "type": "very_short",
+       "marks": 1,
+       "count": 2,
+       "topic": "त्रुटि-मार्जन"
+      }
+     ]
+    },
+    {
+     "name": "खण्ड ख – रस, अलंकार और छन्द",
+     "name_hi": "खण्ड ख – रस, अलंकार और छन्द",
+     "chapters": [
+      7,
+      8,
+      9
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 2,
+       "count": 1,
+       "topic": "रस",
+       "choice": 1
+      },
+      {
+       "type": "short",
+       "marks": 2,
+       "count": 1,
+       "topic": "अलंकार",
+       "choice": 1
+      },
+      {
+       "type": "short",
+       "marks": 2,
+       "count": 1,
+       "topic": "छन्द",
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "खण्ड ख – मुहावरे और लोकोक्तियाँ",
+     "name_hi": "खण्ड ख – मुहावरे और लोकोक्तियाँ",
+     "chapters": [
+      12
+     ],
+     "items": [
+      {
+       "type": "short",
+       "marks": 2,
+       "count": 1,
+       "topic": "मुहावरा",
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "खण्ड ख – अपठित गद्यांश",
+     "name_hi": "खण्ड ख – अपठित गद्यांश",
+     "chapters": [
+      14
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 5,
+       "count": 1,
+       "topic": "अपठित",
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "खण्ड ख – पत्र लेखन",
+     "name_hi": "खण्ड ख – पत्र लेखन",
+     "chapters": [
+      11
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 6,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    },
+    {
+     "name": "खण्ड ख – निबन्ध",
+     "name_hi": "खण्ड ख – निबन्ध",
+     "chapters": [
+      10
+     ],
+     "items": [
+      {
+       "type": "long",
+       "marks": 9,
+       "count": 1,
+       "choice": 1
+      }
+     ]
+    }
+   ],
+   "instructions_hi": [
+    "यह बोर्ड के 100 अंक के प्रश्न पत्र (कोड 102) के 66 अंकों का अभ्यास है।",
+    "गद्यांश, पद्यांश और संस्कृत पाठों के प्रश्न (34 अंक) इस पेपर में नहीं हैं। उनका अभ्यास अपनी पाठ्यपुस्तक से करें।",
+    "सभी प्रश्न अनिवार्य हैं। जहाँ \"अथवा\" दिया है, वहाँ दोनों में से केवल एक का उत्तर दें।",
+    "खण्डकाव्य में केवल अपने जनपद वाले काव्य का प्रश्न करें।",
+    "80 शब्दों की सीमा वाले प्रश्नों में उत्तर 80 शब्दों से अधिक न लिखें। निबन्ध 250 शब्दों तक लिखें।"
    ]
   }
  ]
