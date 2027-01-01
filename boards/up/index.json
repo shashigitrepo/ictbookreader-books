@@ -1,5 +1,5 @@
 {
- "version": 13,
+ "version": 14,
  "hide_subjects": [
   "teacher-resources-cbse-circulars",
   "teacher-resources-chapter-worksheets",
@@ -19,6 +19,15 @@
    },
    {
     "use": "g10-english"
+   },
+   {
+    "use": "g10-up-hindi"
+   },
+   {
+    "use": "g10-up-sanskrit"
+   },
+   {
+    "use": "g10-up-computer"
    }
   ],
   "11": [
@@ -2944,6 +2953,520 @@
      "number": 13
     }
    ]
+  },
+  {
+   "id": "up-g10-computer-notes",
+   "gradeId": "g10",
+   "subjectId": "g10-up-computer",
+   "title": "Computer – Chapter Notes",
+   "order": 100,
+   "publisher": "Padhaku",
+   "medium": "en",
+   "type": "notes",
+   "chapters": [
+    {
+     "id": "up-g10-computer-notes-01",
+     "title": "Introduction to the C Language",
+     "order": 1,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/computer/01-introduction-to-c.pdf"
+     },
+     "number": 1
+    },
+    {
+     "id": "up-g10-computer-notes-02",
+     "title": "Input, Output, Decisions and Loops",
+     "order": 2,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/computer/02-input-output-decisions-loops.pdf"
+     },
+     "number": 2
+    },
+    {
+     "id": "up-g10-computer-notes-03",
+     "title": "Arrays",
+     "order": 3,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/computer/03-arrays.pdf"
+     },
+     "number": 3
+    },
+    {
+     "id": "up-g10-computer-notes-04",
+     "title": "Searching and Sorting",
+     "order": 4,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/computer/04-searching-and-sorting.pdf"
+     },
+     "number": 4
+    },
+    {
+     "id": "up-g10-computer-notes-05",
+     "title": "Functions",
+     "order": 5,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/computer/05-functions.pdf"
+     },
+     "number": 5
+    },
+    {
+     "id": "up-g10-computer-notes-06",
+     "title": "Strings",
+     "order": 6,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/computer/06-strings.pdf"
+     },
+     "number": 6
+    },
+    {
+     "id": "up-g10-computer-notes-07",
+     "title": "Structures and Unions",
+     "order": 7,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/computer/07-structures-and-unions.pdf"
+     },
+     "number": 7
+    },
+    {
+     "id": "up-g10-computer-notes-08",
+     "title": "Pointers",
+     "order": 8,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/computer/08-pointers.pdf"
+     },
+     "number": 8
+    },
+    {
+     "id": "up-g10-computer-notes-09",
+     "title": "File Handling",
+     "order": 9,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/computer/09-file-handling.pdf"
+     },
+     "number": 9
+    },
+    {
+     "id": "up-g10-computer-notes-10",
+     "title": "Artificial Intelligence",
+     "order": 10,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/computer/10-artificial-intelligence.pdf"
+     },
+     "number": 10
+    },
+    {
+     "id": "up-g10-computer-notes-11",
+     "title": "Drone Technology",
+     "order": 11,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/computer/11-drone-technology.pdf"
+     },
+     "number": 11
+    },
+    {
+     "id": "up-g10-computer-notes-12",
+     "title": "E-Commerce, E-Payment and E-Governance",
+     "order": 12,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/computer/12-e-commerce-and-e-governance.pdf"
+     },
+     "number": 12
+    },
+    {
+     "id": "up-g10-computer-notes-13",
+     "title": "Cyber Security",
+     "order": 13,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/computer/13-cyber-security.pdf"
+     },
+     "number": 13
+    }
+   ]
+  },
+  {
+   "id": "up-g10-computer-notes-hindi-medium",
+   "gradeId": "g10",
+   "subjectId": "g10-up-computer",
+   "title": "कंप्यूटर – अध्याय नोट्स",
+   "order": 101,
+   "publisher": "Padhaku",
+   "medium": "hi",
+   "type": "notes",
+   "chapters": [
+    {
+     "id": "up-g10-computer-notes-hindi-medium-01",
+     "title": "‘C’ भाषा का परिचय",
+     "order": 1,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/computer/hindi-medium/01-introduction-to-c.pdf"
+     },
+     "number": 1
+    },
+    {
+     "id": "up-g10-computer-notes-hindi-medium-02",
+     "title": "इनपुट, आउटपुट, निर्णय और लूप",
+     "order": 2,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/computer/hindi-medium/02-input-output-decisions-loops.pdf"
+     },
+     "number": 2
+    },
+    {
+     "id": "up-g10-computer-notes-hindi-medium-03",
+     "title": "ऐरे",
+     "order": 3,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/computer/hindi-medium/03-arrays.pdf"
+     },
+     "number": 3
+    },
+    {
+     "id": "up-g10-computer-notes-hindi-medium-04",
+     "title": "सर्चिंग एवं सॉर्टिंग",
+     "order": 4,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/computer/hindi-medium/04-searching-and-sorting.pdf"
+     },
+     "number": 4
+    },
+    {
+     "id": "up-g10-computer-notes-hindi-medium-05",
+     "title": "फंक्शन",
+     "order": 5,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/computer/hindi-medium/05-functions.pdf"
+     },
+     "number": 5
+    },
+    {
+     "id": "up-g10-computer-notes-hindi-medium-06",
+     "title": "स्ट्रिंग मैनिपुलेशन",
+     "order": 6,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/computer/hindi-medium/06-strings.pdf"
+     },
+     "number": 6
+    },
+    {
+     "id": "up-g10-computer-notes-hindi-medium-07",
+     "title": "स्ट्रक्चर एवं यूनियन",
+     "order": 7,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/computer/hindi-medium/07-structures-and-unions.pdf"
+     },
+     "number": 7
+    },
+    {
+     "id": "up-g10-computer-notes-hindi-medium-08",
+     "title": "प्वाइंटर",
+     "order": 8,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/computer/hindi-medium/08-pointers.pdf"
+     },
+     "number": 8
+    },
+    {
+     "id": "up-g10-computer-notes-hindi-medium-09",
+     "title": "फाइल हैंडलिंग",
+     "order": 9,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/computer/hindi-medium/09-file-handling.pdf"
+     },
+     "number": 9
+    },
+    {
+     "id": "up-g10-computer-notes-hindi-medium-10",
+     "title": "आर्टिफिशियल इंटेलिजेंस",
+     "order": 10,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/computer/hindi-medium/10-artificial-intelligence.pdf"
+     },
+     "number": 10
+    },
+    {
+     "id": "up-g10-computer-notes-hindi-medium-11",
+     "title": "ड्रोन टेक्नोलॉजी",
+     "order": 11,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/computer/hindi-medium/11-drone-technology.pdf"
+     },
+     "number": 11
+    },
+    {
+     "id": "up-g10-computer-notes-hindi-medium-12",
+     "title": "ई-कॉमर्स, ई-पेमेंट एवं ई-गवर्नेंस",
+     "order": 12,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/computer/hindi-medium/12-e-commerce-and-e-governance.pdf"
+     },
+     "number": 12
+    },
+    {
+     "id": "up-g10-computer-notes-hindi-medium-13",
+     "title": "साइबर सुरक्षा",
+     "order": 13,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/computer/hindi-medium/13-cyber-security.pdf"
+     },
+     "number": 13
+    }
+   ]
+  },
+  {
+   "id": "up-g10-sanskrit-notes-vyakaran",
+   "gradeId": "g10",
+   "subjectId": "g10-up-sanskrit",
+   "title": "संस्कृत व्याकरण, अनुवाद और निबन्ध – नोट्स",
+   "order": 100,
+   "publisher": "Padhaku",
+   "medium": "hi",
+   "type": "notes",
+   "chapters": [
+    {
+     "id": "up-g10-sanskrit-notes-vyakaran-01",
+     "title": "प्रत्याहार, उच्चारण-स्थान और सन्धि",
+     "order": 1,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/sanskrit/01-pratyahar-uchcharan-sandhi.pdf"
+     },
+     "number": 1
+    },
+    {
+     "id": "up-g10-sanskrit-notes-vyakaran-02",
+     "title": "शब्दरूप",
+     "order": 2,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/sanskrit/02-shabdarupa.pdf"
+     },
+     "number": 2
+    },
+    {
+     "id": "up-g10-sanskrit-notes-vyakaran-03",
+     "title": "धातुरूप",
+     "order": 3,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/sanskrit/03-dhaturupa.pdf"
+     },
+     "number": 3
+    },
+    {
+     "id": "up-g10-sanskrit-notes-vyakaran-04",
+     "title": "समास",
+     "order": 4,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/sanskrit/04-samasa.pdf"
+     },
+     "number": 4
+    },
+    {
+     "id": "up-g10-sanskrit-notes-vyakaran-05",
+     "title": "कारक और विभक्ति",
+     "order": 5,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/sanskrit/05-karaka-vibhakti.pdf"
+     },
+     "number": 5
+    },
+    {
+     "id": "up-g10-sanskrit-notes-vyakaran-06",
+     "title": "प्रत्यय",
+     "order": 6,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/sanskrit/06-pratyaya.pdf"
+     },
+     "number": 6
+    },
+    {
+     "id": "up-g10-sanskrit-notes-vyakaran-07",
+     "title": "वाच्य परिवर्तन",
+     "order": 7,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/sanskrit/07-vachya.pdf"
+     },
+     "number": 7
+    },
+    {
+     "id": "up-g10-sanskrit-notes-vyakaran-08",
+     "title": "हिन्दी से संस्कृत में अनुवाद",
+     "order": 8,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/sanskrit/08-anuvada.pdf"
+     },
+     "number": 8
+    },
+    {
+     "id": "up-g10-sanskrit-notes-vyakaran-09",
+     "title": "संस्कृत निबन्ध",
+     "order": 9,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/sanskrit/09-nibandha.pdf"
+     },
+     "number": 9
+    },
+    {
+     "id": "up-g10-sanskrit-notes-vyakaran-10",
+     "title": "संस्कृत पदों का वाक्यों में प्रयोग",
+     "order": 10,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/sanskrit/10-vakya-prayoga.pdf"
+     },
+     "number": 10
+    }
+   ]
+  },
+  {
+   "id": "up-g10-hindi-notes-vyakaran",
+   "gradeId": "g10",
+   "subjectId": "g10-up-hindi",
+   "title": "काव्य सौन्दर्य, साहित्य का इतिहास, व्याकरण और लेखन – नोट्स",
+   "order": 100,
+   "publisher": "Padhaku",
+   "medium": "hi",
+   "type": "notes",
+   "chapters": [
+    {
+     "id": "up-g10-hindi-notes-vyakaran-01",
+     "title": "काव्य सौन्दर्य के तत्त्व: रस, अलंकार और छन्द",
+     "order": 1,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/hindi/01-ras-alankar-chhand.pdf"
+     },
+     "number": 1
+    },
+    {
+     "id": "up-g10-hindi-notes-vyakaran-02",
+     "title": "हिन्दी गद्य का विकास",
+     "order": 2,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/hindi/02-gadya-ka-vikas.pdf"
+     },
+     "number": 2
+    },
+    {
+     "id": "up-g10-hindi-notes-vyakaran-03",
+     "title": "हिन्दी पद्य का विकास",
+     "order": 3,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/hindi/03-padya-ka-vikas.pdf"
+     },
+     "number": 3
+    },
+    {
+     "id": "up-g10-hindi-notes-vyakaran-04",
+     "title": "शब्द रचना और शब्द भण्डार",
+     "order": 4,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/hindi/04-shabd-rachna.pdf"
+     },
+     "number": 4
+    },
+    {
+     "id": "up-g10-hindi-notes-vyakaran-05",
+     "title": "वाक्य, वाच्य, पद परिचय और संस्कृत सर्वनाम",
+     "order": 5,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/hindi/05-vakya-vachya-pad.pdf"
+     },
+     "number": 5
+    },
+    {
+     "id": "up-g10-hindi-notes-vyakaran-06",
+     "title": "पत्र लेखन",
+     "order": 6,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/hindi/06-patra-lekhan.pdf"
+     },
+     "number": 6
+    },
+    {
+     "id": "up-g10-hindi-notes-vyakaran-07",
+     "title": "निबन्ध लेखन",
+     "order": 7,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/hindi/07-nibandh-lekhan.pdf"
+     },
+     "number": 7
+    },
+    {
+     "id": "up-g10-hindi-notes-vyakaran-08",
+     "title": "लेखकों और कवियों का जीवन परिचय",
+     "order": 8,
+     "source": {
+      "type": "remote",
+      "url": "https://raw.githubusercontent.com/shashigitrepo/ictbookreader-books/main/notes/up/class-10/hindi/08-jivan-parichay.pdf"
+     },
+     "number": 8
+    }
+   ]
+  }
+ ],
+ "subjects": [
+  {
+   "id": "g10-up-hindi",
+   "gradeId": "g10",
+   "name": "Hindi",
+   "order": 5,
+   "medium": "hi",
+   "productKey": "up_hindi"
+  },
+  {
+   "id": "g10-up-sanskrit",
+   "gradeId": "g10",
+   "name": "Sanskrit",
+   "order": 6,
+   "medium": "hi",
+   "productKey": "up_sanskrit"
+  },
+  {
+   "id": "g10-up-computer",
+   "gradeId": "g10",
+   "name": "Computer",
+   "order": 7,
+   "medium": "en",
+   "productKey": "up_computer"
   }
  ]
 }
