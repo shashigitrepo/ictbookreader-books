@@ -1,7 +1,7 @@
 {
  "session": "2026-27",
  "skillSession": "2026-27",
- "updated": "2026-12-27",
+ "updated": "2027-01-02",
  "source": "CBSE Sample Question Papers and Marking Schemes, cbseacademic.nic.in",
  "important": [
   "English",
@@ -283,6 +283,17 @@
   },
   {
    "grade": 10,
+   "subject": "Bhutia",
+   "kind": "main",
+   "sqp": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Bhutia-SQP.pdf",
+   "ms": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Bhutia-MS.pdf",
+   "sqpFile": "c10-Bhutia-SQP.pdf",
+   "sqpSize": 422552,
+   "msFile": "c10-Bhutia-MS.pdf",
+   "msSize": 408866
+  },
+  {
+   "grade": 10,
    "subject": "Bodo",
    "kind": "main",
    "sqp": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Bodo-SQP.pdf",
@@ -536,6 +547,17 @@
   },
   {
    "grade": 10,
+   "subject": "Lepcha",
+   "kind": "main",
+   "sqp": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Lepcha-SQP.pdf",
+   "ms": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Lepcha-MS.pdf",
+   "sqpFile": "c10-Lepcha-SQP.pdf",
+   "sqpSize": 6358211,
+   "msFile": "c10-Lepcha-MS.pdf",
+   "msSize": 1073029
+  },
+  {
+   "grade": 10,
    "subject": "Malayalam",
    "kind": "main",
    "sqp": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Malayalam-SQP.pdf",
@@ -588,6 +610,17 @@
    "sqpSize": 3014269,
    "msFile": "c10-MathsStandard-MS.pdf",
    "msSize": 2153065
+  },
+  {
+   "grade": 10,
+   "subject": "Mizo",
+   "kind": "main",
+   "sqp": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Mizo-SQP.pdf",
+   "ms": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Mizo-MS.pdf",
+   "sqpFile": "c10-Mizo-SQP.pdf",
+   "sqpSize": 576323,
+   "msFile": "c10-Mizo-MS.pdf",
+   "msSize": 231292
   },
   {
    "grade": 10,
@@ -712,6 +745,17 @@
   },
   {
    "grade": 10,
+   "subject": "Sherpa",
+   "kind": "main",
+   "sqp": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Sherpa-SQP.pdf",
+   "ms": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Sherpa-MS.pdf",
+   "sqpFile": "c10-Sherpa-SQP.pdf",
+   "sqpSize": 389120,
+   "msFile": "c10-Sherpa-MS.pdf",
+   "msSize": 247341
+  },
+  {
+   "grade": 10,
    "subject": "Sindhi",
    "kind": "main",
    "sqp": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Sindhi-SQP.pdf",
@@ -756,6 +800,50 @@
   },
   {
    "grade": 10,
+   "subject": "Tamil",
+   "kind": "main",
+   "sqp": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Tamil-SQP.pdf",
+   "ms": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Tamil-MS.pdf",
+   "sqpFile": "c10-Tamil-SQP.pdf",
+   "sqpSize": 272753,
+   "msFile": "c10-Tamil-MS.pdf",
+   "msSize": 236817
+  },
+  {
+   "grade": 10,
+   "subject": "Tangkhul",
+   "kind": "main",
+   "sqp": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Tangkhul-SQP.pdf",
+   "ms": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Tangkhul-MS.pdf",
+   "sqpFile": "c10-Tangkhul-SQP.pdf",
+   "sqpSize": 866330,
+   "msFile": "c10-Tangkhul-MS.pdf",
+   "msSize": 718907
+  },
+  {
+   "grade": 10,
+   "subject": "Telugu AP",
+   "kind": "main",
+   "sqp": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/TeluguAP-SQP.pdf",
+   "ms": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/TeluguAP-MS.pdf",
+   "sqpFile": "c10-TeluguAP-SQP.pdf",
+   "sqpSize": 581420,
+   "msFile": "c10-TeluguAP-MS.pdf",
+   "msSize": 1010943
+  },
+  {
+   "grade": 10,
+   "subject": "Telugu Telangana",
+   "kind": "main",
+   "sqp": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/TeluguT-SQP.pdf",
+   "ms": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/TeluguT-MS.pdf",
+   "sqpFile": "c10-TeluguT-SQP.pdf",
+   "sqpSize": 429511,
+   "msFile": "c10-TeluguT-MS.pdf",
+   "msSize": 362121
+  },
+  {
+   "grade": 10,
    "subject": "Thai",
    "kind": "main",
    "sqp": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Thai-SQP.pdf",
@@ -764,6 +852,17 @@
    "sqpSize": 861224,
    "msFile": "c10-Thai-MS.pdf",
    "msSize": 1061422
+  },
+  {
+   "grade": 10,
+   "subject": "Tibetan",
+   "kind": "main",
+   "sqp": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Tibetan-SQP.pdf",
+   "ms": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Tibetan-MS.pdf",
+   "sqpFile": "c10-Tibetan-SQP.pdf",
+   "sqpSize": 954785,
+   "msFile": "c10-Tibetan-MS.pdf",
+   "msSize": 761349
   },
   {
    "grade": 10,
@@ -1350,6 +1449,17 @@
   },
   {
    "grade": 12,
+   "subject": "Bhutia",
+   "kind": "main",
+   "sqp": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Bhutia-SQP.pdf",
+   "ms": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Bhutia-MS.pdf",
+   "sqpFile": "c12-Bhutia-SQP.pdf",
+   "sqpSize": 370262,
+   "msFile": "c12-Bhutia-MS.pdf",
+   "msSize": 354811
+  },
+  {
+   "grade": 12,
    "subject": "Biology",
    "kind": "main",
    "sqp": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Biology-SQP.pdf",
@@ -1757,6 +1867,17 @@
   },
   {
    "grade": 12,
+   "subject": "Lepcha",
+   "kind": "main",
+   "sqp": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Lepcha-SQP.pdf",
+   "ms": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Lepcha-MS.pdf",
+   "sqpFile": "c12-Lepcha-SQP.pdf",
+   "sqpSize": 8122265,
+   "msFile": "c12-Lepcha-MS.pdf",
+   "msSize": 446340
+  },
+  {
+   "grade": 12,
    "subject": "Limboo",
    "kind": "main",
    "sqp": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Limboo-SQP.pdf",
@@ -1779,6 +1900,17 @@
   },
   {
    "grade": 12,
+   "subject": "Manipuri",
+   "kind": "main",
+   "sqp": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Manipuri-SQP.pdf",
+   "ms": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Manipuri-MS.pdf",
+   "sqpFile": "c12-Manipuri-SQP.pdf",
+   "sqpSize": 469327,
+   "msFile": "c12-Manipuri-MS.pdf",
+   "msSize": 479436
+  },
+  {
+   "grade": 12,
    "subject": "Marathi",
    "kind": "main",
    "sqp": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Marathi-SQP.pdf",
@@ -1798,6 +1930,17 @@
    "sqpSize": 1229951,
    "msFile": "c12-Maths-MS.pdf",
    "msSize": 2510840
+  },
+  {
+   "grade": 12,
+   "subject": "Mizo",
+   "kind": "main",
+   "sqp": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Mizo-SQP.pdf",
+   "ms": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Mizo-MS.pdf",
+   "sqpFile": "c12-Mizo-SQP.pdf",
+   "sqpSize": 831754,
+   "msFile": "c12-Mizo-MS.pdf",
+   "msSize": 787796
   },
   {
    "grade": 12,
@@ -1985,6 +2128,39 @@
    "sqpSize": 439197,
    "msFile": "c12-Spanish-MS.pdf",
    "msSize": 436075
+  },
+  {
+   "grade": 12,
+   "subject": "Tamil",
+   "kind": "main",
+   "sqp": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Tamil-SQP.pdf",
+   "ms": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Tamil-MS.pdf",
+   "sqpFile": "c12-Tamil-SQP.pdf",
+   "sqpSize": 424538,
+   "msFile": "c12-Tamil-MS.pdf",
+   "msSize": 330969
+  },
+  {
+   "grade": 12,
+   "subject": "Tangkhul (MIL)",
+   "kind": "main",
+   "sqp": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Tangkhul-SQP.pdf",
+   "ms": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Tangkhul-MS.pdf",
+   "sqpFile": "c12-Tangkhul-SQP.pdf",
+   "sqpSize": 728286,
+   "msFile": "c12-Tangkhul-MS.pdf",
+   "msSize": 608178
+  },
+  {
+   "grade": 12,
+   "subject": "Telugu (AP)",
+   "kind": "main",
+   "sqp": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/TeluguAP-SQP.pdf",
+   "ms": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/TeluguAP-MS.pdf",
+   "sqpFile": "c12-TeluguAP-SQP.pdf",
+   "sqpSize": 699995,
+   "msFile": "c12-TeluguAP-MS.pdf",
+   "msSize": 831029
   },
   {
    "grade": 12,
